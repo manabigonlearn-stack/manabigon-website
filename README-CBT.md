@@ -12,6 +12,14 @@ Paket pertama: **Simulasi Ujian TG2 PM — Paket 01**.
 - Pemesanan dan pertanyaan: WhatsApp **+62 851-2139-6259**. Website menyiapkan pesan yang dibuka di WhatsApp; pengunjung tetap menekan Kirim sendiri.
 - TikTok dan Instagram: **@manabigonlearn**, menggunakan tautan yang diberikan pemilik.
 
+## Panel admin
+
+Akun yang terdaftar sebagai admin dapat membuka **Panel admin** setelah masuk ke website. Panel menyediakan pencarian email peserta secara tepat, tinjauan pembayaran sebelum aktivasi, 20 aktivasi terbaru, serta reset perangkat dengan alasan dan konfirmasi. Nominal ditetapkan sesuai mata uang; referensi pembayaran wajib diisi dan pengulangan referensi yang sama tidak membuat transaksi kedua.
+
+Hak admin diperiksa di server melalui daftar ID akun privat dan sesi Supabase yang masih berlaku. Nama profil, email yang diketik di browser, serta metadata yang bisa diubah pengguna tidak memberikan hak admin. Semua tindakan memeriksa kembali penerima dan mencatat ID admin yang menjalankan tindakan. Panel tidak membutuhkan langganan CBT untuk akun admin; ruang ujian tetap mengikuti aturan akses berbayar dan perangkat.
+
+Aktivasi baru berlaku 12 bulan sejak waktu aktivasi, termasuk jika peserta masih memiliki akses aktif. Aktivasi tidak menambahkan 12 bulan ke tanggal akhir sebelumnya. Pembayaran tetap diverifikasi manusia sebelum tombol konfirmasi ditekan.
+
 ## Perilaku peserta
 
 - Sesi baru berisi 50 soal dan berlangsung 70 menit sejak tombol Mulai ujian ditekan.
@@ -28,6 +36,8 @@ Database 01–03 harus sudah terpasang. Jalankan SQL sebagai administrator proye
 1. `supabase/migrations/MANABIGON_Database_05_CBT_70Menit.sql`
 2. `MANABIGON_Database_06_Soal_Set1.sql`, berkas privat yang diberikan terpisah kepada pemilik MANABIGON.
 3. `supabase/migrations/20261129183344_cbt_pricing_and_device.sql`, untuk harga, akses satu tahun, aktivasi produk, dan pendaftaran perangkat.
+4. `supabase/migrations/20261129185847_cbt_admin_panel.sql`, untuk hak admin privat, API panel admin, dan catatan tindakan admin.
+5. `supabase/migrations/20261129191026_cbt_admin_recent_email_type.sql`, untuk menyelaraskan tipe email Supabase Auth pada daftar aktivasi.
 
 Berkas 06 berisi isi lengkap 50 soal, kunci, pembahasan, dan lima gambar. Simpan di database privat; jangan unggah ke repository atau direktori website publik. Berkas ini membuat produk draf yang belum aktif. Harga dan masa akses tidak diisi otomatis, dan tidak ada pembayaran atau langganan yang dibuat.
 
@@ -35,11 +45,17 @@ Setelah pemasangan, hasil pemeriksaan berkas 06 harus menunjukkan judul paket di
 
 Langkah aktivasi pelanggan setelah pembayaran diterima serta reset perangkat tersedia di [Panduan admin CBT](PANDUAN-ADMIN-CBT.md). Pemasangan migrasi tidak membuat pembayaran atau akses peserta secara otomatis.
 
+Migrasi panel admin juga tidak mengangkat akun mana pun menjadi admin. Pengelola database harus memverifikasi akun pemilik dan memasukkan ID akun tersebut ke `manabigon_private.cbt_admins` melalui koneksi yang berwenang. Jangan memasukkan email atau ID pemilik ke HTML publik maupun data awal migrasi yang dibagikan. Peserta tidak memiliki akses langsung ke tabel hak admin atau catatan admin.
+
 Pemesanan di website menghasilkan pesan WhatsApp yang memuat produk, email akun CBT, mata uang, harga, dan ketentuan akses. Pembayaran dikonfirmasi oleh admin; membuka WhatsApp atau membuat akun tidak langsung mengaktifkan akses.
 
 ## Pemeriksaan setelah pemasangan
 
 Untuk instalasi dengan aturan perangkat, gunakan `supabase/tests/MANABIGON_Database_09_Uji_Harga_Perangkat.sql`. Ganti `GANTI_DENGAN_EMAIL_AKUN_UJI` dengan email akun uji yang sudah terdaftar serta belum memiliki paket atau perangkat terikat, kemudian jalankan di SQL Editor. Tes membatalkan seluruh sesi Auth, transaksi, perangkat, serta hasil ujinya. Hasil yang diharapkan adalah PASS. Berkas uji 07 hanya untuk versi sebelum aturan perangkat dan bukan pemeriksaan versi terbaru.
+
+Untuk panel admin, gunakan `supabase/tests/MANABIGON_Database_12_Uji_Panel_Admin.sql` setelah kedua migrasi admin. Ikuti pembungkus transaksi pada awal berkas dan set `manabigon.test_email` ke email akun yang sudah terdaftar. Tes membuat peserta sintetis serta sesi, izin admin, pembayaran, perangkat, dan audit sementara di dalam subtransaksi yang dibatalkan. Baris izin admin yang sudah ada dipulihkan persis. Hasil akhir yang diharapkan adalah PASS, tanpa transaksi peserta baru.
+
+Pengujian panel admin telah lulus di PostgreSQL/PGlite dan langsung di Supabase: akun biasa/anonim ditolak, metadata palsu tidak memberikan hak, sesi dan peran yang dicabut ditolak, penerima tetap, harga/masa akses sesuai, pengulangan referensi tidak menggandakan transaksi atau audit, serta reset dari snapshot lama tidak mencabut perangkat pengganti. Tipe email `varchar(255)` pada Supabase Auth tercakup dalam pengujian. Alur konfirmasi dan tampilan desktop/ponsel diperiksa dengan data sintetis, termasuk pembersihan data saat pergantian akun dan pencabutan peran.
 
 Tes lokal telah dijalankan dengan PostgreSQL/PGlite dan fixture Supabase Auth: migrasi berulang, impor 50 soal berulang, batas 70 menit, isolasi akun, penyimpanan jawaban, nilai, penolakan pembahasan sebelum submit, penolakan jawaban setelah deadline, serta salinan soal yang tetap konsisten ketika naskah sumber berubah. Tes harga/perangkat juga sudah lulus langsung di Supabase: dua mata uang, masa akses kalender, idempotensi referensi pembayaran, penolakan perangkat kedua, pemeriksaan sesi masuk, reset perangkat, dan rollback data uji. Alur browser diperiksa memakai fixture sintetis; aktivasi pelanggan asli tetap memerlukan pembayaran yang diverifikasi admin.
 
@@ -48,6 +64,8 @@ Tes lokal telah dijalankan dengan PostgreSQL/PGlite dan fixture Supabase Auth: m
 Frontend memakai satu klien Supabase dengan publishable key. Kunci rahasia/service-role tidak diperlukan di browser. Fungsi server memeriksa kepemilikan dan hak akses; salinan soal/kunci disimpan di schema `manabigon_private` yang tidak dapat dibaca oleh role peserta. Browser menerima kunci dan pembahasan hanya melalui `cbt_review_exam` setelah sesi selesai.
 
 Semua RPC CBT memeriksa sesi Supabase yang masih ada dan identitas browser terdaftar. Browser menyimpan token acak 256 bit; server menyimpan hash token. Pendaftaran pertama memerlukan paket aktif dan tindakan peserta. Reset hanya tersedia bagi administrator; token lama dicabut. Pembayaran rupiah disimpan sebagai IDR, tidak dimasukkan ke kolom jumlah yen.
+
+API aktivasi admin mengunci identitas penerima dan membandingkan ID akun serta email yang ditinjau sebelum menjalankan aktivasi. Reset mengunci pendaftaran perangkat dan memeriksa waktu pendaftaran yang ditinjau, sehingga tampilan lama tidak dapat mencabut perangkat pengganti. Data peserta di panel dibersihkan saat keluar, berpindah akun, atau server menolak hak admin. Catatan admin privat menyimpan pelaku, penerima, waktu, dan rincian tindakan tanpa menyimpan token sesi atau identitas rahasia browser.
 
 Sesi yang sudah dimulai sebelum migrasi mempertahankan deadline sebelumnya. Hasil lama yang tidak memiliki salinan soal tetap tercatat tanpa pembahasan yang direkonstruksi. Jika suatu instalasi sudah melayani ujian aktif, lakukan migrasi saat tidak ada permintaan ujian versi lama yang sedang berjalan.
 
