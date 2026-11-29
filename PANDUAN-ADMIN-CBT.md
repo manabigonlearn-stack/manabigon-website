@@ -12,13 +12,26 @@ Menu ini muncul setelah server memverifikasi hak admin. Akun peserta biasa tidak
 
 Jika menu belum terlihat sesudah pembaruan website, muat ulang halaman dan masuk kembali dengan akun admin. Mengubah nama profil atau data akun tidak memberikan hak admin.
 
-## 2. Menerima pesanan melalui WhatsApp
+## 2. Menguji CBT dari akun admin
+
+1. Buka **Panel admin**, lalu pilih **Uji CBT admin**.
+2. Di ruang ujian, pastikan status menampilkan **Akses uji admin**.
+3. Gunakan perangkat dan browser yang ingin dipakai untuk pengujian. Jika browser belum didaftarkan, tekan **Gunakan perangkat ini untuk uji admin**.
+4. Pilih **Simulasi Ujian TG2 PM — Paket 01**, lalu tekan **Mulai uji admin** dan periksa ringkasan ujian.
+5. Kerjakan soal dengan menggulir vertikal. Ujian menggunakan 50 soal dan waktu 70 menit yang sama dengan ujian peserta.
+6. Tekan **Selesai ujian** untuk mengumpulkan jawaban. Setelah ujian selesai, lihat nilai, jawaban benar, terjemahan, dan pembahasan.
+
+Mode ini tersedia selama akun memiliki hak admin yang aktif. Sesi masuk dan satu browser terdaftar tetap diperiksa. Memulai uji admin tidak membuat pesanan, pembayaran, atau paket berbayar. Hasil ujian tersimpan pada riwayat akun admin.
+
+Pencarian akun di panel tetap menampilkan status **paket berbayar**. Karena itu, akun pemilik dapat memiliki akses uji admin meskipun belum memiliki pembelian CBT. Gunakan tombol **Uji CBT admin** untuk mencoba ujian; formulir aktivasi pembayaran digunakan untuk pembayaran peserta yang sudah diterima.
+
+## 3. Menerima pesanan melalui WhatsApp
 
 Pengunjung memilih paket CBT di website, mengisi nama dan email akun belajar, kemudian memilih pembayaran JPY atau IDR. Tombol WhatsApp menyiapkan pesan ke **+62 851-2139-6259**. Pengunjung menekan Kirim di WhatsApp untuk mengirim pesanan.
 
 Peserta perlu membuat akun di website dan mengonfirmasi emailnya agar akun tersebut dapat dipakai untuk belajar. Gunakan email akun yang sama saat mengaktifkan paket.
 
-## 3. Mengaktifkan akses setelah pembayaran diterima
+## 4. Mengaktifkan akses setelah pembayaran diterima
 
 1. Periksa pembayaran yang benar-benar masuk melalui catatan bank atau metode pembayaran yang digunakan.
 2. Di panel admin, masukkan **Email akun peserta**, lalu tekan **Cari peserta**. Periksa email, status akses, dan perangkat yang ditampilkan.
@@ -42,13 +55,13 @@ Peserta membuka website, masuk ke akunnya, lalu memilih **Gunakan perangkat ini*
 
 Aktivasi pembayaran tidak otomatis mendaftarkan perangkat. Peserta memilih sendiri browser yang akan dipakai untuk belajar.
 
-## 4. Memeriksa aktivasi terbaru
+## 5. Memeriksa aktivasi terbaru
 
 Bagian **Aktivasi terbaru** menampilkan 20 aktivasi terakhir beserta akun peserta, mata uang, nominal, referensi pembayaran, waktu aktivasi, dan masa akses. Gunakan **Muat ulang riwayat** atau **Perbarui data** apabila informasi perlu diperbarui. Gunakan pencarian email untuk memeriksa satu peserta secara khusus.
 
 Riwayat ini mencatat aktivasi yang sudah dikonfirmasi; pesan WhatsApp yang belum dikirim atau pembayaran yang belum diverifikasi tidak menjadi aktivasi.
 
-## 5. Mengganti perangkat atau browser peserta
+## 6. Mengganti perangkat atau browser peserta
 
 1. Verifikasi bahwa permintaan berasal dari pemilik akun peserta.
 2. Cari email lengkap peserta di panel admin.
@@ -64,7 +77,7 @@ Reset mencabut identitas browser lama. Reset tidak memperpanjang masa akses atau
 
 Pendaftaran perangkat memakai identitas browser yang disimpan di perangkat dan diperiksa oleh server. Ini bukan identifikasi perangkat keras. Browser berbeda pada ponsel atau laptop yang sama dihitung sebagai browser berbeda. Peserta sebaiknya menggunakan browser biasa yang sama dan menyimpan data browsernya.
 
-## 6. Status pemesanan dan akses
+## 7. Status pemesanan dan akses
 
 - Membuka WhatsApp belum berarti pesan sudah dikirim.
 - Membuat akun belum berarti paket sudah dibayar.
@@ -73,7 +86,7 @@ Pendaftaran perangkat memakai identitas browser yang disimpan di perangkat dan d
 - Tombol Keluar mengakhiri sesi akun; pendaftaran browser tetap tersimpan agar peserta dapat masuk lagi dari browser yang sama.
 - Panel admin menutup dan membersihkan data peserta ketika akun keluar, berpindah akun, atau server menyatakan hak admin tidak lagi berlaku.
 
-## 7. Pengelolaan hak admin dan materi
+## 8. Pengelolaan hak admin dan materi
 
 Hak admin ditetapkan oleh pengelola database menggunakan ID akun yang sudah diverifikasi. Panel ini tidak memiliki fitur untuk mengangkat akun lain menjadi admin. Tindakan aktivasi dan reset dari panel mencatat ID akun admin yang menjalankannya.
 
