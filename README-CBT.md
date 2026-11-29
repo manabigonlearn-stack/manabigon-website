@@ -2,6 +2,16 @@
 
 Paket pertama: **Simulasi Ujian TG2 PM — Paket 01**.
 
+## Harga, masa akses, dan pemesanan
+
+- Pembayaran yen: **JPY 8.000**.
+- Pembayaran rupiah: **IDR 800.000**. Kedua harga merupakan pilihan harga tetap, bukan hasil konversi kurs otomatis.
+- Akses berlaku **12 bulan kalender sejak aktivasi setelah pembayaran diverifikasi**.
+- Satu akun menggunakan satu browser yang didaftarkan pada satu perangkat. Perangkat didaftarkan oleh peserta sesudah akses berbayarnya aktif. Keluar dari akun tidak menghapus pendaftaran perangkat.
+- Ganti perangkat/browser atau kehilangan data browser ditangani admin melalui reset perangkat. Pembatasan ini memakai pendaftaran browser dan pemeriksaan server, bukan identifikasi perangkat keras.
+- Pemesanan dan pertanyaan: WhatsApp **+62 851-2139-6259**. Website menyiapkan pesan yang dibuka di WhatsApp; pengunjung tetap menekan Kirim sendiri.
+- TikTok dan Instagram: **@manabigonlearn**, menggunakan tautan yang diberikan pemilik.
+
 ## Perilaku peserta
 
 - Sesi baru berisi 50 soal dan berlangsung 70 menit sejak tombol Mulai ujian ditekan.
@@ -17,22 +27,27 @@ Database 01–03 harus sudah terpasang. Jalankan SQL sebagai administrator proye
 
 1. `supabase/migrations/MANABIGON_Database_05_CBT_70Menit.sql`
 2. `MANABIGON_Database_06_Soal_Set1.sql`, berkas privat yang diberikan terpisah kepada pemilik MANABIGON.
+3. `supabase/migrations/20261129183344_cbt_pricing_and_device.sql`, untuk harga, akses satu tahun, aktivasi produk, dan pendaftaran perangkat.
 
 Berkas 06 berisi isi lengkap 50 soal, kunci, pembahasan, dan lima gambar. Simpan di database privat; jangan unggah ke repository atau direktori website publik. Berkas ini membuat produk draf yang belum aktif. Harga dan masa akses tidak diisi otomatis, dan tidak ada pembayaran atau langganan yang dibuat.
 
-Setelah pemasangan, hasil pemeriksaan berkas 06 harus menunjukkan judul paket di atas, durasi 70, jumlah soal 50, jumlah kunci 50, dan jumlah pembahasan 50. Untuk menawarkan paket, admin menetapkan harga/masa akses dan mengaktifkan produknya. Akses peserta mengikuti pesanan berstatus paid, pembayaran terverifikasi dengan nominal yang cocok, serta langganan yang masih aktif.
+Setelah pemasangan, hasil pemeriksaan berkas 06 harus menunjukkan judul paket di atas, durasi 70, jumlah soal 50, jumlah kunci 50, dan jumlah pembahasan 50. Migrasi harga/perangkat kemudian mengaktifkan produk dengan harga JPY 8.000 / IDR 800.000, akses 12 bulan kalender, dan satu perangkat. Akses peserta mengikuti pesanan berstatus paid, pembayaran terverifikasi dengan mata uang dan nominal yang cocok, serta langganan yang masih aktif.
 
-Pemesanan di website masih menghasilkan draf pesan untuk dikirim ke admin. Pembaruan ini tidak menambahkan layanan pembayaran atau aktivasi otomatis.
+Langkah aktivasi pelanggan setelah pembayaran diterima serta reset perangkat tersedia di [Panduan admin CBT](PANDUAN-ADMIN-CBT.md). Pemasangan migrasi tidak membuat pembayaran atau akses peserta secara otomatis.
+
+Pemesanan di website menghasilkan pesan WhatsApp yang memuat produk, email akun CBT, mata uang, harga, dan ketentuan akses. Pembayaran dikonfirmasi oleh admin; membuka WhatsApp atau membuat akun tidak langsung mengaktifkan akses.
 
 ## Pemeriksaan setelah pemasangan
 
-Opsional: buka `supabase/tests/MANABIGON_Database_07_CBT_Test_50Soal.sql`, ganti `GANTI_DENGAN_EMAIL_AKUN_UJI` dengan email akun uji yang sudah terdaftar, kemudian jalankan di SQL Editor. Tes memakai data sintetis dan membatalkan seluruh data ujinya. Hasil yang diharapkan adalah PASS.
+Untuk instalasi dengan aturan perangkat, gunakan `supabase/tests/MANABIGON_Database_09_Uji_Harga_Perangkat.sql`. Ganti `GANTI_DENGAN_EMAIL_AKUN_UJI` dengan email akun uji yang sudah terdaftar serta belum memiliki paket atau perangkat terikat, kemudian jalankan di SQL Editor. Tes membatalkan seluruh sesi Auth, transaksi, perangkat, serta hasil ujinya. Hasil yang diharapkan adalah PASS. Berkas uji 07 hanya untuk versi sebelum aturan perangkat dan bukan pemeriksaan versi terbaru.
 
-Tes lokal telah dijalankan dengan PostgreSQL/PGlite dan fixture Supabase Auth: migrasi berulang, impor 50 soal berulang, batas 70 menit, isolasi akun, penyimpanan jawaban, nilai, penolakan pembahasan sebelum submit, penolakan jawaban setelah deadline, serta salinan soal yang tetap konsisten ketika naskah sumber berubah. Alur browser desktop dan lebar 390 piksel diperiksa memakai fixture sintetis, termasuk refresh dan waktu habis. Ini tidak menggantikan pengujian akun berlangganan pada proyek Supabase asli setelah pemasangan.
+Tes lokal telah dijalankan dengan PostgreSQL/PGlite dan fixture Supabase Auth: migrasi berulang, impor 50 soal berulang, batas 70 menit, isolasi akun, penyimpanan jawaban, nilai, penolakan pembahasan sebelum submit, penolakan jawaban setelah deadline, serta salinan soal yang tetap konsisten ketika naskah sumber berubah. Tes harga/perangkat juga sudah lulus langsung di Supabase: dua mata uang, masa akses kalender, idempotensi referensi pembayaran, penolakan perangkat kedua, pemeriksaan sesi masuk, reset perangkat, dan rollback data uji. Alur browser diperiksa memakai fixture sintetis; aktivasi pelanggan asli tetap memerlukan pembayaran yang diverifikasi admin.
 
 ## Catatan implementasi
 
 Frontend memakai satu klien Supabase dengan publishable key. Kunci rahasia/service-role tidak diperlukan di browser. Fungsi server memeriksa kepemilikan dan hak akses; salinan soal/kunci disimpan di schema `manabigon_private` yang tidak dapat dibaca oleh role peserta. Browser menerima kunci dan pembahasan hanya melalui `cbt_review_exam` setelah sesi selesai.
+
+Semua RPC CBT memeriksa sesi Supabase yang masih ada dan identitas browser terdaftar. Browser menyimpan token acak 256 bit; server menyimpan hash token. Pendaftaran pertama memerlukan paket aktif dan tindakan peserta. Reset hanya tersedia bagi administrator; token lama dicabut. Pembayaran rupiah disimpan sebagai IDR, tidak dimasukkan ke kolom jumlah yen.
 
 Sesi yang sudah dimulai sebelum migrasi mempertahankan deadline sebelumnya. Hasil lama yang tidak memiliki salinan soal tetap tercatat tanpa pembahasan yang direkonstruksi. Jika suatu instalasi sudah melayani ujian aktif, lakukan migrasi saat tidak ada permintaan ujian versi lama yang sedang berjalan.
 
