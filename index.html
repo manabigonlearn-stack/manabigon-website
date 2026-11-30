@@ -291,11 +291,11 @@ function createPremiumUI(){
   return data.passed;
  }
  function scoringDescription(data){return weighted(data)?'Total '+scoreText(data.max_points)+' poin · Lulus simulasi mulai '+scoreText(data.pass_points)+' poin. Teori 35 soal dan praktik 15 soal. Jawaban salah atau kosong memperoleh 0 poin.':'Sesi ini memakai penilaian versi lama berdasarkan persentase jawaban benar. Bobot poin dan status kelulusan tidak diterapkan pada sesi ini.';}
- function appendQuestionScore(card,q,scheme,review=false){
+ function appendReviewScore(card,q,scheme){
   if(!weighted(scheme))return;
   const group=scoreGroups[q.scoring_group],possible=scoreNumber(q.points_possible),earned=scoreNumber(q.points_earned),meta=create('div','cbt-question-meta');
   meta.append(create('span','cbt-question-group',group?group.label:'Kelompok soal'));
-  const caption=review?(earned===null?'Perolehan belum tersedia':'Perolehan '+scoreText(earned)+' / '+scoreText(possible)+' poin'):(possible===null?'Bobot belum tersedia':'Bobot '+scoreText(possible)+' poin');
+  const caption=earned===null?'Perolehan belum tersedia':'Perolehan '+scoreText(earned)+' / '+scoreText(possible)+' poin';
   meta.append(create('span','cbt-points-badge',caption));card.append(meta);
  }
  function appendScoreBreakdown(holder,data){
@@ -517,7 +517,7 @@ function createPremiumUI(){
   const holder=node('cbtQuestions'),nav=node('cbtQuestionNav');holder.replaceChildren();nav.replaceChildren();
   holder.append(create('p','cbt-scoring-note'+(weighted(a.scoring)?'':' legacy'),scoringDescription(a.scoring)));
   a.questions.forEach((q,index)=>{
-   const no=index+1,id='cbt-q-'+no,card=create('fieldset','cbt-question');card.id=id;card.dataset.questionId=q.question_id;card.append(create('legend','','Soal '+no+' dari 50'));appendQuestionScore(card,q,a.scoring);
+   const no=index+1,id='cbt-q-'+no,card=create('fieldset','cbt-question');card.id=id;card.dataset.questionId=q.question_id;card.append(create('legend','','Soal '+no+' dari 50'));
    const text=create('p','cbt-question-text',q.question_ja);text.lang='ja';card.append(text);safeImage(q.image_path,card,no);
    q.options_ja.forEach((option,i)=>{
     const label=create('label','cbt-option'),radio=create('input');radio.type='radio';radio.name='answer-'+q.question_id;radio.value=String(i+1);radio.checked=a.desired.get(q.question_id)===i+1;radio.dataset.questionId=q.question_id;
@@ -639,7 +639,7 @@ function createPremiumUI(){
   const actions=create('div','cbt-lobby-actions');actions.append(button('Kembali ke daftar ujian',()=>backToLobby(),'btn outline'));holder.append(actions);
   (data.questions||[]).forEach((q,index)=>{
    const answer=Number(q.correct_option),selected=q.selected_option===null||q.selected_option===undefined?null:Number(q.selected_option),correctSelection=selected===answer;
-   const card=create('article','cbt-question cbt-review-card');card.append(create('h4','','Soal '+(index+1)),create('span','cbt-review-badge '+(correctSelection?'correct':'wrong'),correctSelection?'Benar':selected===null?'Belum dijawab':'Salah'));appendQuestionScore(card,q,data,true);
+   const card=create('article','cbt-question cbt-review-card');card.append(create('h4','','Soal '+(index+1)),create('span','cbt-review-badge '+(correctSelection?'correct':'wrong'),correctSelection?'Benar':selected===null?'Belum dijawab':'Salah'));appendReviewScore(card,q,data);
    const text=create('p','cbt-question-text',q.question_ja);text.lang='ja';card.append(text);safeImage(q.image_path,card,index+1);
    (q.options_ja||[]).forEach((option,i)=>{const box=create('div','cbt-review-option '+(i+1===answer?'correct':i+1===selected?'wrong':''));
     if(i+1===answer)box.append(create('span','cbt-review-label',i+1===selected?'Jawaban Anda · Jawaban benar':'Jawaban benar'));
