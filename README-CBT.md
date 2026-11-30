@@ -33,6 +33,26 @@ Aktivasi baru berlaku 12 bulan sejak waktu aktivasi, termasuk jika peserta masih
 - Tombol Selesai ujian meminta konfirmasi dan menunggu penyimpanan jawaban. Saat waktu habis, server menutup sesi menggunakan pilihan yang sudah tersimpan sebelum deadline.
 - Setelah selesai, peserta melihat nilai, jumlah benar/salah/belum dijawab, jawaban benar, terjemahan, dan pembahasan seluruh soal. Hasil dapat dibuka lagi dari riwayat selama akses paket masih aktif.
 
+## Penilaian berbobot 200 poin
+
+Sesi baru Paket 01 mengikuti empat kelompok materi pada panduan OTAFF. Pemilihan soal didasarkan pada isi soal, jenis teori/praktik, dan bidang materi yang dirujuk. Soal yang tidak terpilih tetap disimpan dalam katalog privat.
+
+| Kelompok | Jumlah soal | Poin per jawaban benar | Poin maksimal |
+| --- | ---: | ---: | ---: |
+| Teori: dasar pengelola proses, sanitasi, keselamatan dan kesehatan kerja | 15 | 3 | 45 |
+| Teori: pengendalian mutu, produksi, dan tanggung jawab sosial | 20 | 4 | 80 |
+| Praktik: sanitasi, keselamatan dan kesehatan kerja | 7 | 5 | 35 |
+| Praktik: pengendalian mutu dan produksi | 8 | 5 | 40 |
+| **Total** | **50** | | **200** |
+
+Jawaban salah atau kosong memperoleh 0 poin. Hasil simulasi **Lulus** jika jumlah poin minimal **130**, termasuk tepat 130; hasil **Tidak lulus** jika di bawah 130. Persentase pada penilaian baru dihitung dari poin yang diperoleh dibagi 200. Jumlah jawaban benar tetap ditampilkan sebagai informasi terpisah.
+
+Peserta melihat jenis soal dan bobot 3, 4, atau 5 poin pada tiap soal. Setelah selesai, hasil utama menampilkan poin dari 200, status kelulusan simulasi, rincian per kelompok, serta poin yang diperoleh pada setiap pembahasan. Status tersebut adalah hasil latihan MANABIGON.
+
+Server menetapkan dan memvalidasi komposisi 15/20/7/8 saat membuat sesi. Bobot, kelompok materi, soal, dan kunci disalin ke sesi yang sama; browser hanya mengirim pilihan jawaban. Perubahan katalog kemudian tidak mengubah penilaian sesi yang telah dimulai.
+
+Hasil dan sesi yang telah dimulai sebelum pembaruan tetap memakai penilaian lama berdasarkan persentase jawaban benar. Sesi tersebut ditandai sebagai penilaian lama dan tidak diberi poin atau status kelulusan baru secara retroaktif. Ujian baru memakai aturan 200 poin.
+
 ## Pemasangan database
 
 Database 01–03 harus sudah terpasang. Jalankan SQL sebagai administrator proyek Supabase dengan urutan berikut:
@@ -43,10 +63,12 @@ Database 01–03 harus sudah terpasang. Jalankan SQL sebagai administrator proye
 4. `supabase/migrations/20261129185847_cbt_admin_panel.sql`, untuk hak admin privat, API panel admin, dan catatan tindakan admin.
 5. `supabase/migrations/20261129191026_cbt_admin_recent_email_type.sql`, untuk menyelaraskan tipe email Supabase Auth pada daftar aktivasi.
 6. `supabase/migrations/20261129194737_cbt_admin_test_access.sql`, untuk akses uji admin pada ruang CBT dengan pemeriksaan sesi dan perangkat yang sama.
+7. `supabase/migrations/20261129220801_cbt_otaff_weighted_scoring.sql`, untuk pemilihan soal per kelompok, salinan bobot per sesi, nilai dari 200 poin, dan batas lulus 130 poin.
+8. Impor pembaruan konten berbobot dari berkas privat pemilik. Pembaruan mengklasifikasikan 50 soal awal, menyimpan empat soal yang tidak dipilih, dan menambahkan empat pengganti dari bank soal yang diberikan pemilik. Hasil akhirnya 54 soal dalam katalog privat dengan tepat 50 soal terpilih.
 
 Berkas 06 berisi isi lengkap 50 soal, kunci, pembahasan, dan lima gambar. Simpan di database privat; jangan unggah ke repository atau direktori website publik. Berkas ini membuat produk draf yang belum aktif. Harga dan masa akses tidak diisi otomatis, dan tidak ada pembayaran atau langganan yang dibuat.
 
-Setelah pemasangan, hasil pemeriksaan berkas 06 harus menunjukkan judul paket di atas, durasi 70, jumlah soal 50, jumlah kunci 50, dan jumlah pembahasan 50. Migrasi harga/perangkat kemudian mengaktifkan produk dengan harga JPY 8.000 / IDR 800.000, akses 12 bulan kalender, dan satu perangkat. Akses peserta mengikuti pesanan berstatus paid, pembayaran terverifikasi dengan mata uang dan nominal yang cocok, serta langganan yang masih aktif.
+Pada tahap impor awal, pemeriksaan berkas 06 menunjukkan judul paket di atas, durasi 70, serta 50 soal, kunci, dan pembahasan. Sesudah pembaruan konten berbobot, pemeriksaan memakai 50 soal yang terpilih dari katalog 54 soal, dengan komposisi 15/20/7/8 dan total 200 poin. Jangan menjalankan ulang impor awal 06 pada katalog yang sudah memakai pembaruan berbobot; gunakan berkas pembaruan privat. Migrasi harga/perangkat mengaktifkan produk dengan harga JPY 8.000 / IDR 800.000, akses 12 bulan kalender, dan satu perangkat. Akses peserta mengikuti pesanan berstatus paid, pembayaran terverifikasi dengan mata uang dan nominal yang cocok, serta langganan yang masih aktif.
 
 Langkah aktivasi pelanggan setelah pembayaran diterima serta reset perangkat tersedia di [Panduan admin CBT](PANDUAN-ADMIN-CBT.md). Pemasangan migrasi tidak membuat pembayaran atau akses peserta secara otomatis.
 
@@ -56,7 +78,9 @@ Pemesanan di website menghasilkan pesan WhatsApp yang memuat produk, email akun 
 
 ## Pemeriksaan setelah pemasangan
 
-Untuk instalasi dengan aturan perangkat, gunakan `supabase/tests/MANABIGON_Database_09_Uji_Harga_Perangkat.sql`. Ganti `GANTI_DENGAN_EMAIL_AKUN_UJI` dengan email akun peserta biasa (bukan admin) yang sudah terdaftar serta belum memiliki paket atau perangkat terikat, kemudian jalankan di SQL Editor. Tes membatalkan seluruh sesi Auth, transaksi, perangkat, serta hasil ujinya. Hasil yang diharapkan adalah PASS. Berkas uji 07 hanya untuk versi sebelum aturan perangkat dan bukan pemeriksaan versi terbaru.
+Untuk versi penilaian berbobot, gunakan `supabase/tests/MANABIGON_Database_18_Uji_Bobot_200.sql`. Tes memakai akun, sesi, katalog, dan hasil sintetis yang dibatalkan seluruhnya, tanpa memerlukan email pemilik. Pemeriksaan meliputi batas 0/129/130/200, salah atau kosong bernilai nol, kuota dan keunikan soal, salinan bobot, penolakan kunci sebelum selesai, kepemilikan, perangkat, akses, sesi masuk, serta pelestarian penilaian lama.
+
+Berkas uji 07, 09, dan 15 disimpan sebagai pemeriksaan versi sebelum penilaian berbobot. Untuk instalasi historis dengan aturan perangkat, berkas 09 memerlukan `GANTI_DENGAN_EMAIL_AKUN_UJI` diganti dengan email akun peserta biasa yang belum memiliki paket atau perangkat terikat; seluruh fixture dibatalkan. Gunakan berkas 18 untuk jalur CBT versi terbaru.
 
 Untuk panel admin, gunakan `supabase/tests/MANABIGON_Database_12_Uji_Panel_Admin.sql` setelah kedua migrasi admin. Ikuti pembungkus transaksi pada awal berkas dan set `manabigon.test_email` ke email akun yang sudah terdaftar. Tes membuat peserta sintetis serta sesi, izin admin, pembayaran, perangkat, dan audit sementara di dalam subtransaksi yang dibatalkan. Baris izin admin yang sudah ada dipulihkan persis. Hasil akhir yang diharapkan adalah PASS, tanpa transaksi peserta baru.
 
@@ -64,11 +88,13 @@ Untuk akses uji admin, jalankan `supabase/tests/MANABIGON_Database_15_Uji_Akses_
 
 Pengujian panel admin telah lulus di PostgreSQL/PGlite dan langsung di Supabase: akun biasa/anonim ditolak, metadata palsu tidak memberikan hak, sesi dan peran yang dicabut ditolak, penerima tetap, harga/masa akses sesuai, pengulangan referensi tidak menggandakan transaksi atau audit, serta reset dari snapshot lama tidak mencabut perangkat pengganti. Tipe email `varchar(255)` pada Supabase Auth tercakup dalam pengujian. Alur konfirmasi dan tampilan desktop/ponsel diperiksa dengan data sintetis, termasuk pembersihan data saat pergantian akun dan pencabutan peran.
 
+Pengujian penilaian berbobot telah lulus di PostgreSQL/PGlite dan langsung di Supabase, termasuk batas 0/129/130/200, komposisi 15/20/7/8, pelestarian sesi lama, dan pemeriksaan akun/perangkat/sesi. Impor konten privat telah diterapkan: katalog 54 soal, 50 terpilih, total 200 poin. Tampilan hasil desktop dan lebar ponsel 390px diperiksa memakai soal sintetis; seluruh konten lengkap tetap di database privat.
+
 Tes lokal telah dijalankan dengan PostgreSQL/PGlite dan fixture Supabase Auth: migrasi berulang, impor 50 soal berulang, batas 70 menit, isolasi akun, penyimpanan jawaban, nilai, penolakan pembahasan sebelum submit, penolakan jawaban setelah deadline, serta salinan soal yang tetap konsisten ketika naskah sumber berubah. Tes harga/perangkat juga sudah lulus langsung di Supabase: dua mata uang, masa akses kalender, idempotensi referensi pembayaran, penolakan perangkat kedua, pemeriksaan sesi masuk, reset perangkat, dan rollback data uji. Alur browser diperiksa memakai fixture sintetis; aktivasi pelanggan asli tetap memerlukan pembayaran yang diverifikasi admin.
 
 ## Catatan implementasi
 
-Frontend memakai satu klien Supabase dengan publishable key. Kunci rahasia/service-role tidak diperlukan di browser. Fungsi server memeriksa kepemilikan dan hak akses; salinan soal/kunci disimpan di schema `manabigon_private` yang tidak dapat dibaca oleh role peserta. Browser menerima kunci dan pembahasan hanya melalui `cbt_review_exam` setelah sesi selesai.
+Frontend memakai satu klien Supabase dengan publishable key. Kunci rahasia/service-role tidak diperlukan di browser. Fungsi server memeriksa kepemilikan dan hak akses; salinan soal/kunci disimpan di schema `manabigon_private` yang tidak dapat dibaca oleh role peserta. Browser menerima kunci dan pembahasan hanya melalui `cbt_review_exam` setelah sesi selesai. Riwayat berbobot memakai `cbt_my_attempts_v2`; kontrak riwayat lama dipertahankan untuk kompatibilitas. Sesi baru ditandai `otaff_200_v1`, sedangkan sesi lama memakai `legacy_count_v1`.
 
 Semua RPC CBT memeriksa sesi Supabase yang masih ada, akses efektif, dan identitas browser terdaftar. Browser menyimpan token acak 256 bit; server menyimpan hash token. Pendaftaran pertama memerlukan paket berbayar aktif atau hak uji admin aktif, serta tindakan pengguna. Reset hanya tersedia bagi administrator; token lama dicabut. Pembayaran rupiah disimpan sebagai IDR, tidak dimasukkan ke kolom jumlah yen.
 
@@ -78,4 +104,4 @@ API aktivasi admin mengunci identitas penerima dan membandingkan ID akun serta e
 
 Sesi yang sudah dimulai sebelum migrasi mempertahankan deadline sebelumnya. Hasil lama yang tidak memiliki salinan soal tetap tercatat tanpa pembahasan yang direkonstruksi. Jika suatu instalasi sudah melayani ujian aktif, lakukan migrasi saat tidak ada permintaan ujian versi lama yang sedang berjalan.
 
-Penamaan Paket 01 berasal dari Set 1 yang diberikan pemilik. Pada pembahasan soal 8, satu kalimat yang bertentangan dengan perhitungan batas atas telah diperbaiki; kunci B tetap sama. Rincian perubahan materi disertakan pada catatan konten privat.
+Paket 01 memakai 46 soal dari Set 1 serta empat soal yang dipilih dari Set 2 dan Set 3 berdasarkan jenis dan kelompok materi. Urutan dalam sesi disusun per kelompok penilaian dan diberi nomor 1–50. Nomor sumber, klasifikasi, serta alasan pemilihan disimpan dalam catatan konten privat. Pada pembahasan soal sumber Set 1 nomor 8, satu kalimat yang bertentangan dengan perhitungan batas atas telah diperbaiki; kunci B tetap sama.
