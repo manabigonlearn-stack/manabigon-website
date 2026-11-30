@@ -510,6 +510,11 @@ function createPremiumUI(){
   clearInterval(timer);clearTimeout(retryTimer);
   const a={id:data.attempt_id,title:title||'Simulasi TG2 PM',epoch,questions,scoring:{scoring_version:data.scoring_version,max_points:data.max_points,pass_points:data.pass_points},deadline,serverBase,performanceBase:performance.now(),wallBase:Date.now(),desired:new Map(),saved:new Map(),savePromise:null,saving:null,saveError:false,finishing:false,finishPromise:null,deadlinePromise:null,closed:false};
   (data.responses||[]).forEach(r=>{if(questions.some(q=>q.question_id===r.question_id)&&Number.isInteger(r.selected_option)&&r.selected_option>=1&&r.selected_option<=4){a.saved.set(r.question_id,r.selected_option);a.desired.set(r.question_id,r.selected_option);}});
+  for(const id of ['cbtFinishTop','cbtFinishBottom']){
+   const finishButton=node(id);
+   finishButton.textContent='Selesai ujian';
+   finishButton.disabled=false;
+  }
   attempt=a;remember(a.id);node('cbtLobby').hidden=true;node('cbtResults').hidden=true;node('cbtSession').hidden=false;node('cbtSaveProblem').hidden=true;node('cbtSessionTitle').textContent=isAdminAccess()?'Uji admin · '+a.title:a.title;message();renderQuestions(a);tick(a);timer=setInterval(()=>tick(a),500);
   if(!restore)node('cbtSession').scrollIntoView({block:'start',behavior:'auto'});
  }
