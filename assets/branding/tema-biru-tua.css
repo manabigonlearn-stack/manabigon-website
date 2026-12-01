@@ -1,0 +1,32 @@
+/* MANABIGON site colors. Keep the learning and exam panels on light reading surfaces. */
+:root {
+  --site-bg: #0a1e39;
+  --site-header: #0c2443;
+  --site-panel: #132f51;
+  --site-line: #395571;
+  --site-text: #f5f8fc;
+  --site-muted: #ccd8e7;
+  --site-accent: #ffa6b7;
+}
+body { background: var(--site-bg); }
+header, header.top { background: var(--site-header); color: var(--site-text); border-bottom-color: var(--site-line); }
+header .brand-logo { mix-blend-mode: normal; }
+header.top .nav, header.top .menu { background: var(--site-header); color: var(--site-text); }
+header.top .nav a:hover, header .bar nav a:not(.account):hover { color: var(--site-accent); }
+header .brand:focus-visible, header nav a:focus-visible, .catalog .entry:focus-visible { outline: 3px solid #ffc2ce; outline-offset: 3px; }
+
+.catalog, .detail { color: var(--site-text); }
+.catalog .entry, .detail ul { background: var(--site-panel); border-color: var(--site-line); color: var(--site-text); }
+.catalog .entry:hover, .catalog .entry:focus-visible { border-color: var(--site-accent); }
+.catalog .entry p, .catalog .entry small { color: var(--site-muted); }
+.catalog .entry b { color: var(--site-accent); }
+footer, footer.footer { color: var(--site-muted); border-color: var(--site-line); }
+
+.section.academy { background: #102a49; }
+.section-head, .admin-heading, .account-grid > div:first-child > h2 { color: var(--site-text); }
+.section-head p, .admin-heading p, .admin-heading small, .account-grid > div:first-child > .muted { color: var(--site-muted); }
+.section-head .eyebrow, .admin-heading .eyebrow, .account-grid > div:first-child > .eyebrow { color: var(--site-accent); }
+.cbt-section > .wrap { padding: clamp(12px, 2.5vw, 28px); border-radius: 16px; background: #f3f6fb; }
+.cbt-heading { color: var(--ink); }
+.cbt-heading .muted { color: var(--muted); }
+.cbt-heading .eyebrow { color: #a41c39; }
