@@ -1,5 +1,8 @@
 /* MANABIGON site colors. Keep the learning and exam panels on light reading surfaces. */
 :root {
+  --brand-size: 96px;
+  --brand-inset: 10px;
+  --brand-header-height: calc(var(--brand-size) + 2 * var(--brand-inset) + 1px);
   --site-bg: #0a1e39;
   --site-header: #0c2443;
   --site-panel: #132f51;
@@ -10,7 +13,19 @@
 }
 body { background: var(--site-bg); }
 header, header.top { background: var(--site-header); color: var(--site-text); border-bottom-color: var(--site-line); }
-header .brand-logo { mix-blend-mode: normal; }
+header .bar, header.top > .wrap { height: auto; padding-block: var(--brand-inset); }
+header .wrap > .brand { width: var(--brand-size); flex: none; border-radius: 50%; }
+header .brand .brand-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  mix-blend-mode: normal;
+}
+@media (max-width: 640px) {
+  :root { --brand-size: 80px; --brand-inset: 8px; }
+}
 header.top .nav, header.top .menu { background: var(--site-header); color: var(--site-text); }
 header.top .nav a:hover, header .bar nav a:not(.account):hover { color: var(--site-accent); }
 header .brand:focus-visible, header nav a:focus-visible, .catalog .entry:focus-visible { outline: 3px solid #ffc2ce; outline-offset: 3px; }
