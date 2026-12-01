@@ -1,0 +1,1706 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c2443">
+<link rel="icon" type="image/png" href="/assets/branding/manabigon-bulat-icon.png">
+<title>100 Kanji JLPT N5 · MANABIGON</title>
+<style>
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f6f8fc;
+  background: #09192e;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #0c2443; border-bottom: 1px solid #29405a; }
+.bar { width: min(92%, 54rem); margin: auto; padding-block: .7rem; display: flex; align-items: center; gap: .7rem; }
+.bar .brand { display:inline-flex; align-items:center; gap:.7rem; color:inherit; text-decoration:none; }
+.bar .jlpt-link { margin-left:auto; color:#e0e9f5; font-size:.95rem; text-underline-offset:.22em; }
+.bar a:focus-visible { outline:3px solid #ff9bb0; outline-offset:3px; }
+.bar img { width: 44px; height: 44px; border-radius: 50%; }
+.bar b { font-size: 1rem; letter-spacing: .075em; }
+main { width: min(calc(100% - 2rem), 35rem); margin: clamp(1.35rem,5vh,3.5rem) auto 3rem; }
+h1 { font-size: clamp(1.6rem,5vw,2.15rem); line-height: 1.15; margin: 0 0 1.2rem; letter-spacing: -.045em; }
+.card { display:none; scroll-margin-top: 1rem; }
+.card.start, .card:target { display: block; }
+.card:target ~ .start { display: none; }
+.count { color: #c1cee1; display: flex; gap: 1rem; align-items: center; font-size: .9375rem; margin-bottom: .85rem; }
+.count b { font-variant-numeric: tabular-nums; color: #fff; }
+progress { margin-left: auto; width: 32%; max-width: 8rem; height: .3rem; border: 0; border-radius: 1rem; overflow: hidden; appearance: none; background: #354358; color: #ff91a3; }
+progress::-webkit-progress-bar { background: #354358; }
+progress::-webkit-progress-value { background: #ff91a3; }
+progress::-moz-progress-bar { background: #ff91a3; }
+details.flash { overflow: hidden; border: 1px solid #3b506b; border-radius: 1.25rem; background: #12263f; }
+details.flash > summary { position: relative; display: grid; align-content: center; justify-items: center; text-align: center;
+          min-height: clamp(14rem,42vh,19rem); padding: 1.65rem 1rem 2.4rem; list-style: none; cursor: pointer; }
+details.flash > summary::-webkit-details-marker { display: none; }
+details.flash > summary:hover { background: #152b47; }
+details.flash > summary:focus-visible { outline: 3px solid #ff9bb0; outline-offset: -5px; border-radius: 1.15rem; }
+[lang="ja"] { font-family: "Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Meiryo",sans-serif; }
+.term { font-size: clamp(4.75rem,16vw,6rem); line-height: 1.2; font-weight: 500; }
+.reading { font-size: 1.35rem; color: #d0dbee; margin-bottom: .3rem; }
+.meaning { font-size: 1.2rem; font-weight: 600; margin-top: .65rem; }
+.hint { position: absolute; inset: auto .6rem 1.2rem; font-size: .94rem; color: #c3cfe0; }
+.reveal, details[open] .hint { display: none; }
+details[open] .reveal { display: block; }
+details.flash[open] > summary { min-height: clamp(12rem,34vh,16rem); padding-block: 1.15rem; }
+.example { padding: 1.1rem clamp(1rem,4vw,1.75rem) 1.4rem; border-top: 1px solid #3b506b; background: #1b304b; }
+.example h2 { font-size: .94rem; font-weight: 600; color: #ccdaed; margin: 0 0 1rem; }
+.japanese { font-size: clamp(1.4rem,4vw,1.75rem); line-height: 1.85; margin: 0 0 .4rem; }
+rt { font-size: .5em; }
+mark { background: transparent; color: #ff98ac; }
+.translation { margin: 0; font-size: 1rem; line-height: 1.5; color: #e0e7f2; }
+nav { display: flex; gap: .8rem; margin-top: 1rem; }
+nav > * { display: inline-flex; justify-content: center; align-items: center; gap: .6rem; flex: 1; min-height: 46px; padding: .6rem .45rem; border-radius: .8rem; font-size: .97rem; font-weight: 650; text-decoration: none; }
+.back { color: #e0e9f5; border: 1px solid #526681; }
+.next { color: #fff; background: #b70d38; }
+.inactive { opacity: .46; }
+nav a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+@media (max-height: 560px) { main { margin-block: 1rem; } details.flash > summary { min-height: 12rem; } }
+
+.flash[open] .prompt {display:none}
+.clue {margin-top:.55rem; color:#d0dbee; font-size:1rem}
+.clue b {margin-left:.4rem; color:#fff; font-size:1.35rem}
+.word {font-size:clamp(2.8rem,12vw,4.5rem); line-height:1.2}
+.kanji-meaning {display:flex; align-items:center; gap:.6rem; margin:0 0 1rem; padding-bottom:.65rem; border-bottom:1px solid #40546b; color:#dbe5f4}
+.kanji-meaning b {color:white; font-size:1.4rem}
+.kanji-meaning span:before {content:"Makna kanji · "; font-size:.85rem}
+.picker {margin-bottom:1rem; border:1px solid #3b506b; border-radius:.75rem; background:#10233d}
+.picker summary {padding:.65rem .9rem; min-height:44px; cursor:pointer; font-size:.96rem; font-weight:650}
+.picker summary:focus-visible,.tiles a:focus-visible {outline:2px solid #ff9bb0; outline-offset:1px}
+.topics {padding:0 .9rem .7rem}
+.topics h2 {font-size:.98rem; display:flex; justify-content:space-between; align-items:baseline; gap:.5rem; margin:1rem 0 .45rem}
+.topics small {color:#c3cfe0;font-weight:500}
+.tiles {display:grid; grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:.26rem}
+.tiles a {display:grid;place-items:center;min-height:44px;border-radius:.4rem;border:1px solid #3b506b;color:#fff;text-decoration:none;background:#1a304b;font-size:1.25rem}
+.tiles a:hover {background:#2b4564}
+.count progress {flex-shrink:0;width:18%}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img src="/assets/branding/manabigon-bulat.webp" alt="" width="44" height="44"><b>MANABIGON</b></a><a class="jlpt-link" href="/jlpt.html">Kembali ke JLPT</a></div></header>
+<main>
+  <h1>100 Kanji JLPT N5</h1>
+  <details class="picker"><summary>Daftar kanji</summary><div class="topics"><section><h2>Alam dan cuaca <small>01–11</small></h2><div class="tiles"><a href="#kartu-1" lang="ja" aria-label="Kartu 1, 山">山</a><a href="#kartu-2" lang="ja" aria-label="Kartu 2, 川">川</a><a href="#kartu-3" lang="ja" aria-label="Kartu 3, 水">水</a><a href="#kartu-4" lang="ja" aria-label="Kartu 4, 木">木</a><a href="#kartu-5" lang="ja" aria-label="Kartu 5, 火">火</a><a href="#kartu-6" lang="ja" aria-label="Kartu 6, 土">土</a><a href="#kartu-7" lang="ja" aria-label="Kartu 7, 雨">雨</a><a href="#kartu-8" lang="ja" aria-label="Kartu 8, 空">空</a><a href="#kartu-9" lang="ja" aria-label="Kartu 9, 花">花</a><a href="#kartu-10" lang="ja" aria-label="Kartu 10, 天">天</a><a href="#kartu-11" lang="ja" aria-label="Kartu 11, 魚">魚</a></div></section><section><h2>Orang dan tubuh <small>12–23</small></h2><div class="tiles"><a href="#kartu-12" lang="ja" aria-label="Kartu 12, 人">人</a><a href="#kartu-13" lang="ja" aria-label="Kartu 13, 子">子</a><a href="#kartu-14" lang="ja" aria-label="Kartu 14, 女">女</a><a href="#kartu-15" lang="ja" aria-label="Kartu 15, 男">男</a><a href="#kartu-16" lang="ja" aria-label="Kartu 16, 父">父</a><a href="#kartu-17" lang="ja" aria-label="Kartu 17, 母">母</a><a href="#kartu-18" lang="ja" aria-label="Kartu 18, 友">友</a><a href="#kartu-19" lang="ja" aria-label="Kartu 19, 名">名</a><a href="#kartu-20" lang="ja" aria-label="Kartu 20, 目">目</a><a href="#kartu-21" lang="ja" aria-label="Kartu 21, 口">口</a><a href="#kartu-22" lang="ja" aria-label="Kartu 22, 手">手</a><a href="#kartu-23" lang="ja" aria-label="Kartu 23, 足">足</a></div></section><section><h2>Angka dan uang <small>24–38</small></h2><div class="tiles"><a href="#kartu-24" lang="ja" aria-label="Kartu 24, 一">一</a><a href="#kartu-25" lang="ja" aria-label="Kartu 25, 二">二</a><a href="#kartu-26" lang="ja" aria-label="Kartu 26, 三">三</a><a href="#kartu-27" lang="ja" aria-label="Kartu 27, 四">四</a><a href="#kartu-28" lang="ja" aria-label="Kartu 28, 五">五</a><a href="#kartu-29" lang="ja" aria-label="Kartu 29, 六">六</a><a href="#kartu-30" lang="ja" aria-label="Kartu 30, 七">七</a><a href="#kartu-31" lang="ja" aria-label="Kartu 31, 八">八</a><a href="#kartu-32" lang="ja" aria-label="Kartu 32, 九">九</a><a href="#kartu-33" lang="ja" aria-label="Kartu 33, 十">十</a><a href="#kartu-34" lang="ja" aria-label="Kartu 34, 百">百</a><a href="#kartu-35" lang="ja" aria-label="Kartu 35, 千">千</a><a href="#kartu-36" lang="ja" aria-label="Kartu 36, 万">万</a><a href="#kartu-37" lang="ja" aria-label="Kartu 37, 円">円</a><a href="#kartu-38" lang="ja" aria-label="Kartu 38, 金">金</a></div></section><section><h2>Hari dan waktu <small>39–51</small></h2><div class="tiles"><a href="#kartu-39" lang="ja" aria-label="Kartu 39, 日">日</a><a href="#kartu-40" lang="ja" aria-label="Kartu 40, 月">月</a><a href="#kartu-41" lang="ja" aria-label="Kartu 41, 年">年</a><a href="#kartu-42" lang="ja" aria-label="Kartu 42, 今">今</a><a href="#kartu-43" lang="ja" aria-label="Kartu 43, 時">時</a><a href="#kartu-44" lang="ja" aria-label="Kartu 44, 分">分</a><a href="#kartu-45" lang="ja" aria-label="Kartu 45, 半">半</a><a href="#kartu-46" lang="ja" aria-label="Kartu 46, 午">午</a><a href="#kartu-47" lang="ja" aria-label="Kartu 47, 前">前</a><a href="#kartu-48" lang="ja" aria-label="Kartu 48, 後">後</a><a href="#kartu-49" lang="ja" aria-label="Kartu 49, 毎">毎</a><a href="#kartu-50" lang="ja" aria-label="Kartu 50, 週">週</a><a href="#kartu-51" lang="ja" aria-label="Kartu 51, 間">間</a></div></section><section><h2>Posisi dan arah <small>52–61</small></h2><div class="tiles"><a href="#kartu-52" lang="ja" aria-label="Kartu 52, 上">上</a><a href="#kartu-53" lang="ja" aria-label="Kartu 53, 下">下</a><a href="#kartu-54" lang="ja" aria-label="Kartu 54, 中">中</a><a href="#kartu-55" lang="ja" aria-label="Kartu 55, 外">外</a><a href="#kartu-56" lang="ja" aria-label="Kartu 56, 右">右</a><a href="#kartu-57" lang="ja" aria-label="Kartu 57, 左">左</a><a href="#kartu-58" lang="ja" aria-label="Kartu 58, 東">東</a><a href="#kartu-59" lang="ja" aria-label="Kartu 59, 西">西</a><a href="#kartu-60" lang="ja" aria-label="Kartu 60, 南">南</a><a href="#kartu-61" lang="ja" aria-label="Kartu 61, 北">北</a></div></section><section><h2>Tempat dan perjalanan <small>62–72</small></h2><div class="tiles"><a href="#kartu-62" lang="ja" aria-label="Kartu 62, 国">国</a><a href="#kartu-63" lang="ja" aria-label="Kartu 63, 道">道</a><a href="#kartu-64" lang="ja" aria-label="Kartu 64, 駅">駅</a><a href="#kartu-65" lang="ja" aria-label="Kartu 65, 店">店</a><a href="#kartu-66" lang="ja" aria-label="Kartu 66, 社">社</a><a href="#kartu-67" lang="ja" aria-label="Kartu 67, 車">車</a><a href="#kartu-68" lang="ja" aria-label="Kartu 68, 電">電</a><a href="#kartu-69" lang="ja" aria-label="Kartu 69, 出">出</a><a href="#kartu-70" lang="ja" aria-label="Kartu 70, 入">入</a><a href="#kartu-71" lang="ja" aria-label="Kartu 71, 行">行</a><a href="#kartu-72" lang="ja" aria-label="Kartu 72, 来">来</a></div></section><section><h2>Sekolah dan bahasa <small>73–83</small></h2><div class="tiles"><a href="#kartu-73" lang="ja" aria-label="Kartu 73, 学">学</a><a href="#kartu-74" lang="ja" aria-label="Kartu 74, 校">校</a><a href="#kartu-75" lang="ja" aria-label="Kartu 75, 先">先</a><a href="#kartu-76" lang="ja" aria-label="Kartu 76, 生">生</a><a href="#kartu-77" lang="ja" aria-label="Kartu 77, 本">本</a><a href="#kartu-78" lang="ja" aria-label="Kartu 78, 語">語</a><a href="#kartu-79" lang="ja" aria-label="Kartu 79, 読">読</a><a href="#kartu-80" lang="ja" aria-label="Kartu 80, 書">書</a><a href="#kartu-81" lang="ja" aria-label="Kartu 81, 話">話</a><a href="#kartu-82" lang="ja" aria-label="Kartu 82, 聞">聞</a><a href="#kartu-83" lang="ja" aria-label="Kartu 83, 何">何</a></div></section><section><h2>Kegiatan dan kondisi <small>84–90</small></h2><div class="tiles"><a href="#kartu-84" lang="ja" aria-label="Kartu 84, 見">見</a><a href="#kartu-85" lang="ja" aria-label="Kartu 85, 食">食</a><a href="#kartu-86" lang="ja" aria-label="Kartu 86, 飲">飲</a><a href="#kartu-87" lang="ja" aria-label="Kartu 87, 買">買</a><a href="#kartu-88" lang="ja" aria-label="Kartu 88, 会">会</a><a href="#kartu-89" lang="ja" aria-label="Kartu 89, 休">休</a><a href="#kartu-90" lang="ja" aria-label="Kartu 90, 気">気</a></div></section><section><h2>Sifat dan perbandingan <small>91–100</small></h2><div class="tiles"><a href="#kartu-91" lang="ja" aria-label="Kartu 91, 大">大</a><a href="#kartu-92" lang="ja" aria-label="Kartu 92, 小">小</a><a href="#kartu-93" lang="ja" aria-label="Kartu 93, 長">長</a><a href="#kartu-94" lang="ja" aria-label="Kartu 94, 高">高</a><a href="#kartu-95" lang="ja" aria-label="Kartu 95, 安">安</a><a href="#kartu-96" lang="ja" aria-label="Kartu 96, 新">新</a><a href="#kartu-97" lang="ja" aria-label="Kartu 97, 古">古</a><a href="#kartu-98" lang="ja" aria-label="Kartu 98, 多">多</a><a href="#kartu-99" lang="ja" aria-label="Kartu 99, 少">少</a><a href="#kartu-100" lang="ja" aria-label="Kartu 100, 白">白</a></div></section></div></details>
+  <div class="deck">
+<article id="kartu-2" class="card" aria-label="Kartu 2 dari 100">
+  <div class="count"><span><b>02</b> / 100 · Alam dan cuaca</span><progress aria-label="Posisi kartu" value="2" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 川">
+      <span lang="ja" class="term prompt">川</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">かわ</span><span class="reveal word" lang="ja">川</span>
+      <span class="reveal meaning">sungai</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">川</b><span>sungai</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">この<mark><ruby>川<rt>かわ</rt></ruby></mark>には<ruby>小<rt>ちい</rt></ruby>さい<ruby>魚<rt>さかな</rt></ruby>がいます。</p><p class="translation">Ada ikan-ikan kecil di sungai ini.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-1">← Sebelumnya</a><a class="next" href="#kartu-3">Berikutnya →</a></nav>
+</article>
+<article id="kartu-3" class="card" aria-label="Kartu 3 dari 100">
+  <div class="count"><span><b>03</b> / 100 · Alam dan cuaca</span><progress aria-label="Posisi kartu" value="3" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 水">
+      <span lang="ja" class="term prompt">水</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">みず</span><span class="reveal word" lang="ja">水</span>
+      <span class="reveal meaning">air</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">水</b><span>air</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>朝<rt>あさ</rt></ruby>、コップで<mark><ruby>水<rt>みず</rt></ruby></mark>を<ruby>飲<rt>の</rt></ruby>みます。</p><p class="translation">Pagi hari saya minum air dari gelas.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-2">← Sebelumnya</a><a class="next" href="#kartu-4">Berikutnya →</a></nav>
+</article>
+<article id="kartu-4" class="card" aria-label="Kartu 4 dari 100">
+  <div class="count"><span><b>04</b> / 100 · Alam dan cuaca</span><progress aria-label="Posisi kartu" value="4" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 木">
+      <span lang="ja" class="term prompt">木</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">き</span><span class="reveal word" lang="ja">木</span>
+      <span class="reveal meaning">pohon</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">木</b><span>pohon, kayu</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>庭<rt>にわ</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<mark><ruby>木<rt>き</rt></ruby></mark>があります。</p><p class="translation">Ada pohon besar di halaman.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-3">← Sebelumnya</a><a class="next" href="#kartu-5">Berikutnya →</a></nav>
+</article>
+<article id="kartu-5" class="card" aria-label="Kartu 5 dari 100">
+  <div class="count"><span><b>05</b> / 100 · Alam dan cuaca</span><progress aria-label="Posisi kartu" value="5" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 火">
+      <span lang="ja" class="term prompt">火</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ひ</span><span class="reveal word" lang="ja">火</span>
+      <span class="reveal meaning">api</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">火</b><span>api</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">なべの<ruby>下<rt>した</rt></ruby>の<mark><ruby>火<rt>ひ</rt></ruby></mark>を<ruby>消<rt>け</rt></ruby>してください。</p><p class="translation">Tolong matikan api di bawah panci.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-4">← Sebelumnya</a><a class="next" href="#kartu-6">Berikutnya →</a></nav>
+</article>
+<article id="kartu-6" class="card" aria-label="Kartu 6 dari 100">
+  <div class="count"><span><b>06</b> / 100 · Alam dan cuaca</span><progress aria-label="Posisi kartu" value="6" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 土">
+      <span lang="ja" class="term prompt">土</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">つち</span><span class="reveal word" lang="ja">土</span>
+      <span class="reveal meaning">tanah</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">土</b><span>tanah</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>雨<rt>あめ</rt></ruby>で<mark><ruby>土<rt>つち</rt></ruby></mark>がぬれています。</p><p class="translation">Tanahnya basah karena hujan.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-5">← Sebelumnya</a><a class="next" href="#kartu-7">Berikutnya →</a></nav>
+</article>
+<article id="kartu-7" class="card" aria-label="Kartu 7 dari 100">
+  <div class="count"><span><b>07</b> / 100 · Alam dan cuaca</span><progress aria-label="Posisi kartu" value="7" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 雨">
+      <span lang="ja" class="term prompt">雨</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">あめ</span><span class="reveal word" lang="ja">雨</span>
+      <span class="reveal meaning">hujan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">雨</b><span>hujan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>雨<rt>あめ</rt></ruby></mark>が<ruby>降<rt>ふ</rt></ruby>っていますから、かさを<ruby>持<rt>も</rt></ruby>っていきます。</p><p class="translation">Karena sedang hujan, saya akan membawa payung.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-6">← Sebelumnya</a><a class="next" href="#kartu-8">Berikutnya →</a></nav>
+</article>
+<article id="kartu-8" class="card" aria-label="Kartu 8 dari 100">
+  <div class="count"><span><b>08</b> / 100 · Alam dan cuaca</span><progress aria-label="Posisi kartu" value="8" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 空">
+      <span lang="ja" class="term prompt">空</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">そら</span><span class="reveal word" lang="ja">空</span>
+      <span class="reveal meaning">langit</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">空</b><span>langit, kosong</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>今日<rt>きょう</rt></ruby>は<mark><ruby>空<rt>そら</rt></ruby></mark>がとても<ruby>青<rt>あお</rt></ruby>いです。</p><p class="translation">Langit sangat biru hari ini.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-7">← Sebelumnya</a><a class="next" href="#kartu-9">Berikutnya →</a></nav>
+</article>
+<article id="kartu-9" class="card" aria-label="Kartu 9 dari 100">
+  <div class="count"><span><b>09</b> / 100 · Alam dan cuaca</span><progress aria-label="Posisi kartu" value="9" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 花">
+      <span lang="ja" class="term prompt">花</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">はな</span><span class="reveal word" lang="ja">花</span>
+      <span class="reveal meaning">bunga</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">花</b><span>bunga</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>母<rt>はは</rt></ruby>に<ruby>白<rt>しろ</rt></ruby>い<mark><ruby>花<rt>はな</rt></ruby></mark>をあげました。</p><p class="translation">Saya memberi ibu saya bunga putih.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-8">← Sebelumnya</a><a class="next" href="#kartu-10">Berikutnya →</a></nav>
+</article>
+<article id="kartu-10" class="card" aria-label="Kartu 10 dari 100">
+  <div class="count"><span><b>10</b> / 100 · Alam dan cuaca</span><progress aria-label="Posisi kartu" value="10" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 天">
+      <span lang="ja" class="term prompt">天</span><span class="clue prompt">Kosakata <b lang="ja">天気</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">てんき</span><span class="reveal word" lang="ja">天気</span>
+      <span class="reveal meaning">cuaca</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">天</b><span>langit</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>今日<rt>きょう</rt></ruby>はいい<mark><ruby>天気<rt>てんき</rt></ruby></mark>ですね。</p><p class="translation">Cuaca hari ini bagus, ya.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-9">← Sebelumnya</a><a class="next" href="#kartu-11">Berikutnya →</a></nav>
+</article>
+<article id="kartu-11" class="card" aria-label="Kartu 11 dari 100">
+  <div class="count"><span><b>11</b> / 100 · Alam dan cuaca</span><progress aria-label="Posisi kartu" value="11" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 魚">
+      <span lang="ja" class="term prompt">魚</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">さかな</span><span class="reveal word" lang="ja">魚</span>
+      <span class="reveal meaning">ikan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">魚</b><span>ikan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">この<ruby>店<rt>みせ</rt></ruby>の<mark><ruby>魚<rt>さかな</rt></ruby></mark>はおいしいです。</p><p class="translation">Ikan di toko ini enak.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-10">← Sebelumnya</a><a class="next" href="#kartu-12">Berikutnya →</a></nav>
+</article>
+<article id="kartu-12" class="card" aria-label="Kartu 12 dari 100">
+  <div class="count"><span><b>12</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="12" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 人">
+      <span lang="ja" class="term prompt">人</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ひと</span><span class="reveal word" lang="ja">人</span>
+      <span class="reveal meaning">orang</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">人</b><span>orang</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">あの<mark><ruby>人<rt>ひと</rt></ruby></mark>はわたしの<ruby>先生<rt>せんせい</rt></ruby>です。</p><p class="translation">Orang itu guru saya.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-11">← Sebelumnya</a><a class="next" href="#kartu-13">Berikutnya →</a></nav>
+</article>
+<article id="kartu-13" class="card" aria-label="Kartu 13 dari 100">
+  <div class="count"><span><b>13</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="13" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 子">
+      <span lang="ja" class="term prompt">子</span><span class="clue prompt">Kosakata <b lang="ja">子ども</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">こども</span><span class="reveal word" lang="ja">子ども</span>
+      <span class="reveal meaning">anak</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">子</b><span>anak</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>子<rt>こ</rt></ruby>ども</mark>が<ruby>公園<rt>こうえん</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>んでいます。</p><p class="translation">Seorang anak sedang bermain di taman.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-12">← Sebelumnya</a><a class="next" href="#kartu-14">Berikutnya →</a></nav>
+</article>
+<article id="kartu-14" class="card" aria-label="Kartu 14 dari 100">
+  <div class="count"><span><b>14</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="14" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 女">
+      <span lang="ja" class="term prompt">女</span><span class="clue prompt">Kosakata <b lang="ja">女の子</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">おんなのこ</span><span class="reveal word" lang="ja">女の子</span>
+      <span class="reveal meaning">anak perempuan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">女</b><span>perempuan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby></mark>が<ruby>絵<rt>え</rt></ruby>をかいています。</p><p class="translation">Seorang anak perempuan sedang menggambar.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-13">← Sebelumnya</a><a class="next" href="#kartu-15">Berikutnya →</a></nav>
+</article>
+<article id="kartu-15" class="card" aria-label="Kartu 15 dari 100">
+  <div class="count"><span><b>15</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="15" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 男">
+      <span lang="ja" class="term prompt">男</span><span class="clue prompt">Kosakata <b lang="ja">男の子</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">おとこのこ</span><span class="reveal word" lang="ja">男の子</span>
+      <span class="reveal meaning">anak laki-laki</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">男</b><span>laki-laki</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>男<rt>おとこ</rt></ruby>の<ruby>子<rt>こ</rt></ruby></mark>がボールを<ruby>持<rt>も</rt></ruby>っています。</p><p class="translation">Seorang anak laki-laki sedang memegang bola.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-14">← Sebelumnya</a><a class="next" href="#kartu-16">Berikutnya →</a></nav>
+</article>
+<article id="kartu-16" class="card" aria-label="Kartu 16 dari 100">
+  <div class="count"><span><b>16</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="16" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 父">
+      <span lang="ja" class="term prompt">父</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ちち</span><span class="reveal word" lang="ja">父</span>
+      <span class="reveal meaning">ayah saya</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">父</b><span>ayah</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>父<rt>ちち</rt></ruby></mark>は<ruby>毎朝<rt>まいあさ</rt></ruby>コーヒーを<ruby>飲<rt>の</rt></ruby>みます。</p><p class="translation">Ayah saya minum kopi setiap pagi.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-15">← Sebelumnya</a><a class="next" href="#kartu-17">Berikutnya →</a></nav>
+</article>
+<article id="kartu-17" class="card" aria-label="Kartu 17 dari 100">
+  <div class="count"><span><b>17</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="17" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 母">
+      <span lang="ja" class="term prompt">母</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">はは</span><span class="reveal word" lang="ja">母</span>
+      <span class="reveal meaning">ibu saya</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">母</b><span>ibu</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>母<rt>はは</rt></ruby></mark>といっしょに<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました。</p><p class="translation">Saya pergi berbelanja bersama ibu saya.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-16">← Sebelumnya</a><a class="next" href="#kartu-18">Berikutnya →</a></nav>
+</article>
+<article id="kartu-18" class="card" aria-label="Kartu 18 dari 100">
+  <div class="count"><span><b>18</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="18" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 友">
+      <span lang="ja" class="term prompt">友</span><span class="clue prompt">Kosakata <b lang="ja">友だち</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ともだち</span><span class="reveal word" lang="ja">友だち</span>
+      <span class="reveal meaning">teman</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">友</b><span>teman</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>駅<rt>えき</rt></ruby>で<mark><ruby>友<rt>とも</rt></ruby>だち</mark>を<ruby>待<rt>ま</rt></ruby>っています。</p><p class="translation">Saya sedang menunggu teman di stasiun.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-17">← Sebelumnya</a><a class="next" href="#kartu-19">Berikutnya →</a></nav>
+</article>
+<article id="kartu-19" class="card" aria-label="Kartu 19 dari 100">
+  <div class="count"><span><b>19</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="19" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 名">
+      <span lang="ja" class="term prompt">名</span><span class="clue prompt">Kosakata <b lang="ja">名前</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">なまえ</span><span class="reveal word" lang="ja">名前</span>
+      <span class="reveal meaning">nama</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">名</b><span>nama</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">ここに<mark><ruby>名前<rt>なまえ</rt></ruby></mark>を<ruby>書<rt>か</rt></ruby>いてください。</p><p class="translation">Tolong tulis nama Anda di sini.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-18">← Sebelumnya</a><a class="next" href="#kartu-20">Berikutnya →</a></nav>
+</article>
+<article id="kartu-20" class="card" aria-label="Kartu 20 dari 100">
+  <div class="count"><span><b>20</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="20" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 目">
+      <span lang="ja" class="term prompt">目</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">め</span><span class="reveal word" lang="ja">目</span>
+      <span class="reveal meaning">mata</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">目</b><span>mata</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>目<rt>め</rt></ruby></mark>を<ruby>閉<rt>と</rt></ruby>じてください。</p><p class="translation">Tolong pejamkan mata.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-19">← Sebelumnya</a><a class="next" href="#kartu-21">Berikutnya →</a></nav>
+</article>
+<article id="kartu-21" class="card" aria-label="Kartu 21 dari 100">
+  <div class="count"><span><b>21</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="21" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 口">
+      <span lang="ja" class="term prompt">口</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">くち</span><span class="reveal word" lang="ja">口</span>
+      <span class="reveal meaning">mulut</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">口</b><span>mulut</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>口<rt>くち</rt></ruby></mark>を<ruby>大<rt>おお</rt></ruby>きく<ruby>開<rt>あ</rt></ruby>けてください。</p><p class="translation">Tolong buka mulut lebar-lebar.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-20">← Sebelumnya</a><a class="next" href="#kartu-22">Berikutnya →</a></nav>
+</article>
+<article id="kartu-22" class="card" aria-label="Kartu 22 dari 100">
+  <div class="count"><span><b>22</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="22" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 手">
+      <span lang="ja" class="term prompt">手</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">て</span><span class="reveal word" lang="ja">手</span>
+      <span class="reveal meaning">tangan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">手</b><span>tangan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">ごはんの<ruby>前<rt>まえ</rt></ruby>に<mark><ruby>手<rt>て</rt></ruby></mark>を<ruby>洗<rt>あら</rt></ruby>います。</p><p class="translation">Saya mencuci tangan sebelum makan.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-21">← Sebelumnya</a><a class="next" href="#kartu-23">Berikutnya →</a></nav>
+</article>
+<article id="kartu-23" class="card" aria-label="Kartu 23 dari 100">
+  <div class="count"><span><b>23</b> / 100 · Orang dan tubuh</span><progress aria-label="Posisi kartu" value="23" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 足">
+      <span lang="ja" class="term prompt">足</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">あし</span><span class="reveal word" lang="ja">足</span>
+      <span class="reveal meaning">kaki</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">足</b><span>kaki</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">たくさん<ruby>歩<rt>ある</rt></ruby>いたので、<mark><ruby>足<rt>あし</rt></ruby></mark>が<ruby>痛<rt>いた</rt></ruby>いです。</p><p class="translation">Kaki saya sakit karena banyak berjalan.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-22">← Sebelumnya</a><a class="next" href="#kartu-24">Berikutnya →</a></nav>
+</article>
+<article id="kartu-24" class="card" aria-label="Kartu 24 dari 100">
+  <div class="count"><span><b>24</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="24" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 一">
+      <span lang="ja" class="term prompt">一</span><span class="clue prompt">Kosakata <b lang="ja">一つ</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ひとつ</span><span class="reveal word" lang="ja">一つ</span>
+      <span class="reveal meaning">satu buah</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">一</b><span>satu</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">りんごを<mark><ruby>一<rt>ひと</rt></ruby>つ</mark>ください。</p><p class="translation">Saya minta satu buah apel.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-23">← Sebelumnya</a><a class="next" href="#kartu-25">Berikutnya →</a></nav>
+</article>
+<article id="kartu-25" class="card" aria-label="Kartu 25 dari 100">
+  <div class="count"><span><b>25</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="25" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 二">
+      <span lang="ja" class="term prompt">二</span><span class="clue prompt">Kosakata <b lang="ja">二人</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ふたり</span><span class="reveal word" lang="ja">二人</span>
+      <span class="reveal meaning">dua orang</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">二</b><span>dua</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>部屋<rt>へや</rt></ruby>に<ruby>学生<rt>がくせい</rt></ruby>が<mark><ruby>二人<rt>ふたり</rt></ruby></mark>います。</p><p class="translation">Ada dua orang pelajar di kamar.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-24">← Sebelumnya</a><a class="next" href="#kartu-26">Berikutnya →</a></nav>
+</article>
+<article id="kartu-26" class="card" aria-label="Kartu 26 dari 100">
+  <div class="count"><span><b>26</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="26" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 三">
+      <span lang="ja" class="term prompt">三</span><span class="clue prompt">Kosakata <b lang="ja">三つ</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">みっつ</span><span class="reveal word" lang="ja">三つ</span>
+      <span class="reveal meaning">tiga buah</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">三</b><span>tiga</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">テーブルにカップが<mark><ruby>三<rt>みっ</rt></ruby>つ</mark>あります。</p><p class="translation">Ada tiga cangkir di atas meja.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-25">← Sebelumnya</a><a class="next" href="#kartu-27">Berikutnya →</a></nav>
+</article>
+<article id="kartu-27" class="card" aria-label="Kartu 27 dari 100">
+  <div class="count"><span><b>27</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="27" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 四">
+      <span lang="ja" class="term prompt">四</span><span class="clue prompt">Kosakata <b lang="ja">四つ</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">よっつ</span><span class="reveal word" lang="ja">四つ</span>
+      <span class="reveal meaning">empat buah</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">四</b><span>empat</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">たまごを<mark><ruby>四<rt>よっ</rt></ruby>つ</mark><ruby>使<rt>つか</rt></ruby>います。</p><p class="translation">Saya menggunakan empat butir telur.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-26">← Sebelumnya</a><a class="next" href="#kartu-28">Berikutnya →</a></nav>
+</article>
+<article id="kartu-28" class="card" aria-label="Kartu 28 dari 100">
+  <div class="count"><span><b>28</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="28" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 五">
+      <span lang="ja" class="term prompt">五</span><span class="clue prompt">Kosakata <b lang="ja">五月</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ごがつ</span><span class="reveal word" lang="ja">五月</span>
+      <span class="reveal meaning">Mei</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">五</b><span>lima</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">わたしの<ruby>誕生日<rt>たんじょうび</rt></ruby>は<mark><ruby>五月<rt>ごがつ</rt></ruby></mark>です。</p><p class="translation">Ulang tahun saya pada bulan Mei.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-27">← Sebelumnya</a><a class="next" href="#kartu-29">Berikutnya →</a></nav>
+</article>
+<article id="kartu-29" class="card" aria-label="Kartu 29 dari 100">
+  <div class="count"><span><b>29</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="29" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 六">
+      <span lang="ja" class="term prompt">六</span><span class="clue prompt">Kosakata <b lang="ja">六時</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ろくじ</span><span class="reveal word" lang="ja">六時</span>
+      <span class="reveal meaning">pukul enam</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">六</b><span>enam</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>毎朝<rt>まいあさ</rt></ruby><mark><ruby>六時<rt>ろくじ</rt></ruby></mark>に<ruby>起<rt>お</rt></ruby>きます。</p><p class="translation">Saya bangun pukul enam setiap pagi.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-28">← Sebelumnya</a><a class="next" href="#kartu-30">Berikutnya →</a></nav>
+</article>
+<article id="kartu-30" class="card" aria-label="Kartu 30 dari 100">
+  <div class="count"><span><b>30</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="30" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 七">
+      <span lang="ja" class="term prompt">七</span><span class="clue prompt">Kosakata <b lang="ja">七時</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">しちじ</span><span class="reveal word" lang="ja">七時</span>
+      <span class="reveal meaning">pukul tujuh</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">七</b><span>tujuh</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>七時<rt>しちじ</rt></ruby></mark>に<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べます。</p><p class="translation">Saya sarapan pukul tujuh.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-29">← Sebelumnya</a><a class="next" href="#kartu-31">Berikutnya →</a></nav>
+</article>
+<article id="kartu-31" class="card" aria-label="Kartu 31 dari 100">
+  <div class="count"><span><b>31</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="31" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 八">
+      <span lang="ja" class="term prompt">八</span><span class="clue prompt">Kosakata <b lang="ja">八つ</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">やっつ</span><span class="reveal word" lang="ja">八つ</span>
+      <span class="reveal meaning">delapan buah</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">八</b><span>delapan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>箱<rt>はこ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にみかんが<mark><ruby>八<rt>やっ</rt></ruby>つ</mark>あります。</p><p class="translation">Ada delapan buah jeruk di dalam kotak.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-30">← Sebelumnya</a><a class="next" href="#kartu-32">Berikutnya →</a></nav>
+</article>
+<article id="kartu-32" class="card" aria-label="Kartu 32 dari 100">
+  <div class="count"><span><b>32</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="32" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 九">
+      <span lang="ja" class="term prompt">九</span><span class="clue prompt">Kosakata <b lang="ja">九時</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">くじ</span><span class="reveal word" lang="ja">九時</span>
+      <span class="reveal meaning">pukul sembilan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">九</b><span>sembilan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>図書館<rt>としょかん</rt></ruby>は<mark><ruby>九時<rt>くじ</rt></ruby></mark>に<ruby>開<rt>あ</rt></ruby>きます。</p><p class="translation">Perpustakaan buka pukul sembilan.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-31">← Sebelumnya</a><a class="next" href="#kartu-33">Berikutnya →</a></nav>
+</article>
+<article id="kartu-33" class="card" aria-label="Kartu 33 dari 100">
+  <div class="count"><span><b>33</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="33" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 十">
+      <span lang="ja" class="term prompt">十</span><span class="clue prompt">Kosakata <b lang="ja">十日</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">とおか</span><span class="reveal word" lang="ja">十日</span>
+      <span class="reveal meaning">tanggal sepuluh</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">十</b><span>sepuluh</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>次<rt>つぎ</rt></ruby>のテストは<ruby>六月<rt>ろくがつ</rt></ruby><mark><ruby>十日<rt>とおか</rt></ruby></mark>です。</p><p class="translation">Tes berikutnya tanggal sepuluh Juni.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-32">← Sebelumnya</a><a class="next" href="#kartu-34">Berikutnya →</a></nav>
+</article>
+<article id="kartu-34" class="card" aria-label="Kartu 34 dari 100">
+  <div class="count"><span><b>34</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="34" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 百">
+      <span lang="ja" class="term prompt">百</span><span class="clue prompt">Kosakata <b lang="ja">百円</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ひゃくえん</span><span class="reveal word" lang="ja">百円</span>
+      <span class="reveal meaning">seratus yen</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">百</b><span>seratus</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">このペンは<mark><ruby>百円<rt>ひゃくえん</rt></ruby></mark>です。</p><p class="translation">Harga pulpen ini seratus yen.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-33">← Sebelumnya</a><a class="next" href="#kartu-35">Berikutnya →</a></nav>
+</article>
+<article id="kartu-35" class="card" aria-label="Kartu 35 dari 100">
+  <div class="count"><span><b>35</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="35" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 千">
+      <span lang="ja" class="term prompt">千</span><span class="clue prompt">Kosakata <b lang="ja">千円</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">せんえん</span><span class="reveal word" lang="ja">千円</span>
+      <span class="reveal meaning">seribu yen</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">千</b><span>seribu</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">この<ruby>本<rt>ほん</rt></ruby>は<mark><ruby>千円<rt>せんえん</rt></ruby></mark>でした。</p><p class="translation">Harga buku ini seribu yen waktu saya membelinya.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-34">← Sebelumnya</a><a class="next" href="#kartu-36">Berikutnya →</a></nav>
+</article>
+<article id="kartu-36" class="card" aria-label="Kartu 36 dari 100">
+  <div class="count"><span><b>36</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="36" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 万">
+      <span lang="ja" class="term prompt">万</span><span class="clue prompt">Kosakata <b lang="ja">一万円</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">いちまんえん</span><span class="reveal word" lang="ja">一万円</span>
+      <span class="reveal meaning">sepuluh ribu yen</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">万</b><span>sepuluh ribu</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">このかばんは<mark><ruby>一万円<rt>いちまんえん</rt></ruby></mark>です。</p><p class="translation">Harga tas ini sepuluh ribu yen.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-35">← Sebelumnya</a><a class="next" href="#kartu-37">Berikutnya →</a></nav>
+</article>
+<article id="kartu-37" class="card" aria-label="Kartu 37 dari 100">
+  <div class="count"><span><b>37</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="37" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 円">
+      <span lang="ja" class="term prompt">円</span><span class="clue prompt">Kosakata <b lang="ja">五円</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ごえん</span><span class="reveal word" lang="ja">五円</span>
+      <span class="reveal meaning">lima yen</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">円</b><span>yen, lingkaran</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">このふくろは<mark><ruby>五円<rt>ごえん</rt></ruby></mark>です。</p><p class="translation">Harga kantong ini lima yen.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-36">← Sebelumnya</a><a class="next" href="#kartu-38">Berikutnya →</a></nav>
+</article>
+<article id="kartu-38" class="card" aria-label="Kartu 38 dari 100">
+  <div class="count"><span><b>38</b> / 100 · Angka dan uang</span><progress aria-label="Posisi kartu" value="38" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 金">
+      <span lang="ja" class="term prompt">金</span><span class="clue prompt">Kosakata <b lang="ja">お金</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">おかね</span><span class="reveal word" lang="ja">お金</span>
+      <span class="reveal meaning">uang</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">金</b><span>emas, uang</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">さいふに<mark>お<ruby>金<rt>かね</rt></ruby></mark>を<ruby>入<rt>い</rt></ruby>れました。</p><p class="translation">Saya memasukkan uang ke dompet.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-37">← Sebelumnya</a><a class="next" href="#kartu-39">Berikutnya →</a></nav>
+</article>
+<article id="kartu-39" class="card" aria-label="Kartu 39 dari 100">
+  <div class="count"><span><b>39</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="39" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 日">
+      <span lang="ja" class="term prompt">日</span><span class="clue prompt">Kosakata <b lang="ja">日曜日</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">にちようび</span><span class="reveal word" lang="ja">日曜日</span>
+      <span class="reveal meaning">hari Minggu</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">日</b><span>hari, matahari</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>日曜日<rt>にちようび</rt></ruby></mark>はうちでゆっくりします。</p><p class="translation">Pada hari Minggu saya bersantai di rumah.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-38">← Sebelumnya</a><a class="next" href="#kartu-40">Berikutnya →</a></nav>
+</article>
+<article id="kartu-40" class="card" aria-label="Kartu 40 dari 100">
+  <div class="count"><span><b>40</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="40" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 月">
+      <span lang="ja" class="term prompt">月</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">つき</span><span class="reveal word" lang="ja">月</span>
+      <span class="reveal meaning">bulan di langit</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">月</b><span>bulan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>今夜<rt>こんや</rt></ruby>は<mark><ruby>月<rt>つき</rt></ruby></mark>がきれいに<ruby>見<rt>み</rt></ruby>えます。</p><p class="translation">Malam ini bulan terlihat indah.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-39">← Sebelumnya</a><a class="next" href="#kartu-41">Berikutnya →</a></nav>
+</article>
+<article id="kartu-41" class="card" aria-label="Kartu 41 dari 100">
+  <div class="count"><span><b>41</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="41" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 年">
+      <span lang="ja" class="term prompt">年</span><span class="clue prompt">Kosakata <b lang="ja">来年</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">らいねん</span><span class="reveal word" lang="ja">来年</span>
+      <span class="reveal meaning">tahun depan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">年</b><span>tahun</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>来年<rt>らいねん</rt></ruby></mark>、<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。</p><p class="translation">Tahun depan saya akan pergi ke Jepang.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-40">← Sebelumnya</a><a class="next" href="#kartu-42">Berikutnya →</a></nav>
+</article>
+<article id="kartu-42" class="card" aria-label="Kartu 42 dari 100">
+  <div class="count"><span><b>42</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="42" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 今">
+      <span lang="ja" class="term prompt">今</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">いま</span><span class="reveal word" lang="ja">今</span>
+      <span class="reveal meaning">sekarang</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">今</b><span>sekarang</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>今<rt>いま</rt></ruby></mark>、<ruby>駅<rt>えき</rt></ruby>にいます。</p><p class="translation">Sekarang saya berada di stasiun.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-41">← Sebelumnya</a><a class="next" href="#kartu-43">Berikutnya →</a></nav>
+</article>
+<article id="kartu-43" class="card" aria-label="Kartu 43 dari 100">
+  <div class="count"><span><b>43</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="43" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 時">
+      <span lang="ja" class="term prompt">時</span><span class="clue prompt">Kosakata <b lang="ja">時計</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">とけい</span><span class="reveal word" lang="ja">時計</span>
+      <span class="reveal meaning">jam (benda)</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">時</b><span>waktu, jam</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>壁<rt>かべ</rt></ruby>に<mark><ruby>時計<rt>とけい</rt></ruby></mark>があります。</p><p class="translation">Ada jam di dinding.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-42">← Sebelumnya</a><a class="next" href="#kartu-44">Berikutnya →</a></nav>
+</article>
+<article id="kartu-44" class="card" aria-label="Kartu 44 dari 100">
+  <div class="count"><span><b>44</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="44" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 分">
+      <span lang="ja" class="term prompt">分</span><span class="clue prompt">Kosakata <b lang="ja">五分</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ごふん</span><span class="reveal word" lang="ja">五分</span>
+      <span class="reveal meaning">lima menit</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">分</b><span>menit, bagian</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">あと<mark><ruby>五分<rt>ごふん</rt></ruby></mark><ruby>待<rt>ま</rt></ruby>ってください。</p><p class="translation">Tolong tunggu lima menit lagi.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-43">← Sebelumnya</a><a class="next" href="#kartu-45">Berikutnya →</a></nav>
+</article>
+<article id="kartu-45" class="card" aria-label="Kartu 45 dari 100">
+  <div class="count"><span><b>45</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="45" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 半">
+      <span lang="ja" class="term prompt">半</span><span class="clue prompt">Kosakata <b lang="ja">半分</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">はんぶん</span><span class="reveal word" lang="ja">半分</span>
+      <span class="reveal meaning">setengah</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">半</b><span>setengah</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">パンを<mark><ruby>半分<rt>はんぶん</rt></ruby></mark>に<ruby>切<rt>き</rt></ruby>ります。</p><p class="translation">Saya membelah roti menjadi dua bagian yang sama.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-44">← Sebelumnya</a><a class="next" href="#kartu-46">Berikutnya →</a></nav>
+</article>
+<article id="kartu-46" class="card" aria-label="Kartu 46 dari 100">
+  <div class="count"><span><b>46</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="46" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 午">
+      <span lang="ja" class="term prompt">午</span><span class="clue prompt">Kosakata <b lang="ja">午前</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ごぜん</span><span class="reveal word" lang="ja">午前</span>
+      <span class="reveal meaning">waktu sebelum tengah hari (AM)</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">午</b><span>tengah hari</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>店<rt>みせ</rt></ruby>は<mark><ruby>午前<rt>ごぜん</rt></ruby></mark><ruby>十時<rt>じゅうじ</rt></ruby>に<ruby>開<rt>あ</rt></ruby>きます。</p><p class="translation">Toko buka pukul sepuluh pagi.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-45">← Sebelumnya</a><a class="next" href="#kartu-47">Berikutnya →</a></nav>
+</article>
+<article id="kartu-47" class="card" aria-label="Kartu 47 dari 100">
+  <div class="count"><span><b>47</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="47" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 前">
+      <span lang="ja" class="term prompt">前</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">まえ</span><span class="reveal word" lang="ja">前</span>
+      <span class="reveal meaning">depan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">前</b><span>depan, sebelum</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>駅<rt>えき</rt></ruby>の<mark><ruby>前<rt>まえ</rt></ruby></mark>にバスが<ruby>止<rt>と</rt></ruby>まっています。</p><p class="translation">Sebuah bus sedang berhenti di depan stasiun.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-46">← Sebelumnya</a><a class="next" href="#kartu-48">Berikutnya →</a></nav>
+</article>
+<article id="kartu-48" class="card" aria-label="Kartu 48 dari 100">
+  <div class="count"><span><b>48</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="48" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 後">
+      <span lang="ja" class="term prompt">後</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">あと</span><span class="reveal word" lang="ja">後</span>
+      <span class="reveal meaning">setelah</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">後</b><span>belakang, setelah</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>授業<rt>じゅぎょう</rt></ruby>の<mark><ruby>後<rt>あと</rt></ruby></mark>で、<ruby>先生<rt>せんせい</rt></ruby>に<ruby>質問<rt>しつもん</rt></ruby>します。</p><p class="translation">Saya akan bertanya kepada guru setelah pelajaran.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-47">← Sebelumnya</a><a class="next" href="#kartu-49">Berikutnya →</a></nav>
+</article>
+<article id="kartu-49" class="card" aria-label="Kartu 49 dari 100">
+  <div class="count"><span><b>49</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="49" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 毎">
+      <span lang="ja" class="term prompt">毎</span><span class="clue prompt">Kosakata <b lang="ja">毎日</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">まいにち</span><span class="reveal word" lang="ja">毎日</span>
+      <span class="reveal meaning">setiap hari</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">毎</b><span>setiap</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>毎日<rt>まいにち</rt></ruby></mark>、<ruby>新<rt>あたら</rt></ruby>しいことばを<ruby>一<rt>ひと</rt></ruby>つ<ruby>覚<rt>おぼ</rt></ruby>えます。</p><p class="translation">Saya menghafal satu kata baru setiap hari.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-48">← Sebelumnya</a><a class="next" href="#kartu-50">Berikutnya →</a></nav>
+</article>
+<article id="kartu-50" class="card" aria-label="Kartu 50 dari 100">
+  <div class="count"><span><b>50</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="50" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 週">
+      <span lang="ja" class="term prompt">週</span><span class="clue prompt">Kosakata <b lang="ja">来週</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">らいしゅう</span><span class="reveal word" lang="ja">来週</span>
+      <span class="reveal meaning">minggu depan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">週</b><span>minggu, pekan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>来週<rt>らいしゅう</rt></ruby></mark>、<ruby>友<rt>とも</rt></ruby>だちがうちに<ruby>来<rt>き</rt></ruby>ます。</p><p class="translation">Minggu depan teman saya akan datang ke rumah.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-49">← Sebelumnya</a><a class="next" href="#kartu-51">Berikutnya →</a></nav>
+</article>
+<article id="kartu-51" class="card" aria-label="Kartu 51 dari 100">
+  <div class="count"><span><b>51</b> / 100 · Hari dan waktu</span><progress aria-label="Posisi kartu" value="51" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 間">
+      <span lang="ja" class="term prompt">間</span><span class="clue prompt">Kosakata <b lang="ja">時間</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">じかん</span><span class="reveal word" lang="ja">時間</span>
+      <span class="reveal meaning">waktu</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">間</b><span>selang waktu, antara</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>今日<rt>きょう</rt></ruby>は<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む<mark><ruby>時間<rt>じかん</rt></ruby></mark>があります。</p><p class="translation">Hari ini saya punya waktu untuk membaca buku.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-50">← Sebelumnya</a><a class="next" href="#kartu-52">Berikutnya →</a></nav>
+</article>
+<article id="kartu-52" class="card" aria-label="Kartu 52 dari 100">
+  <div class="count"><span><b>52</b> / 100 · Posisi dan arah</span><progress aria-label="Posisi kartu" value="52" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 上">
+      <span lang="ja" class="term prompt">上</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">うえ</span><span class="reveal word" lang="ja">上</span>
+      <span class="reveal meaning">atas</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">上</b><span>atas</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>机<rt>つくえ</rt></ruby>の<mark><ruby>上<rt>うえ</rt></ruby></mark>に<ruby>本<rt>ほん</rt></ruby>があります。</p><p class="translation">Ada buku di atas meja.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-51">← Sebelumnya</a><a class="next" href="#kartu-53">Berikutnya →</a></nav>
+</article>
+<article id="kartu-53" class="card" aria-label="Kartu 53 dari 100">
+  <div class="count"><span><b>53</b> / 100 · Posisi dan arah</span><progress aria-label="Posisi kartu" value="53" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 下">
+      <span lang="ja" class="term prompt">下</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">した</span><span class="reveal word" lang="ja">下</span>
+      <span class="reveal meaning">bawah</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">下</b><span>bawah</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">ねこはいすの<mark><ruby>下<rt>した</rt></ruby></mark>にいます。</p><p class="translation">Kucing itu ada di bawah kursi.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-52">← Sebelumnya</a><a class="next" href="#kartu-54">Berikutnya →</a></nav>
+</article>
+<article id="kartu-54" class="card" aria-label="Kartu 54 dari 100">
+  <div class="count"><span><b>54</b> / 100 · Posisi dan arah</span><progress aria-label="Posisi kartu" value="54" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 中">
+      <span lang="ja" class="term prompt">中</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">なか</span><span class="reveal word" lang="ja">中</span>
+      <span class="reveal meaning">dalam</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">中</b><span>tengah, dalam</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">かばんの<mark><ruby>中<rt>なか</rt></ruby></mark>にかぎがあります。</p><p class="translation">Ada kunci di dalam tas.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-53">← Sebelumnya</a><a class="next" href="#kartu-55">Berikutnya →</a></nav>
+</article>
+<article id="kartu-55" class="card" aria-label="Kartu 55 dari 100">
+  <div class="count"><span><b>55</b> / 100 · Posisi dan arah</span><progress aria-label="Posisi kartu" value="55" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 外">
+      <span lang="ja" class="term prompt">外</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">そと</span><span class="reveal word" lang="ja">外</span>
+      <span class="reveal meaning">luar</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">外</b><span>luar</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>子<rt>こ</rt></ruby>どもたちは<mark><ruby>外<rt>そと</rt></ruby></mark>で<ruby>遊<rt>あそ</rt></ruby>んでいます。</p><p class="translation">Anak-anak sedang bermain di luar.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-54">← Sebelumnya</a><a class="next" href="#kartu-56">Berikutnya →</a></nav>
+</article>
+<article id="kartu-56" class="card" aria-label="Kartu 56 dari 100">
+  <div class="count"><span><b>56</b> / 100 · Posisi dan arah</span><progress aria-label="Posisi kartu" value="56" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 右">
+      <span lang="ja" class="term prompt">右</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">みぎ</span><span class="reveal word" lang="ja">右</span>
+      <span class="reveal meaning">kanan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">右</b><span>kanan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>次<rt>つぎ</rt></ruby>の<ruby>角<rt>かど</rt></ruby>を<mark><ruby>右<rt>みぎ</rt></ruby></mark>に<ruby>曲<rt>ま</rt></ruby>がってください。</p><p class="translation">Tolong belok kanan di tikungan berikutnya.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-55">← Sebelumnya</a><a class="next" href="#kartu-57">Berikutnya →</a></nav>
+</article>
+<article id="kartu-57" class="card" aria-label="Kartu 57 dari 100">
+  <div class="count"><span><b>57</b> / 100 · Posisi dan arah</span><progress aria-label="Posisi kartu" value="57" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 左">
+      <span lang="ja" class="term prompt">左</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ひだり</span><span class="reveal word" lang="ja">左</span>
+      <span class="reveal meaning">kiri</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">左</b><span>kiri</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>入口<rt>いりぐち</rt></ruby>は<mark><ruby>左<rt>ひだり</rt></ruby></mark>にあります。</p><p class="translation">Pintu masuk ada di sebelah kiri.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-56">← Sebelumnya</a><a class="next" href="#kartu-58">Berikutnya →</a></nav>
+</article>
+<article id="kartu-58" class="card" aria-label="Kartu 58 dari 100">
+  <div class="count"><span><b>58</b> / 100 · Posisi dan arah</span><progress aria-label="Posisi kartu" value="58" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 東">
+      <span lang="ja" class="term prompt">東</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ひがし</span><span class="reveal word" lang="ja">東</span>
+      <span class="reveal meaning">timur</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">東</b><span>timur</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>朝<rt>あさ</rt></ruby>、<mark><ruby>東<rt>ひがし</rt></ruby></mark>の<ruby>空<rt>そら</rt></ruby>が<ruby>明<rt>あか</rt></ruby>るくなります。</p><p class="translation">Pada pagi hari, langit di sebelah timur menjadi terang.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-57">← Sebelumnya</a><a class="next" href="#kartu-59">Berikutnya →</a></nav>
+</article>
+<article id="kartu-59" class="card" aria-label="Kartu 59 dari 100">
+  <div class="count"><span><b>59</b> / 100 · Posisi dan arah</span><progress aria-label="Posisi kartu" value="59" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 西">
+      <span lang="ja" class="term prompt">西</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">にし</span><span class="reveal word" lang="ja">西</span>
+      <span class="reveal meaning">barat</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">西</b><span>barat</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>太陽<rt>たいよう</rt></ruby>は<mark><ruby>西<rt>にし</rt></ruby></mark>に<ruby>沈<rt>しず</rt></ruby>みます。</p><p class="translation">Matahari terbenam di barat.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-58">← Sebelumnya</a><a class="next" href="#kartu-60">Berikutnya →</a></nav>
+</article>
+<article id="kartu-60" class="card" aria-label="Kartu 60 dari 100">
+  <div class="count"><span><b>60</b> / 100 · Posisi dan arah</span><progress aria-label="Posisi kartu" value="60" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 南">
+      <span lang="ja" class="term prompt">南</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">みなみ</span><span class="reveal word" lang="ja">南</span>
+      <span class="reveal meaning">selatan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">南</b><span>selatan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>学校<rt>がっこう</rt></ruby>の<mark><ruby>南<rt>みなみ</rt></ruby></mark>に<ruby>公園<rt>こうえん</rt></ruby>があります。</p><p class="translation">Ada taman di sebelah selatan sekolah.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-59">← Sebelumnya</a><a class="next" href="#kartu-61">Berikutnya →</a></nav>
+</article>
+<article id="kartu-61" class="card" aria-label="Kartu 61 dari 100">
+  <div class="count"><span><b>61</b> / 100 · Posisi dan arah</span><progress aria-label="Posisi kartu" value="61" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 北">
+      <span lang="ja" class="term prompt">北</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">きた</span><span class="reveal word" lang="ja">北</span>
+      <span class="reveal meaning">utara</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">北</b><span>utara</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">この<ruby>町<rt>まち</rt></ruby>の<mark><ruby>北<rt>きた</rt></ruby></mark>に<ruby>山<rt>やま</rt></ruby>があります。</p><p class="translation">Ada gunung di sebelah utara kota ini.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-60">← Sebelumnya</a><a class="next" href="#kartu-62">Berikutnya →</a></nav>
+</article>
+<article id="kartu-62" class="card" aria-label="Kartu 62 dari 100">
+  <div class="count"><span><b>62</b> / 100 · Tempat dan perjalanan</span><progress aria-label="Posisi kartu" value="62" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 国">
+      <span lang="ja" class="term prompt">国</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">くに</span><span class="reveal word" lang="ja">国</span>
+      <span class="reveal meaning">negara</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">国</b><span>negara</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">わたしの<mark><ruby>国<rt>くに</rt></ruby></mark>では、<ruby>一年中<rt>いちねんじゅう</rt></ruby><ruby>暑<rt>あつ</rt></ruby>いです。</p><p class="translation">Di negara saya, cuacanya panas sepanjang tahun.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-61">← Sebelumnya</a><a class="next" href="#kartu-63">Berikutnya →</a></nav>
+</article>
+<article id="kartu-63" class="card" aria-label="Kartu 63 dari 100">
+  <div class="count"><span><b>63</b> / 100 · Tempat dan perjalanan</span><progress aria-label="Posisi kartu" value="63" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 道">
+      <span lang="ja" class="term prompt">道</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">みち</span><span class="reveal word" lang="ja">道</span>
+      <span class="reveal meaning">jalan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">道</b><span>jalan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">この<mark><ruby>道<rt>みち</rt></ruby></mark>をまっすぐ<ruby>行<rt>い</rt></ruby>ってください。</p><p class="translation">Tolong jalan lurus menyusuri jalan ini.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-62">← Sebelumnya</a><a class="next" href="#kartu-64">Berikutnya →</a></nav>
+</article>
+<article id="kartu-64" class="card" aria-label="Kartu 64 dari 100">
+  <div class="count"><span><b>64</b> / 100 · Tempat dan perjalanan</span><progress aria-label="Posisi kartu" value="64" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 駅">
+      <span lang="ja" class="term prompt">駅</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">えき</span><span class="reveal word" lang="ja">駅</span>
+      <span class="reveal meaning">stasiun</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">駅</b><span>stasiun</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">うちから<mark><ruby>駅<rt>えき</rt></ruby></mark>まで<ruby>歩<rt>ある</rt></ruby>いて<ruby>十分<rt>じゅっぷん</rt></ruby>です。</p><p class="translation">Dari rumah saya ke stasiun perlu sepuluh menit berjalan kaki.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-63">← Sebelumnya</a><a class="next" href="#kartu-65">Berikutnya →</a></nav>
+</article>
+<article id="kartu-65" class="card" aria-label="Kartu 65 dari 100">
+  <div class="count"><span><b>65</b> / 100 · Tempat dan perjalanan</span><progress aria-label="Posisi kartu" value="65" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 店">
+      <span lang="ja" class="term prompt">店</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">みせ</span><span class="reveal word" lang="ja">店</span>
+      <span class="reveal meaning">toko</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">店</b><span>toko</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">あの<mark><ruby>店<rt>みせ</rt></ruby></mark>でくつを<ruby>買<rt>か</rt></ruby>いました。</p><p class="translation">Saya membeli sepatu di toko itu.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-64">← Sebelumnya</a><a class="next" href="#kartu-66">Berikutnya →</a></nav>
+</article>
+<article id="kartu-66" class="card" aria-label="Kartu 66 dari 100">
+  <div class="count"><span><b>66</b> / 100 · Tempat dan perjalanan</span><progress aria-label="Posisi kartu" value="66" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 社">
+      <span lang="ja" class="term prompt">社</span><span class="clue prompt">Kosakata <b lang="ja">会社</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">かいしゃ</span><span class="reveal word" lang="ja">会社</span>
+      <span class="reveal meaning">perusahaan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">社</b><span>perusahaan, kuil Shinto</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>兄<rt>あに</rt></ruby>は<ruby>車<rt>くるま</rt></ruby>の<mark><ruby>会社<rt>かいしゃ</rt></ruby></mark>で<ruby>働<rt>はたら</rt></ruby>いています。</p><p class="translation">Kakak laki-laki saya bekerja di perusahaan otomotif.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-65">← Sebelumnya</a><a class="next" href="#kartu-67">Berikutnya →</a></nav>
+</article>
+<article id="kartu-67" class="card" aria-label="Kartu 67 dari 100">
+  <div class="count"><span><b>67</b> / 100 · Tempat dan perjalanan</span><progress aria-label="Posisi kartu" value="67" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 車">
+      <span lang="ja" class="term prompt">車</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">くるま</span><span class="reveal word" lang="ja">車</span>
+      <span class="reveal meaning">mobil</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">車</b><span>mobil, kendaraan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>父<rt>ちち</rt></ruby>の<mark><ruby>車<rt>くるま</rt></ruby></mark>は<ruby>白<rt>しろ</rt></ruby>いです。</p><p class="translation">Mobil ayah saya berwarna putih.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-66">← Sebelumnya</a><a class="next" href="#kartu-68">Berikutnya →</a></nav>
+</article>
+<article id="kartu-68" class="card" aria-label="Kartu 68 dari 100">
+  <div class="count"><span><b>68</b> / 100 · Tempat dan perjalanan</span><progress aria-label="Posisi kartu" value="68" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 電">
+      <span lang="ja" class="term prompt">電</span><span class="clue prompt">Kosakata <b lang="ja">電車</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">でんしゃ</span><span class="reveal word" lang="ja">電車</span>
+      <span class="reveal meaning">kereta listrik</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">電</b><span>listrik</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>毎朝<rt>まいあさ</rt></ruby>、<mark><ruby>電車<rt>でんしゃ</rt></ruby></mark>で<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。</p><p class="translation">Setiap pagi saya berangkat ke kantor naik kereta listrik.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-67">← Sebelumnya</a><a class="next" href="#kartu-69">Berikutnya →</a></nav>
+</article>
+<article id="kartu-69" class="card" aria-label="Kartu 69 dari 100">
+  <div class="count"><span><b>69</b> / 100 · Tempat dan perjalanan</span><progress aria-label="Posisi kartu" value="69" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 出">
+      <span lang="ja" class="term prompt">出</span><span class="clue prompt">Kosakata <b lang="ja">出口</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">でぐち</span><span class="reveal word" lang="ja">出口</span>
+      <span class="reveal meaning">pintu keluar</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">出</b><span>keluar</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>出口<rt>でぐち</rt></ruby></mark>はあちらです。</p><p class="translation">Pintu keluarnya di sebelah sana.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-68">← Sebelumnya</a><a class="next" href="#kartu-70">Berikutnya →</a></nav>
+</article>
+<article id="kartu-70" class="card" aria-label="Kartu 70 dari 100">
+  <div class="count"><span><b>70</b> / 100 · Tempat dan perjalanan</span><progress aria-label="Posisi kartu" value="70" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 入">
+      <span lang="ja" class="term prompt">入</span><span class="clue prompt">Kosakata <b lang="ja">入る</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">はいる</span><span class="reveal word" lang="ja">入る</span>
+      <span class="reveal meaning">masuk</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">入</b><span>masuk</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>教室<rt>きょうしつ</rt></ruby>に<mark><ruby>入<rt>はい</rt></ruby>る</mark><ruby>前<rt>まえ</rt></ruby>に、ドアをノックします。</p><p class="translation">Saya mengetuk pintu sebelum masuk ke ruang kelas.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-69">← Sebelumnya</a><a class="next" href="#kartu-71">Berikutnya →</a></nav>
+</article>
+<article id="kartu-71" class="card" aria-label="Kartu 71 dari 100">
+  <div class="count"><span><b>71</b> / 100 · Tempat dan perjalanan</span><progress aria-label="Posisi kartu" value="71" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 行">
+      <span lang="ja" class="term prompt">行</span><span class="clue prompt">Kosakata <b lang="ja">行く</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">いく</span><span class="reveal word" lang="ja">行く</span>
+      <span class="reveal meaning">pergi</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">行</b><span>pergi</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>家族<rt>かぞく</rt></ruby>と<ruby>公園<rt>こうえん</rt></ruby>へ<mark><ruby>行<rt>い</rt></ruby>きます</mark>。</p><p class="translation">Pada hari Minggu saya pergi ke taman bersama keluarga.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-70">← Sebelumnya</a><a class="next" href="#kartu-72">Berikutnya →</a></nav>
+</article>
+<article id="kartu-72" class="card" aria-label="Kartu 72 dari 100">
+  <div class="count"><span><b>72</b> / 100 · Tempat dan perjalanan</span><progress aria-label="Posisi kartu" value="72" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 来">
+      <span lang="ja" class="term prompt">来</span><span class="clue prompt">Kosakata <b lang="ja">来る</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">くる</span><span class="reveal word" lang="ja">来る</span>
+      <span class="reveal meaning">datang</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">来</b><span>datang</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>明日<rt>あした</rt></ruby>、<ruby>妹<rt>いもうと</rt></ruby>がここに<mark><ruby>来<rt>き</rt></ruby>ます</mark>。</p><p class="translation">Besok adik perempuan saya akan datang ke sini.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-71">← Sebelumnya</a><a class="next" href="#kartu-73">Berikutnya →</a></nav>
+</article>
+<article id="kartu-73" class="card" aria-label="Kartu 73 dari 100">
+  <div class="count"><span><b>73</b> / 100 · Sekolah dan bahasa</span><progress aria-label="Posisi kartu" value="73" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 学">
+      <span lang="ja" class="term prompt">学</span><span class="clue prompt">Kosakata <b lang="ja">大学</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">だいがく</span><span class="reveal word" lang="ja">大学</span>
+      <span class="reveal meaning">universitas</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">学</b><span>belajar</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>姉<rt>あね</rt></ruby>は<mark><ruby>大学<rt>だいがく</rt></ruby></mark>で<ruby>英語<rt>えいご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しています。</p><p class="translation">Kakak perempuan saya sedang belajar bahasa Inggris di universitas.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-72">← Sebelumnya</a><a class="next" href="#kartu-74">Berikutnya →</a></nav>
+</article>
+<article id="kartu-74" class="card" aria-label="Kartu 74 dari 100">
+  <div class="count"><span><b>74</b> / 100 · Sekolah dan bahasa</span><progress aria-label="Posisi kartu" value="74" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 校">
+      <span lang="ja" class="term prompt">校</span><span class="clue prompt">Kosakata <b lang="ja">学校</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">がっこう</span><span class="reveal word" lang="ja">学校</span>
+      <span class="reveal meaning">sekolah</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">校</b><span>sekolah</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>毎日<rt>まいにち</rt></ruby>、<mark><ruby>学校<rt>がっこう</rt></ruby></mark>まで<ruby>歩<rt>ある</rt></ruby>きます。</p><p class="translation">Saya berjalan kaki ke sekolah setiap hari.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-73">← Sebelumnya</a><a class="next" href="#kartu-75">Berikutnya →</a></nav>
+</article>
+<article id="kartu-75" class="card" aria-label="Kartu 75 dari 100">
+  <div class="count"><span><b>75</b> / 100 · Sekolah dan bahasa</span><progress aria-label="Posisi kartu" value="75" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 先">
+      <span lang="ja" class="term prompt">先</span><span class="clue prompt">Kosakata <b lang="ja">先生</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">せんせい</span><span class="reveal word" lang="ja">先生</span>
+      <span class="reveal meaning">guru</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">先</b><span>sebelumnya, di depan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>先生<rt>せんせい</rt></ruby></mark>は<ruby>黒板<rt>こくばん</rt></ruby>に<ruby>字<rt>じ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きました。</p><p class="translation">Guru menulis huruf di papan tulis.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-74">← Sebelumnya</a><a class="next" href="#kartu-76">Berikutnya →</a></nav>
+</article>
+<article id="kartu-76" class="card" aria-label="Kartu 76 dari 100">
+  <div class="count"><span><b>76</b> / 100 · Sekolah dan bahasa</span><progress aria-label="Posisi kartu" value="76" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 生">
+      <span lang="ja" class="term prompt">生</span><span class="clue prompt">Kosakata <b lang="ja">学生</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">がくせい</span><span class="reveal word" lang="ja">学生</span>
+      <span class="reveal meaning">mahasiswa atau pelajar</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">生</b><span>hidup, lahir</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">わたしは<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>している<mark><ruby>学生<rt>がくせい</rt></ruby></mark>です。</p><p class="translation">Saya seorang pelajar yang sedang belajar bahasa Jepang.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-75">← Sebelumnya</a><a class="next" href="#kartu-77">Berikutnya →</a></nav>
+</article>
+<article id="kartu-77" class="card" aria-label="Kartu 77 dari 100">
+  <div class="count"><span><b>77</b> / 100 · Sekolah dan bahasa</span><progress aria-label="Posisi kartu" value="77" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 本">
+      <span lang="ja" class="term prompt">本</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ほん</span><span class="reveal word" lang="ja">本</span>
+      <span class="reveal meaning">buku</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">本</b><span>buku, asal</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>図書館<rt>としょかん</rt></ruby>で<mark><ruby>本<rt>ほん</rt></ruby></mark>を<ruby>借<rt>か</rt></ruby>りました。</p><p class="translation">Saya meminjam buku di perpustakaan.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-76">← Sebelumnya</a><a class="next" href="#kartu-78">Berikutnya →</a></nav>
+</article>
+<article id="kartu-78" class="card" aria-label="Kartu 78 dari 100">
+  <div class="count"><span><b>78</b> / 100 · Sekolah dan bahasa</span><progress aria-label="Posisi kartu" value="78" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 語">
+      <span lang="ja" class="term prompt">語</span><span class="clue prompt">Kosakata <b lang="ja">日本語</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">にほんご</span><span class="reveal word" lang="ja">日本語</span>
+      <span class="reveal meaning">bahasa Jepang</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">語</b><span>bahasa, kata</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>家<rt>いえ</rt></ruby>でも<mark><ruby>日本語<rt>にほんご</rt></ruby></mark>を<ruby>使<rt>つか</rt></ruby>います。</p><p class="translation">Saya juga menggunakan bahasa Jepang di rumah.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-77">← Sebelumnya</a><a class="next" href="#kartu-79">Berikutnya →</a></nav>
+</article>
+<article id="kartu-79" class="card" aria-label="Kartu 79 dari 100">
+  <div class="count"><span><b>79</b> / 100 · Sekolah dan bahasa</span><progress aria-label="Posisi kartu" value="79" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 読">
+      <span lang="ja" class="term prompt">読</span><span class="clue prompt">Kosakata <b lang="ja">読む</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">よむ</span><span class="reveal word" lang="ja">読む</span>
+      <span class="reveal meaning">membaca</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">読</b><span>membaca</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>夜<rt>よる</rt></ruby>、ベッドで<ruby>本<rt>ほん</rt></ruby>を<mark><ruby>読<rt>よ</rt></ruby>みます</mark>。</p><p class="translation">Pada malam hari saya membaca buku di tempat tidur.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-78">← Sebelumnya</a><a class="next" href="#kartu-80">Berikutnya →</a></nav>
+</article>
+<article id="kartu-80" class="card" aria-label="Kartu 80 dari 100">
+  <div class="count"><span><b>80</b> / 100 · Sekolah dan bahasa</span><progress aria-label="Posisi kartu" value="80" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 書">
+      <span lang="ja" class="term prompt">書</span><span class="clue prompt">Kosakata <b lang="ja">書く</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">かく</span><span class="reveal word" lang="ja">書く</span>
+      <span class="reveal meaning">menulis</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">書</b><span>menulis</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">ノートに<ruby>漢字<rt>かんじ</rt></ruby>を<mark><ruby>書<rt>か</rt></ruby>きます</mark>。</p><p class="translation">Saya menulis kanji di buku catatan.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-79">← Sebelumnya</a><a class="next" href="#kartu-81">Berikutnya →</a></nav>
+</article>
+<article id="kartu-81" class="card" aria-label="Kartu 81 dari 100">
+  <div class="count"><span><b>81</b> / 100 · Sekolah dan bahasa</span><progress aria-label="Posisi kartu" value="81" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 話">
+      <span lang="ja" class="term prompt">話</span><span class="clue prompt">Kosakata <b lang="ja">話す</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">はなす</span><span class="reveal word" lang="ja">話す</span>
+      <span class="reveal meaning">berbicara</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">話</b><span>berbicara, cerita</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>友<rt>とも</rt></ruby>だちと<ruby>日本語<rt>にほんご</rt></ruby>で<mark><ruby>話<rt>はな</rt></ruby>します</mark>。</p><p class="translation">Saya berbicara dengan teman dalam bahasa Jepang.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-80">← Sebelumnya</a><a class="next" href="#kartu-82">Berikutnya →</a></nav>
+</article>
+<article id="kartu-82" class="card" aria-label="Kartu 82 dari 100">
+  <div class="count"><span><b>82</b> / 100 · Sekolah dan bahasa</span><progress aria-label="Posisi kartu" value="82" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 聞">
+      <span lang="ja" class="term prompt">聞</span><span class="clue prompt">Kosakata <b lang="ja">聞く</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">きく</span><span class="reveal word" lang="ja">聞く</span>
+      <span class="reveal meaning">mendengarkan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">聞</b><span>mendengar, bertanya</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>朝<rt>あさ</rt></ruby>ごはんのあとでラジオを<mark><ruby>聞<rt>き</rt></ruby>きます</mark>。</p><p class="translation">Saya mendengarkan radio setelah sarapan.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-81">← Sebelumnya</a><a class="next" href="#kartu-83">Berikutnya →</a></nav>
+</article>
+<article id="kartu-83" class="card" aria-label="Kartu 83 dari 100">
+  <div class="count"><span><b>83</b> / 100 · Sekolah dan bahasa</span><progress aria-label="Posisi kartu" value="83" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 何">
+      <span lang="ja" class="term prompt">何</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">なに</span><span class="reveal word" lang="ja">何</span>
+      <span class="reveal meaning">apa</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">何</b><span>apa</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>に<mark><ruby>何<rt>なに</rt></ruby></mark>をしますか。</p><p class="translation">Apa yang Anda lakukan saat hari libur?</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-82">← Sebelumnya</a><a class="next" href="#kartu-84">Berikutnya →</a></nav>
+</article>
+<article id="kartu-84" class="card" aria-label="Kartu 84 dari 100">
+  <div class="count"><span><b>84</b> / 100 · Kegiatan dan kondisi</span><progress aria-label="Posisi kartu" value="84" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 見">
+      <span lang="ja" class="term prompt">見</span><span class="clue prompt">Kosakata <b lang="ja">見る</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">みる</span><span class="reveal word" lang="ja">見る</span>
+      <span class="reveal meaning">melihat atau menonton</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">見</b><span>melihat</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>土曜日<rt>どようび</rt></ruby>に<ruby>友<rt>とも</rt></ruby>だちと<ruby>映画<rt>えいが</rt></ruby>を<mark><ruby>見<rt>み</rt></ruby>ます</mark>。</p><p class="translation">Pada hari Sabtu saya menonton film bersama teman.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-83">← Sebelumnya</a><a class="next" href="#kartu-85">Berikutnya →</a></nav>
+</article>
+<article id="kartu-85" class="card" aria-label="Kartu 85 dari 100">
+  <div class="count"><span><b>85</b> / 100 · Kegiatan dan kondisi</span><progress aria-label="Posisi kartu" value="85" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 食">
+      <span lang="ja" class="term prompt">食</span><span class="clue prompt">Kosakata <b lang="ja">食べる</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">たべる</span><span class="reveal word" lang="ja">食べる</span>
+      <span class="reveal meaning">makan</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">食</b><span>makan</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>昼<rt>ひる</rt></ruby>ごはんにうどんを<mark><ruby>食<rt>た</rt></ruby>べました</mark>。</p><p class="translation">Saya makan udon untuk makan siang.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-84">← Sebelumnya</a><a class="next" href="#kartu-86">Berikutnya →</a></nav>
+</article>
+<article id="kartu-86" class="card" aria-label="Kartu 86 dari 100">
+  <div class="count"><span><b>86</b> / 100 · Kegiatan dan kondisi</span><progress aria-label="Posisi kartu" value="86" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 飲">
+      <span lang="ja" class="term prompt">飲</span><span class="clue prompt">Kosakata <b lang="ja">飲む</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">のむ</span><span class="reveal word" lang="ja">飲む</span>
+      <span class="reveal meaning">minum</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">飲</b><span>minum</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>水<rt>みず</rt></ruby>を<mark><ruby>飲<rt>の</rt></ruby>みます</mark>。</p><p class="translation">Saya minum air sebelum tidur.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-85">← Sebelumnya</a><a class="next" href="#kartu-87">Berikutnya →</a></nav>
+</article>
+<article id="kartu-87" class="card" aria-label="Kartu 87 dari 100">
+  <div class="count"><span><b>87</b> / 100 · Kegiatan dan kondisi</span><progress aria-label="Posisi kartu" value="87" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 買">
+      <span lang="ja" class="term prompt">買</span><span class="clue prompt">Kosakata <b lang="ja">買う</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">かう</span><span class="reveal word" lang="ja">買う</span>
+      <span class="reveal meaning">membeli</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">買</b><span>membeli</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">きのう、<ruby>駅<rt>えき</rt></ruby>で<ruby>切符<rt>きっぷ</rt></ruby>を<mark><ruby>買<rt>か</rt></ruby>いました</mark>。</p><p class="translation">Kemarin saya membeli tiket di stasiun.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-86">← Sebelumnya</a><a class="next" href="#kartu-88">Berikutnya →</a></nav>
+</article>
+<article id="kartu-88" class="card" aria-label="Kartu 88 dari 100">
+  <div class="count"><span><b>88</b> / 100 · Kegiatan dan kondisi</span><progress aria-label="Posisi kartu" value="88" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 会">
+      <span lang="ja" class="term prompt">会</span><span class="clue prompt">Kosakata <b lang="ja">会う</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">あう</span><span class="reveal word" lang="ja">会う</span>
+      <span class="reveal meaning">bertemu</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">会</b><span>bertemu</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>明日<rt>あした</rt></ruby>、<ruby>駅<rt>えき</rt></ruby>で<ruby>友<rt>とも</rt></ruby>だちに<mark><ruby>会<rt>あ</rt></ruby>います</mark>。</p><p class="translation">Besok saya akan bertemu teman di stasiun.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-87">← Sebelumnya</a><a class="next" href="#kartu-89">Berikutnya →</a></nav>
+</article>
+<article id="kartu-89" class="card" aria-label="Kartu 89 dari 100">
+  <div class="count"><span><b>89</b> / 100 · Kegiatan dan kondisi</span><progress aria-label="Posisi kartu" value="89" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 休">
+      <span lang="ja" class="term prompt">休</span><span class="clue prompt">Kosakata <b lang="ja">休む</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">やすむ</span><span class="reveal word" lang="ja">休む</span>
+      <span class="reveal meaning">beristirahat</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">休</b><span>beristirahat</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>疲<rt>つか</rt></ruby>れたので、ここで<ruby>少<rt>すこ</rt></ruby>し<mark><ruby>休<rt>やす</rt></ruby>みます</mark>。</p><p class="translation">Karena lelah, saya akan beristirahat sebentar di sini.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-88">← Sebelumnya</a><a class="next" href="#kartu-90">Berikutnya →</a></nav>
+</article>
+<article id="kartu-90" class="card" aria-label="Kartu 90 dari 100">
+  <div class="count"><span><b>90</b> / 100 · Kegiatan dan kondisi</span><progress aria-label="Posisi kartu" value="90" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 気">
+      <span lang="ja" class="term prompt">気</span><span class="clue prompt">Kosakata <b lang="ja">元気</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">げんき</span><span class="reveal word" lang="ja">元気</span>
+      <span class="reveal meaning">sehat dan bersemangat</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">気</b><span>semangat, suasana hati</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>祖母<rt>そぼ</rt></ruby>はとても<mark><ruby>元気<rt>げんき</rt></ruby></mark>です。</p><p class="translation">Nenek saya sangat sehat dan bersemangat.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-89">← Sebelumnya</a><a class="next" href="#kartu-91">Berikutnya →</a></nav>
+</article>
+<article id="kartu-91" class="card" aria-label="Kartu 91 dari 100">
+  <div class="count"><span><b>91</b> / 100 · Sifat dan perbandingan</span><progress aria-label="Posisi kartu" value="91" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 大">
+      <span lang="ja" class="term prompt">大</span><span class="clue prompt">Kosakata <b lang="ja">大きい</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">おおきい</span><span class="reveal word" lang="ja">大きい</span>
+      <span class="reveal meaning">besar</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">大</b><span>besar</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">この<ruby>駅<rt>えき</rt></ruby>はとても<mark><ruby>大<rt>おお</rt></ruby>きい</mark>です。</p><p class="translation">Stasiun ini sangat besar.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-90">← Sebelumnya</a><a class="next" href="#kartu-92">Berikutnya →</a></nav>
+</article>
+<article id="kartu-92" class="card" aria-label="Kartu 92 dari 100">
+  <div class="count"><span><b>92</b> / 100 · Sifat dan perbandingan</span><progress aria-label="Posisi kartu" value="92" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 小">
+      <span lang="ja" class="term prompt">小</span><span class="clue prompt">Kosakata <b lang="ja">小さい</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ちいさい</span><span class="reveal word" lang="ja">小さい</span>
+      <span class="reveal meaning">kecil</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">小</b><span>kecil</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">この<ruby>箱<rt>はこ</rt></ruby>には<mark><ruby>小<rt>ちい</rt></ruby>さい</mark>かぎが<ruby>入<rt>はい</rt></ruby>っています。</p><p class="translation">Di dalam kotak ini ada kunci kecil.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-91">← Sebelumnya</a><a class="next" href="#kartu-93">Berikutnya →</a></nav>
+</article>
+<article id="kartu-93" class="card" aria-label="Kartu 93 dari 100">
+  <div class="count"><span><b>93</b> / 100 · Sifat dan perbandingan</span><progress aria-label="Posisi kartu" value="93" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 長">
+      <span lang="ja" class="term prompt">長</span><span class="clue prompt">Kosakata <b lang="ja">長い</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ながい</span><span class="reveal word" lang="ja">長い</span>
+      <span class="reveal meaning">panjang</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">長</b><span>panjang</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>姉<rt>あね</rt></ruby>の<ruby>髪<rt>かみ</rt></ruby>は<mark><ruby>長<rt>なが</rt></ruby>い</mark>です。</p><p class="translation">Rambut kakak perempuan saya panjang.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-92">← Sebelumnya</a><a class="next" href="#kartu-94">Berikutnya →</a></nav>
+</article>
+<article id="kartu-94" class="card" aria-label="Kartu 94 dari 100">
+  <div class="count"><span><b>94</b> / 100 · Sifat dan perbandingan</span><progress aria-label="Posisi kartu" value="94" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 高">
+      <span lang="ja" class="term prompt">高</span><span class="clue prompt">Kosakata <b lang="ja">高い</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">たかい</span><span class="reveal word" lang="ja">高い</span>
+      <span class="reveal meaning">mahal</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">高</b><span>tinggi, mahal</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">このコートは<mark><ruby>高<rt>たか</rt></ruby>い</mark>です。</p><p class="translation">Mantel ini mahal.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-93">← Sebelumnya</a><a class="next" href="#kartu-95">Berikutnya →</a></nav>
+</article>
+<article id="kartu-95" class="card" aria-label="Kartu 95 dari 100">
+  <div class="count"><span><b>95</b> / 100 · Sifat dan perbandingan</span><progress aria-label="Posisi kartu" value="95" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 安">
+      <span lang="ja" class="term prompt">安</span><span class="clue prompt">Kosakata <b lang="ja">安い</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">やすい</span><span class="reveal word" lang="ja">安い</span>
+      <span class="reveal meaning">murah</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">安</b><span>murah, tenang</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">このスーパーは<ruby>野菜<rt>やさい</rt></ruby>が<mark><ruby>安<rt>やす</rt></ruby>い</mark>です。</p><p class="translation">Harga sayuran di supermarket ini murah.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-94">← Sebelumnya</a><a class="next" href="#kartu-96">Berikutnya →</a></nav>
+</article>
+<article id="kartu-96" class="card" aria-label="Kartu 96 dari 100">
+  <div class="count"><span><b>96</b> / 100 · Sifat dan perbandingan</span><progress aria-label="Posisi kartu" value="96" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 新">
+      <span lang="ja" class="term prompt">新</span><span class="clue prompt">Kosakata <b lang="ja">新しい</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">あたらしい</span><span class="reveal word" lang="ja">新しい</span>
+      <span class="reveal meaning">baru</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">新</b><span>baru</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>新<rt>あたら</rt></ruby>しい</mark>くつを<ruby>買<rt>か</rt></ruby>いました。</p><p class="translation">Saya membeli sepatu baru.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-95">← Sebelumnya</a><a class="next" href="#kartu-97">Berikutnya →</a></nav>
+</article>
+<article id="kartu-97" class="card" aria-label="Kartu 97 dari 100">
+  <div class="count"><span><b>97</b> / 100 · Sifat dan perbandingan</span><progress aria-label="Posisi kartu" value="97" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 古">
+      <span lang="ja" class="term prompt">古</span><span class="clue prompt">Kosakata <b lang="ja">古い</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">ふるい</span><span class="reveal word" lang="ja">古い</span>
+      <span class="reveal meaning">lama atau tua (untuk benda)</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">古</b><span>lama, tua</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">この<ruby>建物<rt>たてもの</rt></ruby>はとても<mark><ruby>古<rt>ふる</rt></ruby>い</mark>です。</p><p class="translation">Bangunan ini sudah sangat tua.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-96">← Sebelumnya</a><a class="next" href="#kartu-98">Berikutnya →</a></nav>
+</article>
+<article id="kartu-98" class="card" aria-label="Kartu 98 dari 100">
+  <div class="count"><span><b>98</b> / 100 · Sifat dan perbandingan</span><progress aria-label="Posisi kartu" value="98" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 多">
+      <span lang="ja" class="term prompt">多</span><span class="clue prompt">Kosakata <b lang="ja">多い</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">おおい</span><span class="reveal word" lang="ja">多い</span>
+      <span class="reveal meaning">banyak</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">多</b><span>banyak</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><ruby>日曜日<rt>にちようび</rt></ruby>は、この<ruby>公園<rt>こうえん</rt></ruby>に<ruby>人<rt>ひと</rt></ruby>が<mark><ruby>多<rt>おお</rt></ruby>い</mark>です。</p><p class="translation">Pada hari Minggu ada banyak orang di taman ini.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-97">← Sebelumnya</a><a class="next" href="#kartu-99">Berikutnya →</a></nav>
+</article>
+<article id="kartu-99" class="card" aria-label="Kartu 99 dari 100">
+  <div class="count"><span><b>99</b> / 100 · Sifat dan perbandingan</span><progress aria-label="Posisi kartu" value="99" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 少">
+      <span lang="ja" class="term prompt">少</span><span class="clue prompt">Kosakata <b lang="ja">少ない</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">すくない</span><span class="reveal word" lang="ja">少ない</span>
+      <span class="reveal meaning">sedikit</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">少</b><span>sedikit</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">この<ruby>町<rt>まち</rt></ruby>は<ruby>夜<rt>よる</rt></ruby>、<ruby>車<rt>くるま</rt></ruby>が<mark><ruby>少<rt>すく</rt></ruby>ない</mark>です。</p><p class="translation">Di kota ini hanya ada sedikit mobil di jalan pada malam hari.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-98">← Sebelumnya</a><a class="next" href="#kartu-100">Berikutnya →</a></nav>
+</article>
+<article id="kartu-100" class="card" aria-label="Kartu 100 dari 100">
+  <div class="count"><span><b>100</b> / 100 · Sifat dan perbandingan</span><progress aria-label="Posisi kartu" value="100" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 白">
+      <span lang="ja" class="term prompt">白</span><span class="clue prompt">Kosakata <b lang="ja">白い</b></span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">しろい</span><span class="reveal word" lang="ja">白い</span>
+      <span class="reveal meaning">putih</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">白</b><span>putih</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja"><mark><ruby>白<rt>しろ</rt></ruby>い</mark>シャツを<ruby>着<rt>き</rt></ruby>ています。</p><p class="translation">Saya sedang memakai kemeja putih.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><a class="back" href="#kartu-99">← Sebelumnya</a><a class="next" href="#kartu-1">Ulangi dari awal</a></nav>
+</article>
+<article id="kartu-1" class="card start" aria-label="Kartu 1 dari 100">
+  <div class="count"><span><b>01</b> / 100 · Alam dan cuaca</span><progress aria-label="Posisi kartu" value="1" max="100"></progress></div>
+  <details class="flash">
+    <summary aria-label="Buka atau tutup jawaban kanji 山">
+      <span lang="ja" class="term prompt">山</span>
+      <span class="hint">Ketuk untuk melihat jawaban</span>
+      <span class="reveal reading" lang="ja">やま</span><span class="reveal word" lang="ja">山</span>
+      <span class="reveal meaning">gunung</span>
+    </summary>
+    <div class="example">
+      <div class="kanji-meaning"><b lang="ja">山</b><span>gunung</span></div>
+      <h2>Contoh kalimat</h2><p class="japanese" lang="ja">あの<mark><ruby>山<rt>やま</rt></ruby></mark>には、まだ<ruby>雪<rt>ゆき</rt></ruby>があります。</p><p class="translation">Masih ada salju di gunung itu.</p>
+    </div>
+  </details>
+  <nav aria-label="Pindah kartu"><span class="back inactive" aria-disabled="true">← Sebelumnya</span><a class="next" href="#kartu-2">Berikutnya →</a></nav>
+</article>
+  </div>
+</main>
+<script>
+function resetAnswer() {
+  document.querySelector('.picker').open = false;
+  const current = document.querySelector('.card:target') || document.querySelector('.card.start');
+  const details = current.querySelector('details');
+  details.open = false;
+  details.querySelector('summary').focus({preventScroll:true});
+}
+document.querySelector('.picker').addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (link && link.hash === location.hash) resetAnswer();
+});
+window.addEventListener('hashchange', resetAnswer);
+</script>
+</body>
+</html>
