@@ -38,9 +38,9 @@ header .brand:focus-visible, header nav a:focus-visible, .catalog .entry:focus-v
 footer, footer.footer { color: var(--site-muted); border-color: var(--site-line); }
 
 .section.academy { background: #102a49; }
-.section-head, .admin-heading, .account-grid > div:first-child > h2 { color: var(--site-text); }
-.section-head p, .admin-heading p, .admin-heading small, .account-grid > div:first-child > .muted { color: var(--site-muted); }
-.section-head .eyebrow, .admin-heading .eyebrow, .account-grid > div:first-child > .eyebrow { color: var(--site-accent); }
+.section-head, .account-grid > div:first-child > h2 { color: var(--site-text); }
+.section-head p, .account-grid > div:first-child > .muted { color: var(--site-muted); }
+.section-head .eyebrow, .account-grid > div:first-child > .eyebrow { color: var(--site-accent); }
 .cbt-section > .wrap { padding: clamp(12px, 2.5vw, 28px); border-radius: 16px; background: #f3f6fb; }
 .cbt-heading { color: var(--ink); }
 .cbt-heading .muted { color: var(--muted); }
