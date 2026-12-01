@@ -43,11 +43,38 @@ window.addEventListener('hashchange',openLegacyLink);
 @keyframes fold-drift {from{transform:translate(4%,4%) rotate(-4deg)}to{transform:none}}
 @keyframes fan-open {from{transform:translate(calc(var(--layer)*1.5%),calc(var(--layer)*-1%)) rotate(-5deg)}}
 @keyframes card-in {from{opacity:.3;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.whatsapp-float {
+  position: fixed;
+  right: calc(16px + env(safe-area-inset-right, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border: 2px solid white;
+  border-radius: 50%;
+  background: #128c4b;
+  color: white;
+  box-shadow: 0 3px 12px #08265035;
+}
+.whatsapp-float svg { width: 32px; height: 32px; fill: currentColor; }
+.whatsapp-float:hover { background: #097841; }
+.whatsapp-float:focus-visible { outline: 3px solid #102849; outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .whatsapp-float { animation: chat-arrive .6s ease-out; }
+  @keyframes chat-arrive { from { transform: translateY(12px); opacity: .3; } }
+}
+@media (max-width: 800px) {
+  .footer { padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px)); }
+}
 </style></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-platform.webp" width="900" height="151" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/tg2-pengolahan-makanan.html#akun">Akun saya</a></nav></div></header><main id="home"><section class="hero"><div class="wrap hero-layout"><div class="hero-copy"><h1><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1><p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p></div><div class="hero-art" aria-hidden="true"><i class="hero-fold" style="--layer:0"></i><i class="hero-fold" style="--layer:1"></i><i class="hero-fold" style="--layer:2"></i><i class="hero-fold" style="--layer:3"></i><i class="hero-fold" style="--layer:4"></i><i class="hero-fold" style="--layer:5"></i><i class="hero-fold" style="--layer:6"></i><i class="hero-fold" style="--layer:7"></i></div></div></section><section class="wrap catalog" id="jalur-belajar"><h2>Pilih program belajar</h2><div class="grid"><a class="entry" href="/jlpt.html"><div><small lang="ja">日本語能力試験</small><h3>JLPT</h3><p>Persiapan ujian bahasa Jepang</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-pengolahan-makanan.html"><div><small lang="ja">飲食料品製造業</small><h3>TG2 Pengolahan Makanan dan Minuman</h3><p>Modul, bank soal, CBT, dan kelas online</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-restoran.html"><div><small lang="ja">外食業</small><h3>TG2 Restoran</h3><p>Buku latihan soal restoran</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-konstruksi.html"><div><small lang="ja">建設</small><h3>TG2 Konstruksi</h3><p>Buku latihan soal konstruksi</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-pertanian.html"><div><small lang="ja">農業</small><h3>TG2 Pertanian</h3><p>Modul pembelajaran pertanian</p></div><b aria-hidden="true">→</b></a></div></section></main><footer id="kontak" class="footer"><div class="wrap"><div class="footer-brand"><div class="footer-logo"><img alt="Logo MANABIGON" src="assets/branding/logo-manabigon-footer.jpeg" width="1254" height="1254" loading="lazy" decoding="async"/></div><span>JLPT · Tokutei Ginou 2</span></div><div>© <span id="year">2026</span> MANABIGON · Platform belajar independen, bukan situs resmi penyelenggara ujian.</div><nav class="footer-social" aria-label="Kontak dan media sosial"><a target="_blank" rel="noopener noreferrer" href="https://wa.me/6285121396259">WhatsApp</a><a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@manabigonlearn?_r=1&amp;_t=ZS-9Boe918MSVm">TikTok</a><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/manabigonlearn?fqnt=MTM4czN4bGRqbDRxZg%3D%3D&amp;utm_source=qr">Instagram</a><a href="#home">Kembali ke atas</a></nav></div></footer><script>
+<a class="entry" href="/tg2-pertanian.html"><div><small lang="ja">農業</small><h3>TG2 Pertanian</h3><p>Modul pembelajaran pertanian</p></div><b aria-hidden="true">→</b></a></div></section></main><footer id="kontak" class="footer"><div class="wrap"><div class="footer-brand"><div class="footer-logo"><img alt="Logo MANABIGON" src="assets/branding/logo-manabigon-footer.jpeg" width="1254" height="1254" loading="lazy" decoding="async"/></div><span>JLPT · Tokutei Ginou 2</span></div><div>© <span id="year">2026</span> MANABIGON · Platform belajar independen, bukan situs resmi penyelenggara ujian.</div><nav class="footer-social" aria-label="Kontak dan media sosial"><a target="_blank" rel="noopener noreferrer" href="https://wa.me/6285121396259">WhatsApp</a><a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@manabigonlearn?_r=1&amp;_t=ZS-9Boe918MSVm">TikTok</a><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/manabigonlearn?fqnt=MTM4czN4bGRqbDRxZg%3D%3D&amp;utm_source=qr">Instagram</a><a href="#home">Kembali ke atas</a></nav></div></footer>
+<a class="whatsapp-float" href="https://wa.me/6285121396259" target="_blank" rel="noopener noreferrer" aria-label="Chat dengan admin MANABIGON melalui WhatsApp" title="Chat admin di WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a><script>
 if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
   const observer = new IntersectionObserver(entries => {
     const visible = entries.filter(entry => entry.isIntersecting);
