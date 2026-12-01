@@ -1,0 +1,94 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f6f8fc;
+  background: #09192e;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #0c2443; border-bottom: 1px solid #29405a; }
+.bar { width: min(92%, 54rem); margin: auto; padding-block: .7rem; display: flex; align-items: center; gap: .7rem; }
+.bar .brand { display:inline-flex; align-items:center; gap:.7rem; color:inherit; text-decoration:none; }
+.bar .jlpt-link { margin-left:auto; color:#e0e9f5; font-size:.95rem; text-underline-offset:.22em; }
+.bar a:focus-visible { outline:3px solid #ff9bb0; outline-offset:3px; }
+.bar img { width: 44px; height: 44px; border-radius: 50%; }
+.bar b { font-size: 1rem; letter-spacing: .075em; }
+main { width: min(calc(100% - 2rem), 35rem); margin: clamp(1.35rem,5vh,3.5rem) auto 3rem; }
+h1 { font-size: clamp(1.6rem,5vw,2.15rem); line-height: 1.15; margin: 0 0 1.2rem; letter-spacing: -.045em; }
+.card { display:none; scroll-margin-top: 1rem; }
+.card.start, .card:target { display: block; }
+.card:target ~ .start { display: none; }
+.count { color: #c1cee1; display: flex; gap: 1rem; align-items: center; font-size: .9375rem; margin-bottom: .85rem; }
+.count b { font-variant-numeric: tabular-nums; color: #fff; }
+progress { margin-left: auto; width: 32%; max-width: 8rem; height: .3rem; border: 0; border-radius: 1rem; overflow: hidden; appearance: none; background: #354358; color: #ff91a3; }
+progress::-webkit-progress-bar { background: #354358; }
+progress::-webkit-progress-value { background: #ff91a3; }
+progress::-moz-progress-bar { background: #ff91a3; }
+details.flash { overflow: hidden; border: 1px solid #3b506b; border-radius: 1.25rem; background: #12263f; }
+details.flash > summary { position: relative; display: grid; align-content: center; justify-items: center; text-align: center;
+          min-height: clamp(14rem,42vh,19rem); padding: 1.65rem 1rem 2.4rem; list-style: none; cursor: pointer; }
+details.flash > summary::-webkit-details-marker { display: none; }
+details.flash > summary:hover { background: #152b47; }
+details.flash > summary:focus-visible { outline: 3px solid #ff9bb0; outline-offset: -5px; border-radius: 1.15rem; }
+[lang="ja"] { font-family: "Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Meiryo",sans-serif; }
+.term { font-size: clamp(4.75rem,16vw,6rem); line-height: 1.2; font-weight: 500; }
+.reading { font-size: 1.35rem; color: #d0dbee; margin-bottom: .3rem; }
+.meaning { font-size: 1.2rem; font-weight: 600; margin-top: .65rem; }
+.hint { position: absolute; inset: auto .6rem 1.2rem; font-size: .94rem; color: #c3cfe0; }
+.reveal, details[open] .hint { display: none; }
+details[open] .reveal { display: block; }
+details.flash[open] > summary { min-height: clamp(12rem,34vh,16rem); padding-block: 1.15rem; }
+.example { padding: 1.1rem clamp(1rem,4vw,1.75rem) 1.4rem; border-top: 1px solid #3b506b; background: #1b304b; }
+.example h2 { font-size: .94rem; font-weight: 600; color: #ccdaed; margin: 0 0 1rem; }
+.japanese { font-size: clamp(1.4rem,4vw,1.75rem); line-height: 1.85; margin: 0 0 .4rem; }
+rt { font-size: .5em; }
+mark { background: transparent; color: #ff98ac; }
+.translation { margin: 0; font-size: 1rem; line-height: 1.5; color: #e0e7f2; }
+nav { display: flex; gap: .8rem; margin-top: 1rem; }
+nav > * { display: inline-flex; justify-content: center; align-items: center; gap: .6rem; flex: 1; min-height: 46px; padding: .6rem .45rem; border-radius: .8rem; font-size: .97rem; font-weight: 650; text-decoration: none; }
+.back { color: #e0e9f5; border: 1px solid #526681; }
+.next { color: #fff; background: #b70d38; }
+.inactive { opacity: .46; }
+nav a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+@media (max-height: 560px) { main { margin-block: 1rem; } details.flash > summary { min-height: 12rem; } }
+
+.flash[open] .prompt {display:none}
+.clue {margin-top:.55rem; color:#d0dbee; font-size:1rem}
+.clue b {margin-left:.4rem; color:#fff; font-size:1.35rem}
+.word {font-size:clamp(2.8rem,12vw,4.5rem); line-height:1.2}
+.kanji-meaning {display:flex; align-items:center; gap:.6rem; margin:0 0 1rem; padding-bottom:.65rem; border-bottom:1px solid #40546b; color:#dbe5f4}
+.kanji-meaning b {color:white; font-size:1.4rem}
+.kanji-meaning span:before {content:"Makna kanji · "; font-size:.85rem}
+.picker {margin-bottom:1rem; border:1px solid #3b506b; border-radius:.75rem; background:#10233d}
+.picker summary {padding:.65rem .9rem; min-height:44px; cursor:pointer; font-size:.96rem; font-weight:650}
+.picker summary:focus-visible,.tiles a:focus-visible {outline:2px solid #ff9bb0; outline-offset:1px}
+.topics {padding:0 .9rem .7rem}
+.topics h2 {font-size:.98rem; display:flex; justify-content:space-between; align-items:baseline; gap:.5rem; margin:1rem 0 .45rem}
+.topics small {color:#c3cfe0;font-weight:500}
+.tiles {display:grid; grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:.26rem}
+.tiles a {display:grid;place-items:center;min-height:44px;border-radius:.4rem;border:1px solid #3b506b;color:#fff;text-decoration:none;background:#1a304b;font-size:1.25rem}
+.tiles a:hover {background:#2b4564}
+.count progress {flex-shrink:0;width:18%}
+
+.word-romaji { margin-top: .35rem; color: #ffb5c4; font-size: 1.08rem; }
+.readings { margin: 0 0 1.3rem; }
+.readings > div { display: grid; grid-template-columns: 5.25rem minmax(0,1fr); gap: .5rem; align-items: baseline; padding: .3rem 0; }
+.readings dt { color: #ccd9ea; font-weight: 600; }
+.readings dd { margin: 0; line-height: 1.75; }
+.reading-pair { display: inline-block; margin-right: .7rem; }
+.latin { font-size: .94rem; color: #c8d8eb; }
+.guide { color: #d4dfed; margin: 1.5rem 0 0; line-height: 1.55; }
+.guide summary { display: list-item; cursor: pointer; width: fit-content; padding: .55rem 0; }
+.guide p { margin: .5rem 0; }
+.guide a { color: #ffb5c4; }
+
+.deck-intro {color:#d0ddec; line-height:1.5; margin:-.5rem 0 1rem}
+.picker summary {color:#fff}
+.range-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(6.25rem,1fr));gap:.35rem;margin-bottom:.75rem}
+.range-list a {display:grid;place-items:center;min-height:44px;color:#f6f8fc;border:1px solid #526681;border-radius:.4rem;text-decoration:none;font-variant-numeric:tabular-nums}
+.range-list a[aria-current="page"] {background:#364c69;border-color:#b9cbe2}
+.range-list a:hover {background:#263d57}
+.range-list a:focus-visible {outline:2px solid #ff9bb0;outline-offset:1px}
+.word {overflow-wrap:anywhere;max-width:100%;font-size:clamp(2rem,10vw,3.65rem)}
+.meaning,.word-romaji,.clue {overflow-wrap:anywhere;max-width:100%}
+@media(max-width:380px){.count{gap:.4rem}.count progress{width:12%}}
