@@ -16,8 +16,47 @@ window.addEventListener('hashchange',openLegacyLink);
 .footer-social{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:10px 18px;max-width:320px;font-size:14px}
 .footer-social a{font-weight:400;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:800px){.footer .wrap{align-items:flex-start;flex-direction:column;gap:15px}.footer-logo{width:140px}.footer-social{max-width:none}}
-</style></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-platform.webp" width="900" height="151" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/tg2-pengolahan-makanan.html#akun">Akun saya</a></nav></div></header><main id="home"><section class="hero"><div class="wrap"><h1>Persiapan JLPT dan<br>Tokutei Ginou 2</h1><p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p></div></section><section class="wrap catalog" id="jalur-belajar"><h2>Pilih program belajar</h2><div class="grid"><a class="entry" href="/jlpt.html"><div><small lang="ja">日本語能力試験</small><h3>JLPT</h3><p>Persiapan ujian bahasa Jepang</p></div><b aria-hidden="true">→</b></a>
+
+.hero { overflow:hidden; background:linear-gradient(116deg,#081f3f 8%,#0b315e 73%,#102b55); }
+.hero .hero-layout { position:relative; display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); align-items:center; isolation:isolate; }
+.hero-copy { z-index:1; }
+.hero h1 span { display:block; }
+.hero-art { position:relative; width:100%; max-width:26rem; aspect-ratio:1.85; justify-self:end; pointer-events:none; }
+.hero-fold { --layer:0; position:absolute; inset:0; transform:translate(calc(var(--layer) * 4.3%),calc(var(--layer) * -3.7%)) rotate(calc(var(--layer) * 2deg)); }
+.hero-fold::before,.hero-fold::after { content:""; position:absolute; }
+.hero-fold::before { inset:18% 42% 1% 0; clip-path:polygon(24% 2%,100% 50%,0 100%); background:linear-gradient(151deg,#a0cbed 0%,#3774b3 25%,#173f77 78%); }
+.hero-fold::after { inset:46% 30% 0 18%; clip-path:polygon(3% 100%,100% 0,93% 96%,68% 79%); background:linear-gradient(139deg,#ff9d93,#e42948 52%,#8c133c 88%); }
+.hero-art::after { content:""; position:absolute; width:9%; aspect-ratio:1; border-radius:50%; left:77%; top:-3%; background:radial-gradient(circle at 30% 20%,#ff9c92,#f03a53 52%,#aa1740); }
+@media(max-width:700px){
+ .hero .hero-layout {grid-template-columns:1fr;}
+ .hero-art {width:clamp(10rem,41vw,15rem);margin-top:1rem;margin-bottom:-1.25rem;}
+}
+@media(prefers-reduced-motion:no-preference){
+ .hero h1 span {animation:headline-in .62s cubic-bezier(.2,.7,.25,1) backwards;}
+ .hero h1 span+span {animation-delay:.15s;}
+ .hero-art {animation:fold-drift 4.6s ease-out both;}
+ .hero-fold {animation:fan-open 3.8s cubic-bezier(.18,.68,.24,1) backwards;}
+ .entry.appearing {animation:card-in .5s ease-out var(--arrival,0ms) backwards;}
+ .entry.appearing:focus {animation:none;}
+}
+@keyframes headline-in {from{opacity:0;transform:translateY(.24em)}to{opacity:1;transform:translateY(0)}}
+@keyframes fold-drift {from{transform:translate(4%,4%) rotate(-4deg)}to{transform:none}}
+@keyframes fan-open {from{transform:translate(calc(var(--layer)*1.5%),calc(var(--layer)*-1%)) rotate(-5deg)}}
+@keyframes card-in {from{opacity:.3;transform:translateY(10px)}to{opacity:1;transform:none}}
+</style></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-platform.webp" width="900" height="151" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/tg2-pengolahan-makanan.html#akun">Akun saya</a></nav></div></header><main id="home"><section class="hero"><div class="wrap hero-layout"><div class="hero-copy"><h1><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1><p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p></div><div class="hero-art" aria-hidden="true"><i class="hero-fold" style="--layer:0"></i><i class="hero-fold" style="--layer:1"></i><i class="hero-fold" style="--layer:2"></i><i class="hero-fold" style="--layer:3"></i><i class="hero-fold" style="--layer:4"></i><i class="hero-fold" style="--layer:5"></i><i class="hero-fold" style="--layer:6"></i><i class="hero-fold" style="--layer:7"></i></div></div></section><section class="wrap catalog" id="jalur-belajar"><h2>Pilih program belajar</h2><div class="grid"><a class="entry" href="/jlpt.html"><div><small lang="ja">日本語能力試験</small><h3>JLPT</h3><p>Persiapan ujian bahasa Jepang</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-pengolahan-makanan.html"><div><small lang="ja">飲食料品製造業</small><h3>TG2 Pengolahan Makanan dan Minuman</h3><p>Modul, bank soal, CBT, dan kelas online</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-restoran.html"><div><small lang="ja">外食業</small><h3>TG2 Restoran</h3><p>Buku latihan soal restoran</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-konstruksi.html"><div><small lang="ja">建設</small><h3>TG2 Konstruksi</h3><p>Buku latihan soal konstruksi</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-pertanian.html"><div><small lang="ja">農業</small><h3>TG2 Pertanian</h3><p>Modul pembelajaran pertanian</p></div><b aria-hidden="true">→</b></a></div></section></main><footer id="kontak" class="footer"><div class="wrap"><div class="footer-brand"><div class="footer-logo"><img alt="Logo MANABIGON" src="assets/branding/logo-manabigon-footer.jpeg" width="1254" height="1254" loading="lazy" decoding="async"/></div><span>JLPT · Tokutei Ginou 2</span></div><div>© <span id="year">2026</span> MANABIGON · Platform belajar independen, bukan situs resmi penyelenggara ujian.</div><nav class="footer-social" aria-label="Kontak dan media sosial"><a target="_blank" rel="noopener noreferrer" href="https://wa.me/6285121396259">WhatsApp</a><a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@manabigonlearn?_r=1&amp;_t=ZS-9Boe918MSVm">TikTok</a><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/manabigonlearn?fqnt=MTM4czN4bGRqbDRxZg%3D%3D&amp;utm_source=qr">Instagram</a><a href="#home">Kembali ke atas</a></nav></div></footer></body></html>
+<a class="entry" href="/tg2-pertanian.html"><div><small lang="ja">農業</small><h3>TG2 Pertanian</h3><p>Modul pembelajaran pertanian</p></div><b aria-hidden="true">→</b></a></div></section></main><footer id="kontak" class="footer"><div class="wrap"><div class="footer-brand"><div class="footer-logo"><img alt="Logo MANABIGON" src="assets/branding/logo-manabigon-footer.jpeg" width="1254" height="1254" loading="lazy" decoding="async"/></div><span>JLPT · Tokutei Ginou 2</span></div><div>© <span id="year">2026</span> MANABIGON · Platform belajar independen, bukan situs resmi penyelenggara ujian.</div><nav class="footer-social" aria-label="Kontak dan media sosial"><a target="_blank" rel="noopener noreferrer" href="https://wa.me/6285121396259">WhatsApp</a><a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@manabigonlearn?_r=1&amp;_t=ZS-9Boe918MSVm">TikTok</a><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/manabigonlearn?fqnt=MTM4czN4bGRqbDRxZg%3D%3D&amp;utm_source=qr">Instagram</a><a href="#home">Kembali ke atas</a></nav></div></footer><script>
+if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  const observer = new IntersectionObserver(entries => {
+    const visible = entries.filter(entry => entry.isIntersecting);
+    visible.forEach(({ target }, index) => {
+      target.style.setProperty('--arrival', (index * 65) + 'ms');
+      target.classList.add('appearing');
+      observer.unobserve(target);
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('#jalur-belajar .entry').forEach(card => observer.observe(card));
+}
+</script></body></html>
