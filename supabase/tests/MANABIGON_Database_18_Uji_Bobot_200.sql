@@ -1,6 +1,6 @@
 -- MANABIGON 18: rollback test for weighted OTAFF scoring.
--- Run as postgres after cbt_otaff_weighted_scoring. No owner email is needed.
--- Uses isolated synthetic Auth users/sessions, catalog, and attempts. No payment.
+-- Run as postgres after cbt_admin_multidevice. No owner email is needed.
+-- Uses isolated synthetic Auth users/sessions, catalog, attempts, and a participant payment fixture.
 -- All fixtures are rolled back. No real participant, session, or device is edited.
 
 DO $test$
@@ -8,6 +8,7 @@ DECLARE
   u uuid:=gen_random_uuid();
   other_u uuid:=gen_random_uuid();
   sess uuid:=gen_random_uuid();
+  second_admin_session uuid:=gen_random_uuid();
   other_sess uuid:=gen_random_uuid();
   prod uuid:=gen_random_uuid();
   exam uuid:=gen_random_uuid();
@@ -49,7 +50,7 @@ BEGIN
       (u,'weighted-admin-'||u::text||'@example.invalid',clock_timestamp(),'{}'),
       (other_u,'weighted-member-'||other_u::text||'@example.invalid',clock_timestamp(),'{"is_admin":true}');
     INSERT INTO auth.sessions(id,user_id,created_at,not_after) VALUES
-      (sess,u,clock_timestamp(),NULL),(other_sess,other_u,clock_timestamp(),NULL);
+      (sess,u,clock_timestamp(),NULL),(second_admin_session,u,clock_timestamp(),NULL),(other_sess,other_u,clock_timestamp(),NULL);
     INSERT INTO manabigon_private.cbt_admins(user_id,is_active,note) VALUES(u,true,'Weighted rollback fixture');
     INSERT INTO public.products(id,name,kind,is_active) VALUES(prod,'WEIGHTED ROLLBACK FIXTURE','cbt',true);
     INSERT INTO public.exam_sets(id,product_id,title,duration_minutes,is_active)
@@ -315,12 +316,23 @@ BEGIN
       format('SELECT public.cbt_finish_exam(%L::uuid)',a_expired),
       format('SELECT public.cbt_review_exam(%L::uuid)',a_expired),
       'SELECT * FROM public.cbt_my_attempts()','SELECT * FROM public.cbt_my_attempts_v2()'];
-    FOREACH query_text IN ARRAY queries LOOP
-      denied:=false;
-      BEGIN EXECUTE query_text;
-      EXCEPTION WHEN SQLSTATE 'MBD02' THEN denied:=true; END;
-      IF NOT denied THEN RAISE EXCEPTION 'FAIL: device guard changed in weighted RPC'; END IF;
-    END LOOP;
+    PERFORM set_config('request.jwt.claims',jsonb_build_object('sub',u,'session_id',second_admin_session,'role','authenticated')::text,true);
+    EXECUTE 'SET LOCAL ROLE authenticated';
+    j:=public.cbt_device_status();
+    IF j->>'state' IS DISTINCT FROM 'current' OR j->>'access_type' IS DISTINCT FROM 'admin'
+      OR j->>'registration_required' IS DISTINCT FROM 'false' THEN
+      RAISE EXCEPTION 'FAIL: second admin browser requires registration';
+    END IF;
+    PERFORM set_config('request.headers','{}',true);
+    IF public.cbt_register_device('No device token')->>'state' IS DISTINCT FROM 'current'
+      OR jsonb_array_length(public.cbt_review_exam(a_expired)->'questions')<>50 THEN
+      RAISE EXCEPTION 'FAIL: authenticated admin in a fresh browser cannot open own CBT';
+    END IF;
+    EXECUTE 'RESET ROLE';
+    IF EXISTS (SELECT 1 FROM manabigon_private.cbt_devices WHERE user_id=u) THEN
+      RAISE EXCEPTION 'FAIL: admin registration created a device binding';
+    END IF;
+    PERFORM set_config('request.jwt.claims',jsonb_build_object('sub',u,'session_id',sess,'role','authenticated')::text,true);
     PERFORM set_config('request.headers',jsonb_build_object('x-manabigon-device',repeat('a',64))::text,true);
     UPDATE manabigon_private.cbt_admins SET is_active=false WHERE user_id=u;
     FOREACH query_text IN ARRAY queries LOOP
@@ -337,6 +349,26 @@ BEGIN
       EXCEPTION WHEN SQLSTATE 'MBD03' THEN denied:=true; END;
       IF NOT denied THEN RAISE EXCEPTION 'FAIL: revoked session still opens weighted RPC'; END IF;
     END LOOP;
+
+    -- After losing admin access, a paid account follows the participant rules.
+    UPDATE manabigon_private.cbt_admins SET is_active=false WHERE user_id=u;
+    PERFORM manabigon_private.cbt_admin_confirm_payment('weighted-admin-'||u::text||'@example.invalid',
+      'JPY',8000,'TEST-DEVICE-'||u::text);
+    PERFORM set_config('request.jwt.claims',jsonb_build_object('sub',u,'session_id',second_admin_session,'role','authenticated')::text,true);
+    EXECUTE 'SET LOCAL ROLE authenticated';
+    IF public.cbt_device_status()->>'state' IS DISTINCT FROM 'unregistered'
+      OR public.cbt_register_device('Participant browser')->>'access_type' IS DISTINCT FROM 'paid' THEN
+      RAISE EXCEPTION 'FAIL: paid account device registration';
+    END IF;
+    PERFORM set_config('request.headers',jsonb_build_object('x-manabigon-device',repeat('b',64))::text,true);
+    IF public.cbt_device_status()->>'state' IS DISTINCT FROM 'other' THEN
+      RAISE EXCEPTION 'FAIL: second participant browser accepted';
+    END IF;
+    denied:=false;
+    BEGIN PERFORM public.cbt_my_attempts_v2();
+    EXCEPTION WHEN SQLSTATE 'MBD02' THEN denied:=true; END;
+    IF NOT denied THEN RAISE EXCEPTION 'FAIL: second participant browser opened CBT'; END IF;
+    EXECUTE 'RESET ROLE';
 
     passed_test:=true;
     RAISE EXCEPTION 'Rollback weighted scoring test passed' USING ERRCODE='MBT18';

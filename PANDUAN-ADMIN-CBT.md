@@ -4,7 +4,7 @@ Paket CBT berharga **¥8.000** untuk pembayaran yen atau **Rp800.000** untuk pem
 
 ## 1. Masuk ke panel admin
 
-1. Buka [website MANABIGON](https://manabigon-website.vercel.app/#akun).
+1. Buka [website MANABIGON](https://www.manabigonlearn.education/#akun).
 2. Masuk menggunakan akun pemilik yang telah diberi hak admin.
 3. Buka **Panel admin** di bagian akun.
 
@@ -16,12 +16,12 @@ Jika menu belum terlihat sesudah pembaruan website, muat ulang halaman dan masuk
 
 1. Buka **Panel admin**, lalu pilih **Uji CBT admin**.
 2. Di ruang ujian, pastikan status menampilkan **Akses uji admin**.
-3. Gunakan perangkat dan browser yang ingin dipakai untuk pengujian. Jika browser belum didaftarkan, tekan **Gunakan perangkat ini untuk uji admin**.
+3. Untuk melanjutkan dari perangkat atau browser lain, masuk dengan akun admin yang sama.
 4. Pilih **Simulasi Ujian TG2 PM — Paket 01**, lalu tekan **Mulai uji admin** dan periksa ringkasan ujian.
 5. Kerjakan soal dengan menggulir vertikal. Ujian menggunakan 50 soal dan waktu 70 menit yang sama dengan ujian peserta.
 6. Tekan **Selesai ujian** untuk mengumpulkan jawaban. Setelah ujian selesai, lihat nilai, jawaban benar, terjemahan, dan pembahasan.
 
-Mode ini tersedia selama akun memiliki hak admin yang aktif. Sesi masuk dan satu browser terdaftar tetap diperiksa. Memulai uji admin tidak membuat pesanan, pembayaran, atau paket berbayar. Hasil ujian tersimpan pada riwayat akun admin.
+Mode ini tersedia selama akun memiliki hak admin yang aktif. Server memeriksa sesi masuk dan hak admin pada setiap perangkat. Memulai uji admin tidak membuat pesanan, pembayaran, atau paket berbayar. Hasil ujian tersimpan pada riwayat akun admin.
 
 Pencarian akun di panel tetap menampilkan status **paket berbayar**. Karena itu, akun pemilik dapat memiliki akses uji admin meskipun belum memiliki pembelian CBT. Gunakan tombol **Uji CBT admin** untuk mencoba ujian; formulir aktivasi pembayaran digunakan untuk pembayaran peserta yang sudah diterima.
 

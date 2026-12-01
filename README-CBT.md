@@ -7,7 +7,7 @@ Paket pertama: **Simulasi Ujian TG2 PM — Paket 01**.
 - Pembayaran yen: **JPY 8.000**.
 - Pembayaran rupiah: **IDR 800.000**. Kedua harga merupakan pilihan harga tetap, bukan hasil konversi kurs otomatis.
 - Akses berlaku **12 bulan kalender sejak aktivasi setelah pembayaran diverifikasi**.
-- Satu akun menggunakan satu browser yang didaftarkan pada satu perangkat. Perangkat didaftarkan oleh peserta sesudah akses berbayarnya aktif. Keluar dari akun tidak menghapus pendaftaran perangkat.
+- Satu akun peserta menggunakan satu browser yang didaftarkan pada satu perangkat. Perangkat didaftarkan oleh peserta sesudah akses berbayarnya aktif. Keluar dari akun tidak menghapus pendaftaran perangkat.
 - Ganti perangkat/browser atau kehilangan data browser ditangani admin melalui reset perangkat. Pembatasan ini memakai pendaftaran browser dan pemeriksaan server, bukan identifikasi perangkat keras.
 - Pemesanan dan pertanyaan: WhatsApp **+62 851-2139-6259**. Website menyiapkan pesan yang dibuka di WhatsApp; pengunjung tetap menekan Kirim sendiri.
 - TikTok dan Instagram: **@manabigonlearn**, menggunakan tautan yang diberikan pemilik.
@@ -18,7 +18,7 @@ Akun yang terdaftar sebagai admin dapat membuka **Panel admin** setelah masuk ke
 
 Hak admin diperiksa di server melalui daftar ID akun privat dan sesi Supabase yang masih berlaku. Nama profil, email yang diketik di browser, serta metadata yang bisa diubah pengguna tidak memberikan hak admin. Semua tindakan memeriksa kembali penerima dan mencatat ID admin yang menjalankan tindakan. Panel tidak membutuhkan langganan CBT untuk akun admin.
 
-Tombol **Uji CBT admin** membuka ruang ujian dengan status **Akses uji admin**. Hak ini berasal dari daftar admin aktif dan menggunakan sesi masuk serta satu browser terdaftar. Admin mendaftarkan browser secara eksplisit, lalu mengerjakan simulasi 50 soal selama 70 menit dengan aturan penyimpanan, deadline, dan pembahasan yang sama. Pengujian ini tidak membuat pesanan, pembayaran, atau langganan berbayar. Hasilnya tersimpan pada riwayat akun admin.
+Tombol **Uji CBT admin** membuka ruang ujian dengan status **Akses uji admin**. Hak ini berasal dari daftar admin aktif dan memerlukan sesi masuk yang valid. Admin dapat berpindah perangkat dan browser untuk mengerjakan simulasi 50 soal selama 70 menit dengan aturan penyimpanan, deadline, dan pembahasan yang sama. Pengujian ini tidak membuat pesanan, pembayaran, atau langganan berbayar. Hasilnya tersimpan pada riwayat akun admin.
 
 Pemeriksaan paket berbayar tetap terpisah dari hak uji admin: pencarian peserta dan daftar aktivasi hanya mencerminkan pembelian. Akun peserta biasa memerlukan paket berbayar yang valid. Pencabutan hak admin menghentikan akses uji; paket berbayar yang sah, jika ada, tetap mengikuti masa berlaku paket tersebut.
 
@@ -65,6 +65,7 @@ Database 01–03 harus sudah terpasang. Jalankan SQL sebagai administrator proye
 6. `supabase/migrations/20261129194737_cbt_admin_test_access.sql`, untuk akses uji admin pada ruang CBT dengan pemeriksaan sesi dan perangkat yang sama.
 7. `supabase/migrations/20261129220801_cbt_otaff_weighted_scoring.sql`, untuk pemilihan soal per kelompok, salinan bobot per sesi, nilai dari 200 poin, dan batas lulus 130 poin.
 8. Impor pembaruan konten berbobot dari berkas privat pemilik. Pembaruan mengklasifikasikan 50 soal awal, menyimpan empat soal yang tidak dipilih, dan menambahkan empat pengganti dari bank soal yang diberikan pemilik. Hasil akhirnya 54 soal dalam katalog privat dengan tepat 50 soal terpilih.
+9. `supabase/migrations/20261201100035_cbt_admin_multidevice.sql`, untuk akses admin lintas perangkat dan browser.
 
 Berkas 06 berisi isi lengkap 50 soal, kunci, pembahasan, dan lima gambar. Simpan di database privat; jangan unggah ke repository atau direktori website publik. Berkas ini membuat produk draf yang belum aktif. Harga dan masa akses tidak diisi otomatis, dan tidak ada pembayaran atau langganan yang dibuat.
 
@@ -96,7 +97,7 @@ Tes lokal telah dijalankan dengan PostgreSQL/PGlite dan fixture Supabase Auth: m
 
 Frontend memakai satu klien Supabase dengan publishable key. Kunci rahasia/service-role tidak diperlukan di browser. Fungsi server memeriksa kepemilikan dan hak akses; salinan soal/kunci disimpan di schema `manabigon_private` yang tidak dapat dibaca oleh role peserta. Browser menerima kunci dan pembahasan hanya melalui `cbt_review_exam` setelah sesi selesai. Riwayat berbobot memakai `cbt_my_attempts_v2`; kontrak riwayat lama dipertahankan untuk kompatibilitas. Sesi baru ditandai `otaff_200_v1`, sedangkan sesi lama memakai `legacy_count_v1`.
 
-Semua RPC CBT memeriksa sesi Supabase yang masih ada, akses efektif, dan identitas browser terdaftar. Browser menyimpan token acak 256 bit; server menyimpan hash token. Pendaftaran pertama memerlukan paket berbayar aktif atau hak uji admin aktif, serta tindakan pengguna. Reset hanya tersedia bagi administrator; token lama dicabut. Pembayaran rupiah disimpan sebagai IDR, tidak dimasukkan ke kolom jumlah yen.
+RPC ujian memeriksa sesi Supabase dan akses efektif. Identitas browser terdaftar diwajibkan untuk peserta berbayar. Browser menyimpan token acak 256 bit; server menyimpan hash token. Peserta mendaftarkan perangkat pertama setelah paket berbayar aktif. Akun admin aktif dapat membuka ruang ujian langsung. Reset hanya tersedia bagi administrator; token lama dicabut. Pembayaran rupiah disimpan sebagai IDR, tidak dimasukkan ke kolom jumlah yen.
 
 `cbt_eligible_subscriptions` tetap khusus pembelian berbayar. Helper privat `cbt_effective_access` digunakan pada jalur ujian/perangkat dan menambahkan hak uji hanya untuk ID akun dari sesi aktif yang ada di daftar admin privat. `access_type` pada status perangkat membedakan `admin`, `paid`, dan `none`. Tidak ada perubahan izin baca langsung terhadap soal/kunci. Pencabutan peran atau kedaluwarsa paket diperiksa kembali saat memanggil RPC CBT.
 
