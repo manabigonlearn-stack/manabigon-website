@@ -1,0 +1,32 @@
+footer.mb-footer {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  border: 0;
+  padding: 28px 0;
+  background: #0c0c0c;
+  color: #dedede;
+  font: 400 1rem/1.55 system-ui, sans-serif;
+}
+.mb-footer-inner { width: min(1080px, 90%); margin: 0 auto; display: grid; gap: 24px; }
+.mb-footer a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; font-weight: 500; }
+.mb-social { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px clamp(16px, 4vw, 36px); }
+.mb-social a { gap: 8px; color: #f5f8fc; text-decoration: none; }
+.mb-social svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
+.mb-footer-meta { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; font-size: .9375rem; }
+.mb-footer-meta p { margin: 0; color: inherit; }
+.mb-footer-meta small { display: block; margin-bottom: 4px; font-size: .875rem; }
+.mb-footer-meta a, .mb-social a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.mb-footer a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@media (max-width: 800px) {
+  footer.mb-footer { padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px)); }
+  footer.mb-footer#kontak { padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px)); }
+}
+@media (max-width: 600px) {
+  .mb-footer-meta { flex-direction: column; align-items: start; }
+}
+@media (max-width: 380px) {
+  .mb-social { column-gap: 12px; }
+  .mb-social a { gap: 6px; font-size: .9375rem; }
+}
