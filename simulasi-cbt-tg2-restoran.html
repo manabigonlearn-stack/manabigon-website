@@ -31,7 +31,7 @@
 .cbt-option.cbt-review-option{cursor:default}
 .cbt-option.cbt-review-option.correct{border-color:#39825a;background:#ecf7ef;box-shadow:none}
 .cbt-option.cbt-review-option.wrong{border-color:#b96255;background:#fff1ef;box-shadow:none}
-.cbt-book-reference{display:block;margin-top:.8rem;color:#526578;line-height:1.5}</style><script defer src="/assets/cbt/kosakata.js"></script></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/akun-cbt-tg2-restoran.html">Akun saya</a></nav></div></header><main><div class="wrap exam-intro"><a href="/tg2-restoran.html">← Kembali ke TG2 Restoran</a><h1>Simulasi CBT TG2 Restoran</h1><button class="btn" data-kosakata="restoran" aria-haspopup="dialog" hidden>Flashcard Kosakata</button></div>
+</style><script defer src="/assets/cbt/kosakata.js"></script></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/akun-cbt-tg2-restoran.html">Akun saya</a></nav></div></header><main><div class="wrap exam-intro"><a href="/tg2-restoran.html">← Kembali ke TG2 Restoran</a><h1>Simulasi CBT TG2 Restoran</h1><button class="btn" data-kosakata="restoran" aria-haspopup="dialog" hidden>Flashcard Kosakata</button></div>
 <section class="cbt-section"><div class="wrap"><p id="status" role="status" class="cbt-status"></p><div id="choices">
 <div class="cbt-heading"><div><h2>Ruang ujian MANABIGON</h2><p class="muted">55 soal · 70 menit · Pembahasan setelah ujian selesai.</p></div><a class="btn outline" href="/akun-cbt-tg2-restoran.html">Akun saya</a></div>
 <article id="publicDemo" class="cbt-lobby-card"><h3>Demo CBT gratis</h3><p>5 soal pilihan · 7 menit</p><button id="demo" class="btn">Mulai demo gratis</button></article>
@@ -175,12 +175,7 @@ function show(state){
    const answer=node('p','Kunci '+String.fromCharCode(65+q.key)+(q.points?' · '+(correct?q.points:0)+' / '+q.points+' poin':''));answer.className='cbt-review-answer';
    const translation=translationSection(q.translation);
    const why=node('div','');why.className='cbt-explanation';why.append(node('strong','Pembahasan'),node('p',q.why));card.append(badge,answer,translation,why);
-   if(q.source_page){
-    const sourceSet=q.source_set || state.set || 1;
-    const sourceNo=q.source_no || q.no;
-    const reference=node('small','Diadaptasi dari buku · Set '+sourceSet+', soal '+sourceNo+', halaman '+q.source_page);
-    reference.className='cbt-book-reference';card.append(reference);
-   }
+
   }
   panel.append(card);
  });
