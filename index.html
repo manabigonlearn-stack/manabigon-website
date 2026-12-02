@@ -12,11 +12,11 @@ window.addEventListener('hashchange',openLegacyLink);
 header { position: relative; z-index: 5; }
 .home-actions { display:flex; align-items:center; gap:clamp(.25rem,2vw,1rem); flex:none; }
 .home-actions .account { text-decoration:none; font-weight:700; white-space:nowrap; }
-.home-menu summary { display:grid; place-items:center; width:44px; height:44px; cursor:pointer; list-style:none; color:#102443; font:700 1.65rem/1 system-ui,sans-serif; }
+.home-menu summary { display:grid; place-items:center; width:44px; height:44px; cursor:pointer; touch-action:manipulation; list-style:none; color:#102443; font:700 1.65rem/1 system-ui,sans-serif; }
 .home-menu summary::-webkit-details-marker { display:none; }
 .home-menu summary:focus-visible { outline:3px solid #174f91; outline-offset:1px; }
 .home-menu nav { position:absolute; inset:100% 0 auto; display:grid; justify-content:stretch; gap:0; background:white; color:#102443; border-block:1px solid #dbe2ea; box-shadow:0 8px 18px #10244312; padding:.4rem max(5%,calc((100% - 1080px)/2)); max-height:70dvh; overflow:auto; }
-.home-menu:not([open]) nav { display:none; }
+.home-menu:not([open]) nav, .home-menu nav[hidden] { display:none; }
 .home-menu nav a { display:flex; align-items:center; min-height:44px; }
 
 .hero { overflow:hidden; background:linear-gradient(116deg,#081f3f 8%,#0b315e 73%,#102b55); }
@@ -77,8 +77,8 @@ header { position: relative; z-index: 5; }
 }
 
 </style><link rel="stylesheet" href="/assets/branding/tema-biru-tua.css?v=logo-bulat"><link rel="stylesheet" href="/assets/branding/footer.css"></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><div class="home-actions"><a class="account" href="/tg2-pengolahan-makanan.html#akun">Akun saya</a>
-<details class="home-menu"><summary aria-label="Menu navigasi utama"><span aria-hidden="true">☰</span></summary>
-<nav aria-label="Navigasi utama">
+<details class="home-menu"><summary aria-label="Menu navigasi utama" aria-controls="home-navigation"><span aria-hidden="true">☰</span></summary>
+<nav id="home-navigation" aria-label="Navigasi utama">
   <a href="/#home">Beranda</a>
   <a href="/tentang.html">Tentang</a>
   <a href="/#jalur-belajar">Program</a>
@@ -142,19 +142,32 @@ if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-
 
 
 const homeMenu = document.querySelector('.home-menu');
-homeMenu.addEventListener('click', event => {
-  if (event.target.closest('a')) homeMenu.open = false;
+const menuButton = homeMenu.querySelector('summary');
+const menuLinks = homeMenu.querySelector('nav');
+
+function setMenuOpen(open) {
+  homeMenu.open = open;
+  menuLinks.hidden = !open;
+  menuButton.setAttribute('aria-expanded', String(open));
+}
+
+menuButton.addEventListener('click', event => {
+  event.preventDefault();
+  setMenuOpen(!homeMenu.open);
 });
 document.addEventListener('click', event => {
-  if (!homeMenu.contains(event.target)) homeMenu.open = false;
+  if (homeMenu.open && (!homeMenu.contains(event.target) || menuLinks.contains(event.target))) {
+    setMenuOpen(false);
+  }
 });
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && homeMenu.open) {
-    homeMenu.open = false;
-    homeMenu.querySelector('summary').focus();
+    setMenuOpen(false);
+    menuButton.focus();
   }
 });
-window.addEventListener('pageshow', () => { homeMenu.open = false; });
+setMenuOpen(false);
+window.addEventListener('pageshow', () => setMenuOpen(false));
 
 const whatsappMenu = document.querySelector('.whatsapp-float');
 document.addEventListener('click', event => {
