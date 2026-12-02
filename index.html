@@ -102,6 +102,20 @@ header { position: relative; z-index: 5; }
 @keyframes sakura-drift { from { transform: translateX(-12px) rotate(-35deg); } to { transform: translateX(16px) rotate(65deg); } }
 @media (prefers-reduced-motion: reduce) { .sakura { display: none; } }
 </style>
+<style>
+/* Program directory */
+#jalur-belajar { padding-block: clamp(2.5rem,6vw,5rem); }
+#jalur-belajar h2 { font-family: Georgia,"Times New Roman",serif; font-size: clamp(2rem,4.6vw,3.5rem); font-weight: 500; letter-spacing: -.04em; line-height: 1.08; margin: 0 0 1.5rem; color: #18263a; }
+#jalur-belajar .entry { --ink:#17283f; --caption:#56606a; --mark:#972f40; --ring:#eedbe0; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; border:1px solid #e0ddd8; border-radius:16px; padding:clamp(1.15rem,2.5vw,1.65rem); background:#fffcf8; color:var(--ink); }
+#jalur-belajar .entry small { display:flex; align-items:center; gap:.5rem; color:var(--mark); font-size:.76rem; letter-spacing:.065em; }
+#jalur-belajar .entry small::before { content:""; width:1rem; height:1px; background:currentColor; }
+#jalur-belajar .entry h3 { color:var(--ink); font-size:clamp(1.22rem,2vw,1.6rem); line-height:1.23; letter-spacing:-.025em; font-weight:650; margin:.45rem 0 .35rem; text-wrap:balance; }
+#jalur-belajar .entry p { color:var(--caption); font-size:.95rem; line-height:1.5; }
+#jalur-belajar .entry b { display:grid; place-items:center; width:2.4rem; aspect-ratio:1; border:1px solid var(--ring); border-radius:50%; color:var(--mark); font:500 1.15rem/1 system-ui,sans-serif; }
+#jalur-belajar .entry[href="/tg2-pengolahan-makanan.html"] { --ink:#fff; --caption:#e1e6ef; --mark:#ffc5cb; --ring:#62738d; background:linear-gradient(125deg,#172c46,#20273b); border-color:#23364c; }
+#jalur-belajar .entry:focus-visible { outline:3px solid #aa2846; outline-offset:3px; }
+@media (hover:hover) { #jalur-belajar .entry:hover { border-color:#ac5768; } #jalur-belajar .entry:hover b { color:white; background:#9b2944; border-color:#9b2944; } }
+</style>
 </head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><div class="home-actions"><a class="account" href="/tg2-pengolahan-makanan.html#akun">Akun saya</a>
 <div class="home-menu"><button type="button" class="menu-toggle" aria-label="Buka menu" aria-controls="home-navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button>
 <nav hidden id="home-navigation" aria-label="Navigasi utama">
