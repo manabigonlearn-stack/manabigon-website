@@ -1,8 +1,26 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Simulasi CBT TG2 Restoran | MANABIGON</title><meta name="description" content="Demo gratis dan simulasi CBT Premium untuk latihan ujian Tokutei Ginou 2 bidang restoran."><link rel="icon" href="/assets/branding/manabigon-bulat-icon.png" type="image/png"><link rel="stylesheet" href="/program-belajar.css"><link rel="stylesheet" href="/assets/branding/tema-biru-tua.css?v=logo-bulat"><link rel="stylesheet" href="/assets/branding/footer.css"><style>.exam-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;padding-block:2rem}.exam-options article{padding:1.35rem;border:1px solid #dedede;border-radius:1rem}.exam-options h2{margin:0 0 .5rem}.exam-options p{line-height:1.6}.exam-options aside{grid-column:1/-1}[hidden]{display:none!important}#exam,#adminForm{padding-block:1rem 3rem;max-width:48rem}#choices .btn{margin:.25rem 0}#exam fieldset{min-width:0;margin:1.25rem 0;padding:1rem;border:1px solid #c9d0d9;border-radius:1rem}#exam legend{font-weight:700}#exam p{white-space:pre-line;overflow-wrap:anywhere}#exam label,#adminForm label{display:block;padding:.75rem;border:1px solid #ddd;border-radius:.6rem;margin:.5rem 0}#exam img{display:block;max-width:100%;height:auto}#adminTrial select,#member select,#adminForm select,#adminForm input{display:block;padding:.6rem;max-width:100%;margin:.4rem 0}#exam .clock{position:sticky;top:0;padding:.5rem 1rem;background:#15243a;color:white;z-index:2}button.btn{cursor:pointer}</style><script defer src="/assets/cbt/kosakata.js"></script></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/akun-cbt-tg2-restoran.html">Akun saya</a></nav></div></header><main><section class="hero"><div class="wrap"><a class="back" href="/tg2-restoran.html">← TG2 Restoran</a><small lang="ja">外食業</small><h1>Simulasi CBT TG2 Restoran</h1><p>Latihan untuk bidang higiene, pengolahan makanan dan minuman, pelayanan pelanggan, serta pengelolaan restoran.</p></div></section><section id="choices" class="wrap exam-options" aria-label="Pilihan simulasi"><article><h2>Demo gratis</h2><p>Coba soal pilihan untuk mengenal bentuk ujian sebelum mengikuti simulasi lengkap.</p><p>5 soal pilihan dari Set 1 · 7 menit</p><button id="demo" class="btn">Mulai demo gratis</button></article><article><h2>CBT Premium</h2><p>5 simulasi berbobot dan 5 set latihan sesuai urutan buku. Setiap sesi berisi 55 soal selama 70 menit. Pada simulasi berbobot, nilai lulus mulai 163 dari 250 poin.</p><p>Akses satu tahun sejak pembayaran dikonfirmasi dan akun diaktifkan.</p>
-<p id="accessMessage">Masuk dengan akun yang didaftarkan saat memesan paket Restoran.</p>
-<a id="signin" class="btn" href="/akun-cbt-tg2-restoran.html">Masuk atau daftar akun</a>
-<a class="btn" href="https://wa.me/6285121396259?text=Halo%20admin%20MANABIGON%2C%20saya%20ingin%20memesan%20CBT%20Premium%20TG2%20Restoran.%20Email%20akun%20saya%3A%20">Pesan paket Restoran</a>
-<div id="member" hidden><label for="sets">Pilih paket</label><select id="sets"><option value="6">Simulasi berbobot 01</option><option value="7">Simulasi berbobot 02</option><option value="8">Simulasi berbobot 03</option><option value="9">Simulasi berbobot 04</option><option value="10">Simulasi berbobot 05</option><option value="1">Latihan buku · Set 1</option><option value="2">Latihan buku · Set 2</option><option value="3">Latihan buku · Set 3</option><option value="4">Latihan buku · Set 4</option><option value="5">Latihan buku · Set 5</option></select><button id="start" class="btn">Mulai atau lanjutkan</button><div id="history"></div></div></article><article id="adminTrial" hidden><h2>Uji CBT sebagai admin</h2><p>55 soal · 70 menit. Hasil uji tersimpan di riwayat admin.</p><label for="adminSets">Pilih paket untuk diuji</label><select id="adminSets"><option value="6">Simulasi berbobot 01</option><option value="7">Simulasi berbobot 02</option><option value="8">Simulasi berbobot 03</option><option value="9">Simulasi berbobot 04</option><option value="10">Simulasi berbobot 05</option><option value="1">Latihan buku · Set 1</option><option value="2">Latihan buku · Set 2</option><option value="3">Latihan buku · Set 3</option><option value="4">Latihan buku · Set 4</option><option value="5">Latihan buku · Set 5</option></select><button class="btn" id="adminStart" type="button">Mulai atau lanjutkan uji CBT</button><div id="adminHistory"></div></article><aside><div><button type="button" class="btn" aria-haspopup="dialog" data-kosakata="restoran" hidden>Flashcard Kosakata</button></div><a href="https://otaff.or.jp/tokutei/gaisyoku-2/" rel="noopener">Panduan resmi ujian restoran dari OTAFF ↗</a></aside></section><p id="status" class="wrap" role="status"></p><section id="exam" class="wrap" hidden></section><form class="wrap" id="adminForm" hidden><h2>Aktivasi pembayaran Restoran</h2><p>Konfirmasi pembayaran yang telah diterima. Masa akses satu tahun mulai saat aktivasi.</p><label>Email akun peserta<input name="email" type="email" required></label><label>Referensi bukti pembayaran<input name="receipt" maxlength="160" required></label><label>Pembayaran terverifikasi<select name="currency"><option value="JPY">¥8.000</option><option value="IDR">Rp800.000</option></select></label><button class="btn">Aktifkan paket Restoran</button></form></main><footer class="mb-footer">
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Simulasi CBT TG2 Restoran | MANABIGON</title><meta name="description" content="Demo gratis dan simulasi CBT Premium untuk latihan ujian Tokutei Ginou 2 bidang restoran."><link rel="icon" href="/assets/branding/manabigon-bulat-icon.png" type="image/png"><link rel="stylesheet" href="/program-belajar.css"><link rel="stylesheet" href="/assets/branding/tema-biru-tua.css?v=logo-bulat"><link rel="stylesheet" href="/assets/branding/footer.css"><style>
+.cbt-section{padding-top:20px}.cbt-section[hidden],.cbt-section [hidden]{display:none!important}.cbt-section .wrap{max-width:1000px}.cbt-section p{margin:10px 0}.cbt-section button,.cbt-section input,.cbt-section label{font-size:16px}.cbt-section h3{font-size:22px}.cbt-section .tiny,.cbt-section small,.cbt-dialog .tiny{font-size:14px}.cbt-section .eyebrow{font-size:12px}.cbt-heading{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:22px}.cbt-heading h2{margin:7px 0}.cbt-lobby-card{padding:24px;border:1px solid var(--line);border-radius:14px;background:white;margin:16px 0}.cbt-lobby-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.cbt-meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.cbt-meta span{background:#edf3fd;color:#123b74;padding:5px 11px;border-radius:6px;font-size:14px;font-weight:700}.cbt-history{margin-top:32px}.cbt-history-list{list-style:none;padding:0;margin:14px 0}.cbt-history-list li{background:white;padding:18px;border:1px solid var(--line);border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:16px;margin:10px 0}.cbt-history-list strong{display:block}.cbt-history-list .btn{flex:none}.cbt-state-text{color:var(--muted);font-size:14px}.cbt-status:empty{display:none}.cbt-status{padding:14px 16px;background:#edf3fd;border:1px solid #b8cbe8;border-radius:10px;overflow-wrap:anywhere;margin:14px 0}.cbt-status.error{background:#fff2ef;color:#8c2b25;border-color:#e6beb7}.cbt-toolbar{position:sticky;top:var(--brand-header-height);z-index:8;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:14px 18px;background:#082650;color:white;border-radius:12px;margin:0 0 18px;box-shadow:0 4px 18px #08265018}.cbt-toolbar strong{font-size:16px}.cbt-toolbar small{color:#d9e6fa;display:block}.cbt-time{text-align:center;font-variant-numeric:tabular-nums;min-width:94px}.cbt-time span{font-size:12px;color:#d9e6fa;display:block}.cbt-time b{font-size:27px;line-height:1.2;letter-spacing:.025em}.cbt-toolbar.cbt-urgent{background:#78273a}.cbt-toolbar .btn{padding:11px 16px}.cbt-jump{margin:14px 0 22px;background:white}.cbt-jump summary{font-size:16px}.cbt-jump-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:7px;margin-top:16px}.cbt-jump a{display:grid;place-items:center;min-height:38px;border:1px solid #bfcde0;border-radius:6px;font-size:14px;background:white;color:#082650;font-weight:700}.cbt-jump a[data-saved=true]{background:#e9f4ed;color:#185c39;border-color:#5b9774}.cbt-jump a[data-pending=true]{background:#fff4da;border-color:#b88c35;color:#775311}.cbt-question{min-width:0;width:100%;padding:24px;margin:18px 0;border:1px solid var(--line);border-radius:14px;background:white;scroll-margin-top:180px}.cbt-question legend{padding:4px 10px;margin-left:-8px;color:#082650;font-size:16px;font-weight:800;background:#edf3fd;border-radius:6px}.cbt-question .cbt-question-text{font-size:19px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0 18px;letter-spacing:0}.cbt-question-image{display:block;width:auto;max-width:100%;height:auto;max-height:640px;margin:16px auto;object-fit:contain}.cbt-option{display:flex;align-items:flex-start;gap:12px;border:1px solid #cbd6e6;border-radius:10px;margin:10px 0;padding:13px 15px;background:#fff;cursor:pointer;min-width:0;line-height:1.75}.cbt-option:hover{border-color:#1549a0;background:#f4f7fc}.cbt-option:has(input:checked){border-color:#1549a0;background:#eaf1fc;box-shadow:inset 3px 0 #1549a0}.cbt-option input{accent-color:#1549a0;width:19px;height:19px;margin:5px 0 0;flex:none}.cbt-option>span{min-width:0;white-space:pre-wrap;overflow-wrap:anywhere}.cbt-question-save{font-size:14px;min-height:24px;color:#526578;margin-top:12px}.cbt-question-save[data-saved=true]{color:#21633e}.cbt-question-save[data-pending=true]{color:#795714}.cbt-section fieldset:disabled .cbt-option{cursor:default}.cbt-session-end{padding:22px;border:1px solid var(--line);background:white;border-radius:14px;display:flex;justify-content:space-between;gap:16px;align-items:center}.cbt-session-end p{margin:0}.cbt-result-title:focus{outline:none}.cbt-result-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}.cbt-result-stat{padding:18px;border:1px solid var(--line);border-radius:12px;background:white}.cbt-result-stat strong{display:block;font-size:30px;color:var(--navy);line-height:1.3}.cbt-result-stat span{font-size:14px;color:var(--muted)}.cbt-review-card h4{margin:0 0 10px;font-size:17px}.cbt-review-badge{display:inline-block;margin-bottom:14px;padding:3px 10px;font-size:14px;font-weight:700;background:#edf3fd;border-radius:6px}.cbt-review-badge.correct{background:#e6f3eb;color:#185c39}.cbt-review-badge.wrong{background:#fff0ed;color:#8b3028}.cbt-review-option{border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:9px 0;white-space:pre-wrap;overflow-wrap:anywhere}.cbt-review-option.correct{border-color:#39825a;background:#ecf7ef}.cbt-review-option.wrong{border-color:#b96255;background:#fff1ef}.cbt-review-label{display:block;font-size:14px;font-weight:800;margin-bottom:5px}.cbt-review-answer{padding:14px;border-radius:8px;background:#edf3fd;margin-top:16px;white-space:pre-wrap;overflow-wrap:anywhere}.cbt-explanation{padding:18px;background:#f5f7fb;border-left:3px solid #1549a0;border-radius:0 8px 8px 0;margin-top:18px}.cbt-explanation p,.cbt-translation p{white-space:pre-wrap;overflow-wrap:anywhere}.cbt-translation{padding:16px;border:1px dashed #bac9dd;border-radius:9px;margin-top:16px}.cbt-translation ol{padding-left:22px;margin:10px 0}.cbt-reference{font-size:14px;color:#56677e;margin-top:12px;white-space:pre-wrap}.cbt-dialog{max-width:540px}.cbt-dialog h3{font-size:23px}.cbt-dialog p{margin:15px 0;font-size:16px}.cbt-dialog .btn{font-size:16px}.cbt-dialog-actions{display:flex;gap:12px;margin-top:18px}.cbt-dialog-actions .btn{flex:1;margin-top:0}.cbt-demo-stack{display:grid;gap:16px;margin-top:20px}.cbt-demo-stack .sample-paper{margin:0}.cbt-demo-stack .question-id{font-size:16px}.cbt-demo-stack .choice{font-size:16px}.cbt-section button:disabled,.cbt-dialog button:disabled{opacity:.58;cursor:not-allowed}.cbt-section .btn.outline{border-color:#bac9dd}@media(max-width:650px){.cbt-heading{display:block}.cbt-toolbar{grid-template-columns:minmax(0,1fr) auto;padding:12px;gap:8px}.cbt-toolbar .btn{grid-column:1/-1;padding:9px;min-height:40px}.cbt-toolbar strong{font-size:15px}.cbt-toolbar small{font-size:13px}.cbt-question{padding:17px 13px;scroll-margin-top:230px}.cbt-question .cbt-question-text{font-size:18px}.cbt-option{padding:12px 10px;gap:9px}.cbt-jump-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.cbt-result-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.cbt-result-stat{padding:14px}.cbt-history-list li,.cbt-session-end{align-items:stretch;flex-direction:column}.cbt-lobby-card{padding:20px}.cbt-dialog-actions{flex-direction:column}}@media(max-width:480px){.cbt-section .wrap{width:calc(100% - 24px)}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{--line:#d6deea;--muted:#526578;--navy:#082650}
+[hidden]{display:none!important}main{padding-bottom:3rem}.exam-intro{padding-block:2rem 1rem}.exam-intro h1{margin:.6rem 0;font-size:clamp(1.7rem,4vw,2.8rem)}
+.cbt-section>.wrap{max-width:1000px; padding:clamp(.8rem,3vw,1.75rem);border-radius:16px;background:#f3f6fb}
+.cbt-heading h2,.cbt-lobby-card h3{margin-top:0}.muted{color:var(--muted)}button.btn{border:0;cursor:pointer}.btn.outline{border:1px solid #bfcde0;background:white;color:var(--navy)}
+.cbt-jump{padding:1rem;border:1px solid var(--line);border-radius:.75rem}.cbt-jump summary{cursor:pointer}.cbt-jump-grid a{text-decoration:none}
+#adminForm label{display:block;margin-block:.75rem}#adminForm input,#adminForm select{display:block;width:min(100%,24rem);font:inherit;padding:.65rem}
+.cbt-question,.cbt-question label,.cbt-question p{overflow-wrap:anywhere}
+.cbt-toolbar{top:0}dialog{border:0;border-radius:14px;padding:1.5rem;color:#162740;width:min(92vw,32rem)}dialog::backdrop{background:#08152799}
+#status:not(:empty){position:relative;z-index:1}.cbt-history-list li div{min-width:0}.cbt-history-list li button{white-space:normal}
+.cbt-score-summary{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,.65fr);align-items:center;gap:24px;margin:22px 0 12px;padding:28px;border-radius:16px;background:var(--navy);color:white}.cbt-score-label{margin:0 0 10px;font-size:16px;color:#e3ebf7}.cbt-score-points{display:block;font-size:52px;line-height:1.15;font-weight:800;letter-spacing:-.035em;overflow-wrap:anywhere}.cbt-score-unit{display:block;margin-top:8px;font-size:16px;color:#e3ebf7}.cbt-score-threshold{margin:12px 0 0;font-size:16px;color:#e3ebf7}.cbt-pass-badge{display:inline-flex;padding:9px 14px;border-radius:9px;font-size:20px;font-weight:800;line-height:1.4}.cbt-pass-badge.passed{color:#155d36;background:#def6e9}.cbt-pass-badge.failed{color:#842334;background:#ffe5e8}.cbt-pass-badge.pending{color:#273e5e;background:#e7edf6}.cbt-result-stats.cbt-weighted-stats{grid-template-columns:repeat(3,minmax(0,1fr))}.cbt-weighted-stats .cbt-result-stat strong{font-size:24px}.cbt-score-breakdown{margin:28px 0}.cbt-score-breakdown>h4{margin:0 0 14px;font-size:21px;line-height:1.4;color:var(--navy)}.cbt-score-group-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cbt-score-group{min-width:0;padding:20px;border:1px solid var(--line);border-radius:12px;background:white}.cbt-score-group h5{margin:0 0 7px;font-size:17px;line-height:1.4;color:var(--navy)}.cbt-score-group-topics{margin:0 0 14px;font-size:14px;color:var(--muted);line-height:1.6}.cbt-score-group-points{display:block;font-size:23px;line-height:1.4;color:var(--navy)}.cbt-score-group-count{margin:7px 0 0;font-size:14px;color:var(--muted)}@media(max-width:650px){.cbt-score-summary{grid-template-columns:1fr;gap:20px;padding:22px}.cbt-score-points{font-size:44px}.cbt-score-group-grid{grid-template-columns:1fr}.cbt-result-stats.cbt-weighted-stats{gap:8px}.cbt-weighted-stats .cbt-result-stat{padding:12px 10px}.cbt-weighted-stats .cbt-result-stat strong{font-size:22px}.cbt-scoring-note{padding:12px 14px}.cbt-score-group{padding:18px}}
+
+</style><script defer src="/assets/cbt/kosakata.js"></script></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/akun-cbt-tg2-restoran.html">Akun saya</a></nav></div></header><main><div class="wrap exam-intro"><a href="/tg2-restoran.html">← Kembali ke TG2 Restoran</a><h1>Simulasi CBT TG2 Restoran</h1><button class="btn" data-kosakata="restoran" aria-haspopup="dialog" hidden>Flashcard Kosakata</button></div>
+<section class="cbt-section"><div class="wrap"><p id="status" role="status" class="cbt-status"></p><div id="choices">
+<div class="cbt-heading"><div><h2>Ruang ujian MANABIGON</h2><p class="muted">55 soal · 70 menit · Pembahasan setelah ujian selesai.</p></div><a class="btn outline" href="/akun-cbt-tg2-restoran.html">Akun saya</a></div>
+<article id="publicDemo" class="cbt-lobby-card"><h3>Demo CBT gratis</h3><p>5 soal pilihan · 7 menit</p><button id="demo" class="btn">Mulai demo gratis</button></article>
+<article id="purchase" class="cbt-lobby-card"><h3>CBT Premium Restoran</h3><p id="accessMessage">Masuk dengan akun yang didaftarkan saat memesan paket Restoran.</p><p>Akses satu tahun sejak aktivasi.</p><div class="cbt-lobby-actions"><a id="signin" class="btn" href="/akun-cbt-tg2-restoran.html">Masuk atau daftar akun</a><a class="btn" href="https://wa.me/6285121396259?text=Halo%20admin%20MANABIGON%2C%20saya%20ingin%20memesan%20CBT%20Premium%20TG2%20Restoran.%20Email%20akun%20saya%3A%20">Pesan paket Restoran</a></div></article>
+<div id="lobby" hidden><div class="cbt-lobby-card"><h3 id="lobbyHeading"></h3><p class="muted">Pilih satu paket. Jawaban benar dan pembahasan tersedia setelah ujian selesai.</p><label id="modeControl" hidden>Mode ujian <select id="examMode"><option value="member">Peserta</option><option value="admin">Uji admin</option></select></label></div><div id="packages"></div><div id="history" class="cbt-history"></div></div>
+<p><a href="https://otaff.or.jp/tokutei/gaisyoku-2/" rel="noopener">Panduan resmi ujian restoran dari OTAFF ↗</a></p><form class="cbt-lobby-card" id="adminForm" hidden><h2>Aktivasi pembayaran Restoran</h2><p>Konfirmasi pembayaran yang telah diterima. Masa akses satu tahun mulai saat aktivasi.</p><label>Email akun peserta<input name="email" type="email" required></label><label>Referensi bukti pembayaran<input name="receipt" maxlength="160" required></label><label>Pembayaran terverifikasi<select name="currency"><option value="JPY">¥8.000</option><option value="IDR">Rp800.000</option></select></label><button class="btn">Aktifkan paket Restoran</button></form></div>
+<section id="exam" hidden></section></div></section>
+<dialog id="startDialog" class="cbt-dialog" aria-labelledby="startTitle"><h3 id="startTitle">Siap memulai ujian?</h3><p id="startName"></p><p>Waktu 70 menit mulai berjalan setelah Anda menekan tombol mulai.</p><div class="cbt-dialog-actions"><button id="cancelStart" class="btn outline">Batal</button><button id="confirmStart" class="btn">Mulai ujian</button></div></dialog></main><footer class="mb-footer">
   <div class="mb-footer-inner">
     <div class="mb-social" role="navigation" aria-label="Media sosial MANABIGON">
       <a href="https://www.instagram.com/manabigonlearn/" target="_blank" rel="noopener noreferrer" aria-label="manabigonlearn di Instagram"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="/assets/branding/footer-social.svg#instagram"/></svg><span>manabigonlearn</span></a>
@@ -28,41 +46,81 @@ async function rpc(name,args={}) {
 function show(state){
  clearInterval(timer);exam=state;panel.replaceChildren();panel.hidden=false;
  const heading=node('h2',(state.admin_test?'Uji admin · ':'')+(state.finished?'Hasil latihan':state.title));
- panel.append(heading);
  if(state.finished){
+  panel.append(heading,node('p',state.title));
   const correct=state.items.filter(q=>state.picks[q.no]===q.key).length;
-  const points=state.score_points;
-  panel.append(node('p',state.set>=6?(points>=163?'Lulus':'Belum lulus')+' · '+points+' / 250 poin · '+correct+' benar':correct+' dari '+state.items.length+' jawaban benar'));
+  const stats=node('div','');stats.className='cbt-result-stats';
+  function stat(value,label){const cell=node('div','');cell.className='cbt-result-stat';cell.append(node('strong',value),node('span',label));stats.append(cell)}
+  if(state.set>=6){
+   const box=node('section','');box.className='cbt-score-summary';
+   const points=state.score_points;
+   const score=node('div',''),amount=node('strong',points+' / 250');amount.className='cbt-score-points';
+   score.append(node('p','Nilai simulasi'),amount,node('span','poin'));
+   const outcome=node('div',''),passed=points>=163,badge=node('strong',passed?'Lulus':'Tidak lulus');badge.className='cbt-pass-badge '+(passed?'passed':'failed');
+   outcome.append(node('p','Status simulasi'),badge,node('p','Batas lulus: 163 dari 250 poin.'));box.append(score,outcome);panel.append(box);
+  }
+  const answered=Object.keys(state.picks).length;
+  stat(correct+' / '+state.items.length,'Benar');stat(answered-correct,'Salah');stat(state.items.length-answered,'Belum dijawab');stats.classList.add('cbt-weighted-stats');panel.append(stats);
+  if(state.set>=6){
+   const groups=node('div','');groups.className='cbt-score-group-grid';
+   for(const kind of ['Teori','Praktik']){
+    const items=state.items.filter(q=>q.kind===kind);if(!items.length)continue;
+    const total=items.reduce((v,q)=>v+q.points,0), earned=items.reduce((v,q)=>v+(state.picks[q.no]===q.key?q.points:0),0);
+    const group=node('section','');group.className='cbt-score-group';group.append(node('h3',kind),node('strong',earned+' / '+total+' poin'));groups.append(group);
+   }panel.append(groups);
+  }
  }else{
-  const clock=node('p','');clock.className='clock';panel.append(clock);
-  function tick(){const left=Math.max(0,Math.ceil((Date.parse(state.deadline)-Date.now())/1000));clock.textContent='Sisa waktu '+Math.floor(left/60)+':'+String(left%60).padStart(2,'0');if(!left){clearInterval(timer);document.querySelectorAll('#exam input').forEach(e=>e.disabled=true);complete(false)}}
+  const bar=node('div','');bar.className='cbt-toolbar';
+  const intro=node('div','');intro.append(node('strong',heading.textContent));const progress=node('small','');progress.id='progress';intro.append(progress);
+  const time=node('div','');time.className='cbt-time';const clock=node('b','');clock.setAttribute('role','timer');time.append(node('span','Sisa waktu'),clock);
+  bar.append(intro,time,sectionButton('Selesai ujian',()=>complete(true)));panel.append(bar);
+  const jump=node('details','');jump.className='cbt-jump';jump.append(node('summary','Daftar nomor soal'));
+  const nav=node('nav','');nav.className='cbt-jump-grid';nav.setAttribute('aria-label','Lompat ke nomor soal');
+  state.items.forEach((q,i)=>{const link=node('a',String(i+1));link.href='#soal-'+q.no;link.dataset.no=q.no;nav.append(link)});jump.append(nav);panel.append(jump);
+  updateProgress(state);
+  function tick(){const left=Math.max(0,Math.ceil((Date.parse(state.deadline)-Date.now())/1000));bar.classList.toggle('cbt-urgent',left<=300);clock.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');if(!left){clearInterval(timer);document.querySelectorAll('#exam input').forEach(e=>e.disabled=true);complete(false)}}
   timer=setInterval(tick,500);setTimeout(()=>{if(exam===state)tick()},0);
  }
  state.items.forEach((q,i)=>{
-  const card=node('fieldset','');card.append(node('legend','Soal '+(i+1)),node('p',q.q));
-  card.querySelector('p').lang='ja';
-  q.images.forEach((src,k)=>{const img=new Image();img.src=src;img.alt='Gambar soal '+(i+1);if(q.images.length===3){card.append(node('small','Gambar '+String.fromCharCode(65+k)))}card.append(img)});
+  const card=node('fieldset','');card.className='cbt-question';card.id='soal-'+q.no;card.append(node('legend','Soal '+(i+1)),node('p',q.q));
+  card.querySelector('p').lang='ja';card.querySelector('p').className='cbt-question-text';
+  q.images.forEach((src,k)=>{const img=new Image();img.className='cbt-question-image';img.src=src;img.alt='Gambar soal '+(i+1);if(q.images.length===3){card.append(node('small','Gambar '+String.fromCharCode(65+k)))}card.append(img)});
   q.opts.forEach((opt,j)=>{
-   const label=node('label',''),input=document.createElement('input');input.type='radio';input.name='q'+q.no;input.checked=state.picks[q.no]===j;input.disabled=state.finished;
-   input.onchange=()=>save(q.no,j,card);label.append(input,document.createTextNode(' '+String.fromCharCode(65+j)+'. '+opt));card.append(label);
+   const label=node('label',''),input=document.createElement('input');label.className='cbt-option';input.type='radio';input.name='q'+q.no;input.checked=state.picks[q.no]===j;input.disabled=state.finished;
+   if(state.finished){
+    label.classList.add('cbt-review-option');
+    if(j===q.key)label.classList.add('correct');
+    else if(input.checked)label.classList.add('wrong');
+   }
+   input.onchange=()=>save(q.no,j,card);label.append(input,node('span',String.fromCharCode(65+j)+'. '+opt));card.append(label);
   });
-  if(state.finished){card.append(node('strong','Kunci '+String.fromCharCode(65+q.key)+(q.points?' · '+q.points+' poin':'')),node('p',q.translation),node('p',q.why))}
+  if(state.finished){
+   const correct=state.picks[q.no]===q.key,badge=node('strong',correct?'Benar':state.picks[q.no]==null?'Belum dijawab':'Salah');badge.className='cbt-review-badge '+(correct?'correct':'wrong');
+   const answer=node('p','Kunci '+String.fromCharCode(65+q.key)+(q.points?' · '+(correct?q.points:0)+' / '+q.points+' poin':''));answer.className='cbt-review-answer';
+   const translation=node('div','');translation.className='cbt-translation';translation.append(node('strong','Terjemahan'),node('p',q.translation));
+   const why=node('div','');why.className='cbt-explanation';why.append(node('strong','Pembahasan'),node('p',q.why));card.append(badge,answer,translation,why);
+  }
   panel.append(card);
  });
  const end=node('button',state.finished?'Kembali ke pilihan simulasi':'Selesai dan lihat hasil');end.className='btn';panel.append(end);
- end.onclick=()=>{if(state.finished){panel.hidden=true;exam=null;el('choices').hidden=false;el('choices').scrollIntoView();status('');if(state.set)refreshHistory(!!state.admin_test).catch(()=>{})}else complete(true)};
+ end.onclick=()=>{if(state.finished){panel.hidden=true;exam=null;el('choices').hidden=false;el('choices').scrollIntoView();status('');if(state.set)refreshLobby().catch(()=>{})}else complete(true)};
  el('choices').hidden=true;panel.scrollIntoView();
+}
+function updateProgress(state){
+ if(exam!==state||state.finished)return;
+ el('progress').textContent=Object.keys(state.picks).length+' dari '+state.items.length+' jawaban tersimpan';
+ panel.querySelectorAll('.cbt-jump-grid a').forEach(a=>a.dataset.saved=String(state.picks[a.dataset.no]!=null));
 }
 function save(no,choice,card){
  const state=exam;if(!state||state.finished)return;
- if(!state.set){state.picks[no]=choice;return}
+ if(!state.set){state.picks[no]=choice;updateProgress(state);return}
  card.disabled=true;
  pending=pending.then(async()=>{
   if(state!==exam)return;
   try{
    const response=await rpc(examRpc(state.admin_test),{p_set:state.set,p_action:'save',p_id:state.id,p_no:no,p_choice:choice});
    if(state!==exam)return;
-   state.picks=response.picks;
+   state.picks=response.picks;updateProgress(state);
    if(response.finished)show({...state,...response});
    status('');
   }catch(e){status('Jawaban belum tersimpan. Pilih kembali setelah koneksi pulih.');card.querySelectorAll('input').forEach((v,j)=>v.checked=state.picks[no]===j)}
@@ -83,37 +141,73 @@ async function complete(ask){
  finally{saving=false}
 }
 el('demo').onclick=()=>show({set:0,title:'Demo CBT Restoran',items:demoItems,picks:{},finished:false,deadline:new Date(Date.now()+420000).toISOString()});
-async function openSet(test){
- const select=el(test?'adminSets':'sets'), start=el(test?'adminStart':'start');
- const set=Number(select.value),title=select.selectedOptions[0].textContent,actor=accountId;
- start.disabled=true;
- try{
-  const state=await rpc(examRpc(test),{p_set:set,p_action:'start'});
-  if(actor && actor===accountId){show({...state,set,title});status('')}
- }catch(e){status(e.message)}finally{start.disabled=false}
+const packages = [6,7,8,9,10];
+function packageTitle(set){
+ return packages.includes(set) ? 'Simulasi TG2 Restoran Paket '+String(set-5).padStart(2,'0') : 'Latihan buku · Set '+set;
 }
-el('start').onclick=()=>openSet(false);
-el('adminStart').onclick=()=>openSet(true);
-async function refreshHistory(test){
- const box=el(test?'adminHistory':'history'),actor=accountId;
- const rows=await rpc(test?'restaurant_admin_history':'restaurant_history');
- if(actor!==accountId)return;
- box.replaceChildren();if(!rows.length)return;
- box.append(node('h3',test?'Riwayat uji admin':'Riwayat latihan'));
- for(const row of rows){
-  const title=el('sets').querySelector('option[value="'+row.set_no+'"]').textContent;
-  const btn=node('button',(row.finished?'Hasil':'Lanjutkan')+' · '+title+' · '+new Date(Date.parse(row.deadline)-4200000).toLocaleDateString('id-ID'));
-  btn.type='button';btn.className='btn';box.append(btn);
-  btn.onclick=async()=>{try{const state=await rpc(examRpc(test),{p_set:row.set_no,p_action:'read',p_id:row.id});if(accountId===actor)show({...state,set:row.set_no,title})}catch(e){status(e.message)}};
+let access={active:false,admin:false}, testMode=false, selected=null, opening=false, lobbyVersion=0;
+function sectionButton(label,action,outline=false){
+ const b=node('button',label);b.type='button';b.className=outline?'btn outline':'btn';b.onclick=action;return b;
+}
+function paintLobby(rows){
+ const list=el('packages'), history=el('history');
+ list.replaceChildren();history.replaceChildren();
+ el('lobbyHeading').textContent=testMode?'Pilih simulasi untuk uji admin':'Pilih simulasi ujian';
+ for(const set of packages){
+  const running=rows.find(r=>r.set_no===set&&!r.finished);
+  const card=node('article','');card.className='cbt-lobby-card';
+  const meta=node('div','');meta.className='cbt-meta';
+  for(const item of ['55 soal','70 menit','250 poin'])meta.append(node('span',item));
+  card.append(node('h3',packageTitle(set)),meta,node('p','35 soal teori dan 20 soal praktik. Lulus mulai 163 poin.'));
+  card.append(sectionButton(running?(testMode?'Lanjutkan uji admin':'Lanjutkan ujian'):(testMode?'Mulai uji admin':'Mulai simulasi'),()=>{
+   if(running){openSession(set,running.id);return}
+   selected={set,test:testMode,actor:accountId};el('startName').textContent=packageTitle(set);
+   el('confirmStart').textContent=testMode?'Mulai uji admin':'Mulai ujian';el('startDialog').showModal();
+  }));list.append(card);
  }
+ history.append(node('h3',testMode?'Riwayat uji admin':'Riwayat ujian'));
+ if(!rows.length){history.append(node('p','Hasil ujian Anda akan muncul di sini.'));return}
+ const ul=node('ul','');ul.className='cbt-history-list';
+ for(const r of rows){
+  const li=node('li',''), detail=node('div','');
+  detail.append(node('strong',packageTitle(r.set_no)),node('small',(r.finished?'Selesai':'Sedang dikerjakan')+' · '+new Date(Date.parse(r.deadline)-4200000).toLocaleDateString('id-ID')));
+  li.append(detail,sectionButton(r.finished?'Lihat pembahasan':'Lanjutkan',()=>openSession(r.set_no,r.id),true));ul.append(li);
+ }
+ history.append(ul);
 }
+async function refreshLobby(){
+ const version=++lobbyVersion,actor=accountId;
+ if(!actor||(!access.active&&!access.admin))return;
+ const rows=await rpc(testMode?'restaurant_admin_history':'restaurant_history');
+ if(version===lobbyVersion&&actor===accountId)paintLobby(rows);
+}
+async function openSession(set,id=null){
+ if(opening)return;
+ const actor=accountId,test=testMode;
+ opening=true;
+ try{
+  const args={p_set:set,p_action:id?'read':'start'};
+  if(id)args.p_id=id;
+  const state=await rpc(examRpc(test),args);
+  if(actor && actor===accountId && test===testMode){show({...state,set,title:packageTitle(set)});status('')}
+ }catch(e){status(e.message)}finally{opening=false}
+}
+el('confirmStart').onclick=()=>{
+ const request=selected;el('startDialog').close();
+ if(request&&request.actor===accountId&&request.test===testMode)openSession(request.set);
+};
+el('cancelStart').onclick=()=>el('startDialog').close();
+el('examMode').onchange=()=>{testMode=el('examMode').value==='admin';el('packages').replaceChildren();el('history').replaceChildren();refreshLobby().catch(e=>status(e.message))};
 function leavePremium(){
  if(!exam?.set)return;
  clearInterval(timer);panel.replaceChildren();panel.hidden=true;exam=null;el('choices').hidden=false;
 }
 function conceal(){
- el('member').hidden=el('adminForm').hidden=el('adminTrial').hidden=true;
- el('history').replaceChildren();el('adminHistory').replaceChildren();leavePremium();
+ ++lobbyVersion;access={active:false,admin:false};testMode=false;
+ el('lobby').hidden=el('adminForm').hidden=true;el('purchase').hidden=false;
+ el('history').replaceChildren();el('packages').replaceChildren();
+ if(el('startDialog').open)el('startDialog').close();
+ leavePremium();
 }
 async function gate(){
  if(!window.supabase){status('Layanan akun belum termuat. Muat ulang untuk mengakses CBT Premium.');return}
@@ -129,11 +223,15 @@ async function gate(){
  if(actor!==accountId){conceal();accountId=actor}
  el('signin').hidden=!!actor;
  if(!actor){conceal();el('accessMessage').textContent='Masuk dengan akun yang didaftarkan saat memesan paket Restoran.';return}
- const access=await rpc('restaurant_access');if(ticket!==gateVersion)return;
- el('member').hidden=!access.active;el('adminForm').hidden=el('adminTrial').hidden=!access.admin;
+ const next=await rpc('restaurant_access');if(ticket!==gateVersion)return;
+ const changed=next.admin!==access.admin||next.active!==access.active;access=next;
+ if(changed)testMode=access.admin;
+ const allowed=access.active||access.admin;
+ el('lobby').hidden=!allowed;el('purchase').hidden=allowed;el('adminForm').hidden=!access.admin;
+ el('modeControl').hidden=!(access.active&&access.admin);el('examMode').value=testMode?'admin':'member';
  if(exam?.set && !(exam.admin_test?access.admin:access.active))leavePremium();
- el('accessMessage').textContent=access.active?'Paket Restoran aktif. Pilih latihan untuk memulai atau melanjutkan.':access.admin?'Akun admin aktif. Pilih paket di bagian Uji CBT sebagai admin.':'Akun sudah masuk. Pesan paket Restoran, lalu konfirmasikan pembayaran kepada admin.';
- await Promise.all([access.active&&refreshHistory(false),access.admin&&refreshHistory(true)]);
+ if(!allowed){el('packages').replaceChildren();el('history').replaceChildren();el('accessMessage').textContent='Akun sudah masuk. Pesan paket Restoran, lalu konfirmasikan pembayaran kepada admin.'}
+ if(allowed)await refreshLobby();
 }
 function checkAccess(){gate().catch(()=>status('Akses akun belum dapat diperiksa. Muat ulang untuk mencoba kembali.'))}
 el('adminForm').onsubmit=async e=>{
