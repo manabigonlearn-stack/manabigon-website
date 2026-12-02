@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/simulasi-cbt-tg2-pm.html",
+      "destination": "/tg2-pengolahan-makanan.html"
+    }
+  ]
+}
