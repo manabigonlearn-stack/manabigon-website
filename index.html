@@ -94,6 +94,10 @@ header { position: relative; z-index: 5; }
 .sakura > span { position: absolute; top: -26px; left: var(--x); height: calc(100% + 52px); animation: sakura-fall var(--duration) linear var(--delay) infinite; }
 .sakura i { display: block; width: 10px; height: 15px; border-radius: 80% 10% 75% 28%; background: linear-gradient(135deg,#fff0f4,#eda7bc); opacity: .75; animation: sakura-drift 3.6s ease-in-out var(--delay) infinite alternate; }
 .sakura .flower { width: 22px; height: 22px; background: none; color: #ffd3df; font: normal 22px/1 Georgia,serif; }
+.sakura .momiji, .sakura .snowflake { width: auto; height: auto; background: none; font: normal 19px/1 "Apple Color Emoji","Segoe UI Emoji",sans-serif; }
+.sakura .momiji { animation-duration: 4.5s; }
+.sakura .snowflake { font-size: 15px; animation-duration: 6s; }
+@media (max-width: 600px) { .sakura .wide-only { display: none; } }
 @keyframes sakura-fall { to { transform: translateY(100%); } }
 @keyframes sakura-drift { from { transform: translateX(-12px) rotate(-35deg); } to { transform: translateX(16px) rotate(65deg); } }
 @media (prefers-reduced-motion: reduce) { .sakura { display: none; } }
@@ -111,6 +115,10 @@ header { position: relative; z-index: 5; }
   <span style="--x:32%; --duration:10s; --delay:-8s"><i></i></span>
   <span style="--x:64%; --duration:14s; --delay:-6s"><i></i></span>
   <span style="--x:91%; --duration:11s; --delay:-2s"><i class="flower">✿</i></span>
+  <span style="--x:19%; --duration:13s; --delay:-7s"><i class="momiji">🍁</i></span>
+  <span style="--x:76%; --duration:16s; --delay:-12s"><i class="snowflake">❄️</i></span>
+  <span class="wide-only" style="--x:47%; --duration:15s; --delay:-3s"><i class="snowflake">❄️</i></span>
+  <span class="wide-only" style="--x:56%; --duration:12s; --delay:-10s"><i class="momiji">🍁</i></span>
 </div><div class="wrap"><h1><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1><p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p></div></section><section class="wrap catalog" id="jalur-belajar"><h2>Pilih program belajar</h2><div class="grid"><a class="entry" href="/jlpt.html"><div><small lang="ja">日本語能力試験</small><h3>JLPT</h3><p>Persiapan ujian bahasa Jepang</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-pengolahan-makanan.html"><div><small lang="ja">飲食料品製造業</small><h3>TG2 Pengolahan Makanan dan Minuman</h3><p>Modul, bank soal, CBT, dan kelas online</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-restoran.html"><div><small lang="ja">外食業</small><h3>TG2 Restoran</h3><p>Buku latihan soal restoran</p></div><b aria-hidden="true">→</b></a>
