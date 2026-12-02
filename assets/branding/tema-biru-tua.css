@@ -3,16 +3,18 @@
   --brand-size: 208px;
   --brand-inset: 10px;
   --brand-header-height: 73px;
-  --site-bg: #0a1e39;
+  --site-bg: #fff;
   --site-header: #fff;
   --header-ink: #0c2443;
-  --site-panel: #132f51;
-  --site-line: #395571;
-  --site-text: #f5f8fc;
-  --site-muted: #ccd8e7;
-  --site-accent: #ffa6b7;
+  --site-panel: #fff;
+  --site-line: #d7d7d7;
+  --site-text: #151515;
+  --site-muted: #454545;
+  --site-accent: #a50c31;
 }
 body { background: var(--site-bg); }
+.hero, .academy-home { background: linear-gradient(140deg, #01040d, #000002); color: #fff; }
+.hero p, .academy-copy p, .academy-copy .academy-name { color: #e4e4e4; }
 header, header.top { background: var(--site-header); color: var(--header-ink); border-bottom-color: #dbe2ea; }
 header .bar, header.top > .wrap { min-height: calc(var(--brand-header-height) - 1px); height: auto; padding-block: var(--brand-inset); }
 header .wrap > .brand { width: var(--brand-size); min-width: 0; flex: 0 1 var(--brand-size); }
@@ -29,7 +31,7 @@ header .brand .brand-logo {
 header.top .nav, header.top .menu { background: var(--site-header); color: var(--header-ink); }
 header.top .nav a:hover, header .bar nav a:not(.account):hover { color: #a50c31; }
 header .brand:focus-visible, header nav a:focus-visible, header button:focus-visible { outline: 3px solid #174f91; outline-offset: 3px; }
-.catalog .entry:focus-visible { outline: 3px solid #ffc2ce; outline-offset: 3px; }
+.catalog .entry:focus-visible { outline: 3px solid #a50c31; outline-offset: 3px; }
 
 .catalog, .detail { color: var(--site-text); }
 .catalog .entry, .detail ul { background: var(--site-panel); border-color: var(--site-line); color: var(--site-text); }
@@ -38,7 +40,10 @@ header .brand:focus-visible, header nav a:focus-visible, header button:focus-vis
 .catalog .entry b { color: var(--site-accent); }
 footer, footer.footer { color: var(--site-muted); border-color: var(--site-line); }
 
-.section.academy { background: #102a49; }
+.section.academy, .price-card, .footer { background: #0c0c0c; }
+.section.academy .section-head, .section.academy .section-head h2 { color: #fff; }
+.section.academy .section-head p, .price-card p, footer.footer { color: #dedede; }
+.section.academy .section-head .eyebrow { color: #ffacbc; }
 .section-head, .account-grid > div:first-child > h2 { color: var(--site-text); }
 .section-head p, .account-grid > div:first-child > .muted { color: var(--site-muted); }
 .section-head .eyebrow, .account-grid > div:first-child > .eyebrow { color: var(--site-accent); }

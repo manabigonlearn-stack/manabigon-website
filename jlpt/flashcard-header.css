@@ -5,3 +5,10 @@ header { background: #fff; color: #0c2443; border-bottom: 1px solid #dbe2ea; }
 .bar a:focus-visible { outline:3px solid #174f91; outline-offset:3px; }
 .bar img { display: block; width: clamp(120px, 42vw, 208px); height: auto; aspect-ratio: 960 / 170; }
 .bar b { display: none; }
+
+/* Shared practice palette across the five JLPT levels. */
+html:root { background: #0c0c0c; color: #fafafa; }
+body details.flash, body .picker { background: #181818; border-color: #494949; }
+body details.flash > summary:hover, body .tiles a:hover, body .range-list a:hover { background: #303030; }
+body .example, body .tiles a { background: #222; border-color: #494949; }
+body .range-list a[aria-current="page"] { background: #383838; border-color: #bbb; }
