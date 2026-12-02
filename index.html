@@ -9,6 +9,16 @@ function openLegacyLink(){
 openLegacyLink();
 window.addEventListener('hashchange',openLegacyLink);
 </script><link rel="stylesheet" href="/program-belajar.css"><style>
+header { position: relative; z-index: 5; }
+.home-actions { display:flex; align-items:center; gap:clamp(.25rem,2vw,1rem); flex:none; }
+.home-actions .account { text-decoration:none; font-weight:700; white-space:nowrap; }
+.home-menu summary { display:grid; place-items:center; width:44px; height:44px; cursor:pointer; list-style:none; color:#102443; font:700 1.65rem/1 system-ui,sans-serif; }
+.home-menu summary::-webkit-details-marker { display:none; }
+.home-menu summary:focus-visible { outline:3px solid #174f91; outline-offset:1px; }
+.home-menu nav { position:absolute; inset:100% 0 auto; display:grid; justify-content:stretch; gap:0; background:white; color:#102443; border-block:1px solid #dbe2ea; box-shadow:0 8px 18px #10244312; padding:.4rem max(5%,calc((100% - 1080px)/2)); max-height:70dvh; overflow:auto; }
+.home-menu:not([open]) nav, .home-menu a[hidden] { display:none; }
+.home-menu nav a { display:flex; align-items:center; min-height:44px; }
+
 .footer {
   display: block;
   padding: 28px 0;
@@ -115,7 +125,9 @@ window.addEventListener('hashchange',openLegacyLink);
 @media (max-width: 800px) {
   .footer { padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px)); }
 }
-</style><link rel="stylesheet" href="/assets/branding/tema-biru-tua.css?v=logo-bulat"></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/tg2-pengolahan-makanan.html#akun">Akun saya</a></nav></div></header><main id="home"><section class="hero"><div class="wrap"><h1><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1><p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p></div></section><section class="wrap catalog" id="jalur-belajar"><h2>Pilih program belajar</h2><div class="grid"><a class="entry" href="/jlpt.html"><div><small lang="ja">日本語能力試験</small><h3>JLPT</h3><p>Persiapan ujian bahasa Jepang</p></div><b aria-hidden="true">→</b></a>
+</style><link rel="stylesheet" href="/assets/branding/tema-biru-tua.css?v=logo-bulat"></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><div class="home-actions"><a class="account" href="/tg2-pengolahan-makanan.html#akun">Akun saya</a>
+<details class="home-menu"><summary aria-label="Menu navigasi utama"><span aria-hidden="true">☰</span></summary>
+<nav aria-label="Navigasi utama"><a href="/#home">Beranda</a><a href="/#jalur-belajar">Program</a><a href="/tg2-pengolahan-makanan.html#belajar">Pratinjau TG2 PM</a><a href="/tg2-pengolahan-makanan.html#kelas">Kelas TG2 PM</a><a href="/tg2-pengolahan-makanan.html#faq">FAQ</a><a href="/#kontak">Kontak</a><a id="home-admin" href="/tg2-pengolahan-makanan.html#adminPanel" hidden>Panel admin</a></nav></details></div></div></header><main id="home"><section class="hero"><div class="wrap"><h1><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1><p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p></div></section><section class="wrap catalog" id="jalur-belajar"><h2>Pilih program belajar</h2><div class="grid"><a class="entry" href="/jlpt.html"><div><small lang="ja">日本語能力試験</small><h3>JLPT</h3><p>Persiapan ujian bahasa Jepang</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-pengolahan-makanan.html"><div><small lang="ja">飲食料品製造業</small><h3>TG2 Pengolahan Makanan dan Minuman</h3><p>Modul, bank soal, CBT, dan kelas online</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-restoran.html"><div><small lang="ja">外食業</small><h3>TG2 Restoran</h3><p>Buku latihan soal restoran</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-konstruksi.html"><div><small lang="ja">建設</small><h3>TG2 Konstruksi</h3><p>Buku latihan soal konstruksi</p></div><b aria-hidden="true">→</b></a>
@@ -146,6 +158,46 @@ if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-
   }, { threshold: 0.12 });
   document.querySelectorAll('#jalur-belajar .entry').forEach(card => observer.observe(card));
 }
+
+
+const homeMenu = document.querySelector('.home-menu');
+const adminLink = document.getElementById('home-admin');
+let accountClient;
+let menuRevision = 0;
+async function updateAdminLink() {
+  const revision = ++menuRevision;
+  adminLink.hidden = true;
+  if (!homeMenu.open) return;
+  try {
+    if (!localStorage.getItem('sb-fsmkqbctsmjuxmegsutt-auth-token')) return;
+    if (!accountClient) {
+      accountClient = import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm').then(({createClient}) => {
+        const device = localStorage.getItem('manabigon-cbt-device-v1');
+        return createClient('https://fsmkqbctsmjuxmegsutt.supabase.co', 'sb_publishable_WiQ1L5L9kie0zQR7HBfsCg_n4dvOkHI', {
+          global: {headers: device ? {'x-manabigon-device': device} : {}},
+          auth: {detectSessionInUrl:false}
+        });
+      }).catch(error => { accountClient = undefined; throw error; });
+    }
+    const client = await accountClient;
+    const {data, error} = await client.rpc('cbt_admin_status');
+    if (revision === menuRevision && homeMenu.open) adminLink.hidden = Boolean(error) || data?.is_admin !== true;
+  } catch { /* The public navigation works without account services. */ }
+}
+homeMenu.addEventListener('toggle', updateAdminLink);
+homeMenu.addEventListener('click', event => {
+  if (event.target.closest('a')) homeMenu.open = false;
+});
+document.addEventListener('click', event => {
+  if (!homeMenu.contains(event.target)) homeMenu.open = false;
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && homeMenu.open) {
+    homeMenu.open = false;
+    homeMenu.querySelector('summary').focus();
+  }
+});
+window.addEventListener('pageshow', () => { homeMenu.open = false; });
 
 const whatsappMenu = document.querySelector('.whatsapp-float');
 document.addEventListener('click', event => {
