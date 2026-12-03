@@ -30,7 +30,6 @@ header { position: relative; z-index: 5; }
 .home-menu nav[hidden] { display:none; }
 .home-menu nav a { display:flex; align-items:center; min-height:44px; }
 
-.hero { overflow:hidden; background:linear-gradient(116deg,#081f3f 8%,#0b315e 73%,#102b55); }
 .hero h1 > span { display:block; }
 .headline-word { display:inline-block; white-space:nowrap; }
 @media(prefers-reduced-motion:no-preference){
@@ -88,8 +87,6 @@ header { position: relative; z-index: 5; }
 }
 
 </style><link rel="stylesheet" href="/assets/branding/tema-biru-tua.css?v=logo-bulat"><link rel="stylesheet" href="/assets/branding/footer.css"><noscript><style>.home-menu .menu-toggle{display:none}.home-menu nav[hidden]{display:flex;position:static;flex-wrap:wrap;padding:0;gap:.6rem;box-shadow:none;border:0}header .bar{flex-wrap:wrap}.home-actions{flex-wrap:wrap;max-width:100%}</style></noscript><style>
-.hero { position: relative; isolation: isolate; }
-.hero > .wrap { position: relative; z-index: 1; }
 .sakura { position: absolute; inset: 0; overflow: hidden; pointer-events: none; user-select: none; }
 .sakura > span { position: absolute; top: -26px; left: var(--x); height: calc(100% + 52px); animation: sakura-fall var(--duration) linear var(--delay) infinite; }
 .sakura i { display: block; width: 10px; height: 15px; border-radius: 80% 10% 75% 28%; background: linear-gradient(135deg,#fff0f4,#eda7bc); opacity: .75; animation: sakura-drift 3.6s ease-in-out var(--delay) infinite alternate; }
@@ -103,14 +100,7 @@ header { position: relative; z-index: 5; }
 @media (prefers-reduced-motion: reduce) { .sakura { display: none; } }
 </style>
 <link rel="stylesheet" href="/assets/branding/program-catalog.css">
-<style>
-.hero { --portrait-size:min(32vw,21rem); box-sizing:border-box; min-height:calc(var(--portrait-size) + 1.5rem); display:grid; align-items:center; }
-.hero-layout { box-sizing:border-box; padding-left:var(--portrait-size); }
-.hero > .hero-portrait { position:absolute; left:0; bottom:0; width:var(--portrait-size); height:auto; display:block; }
-@media(max-width:640px) {
-  .hero .hero-layout h1 {font-size:clamp(1.5rem,6.4vw,2.5rem)}
-}
-</style>
+<link rel="stylesheet" href="/assets/branding/home-hero.css">
 </head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><div class="home-actions"><a class="account" href="/akun-cbt.html">Akun saya</a>
 <div class="home-menu"><button type="button" class="menu-toggle" aria-label="Buka menu" aria-controls="home-navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button>
 <nav hidden id="home-navigation" aria-label="Navigasi utama">
@@ -119,7 +109,13 @@ header { position: relative; z-index: 5; }
   <a href="/#jalur-belajar">Program</a>
   <a href="/faq.html">FAQ</a>
   <a href="/#kontak">Kontak</a>
-</nav></div></div></div></header><main id="home"><section class="hero"><div class="sakura" aria-hidden="true">
+</nav></div></div></div></header><main id="home"><section class="hero home-hero" aria-labelledby="hero-title">
+  <div class="hero-stage">
+    <div class="hero-art" aria-hidden="true">
+      <i class="hero-waves"></i><i class="hero-cloud"></i>
+      <i class="hero-blossoms"></i><i class="hero-mountain"></i>
+    </div>
+    <div class="sakura" aria-hidden="true">
   <span style="--x:7%; --duration:12s; --delay:-3s"><i class="flower">✿</i></span>
   <span style="--x:32%; --duration:10s; --delay:-8s"><i></i></span>
   <span style="--x:64%; --duration:14s; --delay:-6s"><i></i></span>
@@ -128,7 +124,14 @@ header { position: relative; z-index: 5; }
   <span style="--x:76%; --duration:16s; --delay:-12s"><i class="snowflake">❄️</i></span>
   <span class="wide-only" style="--x:47%; --duration:15s; --delay:-3s"><i class="snowflake">❄️</i></span>
   <span class="wide-only" style="--x:56%; --duration:12s; --delay:-10s"><i class="momiji">🍁</i></span>
-</div><div class="wrap hero-layout"><h1><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1><p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p></div><img class="hero-portrait" src="/assets/branding/potret-kiri.webp" width="800" height="800" alt="Potret MANABIGON" fetchpriority="high"></section><section id="jalur-belajar" class="catalog program-catalog" aria-labelledby="judul-program">
+</div>
+    <div class="hero-layout">
+      <h1 id="hero-title"><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1>
+      <p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p>
+    </div>
+    <img class="hero-portrait" src="/assets/branding/potret-kiri.webp" width="800" height="800" alt="Potret MANABIGON" fetchpriority="high">
+  </div>
+</section><section id="jalur-belajar" class="catalog program-catalog" aria-labelledby="judul-program">
   <svg class="catalog-wave" viewBox="0 0 270 135" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#waves"/></svg>
   <svg class="catalog-blossom" viewBox="0 0 162 116" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#blossoms"/></svg>
   <svg class="catalog-wave lower" viewBox="0 0 270 135" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#waves"/></svg>
