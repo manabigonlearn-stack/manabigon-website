@@ -3,19 +3,20 @@
   --brand-size: 208px;
   --brand-inset: 10px;
   --brand-header-height: 73px;
-  --site-bg: #fff;
-  --site-header: #fff;
+  --site-bg: #fcf8f0;
+  --site-inset: #f6eddf;
+  --site-header: var(--site-bg);
   --header-ink: #0c2443;
-  --site-panel: #fff;
-  --site-line: #d7d7d7;
-  --site-text: #151515;
-  --site-muted: #454545;
+  --site-panel: #fffaf1;
+  --site-line: #d7c4a5;
+  --site-text: #15253e;
+  --site-muted: #514b45;
   --site-accent: #a50c31;
 }
-body { background: var(--site-bg); }
-.hero, .academy-home { background: linear-gradient(140deg, #01040d, #000002); color: #fff; }
-.hero p, .academy-copy p, .academy-copy .academy-name { color: #e4e4e4; }
-header, header.top { background: var(--site-header); color: var(--header-ink); border-bottom-color: #dbe2ea; }
+body { background: var(--site-bg); color: var(--site-text); }
+.hero, .academy-home { background: linear-gradient(125deg, var(--site-panel), var(--site-inset)); color: var(--site-text); }
+.hero p, .academy-copy p, .academy-copy .academy-name { color: var(--site-muted); }
+header, header.top { background: var(--site-header); color: var(--header-ink); border-bottom-color: var(--site-line); }
 header .bar, header.top > .wrap { min-height: calc(var(--brand-header-height) - 1px); height: auto; padding-block: var(--brand-inset); }
 header .wrap > .brand { width: var(--brand-size); min-width: 0; flex: 0 1 var(--brand-size); }
 header .brand .brand-logo {
@@ -23,12 +24,12 @@ header .brand .brand-logo {
   width: 100%;
   height: auto;
   aspect-ratio: 960 / 170;
-  mix-blend-mode: normal;
+  mix-blend-mode: multiply;
 }
 @media (max-width: 640px) {
   :root { --brand-size: clamp(116px, 39vw, 180px); --brand-inset: 8px; --brand-header-height: 65px; }
 }
-header.top .nav, header.top .menu { background: var(--site-header); color: var(--header-ink); }
+header.top .nav, header.top .menu, .home-menu nav { background: var(--site-header); color: var(--header-ink); }
 header.top .nav a:hover, header .bar nav a:not(.account):hover { color: #a50c31; }
 header .brand:focus-visible, header nav a:focus-visible, header button:focus-visible { outline: 3px solid #174f91; outline-offset: 3px; }
 .catalog .entry:focus-visible { outline: 3px solid #a50c31; outline-offset: 3px; }
@@ -40,14 +41,25 @@ header .brand:focus-visible, header nav a:focus-visible, header button:focus-vis
 .catalog .entry b { color: var(--site-accent); }
 footer, footer.footer { color: var(--site-muted); border-color: var(--site-line); }
 
-.section.academy, .price-card, .footer { background: #0c0c0c; }
-.section.academy .section-head, .section.academy .section-head h2 { color: #fff; }
-.section.academy .section-head p, .price-card p, footer.footer { color: #dedede; }
-.section.academy .section-head .eyebrow { color: #ffacbc; }
+.section.academy { background: var(--site-inset); }
+.price-card { background: var(--site-panel); color: var(--site-text); border: 1px solid var(--site-line); }
+.section.academy .section-head, .section.academy .section-head h2 { color: var(--site-text); }
+.section.academy .section-head p, .price-card p { color: var(--site-muted); }
+.section.academy .section-head .eyebrow, .price-card .eyebrow, .checklist div::before { color: var(--site-accent); }
 .section-head, .account-grid > div:first-child > h2 { color: var(--site-text); }
 .section-head p, .account-grid > div:first-child > .muted { color: var(--site-muted); }
 .section-head .eyebrow, .account-grid > div:first-child > .eyebrow { color: var(--site-accent); }
-.cbt-section > .wrap { padding: clamp(12px, 2.5vw, 28px); border-radius: 16px; background: #f3f6fb; }
+.cbt-section > .wrap { padding: clamp(12px, 2.5vw, 28px); border-radius: 16px; background: var(--site-inset); }
 .cbt-heading { color: var(--ink); }
 .cbt-heading .muted { color: var(--muted); }
 .cbt-heading .eyebrow { color: #a41c39; }
+
+
+.hero .back, .academy-copy h1 { color: var(--site-text); }
+.hero small { color: var(--site-muted); }
+main.faq-page details { background: var(--site-panel); border-color: var(--site-line); }
+.portal input:not([type="checkbox"]), .portal select, .portal .tabs button:not([aria-pressed="true"]), .portal .secondary {
+  background-color: var(--site-panel);
+  border-color: var(--site-line);
+}
+.kanji-directory-surface { background: #fff; }
