@@ -1,0 +1,98 @@
+.kanji-grid {
+  --gap: clamp(.65rem, 1.4vw, 1.1rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap);
+}
+.kanji-card {
+  --level-art: url("/assets/jlpt/kanji-levels.webp");
+  position: relative;
+  isolation: isolate;
+  flex: 0 0 calc((100% - 4 * var(--gap)) / 5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding-bottom: clamp(.9rem, 1.25vw, 1.15rem);
+  overflow: hidden;
+  border: 1px solid #e9e3e5;
+  border-radius: clamp(.95rem, 1.7vw, 1.45rem);
+  background: linear-gradient(180deg, var(--tint), #fff 72%, var(--tint));
+  box-shadow: 0 6px 18px #44202c14, 0 1px 3px #44202c0c;
+  text-align: center;
+  text-decoration: none;
+  color: #181419;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s;
+}
+#latihan-n5 { --pos: 0%; --tint: #fff5f6; --accent: #a21031; }
+#latihan-n4 { --pos: 25%; --tint: #fff6ef; --accent: #b34a04; }
+#latihan-n3 { --pos: 50%; --tint: #f5f8ef; --accent: #397328; }
+#latihan-n2 { --pos: 75%; --tint: #eff7ff; --accent: #166aa2; }
+#latihan-n1 { --pos: 100%; --tint: #f9f4fc; --accent: #743099; }
+.kanji-art, .kanji-card::after {
+  display: block;
+  width: 100%;
+  background-image: var(--level-art);
+  background-repeat: no-repeat;
+}
+.kanji-art {
+  aspect-ratio: 232 / 128;
+  background-size: 500% 135.9375%;
+  background-position: var(--pos) top;
+  mask-image: linear-gradient(#000 92%, transparent);
+}
+.kanji-card::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  inset-inline: 0;
+  z-index: -1;
+  aspect-ratio: 232 / 46;
+  background-size: 500% 378.261%;
+  background-position: var(--pos) bottom;
+  mask-image: linear-gradient(to right, #000 18%, transparent 40% 60%, #000 82%);
+  pointer-events: none;
+}
+.kanji-card h3 {
+  margin: .15rem .25rem .65rem;
+  font-size: clamp(1rem, 1.45vw, 1.22rem);
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  font-weight: 750;
+}
+.kanji-card h3 span { display: block; }
+.kanji-arrow {
+  margin-top: auto;
+  display: grid;
+  place-items: center;
+  width: 1.85rem;
+  height: 1.85rem;
+  border-radius: 50%;
+  background: #a21031;
+  color: #fff;
+  font: 700 1.15rem/1 system-ui,sans-serif;
+}
+.kanji-description {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.kanji-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (hover: hover) {
+  .kanji-card:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: 0 10px 24px #44202c22; }
+}
+@media (max-width: 59rem) {
+  .kanji-card { flex-basis: calc((100% - 2 * var(--gap)) / 3); }
+}
+@media (max-width: 38rem) {
+  .kanji-card { flex-basis: calc((100% - var(--gap)) / 2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kanji-card { transition: none; }
+  .kanji-card:hover { transform: none; }
+}
