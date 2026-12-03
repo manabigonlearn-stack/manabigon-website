@@ -14,7 +14,7 @@
 function openLegacyLink(){
  const hash=location.hash;
  const params=new URLSearchParams(location.search);
- if((hash && !['#home','#jalur-belajar','#kontak'].includes(hash)) || ['code','error','token_hash'].some(key=>params.has(key))){
+ if((hash && !['#home','#jalur-belajar','#bidang-tg2','#kontak'].includes(hash)) || ['code','error','token_hash'].some(key=>params.has(key))){
  location.replace('/tg2-pengolahan-makanan.html'+location.search+hash);
  }
 }
@@ -108,7 +108,8 @@ header { position: relative; z-index: 5; }
 #jalur-belajar h2 { font-family: Georgia,"Times New Roman",serif; font-size: clamp(2rem,4.6vw,3.5rem); font-weight: 500; letter-spacing: -.04em; line-height: 1.08; margin: 0 0 1.5rem; color: #18263a; }
 #jalur-belajar .entry { --ink:#fff; --caption:#ddd; --mark:#ffc5cb; --ring:#666; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; border:1px solid #222; border-radius:16px; padding:clamp(1.15rem,2.5vw,1.65rem); background:#000; color:var(--ink); }
 #jalur-belajar .entry small { display:block; color:var(--mark); font-size:.76rem; letter-spacing:.065em; }
-#jalur-belajar .entry h3 { color:var(--ink); font-size:clamp(1.22rem,2vw,1.6rem); line-height:1.23; letter-spacing:-.025em; font-weight:650; margin:.45rem 0 .35rem; text-wrap:balance; }
+#jalur-belajar .tg2-group-heading { margin: 2rem 0 1rem; font-size: clamp(1.25rem,2vw,1.6rem); color: #18263a; }
+#jalur-belajar .entry h3, #jalur-belajar .entry h4 { color:var(--ink); font-size:clamp(1.22rem,2vw,1.6rem); line-height:1.23; letter-spacing:-.025em; font-weight:650; margin:.45rem 0 .35rem; text-wrap:balance; }
 #jalur-belajar .entry p { color:var(--caption); font-size:.95rem; line-height:1.5; }
 #jalur-belajar .entry b { display:grid; place-items:center; width:2.4rem; aspect-ratio:1; border:1px solid var(--ring); border-radius:50%; color:var(--mark); font:500 1.15rem/1 system-ui,sans-serif; }
 #jalur-belajar .entry:focus-visible { outline:3px solid #aa2846; outline-offset:3px; }
@@ -139,11 +140,23 @@ header { position: relative; z-index: 5; }
   <span style="--x:76%; --duration:16s; --delay:-12s"><i class="snowflake">❄️</i></span>
   <span class="wide-only" style="--x:47%; --duration:15s; --delay:-3s"><i class="snowflake">❄️</i></span>
   <span class="wide-only" style="--x:56%; --duration:12s; --delay:-10s"><i class="momiji">🍁</i></span>
-</div><div class="wrap hero-layout"><h1><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1><p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p></div><img class="hero-portrait" src="/assets/branding/potret-kiri.webp" width="800" height="800" alt="Potret MANABIGON" fetchpriority="high"></section><section class="wrap catalog" id="jalur-belajar"><h2>Pilih program belajar</h2><div class="grid"><a class="entry" href="/jlpt.html"><div><small lang="ja">日本語能力試験</small><h3>JLPT</h3><p>Persiapan ujian bahasa Jepang</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-pengolahan-makanan.html"><div><small lang="ja">飲食料品製造業</small><h3>TG2 Pengolahan Makanan dan Minuman</h3><p>Modul, bank soal, CBT, dan kelas online</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-restoran.html"><div><small lang="ja">外食業</small><h3>TG2 Restoran</h3><p>Buku latihan soal restoran</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-konstruksi.html"><div><small lang="ja">建設</small><h3>TG2 Konstruksi</h3><p>Buku latihan soal konstruksi</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-pertanian.html"><div><small lang="ja">農業</small><h3>TG2 Pertanian</h3><p>Modul pembelajaran pertanian</p></div><b aria-hidden="true">→</b></a></div></section></main><footer id="kontak" class="mb-footer">
+</div><div class="wrap hero-layout"><h1><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1><p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p></div><img class="hero-portrait" src="/assets/branding/potret-kiri.webp" width="800" height="800" alt="Potret MANABIGON" fetchpriority="high"></section><section class="wrap catalog" id="jalur-belajar">
+<h2>Pilih program belajar</h2>
+<a class="entry" href="/jlpt.html"><div><small lang="ja">日本語能力試験</small><h3>JLPT</h3><p>Persiapan ujian bahasa Jepang</p></div><b aria-hidden="true">→</b></a>
+<h3 class="tg2-group-heading" id="bidang-tg2">11 bidang Tokutei Ginou 2</h3>
+<div class="grid" role="group" aria-labelledby="bidang-tg2">
+<a class="entry" href="/tg2-pengolahan-makanan.html"><div><small lang="ja">飲食料品製造業</small><h4>TG2 Pengolahan Makanan dan Minuman</h4><p>Modul, bank soal, CBT, dan kelas online</p></div><b aria-hidden="true">→</b></a>
+<a class="entry" href="/tg2-restoran.html"><div><small lang="ja">外食業</small><h4>TG2 Restoran</h4><p>Buku latihan soal dan simulasi CBT restoran</p></div><b aria-hidden="true">→</b></a>
+<a class="entry" href="/tg2-konstruksi.html"><div><small lang="ja">建設</small><h4>TG2 Konstruksi</h4><p>Buku latihan soal konstruksi</p></div><b aria-hidden="true">→</b></a>
+<a class="entry" href="/tg2-pertanian.html"><div><small lang="ja">農業</small><h4>TG2 Pertanian</h4><p>Modul pembelajaran pertanian</p></div><b aria-hidden="true">→</b></a>
+<a class="entry" href="/tg2-perikanan.html"><div><small lang="ja">漁業</small><h4>TG2 Perikanan</h4><p>Penangkapan ikan dan budi daya perairan</p></div><b aria-hidden="true">→</b></a>
+<a class="entry" href="/tg2-kebersihan-gedung.html"><div><small lang="ja">ビルクリーニング</small><h4>TG2 Kebersihan Gedung</h4><p>Pembersihan lantai, kaca, dan fasilitas gedung</p></div><b aria-hidden="true">→</b></a>
+<a class="entry" href="/tg2-manufaktur-produk-industri.html"><div><small lang="ja">工業製品製造業</small><h4>TG2 Manufaktur Produk Industri</h4><p>Produksi, perakitan, dan pemeriksaan produk</p></div><b aria-hidden="true">→</b></a>
+<a class="entry" href="/tg2-pembuatan-kapal.html"><div><small lang="ja">造船・舶用工業</small><h4>TG2 Pembuatan Kapal</h4><p>Pembuatan lambung dan perlengkapan kapal</p></div><b aria-hidden="true">→</b></a>
+<a class="entry" href="/tg2-perawatan-otomotif.html"><div><small lang="ja">自動車整備</small><h4>TG2 Perawatan Otomotif</h4><p>Pemeriksaan dan perawatan kendaraan</p></div><b aria-hidden="true">→</b></a>
+<a class="entry" href="/tg2-penerbangan.html"><div><small lang="ja">航空</small><h4>TG2 Penerbangan</h4><p>Layanan darat dan pemeliharaan pesawat</p></div><b aria-hidden="true">→</b></a>
+<a class="entry" href="/tg2-perhotelan.html"><div><small lang="ja">宿泊</small><h4>TG2 Perhotelan</h4><p>Layanan tamu, reservasi, dan kamar hotel</p></div><b aria-hidden="true">→</b></a>
+</div></section></main><footer id="kontak" class="mb-footer">
   <div class="mb-footer-inner">
     <div class="mb-social" role="navigation" aria-label="Media sosial MANABIGON">
       <a href="https://www.instagram.com/manabigonlearn/" target="_blank" rel="noopener noreferrer" aria-label="manabigonlearn di Instagram"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="/assets/branding/footer-social.svg#instagram"/></svg><span>manabigonlearn</span></a>
