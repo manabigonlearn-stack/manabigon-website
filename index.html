@@ -107,6 +107,10 @@ header { position: relative; z-index: 5; }
 #jalur-belajar { padding-block: clamp(2.5rem,6vw,5rem); }
 #jalur-belajar h2 { font-family: Georgia,"Times New Roman",serif; font-size: clamp(2rem,4.6vw,3.5rem); font-weight: 500; letter-spacing: -.04em; line-height: 1.08; margin: 0 0 1.5rem; color: #18263a; }
 #jalur-belajar .entry { --ink:#fff; --caption:#ddd; --mark:#ffc5cb; --ring:#666; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; border:1px solid #222; border-radius:16px; padding:clamp(1.15rem,2.5vw,1.65rem); background:#000; color:var(--ink); }
+#jalur-belajar .agriculture-links { display:grid; gap:2px; }
+#jalur-belajar .agriculture-links > :first-child { border-radius:16px 16px 4px 4px; }
+#jalur-belajar .livestock-link { border-radius:4px 4px 16px 16px; padding-block:.8rem; }
+#jalur-belajar .agriculture-links a:focus-visible { position:relative; z-index:1; }
 #jalur-belajar .entry small { display:block; color:var(--mark); font-size:.76rem; letter-spacing:.065em; }
 #jalur-belajar .tg2-group-heading { margin: 2rem 0 1rem; font-size: clamp(1.25rem,2vw,1.6rem); color: #18263a; }
 #jalur-belajar .entry h3, #jalur-belajar .entry h4 { color:var(--ink); font-size:clamp(1.22rem,2vw,1.6rem); line-height:1.23; letter-spacing:-.025em; font-weight:650; margin:.45rem 0 .35rem; text-wrap:balance; }
@@ -148,7 +152,10 @@ header { position: relative; z-index: 5; }
 <a class="entry" href="/tg2-pengolahan-makanan.html"><div><small lang="ja">飲食料品製造業</small><h4>TG2 Pengolahan Makanan dan Minuman</h4><p>Modul, bank soal, CBT, dan kelas online</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-restoran.html"><div><small lang="ja">外食業</small><h4>TG2 Restoran</h4><p>Buku latihan soal dan simulasi CBT restoran</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-konstruksi.html"><div><small lang="ja">建設</small><h4>TG2 Konstruksi</h4><p>Buku latihan soal konstruksi</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-pertanian.html"><div><small lang="ja">農業</small><h4>TG2 Pertanian</h4><p>Modul pembelajaran pertanian</p></div><b aria-hidden="true">→</b></a>
+<div class="agriculture-links" role="group" aria-label="Bidang pertanian">
+  <a class="entry" href="/tg2-pertanian.html"><div><small lang="ja">農業</small><h4>TG2 Pertanian</h4><p>Modul pembelajaran pertanian</p></div><b aria-hidden="true">→</b></a>
+  <a class="entry livestock-link" href="/tg2-peternakan.html"><div><small lang="ja">畜産農業</small><h4>TG2 Peternakan</h4></div><b aria-hidden="true">→</b></a>
+</div>
 <a class="entry" href="/tg2-perikanan.html"><div><small lang="ja">漁業</small><h4>TG2 Perikanan</h4><p>Penangkapan ikan dan budi daya perairan</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-kebersihan-gedung.html"><div><small lang="ja">ビルクリーニング</small><h4>TG2 Kebersihan Gedung</h4><p>Pembersihan lantai, kaca, dan fasilitas gedung</p></div><b aria-hidden="true">→</b></a>
 <a class="entry" href="/tg2-manufaktur-produk-industri.html"><div><small lang="ja">工業製品製造業</small><h4>TG2 Manufaktur Produk Industri</h4><p>Produksi, perakitan, dan pemeriksaan produk</p></div><b aria-hidden="true">→</b></a>
