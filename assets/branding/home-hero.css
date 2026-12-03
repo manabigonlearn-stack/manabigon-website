@@ -12,6 +12,7 @@
   position: relative;
   isolation: isolate;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   max-width: 96rem;
   min-height: min(51vw, 49rem);
@@ -77,6 +78,7 @@
 .hero-layout {
   position: relative;
   z-index: 1;
+  min-width: 0;
   margin: 0 4.5% 0 37%;
   padding-block: min(11.2vw, 10.75rem) min(12.7vw, 12.2rem);
 }
@@ -105,12 +107,69 @@
   margin-bottom: clamp(.65rem, 1.7vw, 1.6rem);
   background: #c79b58;
 }
+/* Keep each phrase in a single text node so the browser can shape and wrap its script. */
+.home-hero h1 > span { display: block; }
+.home-hero :is(h1, p) { overflow-wrap: anywhere; word-break: normal; }
+.home-hero :lang(ja) { line-break: strict; }
+.home-hero h1:lang(ja) { letter-spacing: normal; line-height: 1.28; }
+.home-hero h1:lang(my), .home-hero h1:lang(th) { letter-spacing: normal; }
+.home-hero h1:lang(my), .home-hero p:lang(my) {
+  font-family: "Myanmar Sangam MN", "Myanmar Text", "Noto Sans Myanmar", sans-serif;
+}
+.home-hero h1:lang(th), .home-hero p:lang(th) {
+  font-family: "Thonburi", "Leelawadee UI", "Noto Sans Thai", sans-serif;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home-hero h1 > span { animation: hero-title-in .38s ease-out backwards; }
+  .home-hero h1 > span + span { animation-delay: .08s; }
+  @keyframes hero-title-in { from { opacity: 0; transform: translateY(.12em); } }
+}
+
 @media (max-width: 40rem) {
-  .hero-stage { min-height: clamp(15rem, 66vw, 24rem); }
-  .hero-layout { margin-inline: 36% 3%; padding-block: clamp(2.8rem, 13vw, 5.2rem) clamp(4rem, 18vw, 6.65rem); }
-  .home-hero h1 { font-size: clamp(1.18rem, 6.2vw, 2.5rem); }
-  .home-hero .hero-layout p { margin-left: 11%; margin-right: 1%; font-size: clamp(.9rem, 2.65vw, 1.06rem); }
-  .home-hero .hero-portrait { left: .5%; width: 40.5%; }
-  .hero-cloud { width: 17%; top: 6%; left: 23%; }
-  .hero-mountain { width: 39%; }
+  .hero-stage {
+    --hero-gutter: clamp(1rem, 5vw, 1.75rem);
+    grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
+    column-gap: clamp(.65rem, 3vw, 1.2rem);
+    row-gap: clamp(.6rem, 2vw, 1rem);
+    min-height: 0;
+  }
+  .hero-layout { display: contents; }
+  .home-hero h1 {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    position: relative;
+    z-index: 1;
+    margin: clamp(2rem, 8vw, 3rem) var(--hero-gutter) 0;
+    font-size: clamp(1.5rem, 6.5vw, 2.3rem);
+    line-height: 1.2;
+    letter-spacing: -.02em;
+    text-wrap: balance;
+  }
+  .home-hero h1:lang(my) { line-height: 1.65; }
+  .home-hero h1:lang(th) { line-height: 1.42; }
+  .home-hero .hero-layout p {
+    grid-column: 2;
+    grid-row: 2;
+    position: relative;
+    z-index: 1;
+    max-width: 34ch;
+    margin: 0 var(--hero-gutter) clamp(1.75rem, 7vw, 3rem) 0;
+    font-size: clamp(1rem, 3.8vw, 1.125rem);
+    line-height: 1.55;
+    text-wrap: balance;
+  }
+  .home-hero .hero-layout p:lang(my) { line-height: 1.75; }
+  .home-hero .hero-layout p:lang(th) { line-height: 1.65; }
+  .hero-layout p::before { width: 3rem; margin-bottom: .55rem; }
+  .home-hero .hero-portrait {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: end;
+    position: static;
+    width: 100%;
+  }
+  .home-hero .sakura { inset: auto auto 0 0; width: 34%; height: 45%; }
+  .hero-cloud { top: 2%; left: 35%; width: 12%; }
+  .hero-blossoms { width: 23%; }
+  .hero-mountain { width: 24%; }
 }
