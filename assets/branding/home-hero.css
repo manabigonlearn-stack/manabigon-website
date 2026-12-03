@@ -84,23 +84,25 @@
 }
 .season-track {
   position: absolute;
-  top: -2rem;
-  left: var(--x);
-  width: clamp(1rem, 1.8vw, 1.8rem);
-  height: calc(100% + 4rem);
+  --motif-size: clamp(2.5rem, 3.8vw, 3.5rem);
+  --edge: calc(.7rem + var(--motif-size) * .2);
+  top: calc(-1.5 * var(--motif-size));
+  left: clamp(var(--edge), calc(var(--x) - var(--motif-size) / 2), calc(100% - var(--motif-size) - var(--edge)));
+  width: var(--motif-size);
+  height: calc(100% + 3 * var(--motif-size));
   animation: season-fall var(--fall) linear var(--offset) infinite;
 }
 .season-track svg {
   display: block;
   width: 100%;
   height: auto;
-  opacity: .67;
+  opacity: .96;
   animation: season-drift var(--sway, 4s) ease-in-out var(--offset) infinite alternate;
 }
 .season-track:nth-child(even) svg { animation-direction: alternate-reverse; }
 .season-track .season-momiji { --sway: 4.8s; }
-.season-track .season-leaf { --sway: 3.6s; width: 90%; }
-.season-track .season-snow { --sway: 6.5s; width: 86%; opacity: .76; }
+.season-track :is(.season-leaf, .season-autumn-leaves) { --sway: 3.6s; }
+.season-track .season-snow { --sway: 6.5s; }
 @keyframes season-fall {
   to { transform: translateY(100%); }
 }
@@ -145,7 +147,11 @@
 }
 /* Keep each phrase in a single text node so the browser can shape and wrap its script. */
 .home-hero h1 > span { display: block; }
-.home-hero :is(h1, p) { overflow-wrap: anywhere; word-break: normal; }
+.home-hero :is(h1, p) {
+  overflow-wrap: anywhere;
+  word-break: normal;
+  text-shadow: 0 0 3px #fcf4e9, 0 1px 2px #fcf4e9;
+}
 .home-hero :lang(ja) { line-break: strict; }
 .home-hero h1:lang(ja) { letter-spacing: normal; line-height: 1.28; }
 .home-hero h1:lang(my), .home-hero h1:lang(th) { letter-spacing: normal; }
@@ -204,6 +210,7 @@
     position: static;
     width: 100%;
   }
+  .season-track { --motif-size: clamp(2.125rem, 9vw, 2.625rem); }
   .season-wide { display: none; }
   .hero-cloud { top: 2%; left: 35%; width: 12%; }
   .hero-blossoms { width: 23%; }
