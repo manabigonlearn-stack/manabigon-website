@@ -307,6 +307,9 @@
     if(jlptLevel){activeBundles.add('kanji-'+jlptLevel);collectReadingGuides();}
     observe(document.head);observe(document.body);
     apply();choose(readLanguage(),false);
+    if (slot === bar && !document.documentElement.classList.contains('exam-page')) {
+      import('/assets/branding/header.js').then(({fitHeaderLinks}) => fitHeaderLinks(bar));
+    }
     window.addEventListener('storage',e=>{if(e.key===key)choose(readLanguage(),false);});
   }
   document.dispatchEvent(new Event('mb-language-ready'));

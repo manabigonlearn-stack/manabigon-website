@@ -1,8 +1,7 @@
+@import url("/assets/branding/header.css");
+
 /* MANABIGON site colors. Keep the learning and exam panels on light reading surfaces. */
 :root {
-  --brand-size: 208px;
-  --brand-inset: 10px;
-  --brand-header-height: 73px;
   --site-bg: #fcf8f0;
   --site-inset: #f6eddf;
   --site-header: var(--site-bg);
@@ -17,18 +16,7 @@ body { background: var(--site-bg); color: var(--site-text); }
 .hero, .academy-home { background: linear-gradient(125deg, var(--site-panel), var(--site-inset)); color: var(--site-text); }
 .hero p, .academy-copy p, .academy-copy .academy-name { color: var(--site-muted); }
 header, header.top { background: var(--site-header); color: var(--header-ink); border-bottom-color: var(--site-line); }
-header .bar, header.top > .wrap { min-height: calc(var(--brand-header-height) - 1px); height: auto; padding-block: var(--brand-inset); }
-header .wrap > .brand { width: var(--brand-size); min-width: 0; flex: 0 1 var(--brand-size); }
-header .brand .brand-logo {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 960 / 170;
-  mix-blend-mode: multiply;
-}
-@media (max-width: 640px) {
-  :root { --brand-size: clamp(116px, 39vw, 180px); --brand-inset: 8px; --brand-header-height: 65px; }
-}
+header .brand .brand-logo { mix-blend-mode: multiply; }
 header.top .nav, header.top .menu, .home-menu nav { background: var(--site-header); color: var(--header-ink); }
 header.top .nav a:hover, header .bar nav a:not(.account):hover { color: #a50c31; }
 header .brand:focus-visible, header nav a:focus-visible, header button:focus-visible { outline: 3px solid #174f91; outline-offset: 3px; }
