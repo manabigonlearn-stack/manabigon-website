@@ -10,7 +10,6 @@
 }
 .hero-stage {
   position: relative;
-  isolation: isolate;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-items: center;
@@ -74,7 +73,44 @@
   -webkit-mask: url("potret-pinggang-mask.svg") center / 100% 100% no-repeat;
   mask: url("potret-pinggang-mask.svg") center / 100% 100% no-repeat;
 }
-.home-hero .sakura { z-index: -1; }
+/* Share the banner's stacking context with its artwork, portrait and copy. */
+.hero-seasons {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+.season-track {
+  position: absolute;
+  top: -2rem;
+  left: var(--x);
+  width: clamp(1rem, 1.8vw, 1.8rem);
+  height: calc(100% + 4rem);
+  animation: season-fall var(--fall) linear var(--offset) infinite;
+}
+.season-track svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: .67;
+  animation: season-drift var(--sway, 4s) ease-in-out var(--offset) infinite alternate;
+}
+.season-track:nth-child(even) svg { animation-direction: alternate-reverse; }
+.season-track .season-momiji { --sway: 4.8s; }
+.season-track .season-leaf { --sway: 3.6s; width: 90%; }
+.season-track .season-snow { --sway: 6.5s; width: 86%; opacity: .76; }
+@keyframes season-fall {
+  to { transform: translateY(100%); }
+}
+@keyframes season-drift {
+  from { transform: translateX(-.55rem) rotate(-24deg); }
+  to { transform: translateX(.7rem) rotate(31deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-seasons { display: none; }
+}
 .hero-layout {
   position: relative;
   z-index: 1;
@@ -168,7 +204,7 @@
     position: static;
     width: 100%;
   }
-  .home-hero .sakura { inset: auto auto 0 0; width: 34%; height: 45%; }
+  .season-wide { display: none; }
   .hero-cloud { top: 2%; left: 35%; width: 12%; }
   .hero-blossoms { width: 23%; }
   .hero-mountain { width: 24%; }
