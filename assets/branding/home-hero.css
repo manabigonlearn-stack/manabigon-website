@@ -84,7 +84,7 @@
 }
 .season-track {
   position: absolute;
-  --motif-size: clamp(2.5rem, 3.8vw, 3.5rem);
+  --motif-size: clamp(1.625rem, 2.5vw, 2.125rem);
   --edge: calc(.7rem + var(--motif-size) * .2);
   top: calc(-1.5 * var(--motif-size));
   left: clamp(var(--edge), calc(var(--x) - var(--motif-size) / 2), calc(100% - var(--motif-size) - var(--edge)));
@@ -92,14 +92,15 @@
   height: calc(100% + 3 * var(--motif-size));
   animation: season-fall var(--fall) linear var(--offset) infinite;
 }
-.season-track svg {
+.season-track > span {
   display: block;
-  width: 100%;
-  height: auto;
-  opacity: .96;
+  width: 1em;
+  height: 1em;
+  font: normal var(--motif-size)/1 "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", emoji, sans-serif;
+  white-space: nowrap;
   animation: season-drift var(--sway, 4s) ease-in-out var(--offset) infinite alternate;
 }
-.season-track:nth-child(even) svg { animation-direction: alternate-reverse; }
+.season-track:nth-child(even) > span { animation-direction: alternate-reverse; }
 .season-track .season-momiji { --sway: 4.8s; }
 .season-track :is(.season-leaf, .season-autumn-leaves) { --sway: 3.6s; }
 .season-track .season-snow { --sway: 6.5s; }
@@ -210,7 +211,7 @@
     position: static;
     width: 100%;
   }
-  .season-track { --motif-size: clamp(2.125rem, 9vw, 2.625rem); }
+  .season-track { --motif-size: clamp(1.375rem, 5.8vw, 1.625rem); }
   .season-wide { display: none; }
   .hero-cloud { top: 2%; left: 35%; width: 12%; }
   .hero-blossoms { width: 23%; }
