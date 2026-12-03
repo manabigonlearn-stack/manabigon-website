@@ -1,5 +1,11 @@
 (() => {
   const decks = {
+    pertanian: {
+      title: 'TG2 Pertanian · Pertanian Tanaman secara Umum',
+      groupLabel: 'Bagian',
+      source: '/assets/cbt/kosakata-tg2-pertanian.json',
+      searchable: true
+    },
     restoran: {
       title: 'TG2 Restoran',
       groupLabel: 'Topik',
@@ -25,17 +31,17 @@
         font:1rem/1.5 system-ui,sans-serif}
       dialog::backdrop {background:rgb(8 12 19 / .66)}
       h2 {font-size:1.2rem;margin:0} .field {margin:.3rem 0 1rem;color:#535d6d}
-      button,select {font:inherit;cursor:pointer;color:inherit;min-height:44px}
-      :is(button,select):focus-visible {outline:3px solid #ba3050;outline-offset:2px}
+      button,select,input {font:inherit;cursor:pointer;color:inherit;min-height:44px}
+      :is(button,select,input):focus-visible {outline:3px solid #ba3050;outline-offset:2px}
       .chapter {display:grid;gap:.3rem;margin-bottom:1rem;font-weight:600}
-      select {box-sizing:border-box;width:100%;min-width:0;border:1px solid #bcc2cc;border-radius:.5rem;
+      select,input {box-sizing:border-box;width:100%;min-width:0;border:1px solid #bcc2cc;border-radius:.5rem;
         background:white;padding:.35rem .5rem}
       .face {box-sizing:border-box;width:100%;min-height:10rem;border:1px solid #ddd;border-radius:.8rem;
         background:#faf8f6;display:grid;align-content:center;justify-items:center;gap:.4rem;padding:1rem;
         overflow-wrap:anywhere}
       .word {font-size:clamp(1.5rem,6vw,2rem);line-height:1.35}
-      .hint,.count,.roman,.english {font-size:.875rem}
-      .hint,.roman,.english {color:#535d6d}
+      .hint,.count,.roman,.english,.source {font-size:.875rem}
+      .hint,.roman,.english,.source {color:#535d6d}
       .meaning {font-weight:650}
       .face span:empty {display:none}
       .controls,.top {align-items:center;gap:.45rem}
@@ -55,25 +61,35 @@
       <p class="status" role="status" hidden></p><button type="button" class="retry" hidden>Coba lagi</button>
       <div class="study" hidden>
         <label class="chapter" hidden>Pilih ${deck.groupLabel.toLowerCase()}<select></select></label>
+        ${deck.searchable ? '<label class="chapter">Cari kosakata<input type="search" placeholder="Tulisan Jepang, cara baca, atau arti" autocomplete="off"></label><p class="empty" role="status" hidden>Kosakata tidak ditemukan.</p>' : ''}
         <button type="button" class="face"><strong class="word" lang="ja"></strong>
           <span class="reading" lang="ja"></span><span class="roman" lang="ja-Latn"></span>
           <span class="meaning" lang="id"></span><span class="english" lang="en"></span>
-          <span class="hint"></span></button>
+          <span class="source"></span><span class="hint"></span></button>
         <div class="controls"><button type="button" class="prev">← Sebelumnya</button>
           <span class="count" role="status"></span><button type="button" class="next"></button></div>
       </div></dialog>`;
     const get = selector => root.querySelector(selector);
     const dialog = get('dialog');
     const select = get('select');
+    const search = get('input[type="search"]');
     get('.field').textContent = deck.title;
     let cards;
     let chapters;
+    let allCards;
     let loading = false;
     let index = 0;
     let flipped = false;
 
     function render() {
       const card = cards[index];
+      if (search) {
+        get('.face').hidden = !card;
+        get('.controls').hidden = !card;
+        get('.empty').hidden = Boolean(card);
+      }
+      if (!card) return;
+      get('.source').textContent = flipped && card.page ? 'Modul ASAT · PDF hlm. ' + card.page : '';
       get('.word').textContent = card.word;
       get('.reading').textContent = flipped ? card.kana : '';
       get('.roman').textContent = flipped ? card.romaji || '' : '';
@@ -104,10 +120,21 @@
           if (!response.ok) throw new Error('Gagal memuat kosakata');
           chapters = await response.json();
           const options = chapters.map((chapter, i) =>
-            new Option(deck.groupLabel + ' ' + (i + 1) + ' · ' + chapter.title + ' (' + chapter.cards.length + ')', String(i))
+            new Option((deck.searchable ? '' : deck.groupLabel + ' ' + (i + 1) + ' · ') + chapter.title + ' (' + chapter.cards.length + ')', String(i))
           );
+          if (search) {
+            const unique = new Map();
+            for (const chapter of chapters) {
+              for (const card of chapter.cards) {
+                const key = card.word.normalize('NFKC') + '|' + card.kana.normalize('NFKC') + '|' + (card.sense || '');
+                if (!unique.has(key)) unique.set(key, card);
+              }
+            }
+            allCards = Array.from(unique.values());
+            options.unshift(new Option('Semua kosakata (' + allCards.length + ')', 'all'));
+          }
           select.replaceChildren(...options);
-          cards = chapters[0].cards;
+          cards = allCards || chapters[0].cards;
           get('.chapter').hidden = false;
           get('.status').hidden = true;
         } catch {
@@ -122,10 +149,20 @@
       render();
     }
 
-    select.onchange = () => {
-      cards = chapters[Number(select.value)].cards;
+    function searchText(value) {
+      return value.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g, ch =>
+        String.fromCharCode(ch.charCodeAt(0) - 96));
+    }
+
+    function filterCards() {
+      const pool = select.value === 'all' ? allCards : chapters[Number(select.value)].cards;
+      const query = search ? searchText(search.value.trim()) : '';
+      cards = query ? pool.filter(card =>
+        [card.word, card.kana, card.romaji || '', card.id].some(value => searchText(value).includes(query))) : pool;
       showCard(0);
-    };
+    }
+    select.onchange = filterCards;
+    if (search) search.oninput = filterCards;
     trigger.hidden = false;
     trigger.onclick = () => { dialog.showModal(); openCards(); };
     get('.retry').onclick = openCards;
