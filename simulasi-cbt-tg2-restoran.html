@@ -31,13 +31,28 @@
 .cbt-option.cbt-review-option{cursor:default}
 .cbt-option.cbt-review-option.correct{border-color:#39825a;background:#ecf7ef;box-shadow:none}
 .cbt-option.cbt-review-option.wrong{border-color:#b96255;background:#fff1ef;box-shadow:none}
+#aktivasi-restoran{scroll-margin-top:5rem}
+.recent-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
+.recent-heading h2{margin:0}.recent-heading button{flex:none}
+#receiptList{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+#receiptList li{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:.7rem 1.1rem;padding:1rem;border:1px solid var(--line);border-radius:10px;background:white}
+#receiptList strong,#receiptList small{display:block;overflow-wrap:anywhere}
+#receiptList small{color:var(--muted);margin-top:.3rem}
+@media(max-width:700px){.recent-heading{flex-direction:column}#receiptList li{grid-template-columns:repeat(2,minmax(0,1fr))}#receiptList li>div:first-child{grid-column:1/-1}}
+@media(max-width:350px){#receiptList li{grid-template-columns:minmax(0,1fr)}}
 </style><script defer src="/assets/cbt/kosakata.js"></script></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/akun-cbt-tg2-restoran.html">Akun saya</a></nav></div></header><main><div class="wrap exam-intro"><a href="/tg2-restoran.html">← Kembali ke TG2 Restoran</a><h1>Simulasi CBT TG2 Restoran</h1><button class="btn" data-kosakata="restoran" aria-haspopup="dialog" hidden>Flashcard Kosakata</button></div>
 <section class="cbt-section"><div class="wrap"><p id="status" role="status" class="cbt-status"></p><div id="choices">
 <div class="cbt-heading"><div><h2>Ruang ujian MANABIGON</h2><p class="muted">55 soal · 70 menit · Pembahasan setelah ujian selesai.</p></div><a class="btn outline" href="/akun-cbt-tg2-restoran.html">Akun saya</a></div>
 <article id="publicDemo" class="cbt-lobby-card"><h3>Demo CBT gratis</h3><p>5 soal pilihan · 7 menit</p><button id="demo" class="btn">Mulai demo gratis</button></article>
 <article id="purchase" class="cbt-lobby-card"><h3>CBT Premium Restoran</h3><p id="accessMessage">Masuk dengan akun yang didaftarkan saat memesan paket Restoran.</p><p>Akses satu tahun sejak aktivasi.</p><div class="cbt-lobby-actions"><a id="signin" class="btn" href="/akun-cbt-tg2-restoran.html">Masuk atau daftar akun</a><a class="btn" href="https://wa.me/6285121396259?text=Halo%20admin%20MANABIGON%2C%20saya%20ingin%20memesan%20CBT%20Premium%20TG2%20Restoran.%20Email%20akun%20saya%3A%20">Pesan paket Restoran</a></div></article>
 <div id="lobby" hidden><div class="cbt-lobby-card"><h3 id="lobbyHeading"></h3><p class="muted">Pilih satu paket. Jawaban benar dan pembahasan tersedia setelah ujian selesai.</p><label id="modeControl" hidden>Mode ujian <select id="examMode"><option value="member">Peserta</option><option value="admin">Uji admin</option></select></label></div><div id="packages"></div><div id="history" class="cbt-history"></div></div>
-<p><a href="https://otaff.or.jp/tokutei/gaisyoku-2/" rel="noopener">Panduan resmi ujian restoran dari OTAFF ↗</a></p><form class="cbt-lobby-card" id="adminForm" hidden><h2>Aktivasi pembayaran Restoran</h2><p>Konfirmasi pembayaran yang telah diterima. Masa akses satu tahun mulai saat aktivasi.</p><label>Email akun peserta<input name="email" type="email" required></label><label>Referensi bukti pembayaran<input name="receipt" maxlength="160" required></label><label>Pembayaran terverifikasi<select name="currency"><option value="JPY">¥8.000</option><option value="IDR">Rp800.000</option></select></label><button class="btn">Aktifkan paket Restoran</button></form></div>
+<p><a href="https://otaff.or.jp/tokutei/gaisyoku-2/" rel="noopener">Panduan resmi ujian restoran dari OTAFF ↗</a></p><form class="cbt-lobby-card" id="adminForm" hidden><h2>Aktivasi pembayaran Restoran</h2><p>Konfirmasi pembayaran yang telah diterima. Masa akses satu tahun mulai saat aktivasi.</p><label>Email akun peserta<input name="email" type="email" required></label><label>Referensi bukti pembayaran<input name="receipt" maxlength="160" required></label><label>Pembayaran terverifikasi<select name="currency"><option value="JPY">¥8.000</option><option value="IDR">Rp800.000</option></select></label><button class="btn">Aktifkan paket Restoran</button></form>
+<section class="cbt-lobby-card" id="aktivasi-restoran" aria-labelledby="recentHeading" hidden>
+  <div class="recent-heading"><div><h2 id="recentHeading">Aktivasi terbaru CBT Restoran</h2><p>20 pembayaran terakhir yang sudah dikonfirmasi.</p></div>
+    <button type="button" class="btn outline" id="reloadReceipts">Muat ulang riwayat</button></div>
+  <p role="status" id="receiptsStatus"></p>
+  <ol id="receiptList"></ol>
+</section></div>
 <section id="exam" hidden></section></div></section>
 <dialog id="startDialog" class="cbt-dialog" aria-labelledby="startTitle"><h3 id="startTitle">Siap memulai ujian?</h3><p id="startName"></p><p>Waktu 70 menit mulai berjalan setelah Anda menekan tombol mulai.</p><div class="cbt-dialog-actions"><button id="cancelStart" class="btn outline">Batal</button><button id="confirmStart" class="btn">Mulai ujian</button></div></dialog></main><footer class="mb-footer">
   <div class="mb-footer-inner">
@@ -279,7 +294,59 @@ function leavePremium(){
  if(!exam?.set)return;
  clearInterval(timer);panel.replaceChildren();panel.hidden=true;exam=null;el('choices').hidden=false;
 }
+let receiptRequest = 0;
+const receiptDate = new Intl.DateTimeFormat('id-ID', {timeZone:'Asia/Tokyo',day:'numeric',month:'short',year:'numeric'});
+const receiptTime = new Intl.DateTimeFormat('id-ID', {timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+
+function hideReceipts(){
+  ++receiptRequest;
+  el('aktivasi-restoran').hidden=true;
+  el('receiptList').replaceChildren();
+  el('receiptsStatus').textContent='';
+  el('reloadReceipts').disabled=false;
+}
+function receiptField(value,detail){
+  const field=node('div','');
+  field.append(node('strong',value),node('small',detail));
+  return field;
+}
+async function refreshReceipts(){
+  if(!accountId || !access.admin)return;
+  const request=++receiptRequest, actor=accountId;
+  const current=()=>request===receiptRequest && actor===accountId && access.admin;
+  const host=el('receiptList'), message=el('receiptsStatus'), button=el('reloadReceipts');
+  button.disabled=true;
+  message.textContent='Memuat riwayat aktivasi…';
+  try{
+    const rows=await rpc('restaurant_admin_recent_activations');
+    if(!current())return;
+    const list=document.createDocumentFragment();
+    for(const row of rows){
+      const paidAt=new Date(row.confirmed_at), expires=new Date(row.expires_at);
+      const amount=row.currency==='JPY'?'¥'+row.amount.toLocaleString('en-US'):'Rp'+row.amount.toLocaleString('id-ID');
+      const item=node('li','');
+      item.append(
+        receiptField(row.email,'Referensi: '+row.receipt_reference),
+        receiptField(amount+' · '+row.currency,receiptDate.format(paidAt)+', '+receiptTime.format(paidAt)+' JST'),
+        receiptField(row.access_active?'Akses berbayar aktif':'Akses berbayar berakhir','Berlaku sampai '+receiptDate.format(expires))
+      );
+      list.append(item);
+    }
+    host.replaceChildren(list);
+    message.textContent=rows.length?'':'Belum ada pembayaran CBT Restoran yang dikonfirmasi.';
+  }catch(error){
+    if(current()){
+      host.replaceChildren();
+      message.textContent='Riwayat aktivasi belum bisa dimuat. Silakan muat ulang riwayat.';
+    }
+  }finally{
+    if(current())button.disabled=false;
+  }
+}
+el('reloadReceipts').onclick=refreshReceipts;
+
 function conceal(){
+ hideReceipts();
  ++lobbyVersion;access={active:false,admin:false};testMode=false;
  el('lobby').hidden=el('adminForm').hidden=true;el('purchase').hidden=false;
  el('history').replaceChildren();el('packages').replaceChildren();
@@ -308,13 +375,19 @@ async function gate(){
  el('modeControl').hidden=!(access.active&&access.admin);el('examMode').value=testMode?'admin':'member';
  if(exam?.set && !(exam.admin_test?access.admin:access.active))leavePremium();
  if(!allowed){el('packages').replaceChildren();el('history').replaceChildren();el('accessMessage').textContent='Akun sudah masuk. Pesan paket Restoran, lalu konfirmasikan pembayaran kepada admin.'}
+ if(access.admin){
+  const section=el('aktivasi-restoran'), newlyVisible=section.hidden;
+  section.hidden=false;
+  if(newlyVisible && location.hash==='#aktivasi-restoran')section.scrollIntoView();
+  refreshReceipts();
+ }else hideReceipts();
  if(allowed)await refreshLobby();
 }
 function checkAccess(){gate().catch(()=>status('Akses akun belum dapat diperiksa. Muat ulang untuk mencoba kembali.'))}
 el('adminForm').onsubmit=async e=>{
  e.preventDefault();const f=e.target;if(!confirm('Pembayaran telah diterima dan dicocokkan dengan akun ini?'))return;
  const currency=f.currency.value;
- try{await rpc('restaurant_confirm',{p_email:f.email.value,p_reference:f.receipt.value,p_currency:currency,p_amount:currency==='JPY'?8000:800000});status('Pembayaran tercatat dan paket Restoran aktif.');f.reset()}
+ try{await rpc('restaurant_confirm',{p_email:f.email.value,p_reference:f.receipt.value,p_currency:currency,p_amount:currency==='JPY'?8000:800000});status('Pembayaran tercatat dan paket Restoran aktif.');f.reset();await refreshReceipts()}
  catch(err){status(err.message)}
 };
 checkAccess();
