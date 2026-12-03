@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   if (window.ManabigonLanguage) return;
-  const names = {id: 'Bahasa Indonesia', en: 'English', ja: '日本語', my: 'မြန်မာ', th: 'ไทย'};
+  const names = {id: 'Bahasa Indonesia', en: 'English', ja: '日本語', my: 'မြန်မာဘာသာ', th: 'ภาษาไทย'};
   const labels = {id:'Pilih bahasa', en:'Choose language', ja:'言語を選択', my:'ဘာသာစကား ရွေးချယ်ရန်', th:'เลือกภาษา'};
   const loadErrors = {id:'Bahasa belum dapat dimuat.', en:'Could not load the translation.', ja:'翻訳を読み込めませんでした。', my:'ဘာသာပြန်ချက်ကို ဖွင့်မရပါ။', th:'โหลดคำแปลไม่สำเร็จ'};
   const retries = {id:'Coba lagi', en:'Retry', ja:'再試行', my:'ပြန်ကြိုးစားပါ', th:'ลองอีกครั้ง'};
@@ -30,9 +30,10 @@
   const cached = new Map(), roots = new Set(), activeBundles = new Set(['site']);
   const originals = new WeakMap(), attributeOriginals = new WeakMap();
   const studyRoots = new WeakMap();
+  const readingGuides = new Map();
   const jlptLevel = location.pathname.match(/^\/jlpt\/(n[1-5])\//i)?.[1].toLowerCase();
   const attrNames = ['aria-label','placeholder','alt','title'];
-  const skipSelector = 'script,style,noscript,svg,textarea,input,[contenteditable="true"],[translate="no"],[lang="ja"]:not(html),[lang="ja-Latn"],.mb-language,.headline-char,.cbt-question-text';
+  const skipSelector = 'script,style,noscript,svg,textarea,input,[contenteditable="true"],[translate="no"],[data-mb-guide-rendered],[lang="ja"]:not(html),[lang="ja-Latn"],.mb-language,.headline-char,.cbt-question-text';
   const pending = new Set();
   let lang='id', wanted='id', persistChoice=false, generation=0, catalogs=new Map(), patterns=[], review=null, frame=0;
   let selector, badge, errorBox, errorText, retryButton, retryAction;
@@ -147,10 +148,37 @@
     errorText.textContent=loadErrors[messageLocale];
     retryButton.textContent=retries[messageLocale];retryAction=retry;errorBox.hidden=false;
   }
+  function collectReadingGuides() {
+    for (const p of document.querySelectorAll('details.guide > p')) {
+      const parts = [...p.childNodes], examples = [...p.children];
+      if (!examples.length || examples.some(el => !el.matches('span[lang],i[lang],b'))) continue;
+      const source = norm(parts.map(node => node.nodeType === Node.TEXT_NODE
+        ? node.data : '{' + (examples.indexOf(node) + 1) + '}').join(''));
+      readingGuides.set(p, {source, parts, examples});
+    }
+  }
+  function renderReadingGuides() {
+    for (const [p, guide] of readingGuides) {
+      const template = catalogs.get('site')?.[guide.source];
+      if (!template) {
+        if (p.hasAttribute('data-mb-guide-rendered')) {
+          p.removeAttribute('data-mb-guide-rendered');
+          p.replaceChildren(...guide.parts);
+        }
+        continue;
+      }
+      if (p.getAttribute('data-mb-guide-rendered') === lang) continue;
+      const nodes = template.split(/(\{\d+\})/g).filter(Boolean).map(part =>
+        /^\{\d+\}$/.test(part) ? guide.examples[Number(part.slice(1, -1)) - 1] : part);
+      p.setAttribute('data-mb-guide-rendered', lang);
+      p.replaceChildren(...nodes);
+    }
+  }
   function apply() {
     document.documentElement.lang=lang;
     if(selector){selector.value=lang;selector.setAttribute('aria-label',labels[lang]);selector.title=labels[lang];badge.textContent=lang.toUpperCase();}
     if (review) updateSourceLabels(review.container);
+    renderReadingGuides();
     for(const root of roots)scan(root);
     document.dispatchEvent(new CustomEvent('mb-language-change',{detail:{lang}}));
   }
@@ -276,7 +304,7 @@
     retryButton.onclick=()=>{errorBox.hidden=true;retryAction?.();};
     for(const [v,label] of Object.entries(names)){const option=new Option(label,v);option.lang=v;selector.add(option);}
     selector.onchange=()=>choose(selector.value);
-    if(jlptLevel)activeBundles.add('kanji-'+jlptLevel);
+    if(jlptLevel){activeBundles.add('kanji-'+jlptLevel);collectReadingGuides();}
     observe(document.head);observe(document.body);
     apply();choose(readLanguage(),false);
     window.addEventListener('storage',e=>{if(e.key===key)choose(readLanguage(),false);});
