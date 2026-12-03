@@ -109,6 +109,11 @@
   background:linear-gradient(130deg,#fffdf7,#fff1dc);
   box-shadow:inset 0 0 0 2px #fff9ee,inset 0 0 0 3px #dec195,0 2px 4px #67441e24;
 }
+.tg2-page .topic > .btn {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+.tg2-page .topic > div { min-width: 0; }
 .tg2-page .btn.small,.tg2-page header .account {font-size:.97rem;}
 .tg2-page header .account {min-height:40px}
 .tg2-page .btn:disabled {cursor:default;opacity:.6;}
