@@ -1,0 +1,196 @@
+/* Shared surfaces for TG2 field catalogues, accounts and CBT pages. */
+.tg2-page {
+  --paper: #fff8ec;
+  --ink-tg2: #14213b;
+  --gold: #c79b56;
+  --deep-red: #8b221e;
+  --serif: Georgia, "Times New Roman", "Yu Mincho", serif;
+  --card-edge: inset 0 0 0 3px #fffaf1, inset 0 0 0 4px #d7b478,
+               0 3px 0 #9c712e33, 0 7px 18px #63482115;
+  color: var(--ink-tg2);
+  background: #fbf2e6 url("hero-washi.webp") repeat;
+}
+.tg2-page main { color: var(--ink-tg2); }
+.tg2-page main :is(h1,h2,h3), .tg2-page dialog :is(h2,h3) {
+  color: var(--ink-tg2);
+  font-family: var(--serif);
+  line-height: 1.13;
+  letter-spacing: -.028em;
+}
+.tg2-page main :is(a,button,summary,input,select):focus-visible,
+.tg2-page dialog :is(a,button,input,select):focus-visible {
+  outline: 3px solid #245897; outline-offset: 3px;
+}
+.tg2-page .hero, .tg2-page .academy-home, .tg2-page .agri-product,
+.tg2-page .construction-book, .tg2-page .exam-intro {
+  position: relative;
+  isolation: isolate;
+  background: transparent;
+  color: var(--ink-tg2);
+}
+.tg2-page :is(.hero,.academy-home,.agri-product,.construction-book,.exam-intro)::before,
+.tg2-page :is(.hero,.academy-home,.agri-product,.construction-book,.exam-intro)::after {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  mix-blend-mode: multiply; background-repeat: no-repeat; background-size: contain;
+}
+.tg2-page :is(.hero,.academy-home,.agri-product,.construction-book,.exam-intro)::before {
+  inset: 0 auto auto 0; width: clamp(5rem,19vw,16rem); aspect-ratio: 3.4;
+  background-image: url("hero-nami.webp"); opacity: .77;
+  mask-image: linear-gradient(110deg,#000 35%,transparent 96%);
+}
+.tg2-page :is(.hero,.academy-home,.agri-product,.construction-book,.exam-intro)::after {
+  inset: 0 0 auto auto; width: clamp(6rem,24vw,19rem); aspect-ratio: 2.47;
+  background-image: url("hero-sakura.webp"); opacity: .85;
+  mask-image: linear-gradient(145deg,transparent,#000 37%,#000 73%,transparent 98%);
+}
+.tg2-page :is(.hero,.academy-home,.exam-intro) h1 {
+  font-size: clamp(1.9rem,4.8vw,3.6rem); margin: .55rem 0 .75rem;
+  text-wrap: balance; max-width: 29ch;
+}
+.tg2-page .hero p,.tg2-page .academy-home p {color:#474447;}
+.tg2-page .hero small,.tg2-page .agri-label,.tg2-page .book-layout small {
+  color: #82382b; font: 650 .98rem/1.45 var(--serif); letter-spacing: .025em;
+}
+.tg2-page .back,.tg2-page .exam-intro a:not(.btn),.tg2-page .academy-home .wrap > a:first-child {
+  color:var(--ink-tg2); text-decoration:underline; text-underline-offset:.19em;
+}
+.tg2-page .hero .wrap { position:relative; padding-right:clamp(4.1rem,15vw,9rem); }
+.sector-emblem {
+  position:absolute; right:0; bottom:0; width:clamp(3.6rem,12vw,7.1rem);
+  color:#fff0d2; stroke-width:1.5; filter:drop-shadow(0 3px 3px #6e4a2340);
+}
+.tg2-page .detail,.tg2-page .book-layout,.tg2-page .agri-layout,.tg2-page .agri-topics,
+.tg2-page .portal,.tg2-page .cbt-heading,.tg2-page .cbt-lobby-card,
+.tg2-page :is(.card.product,.price-card,.how,.contact-strip,.admin-card,.panel,.side,.device-card,.cbt-dialog,.dialog) {
+  border: 1px solid var(--gold); border-radius: clamp(.95rem,2.2vw,1.4rem);
+  box-shadow: var(--card-edge); background-color: var(--paper); color:var(--ink-tg2);
+}
+.tg2-page .detail,.tg2-page .book-layout,.tg2-page .agri-layout,.tg2-page .agri-topics,
+.tg2-page .portal {
+  padding:clamp(1.35rem,4vw,3rem);
+  background-image:linear-gradient(115deg,#fffdf8f2,#fff7ebd9),url("hero-washi.webp");
+}
+.tg2-page .detail,.tg2-page .agri-topics {margin-block:.2rem clamp(2.5rem,6vw,5rem);}
+.tg2-page .detail h2,.tg2-page .agri-topics h2 {margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,2.15rem);}
+.tg2-page .detail ul {
+  background:transparent; border:0; border-top:1px solid #dabe91; border-radius:0;
+  padding:.6rem 0 .75rem 1.3rem; margin:0 0 .7rem;
+}
+.tg2-page .detail li::marker,.tg2-page .agri-topics li::marker {color:#913d2d;}
+.tg2-page .detail li[lang=ja],.tg2-page .detail li span[lang=ja] {font-weight:650;}
+.tg2-page .agri-topics {margin-top:1rem}
+.tg2-page .portal {box-sizing:border-box;width:min(91%,42rem);margin:clamp(1.35rem,4.5vw,4rem) auto;}
+.tg2-page .portal h1 {font-size:clamp(1.85rem,4vw,2.6rem);}
+.tg2-page .portal :is(input:not([type=checkbox]),select) {background-color:#fffdf9;border-color:#bd9e71;}
+.tg2-page .portal .tabs {border-bottom:1px solid #d6ba8e;padding-bottom:.65rem;}
+.tg2-page .portal :is(.tabs button,.secondary) {border-radius:2rem;border:1px solid #bb955a;color:var(--ink-tg2);background:#fffdf8;}
+.tg2-page .portal .tabs [aria-pressed="true"] {background:#23324c;color:white;border-color:#23324c;}
+.tg2-page .portal [hidden],.tg2-page .btn[hidden] {display:none!important;}
+/* Lacquer buttons. The pattern is drawn behind the live label. */
+.tg2-page .btn,.tg2-page header .account {
+  --btn-ink:#fff9ed;
+  display:inline-flex;align-items:center;justify-content:center;gap:.65em;
+  position:relative;isolation:isolate;overflow:hidden;box-sizing:border-box;
+  max-width:100%;min-height:44px;padding:.56em 1.25em;
+  border:1px solid #a56f2d;border-radius:3rem;
+  box-shadow:inset 0 0 0 2px #efd399,inset 0 0 0 3px #aa7539,0 2px 3px #65442138;
+  background:linear-gradient(165deg,#b54133 0%,#92261e 33%,#761a18 90%);
+  color:var(--btn-ink);font:700 clamp(.96rem,2.1vw,1.13rem)/1.22 var(--serif);
+  text-align:center;text-decoration:none;overflow-wrap:anywhere;white-space:normal;cursor:pointer;
+}
+.tg2-page .btn::after,.tg2-page header .account::after {
+  content:"";width:3.85em;height:1.9em;position:absolute;right:-.6em;bottom:-.1em;z-index:-1;
+  opacity:.63;pointer-events:none;
+  background:repeating-radial-gradient(ellipse at 100% 100%,transparent 0 5px,#e3bd72 6px 7px,transparent 8px 11px);
+  mask-image:linear-gradient(135deg,transparent 27%,#000 72%);
+}
+.tg2-page .btn:is(.outline,.light,.ghost),.tg2-page .cbt-section .btn.outline {
+  --btn-ink:#15243d; color:var(--btn-ink); border-color:#b48342;
+  background:linear-gradient(130deg,#fffdf7,#fff1dc);
+  box-shadow:inset 0 0 0 2px #fff9ee,inset 0 0 0 3px #dec195,0 2px 4px #67441e24;
+}
+.tg2-page .btn.small,.tg2-page header .account {font-size:.97rem;}
+.tg2-page header .account {min-height:40px}
+.tg2-page .btn:disabled {cursor:default;opacity:.6;}
+@media(hover:hover){
+  .tg2-page :is(.btn,header .account):hover:not(:disabled) {filter:brightness(1.055);border-color:#8e632e;}
+}
+/* The public entrance and its three illustrated cards. */
+.tg2-page .exam-intro.wrap {width:min(100%,66rem);padding-inline:clamp(1.2rem,5vw,3.5rem);}
+.tg2-page .exam-intro,.exam-page .tg2-page .exam-intro {padding-block:clamp(1.6rem,4vw,3rem) 1.1rem;}
+.tg2-page .exam-intro h1,.exam-page .tg2-page .exam-intro h1 {
+  font:700 clamp(1.8rem,4.5vw,3.35rem)/1.12 var(--serif);letter-spacing:-.034em;margin:.56rem 0 .9rem;
+}
+.tg2-page .exam-intro a:not(.btn) {font-size:1rem;}
+.tg2-page .cbt-section > .wrap,.exam-demo .tg2-page #belajar > .wrap {
+  width:min(92%,61rem);padding:0;background:transparent;border:0;box-shadow:none;
+}
+.tg2-page .cbt-section {padding-top:.28rem;}
+.exam-demo .tg2-page #belajar {background:transparent;padding-top:.28rem;}
+.exam-demo .tg2-page .learn-layout {display:block;}
+.exam-demo .tg2-page #panel:has(.exam-cards) {padding:0;background:transparent;border:0;box-shadow:none;}
+.tg2-page .cbt-heading,.tg2-page .cbt-lobby-card {
+  position:relative;isolation:isolate;margin:0 0 clamp(.8rem,1.8vw,1.2rem);
+  padding:clamp(1.05rem,2.9vw,2.15rem) clamp(1.1rem,3.3vw,2.5rem);
+}
+.tg2-page .cbt-heading {
+  display:block; background-color:#fff7ea;
+}
+.tg2-page .cbt-heading h2,.tg2-page .cbt-lobby-card h3 {
+  font:700 clamp(1.4rem,3.1vw,2.15rem)/1.13 var(--serif);margin:.03em 0 .24em;
+}
+.tg2-page :is(.cbt-heading,.lobby-demo,.lobby-premium,#purchase,#publicDemo) p {
+  color:#39404b;line-height:1.45;margin:.36em 0;
+}
+.tg2-page .cbt-heading .btn,.tg2-page :is(.lobby-demo,#publicDemo) > .btn {margin-top:.62rem}
+.tg2-page :is(.cbt-heading,.lobby-demo,.lobby-premium,#publicDemo,#purchase)::before {
+  content:"";position:absolute;z-index:-1;pointer-events:none;inset:4px;border-radius:inherit;
+  background-repeat:no-repeat;background-position:right bottom;mix-blend-mode:multiply;
+  mask-image:linear-gradient(to right,transparent 53%,#000 85%);
+}
+.tg2-page .cbt-heading::before {background-image:url("hero-fuji.webp");background-size:auto 100%;}
+.tg2-page :is(.lobby-demo,#publicDemo)::before {
+  background-image:url("hero-sakura.webp"),url("hero-nami.webp");
+  background-size:auto 52%,auto 25%;background-position:100% 0,100% 100%;
+  mask-image:radial-gradient(ellipse 29% 54% at right top,#000 33%,transparent 100%),
+             radial-gradient(ellipse 28% 28% at right bottom,#000 38%,transparent 100%);
+}
+.tg2-page .lobby-premium::before {
+  background-image:url("hero-nami.webp"),url("hero-kumo.webp");background-size:38% auto,19% auto;
+  background-position:right bottom,97% 14%;
+}
+.tg2-page #purchase::before {
+  background-image:url("bidang-restoran.webp"),url("hero-sakura.webp");
+  background-size:auto 90%,auto 37%;background-position:right bottom,right top;
+}
+.tg2-page :is(.cbt-heading,.lobby-demo,.lobby-premium,#publicDemo,#purchase) > :is(p,div:first-child) {max-width:76%;}
+.tg2-page .cbt-lobby-actions {display:flex;align-items:flex-start;flex-wrap:wrap;gap:.65rem;margin-top:.9rem;}
+.tg2-page .cbt-lobby-actions .btn {margin:0;}
+.tg2-page .exam-cards {margin-bottom:1.5rem;}
+.tg2-page .cbt-question,.tg2-page :is(.sample-paper,.cbt-review-card,.cbt-result-stat,.cbt-history-list li,.cbt-session-end,.otaff-guide) {
+  background-color:#fffcf6;border-color:#d7bb8f;
+}
+.tg2-page :is(.cbt-toolbar,.cbt-jump,.cbt-meta span) {background-color:#f0e4cf;color:#172640;}
+.tg2-page .cbt-toolbar.cbt-urgent {color:white;background:#79243a;}
+.tg2-page .section.academy {background-color:#f6eddf;}
+.tg2-page :is(.card.product,.how,.price-card,.side,.panel) {min-width:0;}
+@media(max-width:40rem){
+  .tg2-page .detail {padding:1.35rem 1.1rem;}
+  .tg2-page .cbt-section > .wrap,.exam-demo .tg2-page #belajar > .wrap {width:92%;}
+  .tg2-page :is(.cbt-heading,.lobby-demo,.lobby-premium,#publicDemo,#purchase) > :is(p,div:first-child) {max-width:92%;}
+  .tg2-page .cbt-heading::before {background-size:auto 70%;mask-image:radial-gradient(ellipse 47% 76% at right bottom,#000 37%,transparent 99%);}
+  .tg2-page #purchase::before {background-size:48% auto,42% auto;mask-image:linear-gradient(to right,transparent 58%,#000 94%);}
+  .tg2-page #purchase > p {max-width:83%;}
+  .tg2-page .cbt-lobby-actions {flex-direction:column;}
+  .tg2-page .cbt-lobby-actions .btn {flex:none;max-width:100%;}
+  .tg2-page .agri-layout {padding:1.1rem;}
+  .tg2-page .book-layout {padding:1.25rem;}
+}
+
+/* Small action glyphs share the label color in both button variants. */
+.tg2-page :is([data-kosakata]) { --action-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m3%206%2013-3%204%2014-13%203z%22%2F%3E%3Cpath%20d%3D%22m17%202%204%200%202%2012M8%2010l6-1m-4-2c-1%203%200%206%202%208m3-5c-1%204-5%206-6%204-.6-2%202-4%206-4%22%2F%3E%3Cpath%20d%3D%22M30%203v18%22%20stroke-width%3D%221%22%2F%3E%3C%2Fsvg%3E"); }
+.tg2-page :is(.cbt-heading .btn, #signin, #submitAccount) { --action-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2210.5%22%20cy%3D%227%22%20r%3D%223.6%22%2F%3E%3Cpath%20d%3D%22M3.5%2020v-2a7%207%200%200%201%2014%200v2z%22%2F%3E%3Cpath%20d%3D%22M30%203v18%22%20stroke-width%3D%221%22%2F%3E%3C%2Fsvg%3E"); }
+.tg2-page :is(#demo, [data-start], .restoran-actions a[href*="simulasi-cbt"], .lobby-premium a[href*="mode=premium"]) { --action-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%221.5%22%20y%3D%223%22%20width%3D%2219%22%20height%3D%2213%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M11%2016v4m-4%200h8%22%2F%3E%3Cpath%20d%3D%22M30%203v18%22%20stroke-width%3D%221%22%2F%3E%3C%2Fsvg%3E"); }
+.tg2-page :is(#purchase a[href*="wa.me"], [data-order], .book-layout .btn[href*="wa.me"], .agri-order .btn) { --action-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M1%203h3l3%2012h11l3-9H5%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2220%22%20r%3D%221%22%2F%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2220%22%20r%3D%221%22%2F%3E%3Cpath%20d%3D%22M30%203v18%22%20stroke-width%3D%221%22%2F%3E%3C%2Fsvg%3E"); }
+.tg2-page :is(.detail a[href*="wa.me"]) { --action-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%204a8%208%200%200%201-9%2015l-6%202%201-5A9%209%200%200%201%2019%204z%22%2F%3E%3Cpath%20d%3D%22M7.5%2010h8m-8%203h5%22%2F%3E%3Cpath%20d%3D%22M30%203v18%22%20stroke-width%3D%221%22%2F%3E%3C%2Fsvg%3E"); }
+.tg2-page :is([data-kosakata], .cbt-heading .btn, #signin, #submitAccount, #demo, [data-start], .restoran-actions a[href*="simulasi-cbt"], .lobby-premium a[href*="mode=premium"], #purchase a[href*="wa.me"], [data-order], .book-layout .btn[href*="wa.me"], .agri-order .btn, .detail a[href*="wa.me"])::before { content:""; display:block; width:1.85em; height:1.4em; flex:none; background:currentColor; -webkit-mask:var(--action-icon) center / contain no-repeat; mask:var(--action-icon) center / contain no-repeat; }
