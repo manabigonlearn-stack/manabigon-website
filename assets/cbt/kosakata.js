@@ -2,23 +2,12 @@
   const decks = {
     restoran: {
       title: 'TG2 Restoran',
-      cards: [
-        ['接客', 'せっきゃく', 'Pelayanan pelanggan'],
-        ['注文', 'ちゅうもん', 'Pesanan'],
-        ['予約', 'よやく', 'Reservasi'],
-        ['配膳', 'はいぜん', 'Penyajian hidangan ke meja'],
-        ['下膳', 'げぜん', 'Mengangkat peralatan makan setelah digunakan'],
-        ['会計', 'かいけい', 'Pembayaran tagihan'],
-        ['盛り付け', 'もりつけ', 'Penataan makanan di piring'],
-        ['食器', 'しょっき', 'Peralatan makan'],
-        ['仕込み', 'しこみ', 'Persiapan bahan sebelum memasak'],
-        ['客単価', 'きゃくたんか', 'Rata-rata nilai pembelian per pelanggan'],
-        ['売上高', 'うりあげだか', 'Omzet penjualan'],
-        ['満席', 'まんせき', 'Semua tempat duduk terisi']
-      ]
+      groupLabel: 'Topik',
+      source: '/assets/cbt/kosakata-tg2-restoran.json'
     },
     pm: {
       title: 'TG2 Pengolahan Makanan dan Minuman',
+      groupLabel: 'Bab',
       source: '/assets/cbt/kosakata-tg2-pm.json'
     }
   };
@@ -47,16 +36,16 @@
       .word {font-size:clamp(1.5rem,6vw,2rem);line-height:1.35}
       .hint,.count,.roman,.english {font-size:.875rem}
       .hint,.roman,.english {color:#535d6d}
-      .pm .meaning {font-weight:650}
+      .meaning {font-weight:650}
       .face span:empty {display:none}
-      .controls,.top {display:flex;align-items:center;justify-content:space-between;gap:.45rem}
-      .controls {margin-top:1rem;flex-wrap:wrap}
+      .controls,.top {align-items:center;gap:.45rem}
+      .top {display:flex;justify-content:space-between}
+      .controls {display:grid;grid-template-columns:1fr auto 1fr;margin-top:1rem}
       .controls button,.close,.retry {border:1px solid #ddd;border-radius:.5rem;background:white;padding:.4rem .7rem}
-      .pm .controls {display:grid;grid-template-columns:1fr auto 1fr}
-      .pm .controls button {min-width:0}
+      .controls button {min-width:0}
       @media(max-width:380px) {
-        .pm .controls {grid-template-columns:1fr 1fr}
-        .pm .count {grid-column:1/-1;grid-row:1;text-align:center}
+        .controls {grid-template-columns:1fr 1fr}
+        .count {grid-column:1/-1;grid-row:1;text-align:center}
       }
       button:disabled {opacity:.45;cursor:default}
     </style><dialog aria-labelledby="v-title">
@@ -65,7 +54,7 @@
       <p class="field"></p>
       <p class="status" role="status" hidden></p><button type="button" class="retry" hidden>Coba lagi</button>
       <div class="study" hidden>
-        <label class="chapter" hidden>Pilih bab<select></select></label>
+        <label class="chapter" hidden>Pilih ${deck.groupLabel.toLowerCase()}<select></select></label>
         <button type="button" class="face"><strong class="word" lang="ja"></strong>
           <span class="reading" lang="ja"></span><span class="roman" lang="ja-Latn"></span>
           <span class="meaning" lang="id"></span><span class="english" lang="en"></span>
@@ -77,8 +66,7 @@
     const dialog = get('dialog');
     const select = get('select');
     get('.field').textContent = deck.title;
-    dialog.classList.toggle('pm', Boolean(deck.source));
-    let cards = deck.cards?.map(([word, kana, id]) => ({word, kana, id}));
+    let cards;
     let chapters;
     let loading = false;
     let index = 0;
@@ -116,7 +104,7 @@
           if (!response.ok) throw new Error('Gagal memuat kosakata');
           chapters = await response.json();
           const options = chapters.map((chapter, i) =>
-            new Option('Bab ' + (i + 1) + ' · ' + chapter.title + ' (' + chapter.cards.length + ')', String(i))
+            new Option(deck.groupLabel + ' ' + (i + 1) + ' · ' + chapter.title + ' (' + chapter.cards.length + ')', String(i))
           );
           select.replaceChildren(...options);
           cards = chapters[0].cards;
