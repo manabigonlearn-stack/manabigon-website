@@ -82,19 +82,7 @@ header { position: relative; z-index: 5; }
   @keyframes chat-label-in { from { transform: translateX(6px); opacity: .3; } }
 }
 
-</style><link rel="stylesheet" href="/assets/branding/tema-biru-tua.css?v=logo-bulat"><link rel="stylesheet" href="/assets/branding/footer.css"><noscript><style>.home-menu .menu-toggle{display:none}.home-menu nav[hidden]{display:flex;position:static;flex-wrap:wrap;padding:0;gap:.6rem;box-shadow:none;border:0}header .bar{flex-wrap:wrap}.home-actions{flex-wrap:wrap;max-width:100%}</style></noscript><style>
-.sakura { position: absolute; inset: 0; overflow: hidden; pointer-events: none; user-select: none; }
-.sakura > span { position: absolute; top: -26px; left: var(--x); height: calc(100% + 52px); animation: sakura-fall var(--duration) linear var(--delay) infinite; }
-.sakura i { display: block; width: 10px; height: 15px; border-radius: 80% 10% 75% 28%; background: linear-gradient(135deg,#fff0f4,#eda7bc); opacity: .75; animation: sakura-drift 3.6s ease-in-out var(--delay) infinite alternate; }
-.sakura .flower { width: 22px; height: 22px; background: none; color: #ffd3df; font: normal 22px/1 Georgia,serif; }
-.sakura .momiji, .sakura .snowflake { width: auto; height: auto; background: none; font: normal 19px/1 "Apple Color Emoji","Segoe UI Emoji",sans-serif; }
-.sakura .momiji { animation-duration: 4.5s; }
-.sakura .snowflake { font-size: 15px; animation-duration: 6s; }
-@media (max-width: 600px) { .sakura .wide-only { display: none; } }
-@keyframes sakura-fall { to { transform: translateY(100%); } }
-@keyframes sakura-drift { from { transform: translateX(-12px) rotate(-35deg); } to { transform: translateX(16px) rotate(65deg); } }
-@media (prefers-reduced-motion: reduce) { .sakura { display: none; } }
-</style>
+</style><link rel="stylesheet" href="/assets/branding/tema-biru-tua.css?v=logo-bulat"><link rel="stylesheet" href="/assets/branding/footer.css"><noscript><style>.home-menu .menu-toggle{display:none}.home-menu nav[hidden]{display:flex;position:static;flex-wrap:wrap;padding:0;gap:.6rem;box-shadow:none;border:0}header .bar{flex-wrap:wrap}.home-actions{flex-wrap:wrap;max-width:100%}</style></noscript>
 <link rel="stylesheet" href="/assets/branding/program-catalog.css">
 <link rel="stylesheet" href="/assets/branding/home-hero.css">
 <link rel="stylesheet" href="/assets/i18n/language.css"><script defer src="/assets/i18n/language.js"></script></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><div class="home-actions"><a class="account" href="/akun-cbt.html">Akun saya</a>
@@ -106,21 +94,25 @@ header { position: relative; z-index: 5; }
   <a href="/faq.html">FAQ</a>
   <a href="/#kontak">Kontak</a>
 </nav></div></div></div></header><main id="home"><section class="hero home-hero" aria-labelledby="hero-title">
+  <div class="hero-seasons" aria-hidden="true">
+    <span class="season-track" style="--x:3%; --fall:13s; --offset:-3.2s"><svg class="season-sakura" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#sakura"/></svg></span>
+    <span class="season-track" style="--x:16%; --fall:16s; --offset:-11.4s"><svg class="season-momiji" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#momiji"/></svg></span>
+    <span class="season-track" style="--x:29%; --fall:19s; --offset:-6.6s"><svg class="season-snow" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#snow"/></svg></span>
+    <span class="season-track" style="--x:41%; --fall:14s; --offset:-12.2s"><svg class="season-leaf" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#leaf"/></svg></span>
+    <span class="season-track" style="--x:54%; --fall:15s; --offset:-6.8s"><svg class="season-momiji" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#momiji"/></svg></span>
+    <span class="season-track" style="--x:68%; --fall:13s; --offset:-1.8s"><svg class="season-sakura" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#sakura"/></svg></span>
+    <span class="season-track" style="--x:81%; --fall:17s; --offset:-10.1s"><svg class="season-leaf" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#leaf"/></svg></span>
+    <span class="season-track" style="--x:94%; --fall:21s; --offset:-16.8s"><svg class="season-snow" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#snow"/></svg></span>
+    <span class="season-track season-wide" style="--x:9%; --fall:18s; --offset:-4.6s"><svg class="season-leaf" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#leaf"/></svg></span>
+    <span class="season-track season-wide" style="--x:35%; --fall:17s; --offset:-7.9s"><svg class="season-sakura" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#sakura"/></svg></span>
+    <span class="season-track season-wide" style="--x:61%; --fall:22s; --offset:-3.1s"><svg class="season-snow" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#snow"/></svg></span>
+    <span class="season-track season-wide" style="--x:88%; --fall:16s; --offset:-13.4s"><svg class="season-momiji" focusable="false" viewBox="0 0 32 32"><use href="/assets/branding/hero-seasons.svg#momiji"/></svg></span>
+  </div>
   <div class="hero-stage">
     <div class="hero-art" aria-hidden="true">
       <i class="hero-waves"></i><i class="hero-cloud"></i>
       <i class="hero-blossoms"></i><i class="hero-mountain"></i>
     </div>
-    <div class="sakura" aria-hidden="true">
-  <span style="--x:7%; --duration:12s; --delay:-3s"><i class="flower">✿</i></span>
-  <span style="--x:32%; --duration:10s; --delay:-8s"><i></i></span>
-  <span style="--x:64%; --duration:14s; --delay:-6s"><i></i></span>
-  <span style="--x:91%; --duration:11s; --delay:-2s"><i class="flower">✿</i></span>
-  <span style="--x:19%; --duration:13s; --delay:-7s"><i class="momiji">🍁</i></span>
-  <span style="--x:76%; --duration:16s; --delay:-12s"><i class="snowflake">❄️</i></span>
-  <span class="wide-only" style="--x:47%; --duration:15s; --delay:-3s"><i class="snowflake">❄️</i></span>
-  <span class="wide-only" style="--x:56%; --duration:12s; --delay:-10s"><i class="momiji">🍁</i></span>
-</div>
     <div class="hero-layout">
       <h1 id="hero-title"><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1>
       <p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p>
