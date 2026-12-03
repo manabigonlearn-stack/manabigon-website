@@ -36,8 +36,8 @@ header { position: relative; z-index: 5; }
 @media(prefers-reduced-motion:no-preference){
  .headline-char { display:inline-block; animation:letter-in .38s cubic-bezier(.2,.7,.25,1) var(--delay) backwards; }
  .catalog h2.appearing { animation:heading-in .45s ease-out backwards; }
- .entry.appearing {animation:card-in .5s ease-out var(--arrival,0ms) backwards;}
- .entry.appearing:focus {animation:none;}
+ .program-card.appearing {animation:card-in .5s ease-out var(--arrival,0ms) backwards;}
+ .program-card.appearing:focus {animation:none;}
 }
 @keyframes letter-in {from{opacity:0;transform:translateX(.22em)}to{opacity:1;transform:none}}
 @keyframes heading-in {from{opacity:0;transform:translateY(.24em)}to{opacity:1;transform:translateY(0)}}
@@ -102,23 +102,7 @@ header { position: relative; z-index: 5; }
 @keyframes sakura-drift { from { transform: translateX(-12px) rotate(-35deg); } to { transform: translateX(16px) rotate(65deg); } }
 @media (prefers-reduced-motion: reduce) { .sakura { display: none; } }
 </style>
-<style>
-/* Program directory */
-#jalur-belajar { padding-block: clamp(2.5rem,6vw,5rem); }
-#jalur-belajar h2 { font-family: Georgia,"Times New Roman",serif; font-size: clamp(2rem,4.6vw,3.5rem); font-weight: 500; letter-spacing: -.04em; line-height: 1.08; margin: 0 0 1.5rem; color: #18263a; }
-#jalur-belajar .entry { --ink:#fff; --caption:#ddd; --mark:#ffc5cb; --ring:#666; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; border:1px solid #222; border-radius:16px; padding:clamp(1.15rem,2.5vw,1.65rem); background:#000; color:var(--ink); }
-#jalur-belajar .agriculture-links { display:grid; gap:2px; }
-#jalur-belajar .agriculture-links > :first-child { border-radius:16px 16px 4px 4px; }
-#jalur-belajar .livestock-link { border-radius:4px 4px 16px 16px; padding-block:.8rem; }
-#jalur-belajar .agriculture-links a:focus-visible { position:relative; z-index:1; }
-#jalur-belajar .entry small { display:block; color:var(--mark); font-size:.76rem; letter-spacing:.065em; }
-#jalur-belajar .tg2-group-heading { margin: 2rem 0 1rem; font-size: clamp(1.25rem,2vw,1.6rem); color: #18263a; }
-#jalur-belajar .entry h3, #jalur-belajar .entry h4 { color:var(--ink); font-size:clamp(1.22rem,2vw,1.6rem); line-height:1.23; letter-spacing:-.025em; font-weight:650; margin:.45rem 0 .35rem; text-wrap:balance; }
-#jalur-belajar .entry p { color:var(--caption); font-size:.95rem; line-height:1.5; }
-#jalur-belajar .entry b { display:grid; place-items:center; width:2.4rem; aspect-ratio:1; border:1px solid var(--ring); border-radius:50%; color:var(--mark); font:500 1.15rem/1 system-ui,sans-serif; }
-#jalur-belajar .entry:focus-visible { outline:3px solid #aa2846; outline-offset:3px; }
-@media (hover:hover) { #jalur-belajar .entry:hover { border-color:#ac5768; } #jalur-belajar .entry:hover b { color:white; background:#9b2944; border-color:#9b2944; } }
-</style>
+<link rel="stylesheet" href="/assets/branding/program-catalog.css">
 <style>
 .hero { --portrait-size:min(32vw,21rem); box-sizing:border-box; min-height:calc(var(--portrait-size) + 1.5rem); display:grid; align-items:center; }
 .hero-layout { box-sizing:border-box; padding-left:var(--portrait-size); }
@@ -144,26 +128,181 @@ header { position: relative; z-index: 5; }
   <span style="--x:76%; --duration:16s; --delay:-12s"><i class="snowflake">❄️</i></span>
   <span class="wide-only" style="--x:47%; --duration:15s; --delay:-3s"><i class="snowflake">❄️</i></span>
   <span class="wide-only" style="--x:56%; --duration:12s; --delay:-10s"><i class="momiji">🍁</i></span>
-</div><div class="wrap hero-layout"><h1><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1><p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p></div><img class="hero-portrait" src="/assets/branding/potret-kiri.webp" width="800" height="800" alt="Potret MANABIGON" fetchpriority="high"></section><section class="wrap catalog" id="jalur-belajar">
-<h2>Pilih program belajar</h2>
-<a class="entry" href="/jlpt.html"><div><small lang="ja">日本語能力試験</small><h3>JLPT</h3><p>Persiapan ujian bahasa Jepang</p></div><b aria-hidden="true">→</b></a>
-<h3 class="tg2-group-heading" id="bidang-tg2">11 bidang Tokutei Ginou 2</h3>
-<div class="grid" role="group" aria-labelledby="bidang-tg2">
-<a class="entry" href="/tg2-pengolahan-makanan.html"><div><small lang="ja">飲食料品製造業</small><h4>TG2 Pengolahan Makanan dan Minuman</h4><p>Modul, bank soal, CBT, dan kelas online</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-restoran.html"><div><small lang="ja">外食業</small><h4>TG2 Restoran</h4><p>Buku latihan soal dan simulasi CBT restoran</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-konstruksi.html"><div><small lang="ja">建設</small><h4>TG2 Konstruksi</h4><p>Buku latihan soal konstruksi</p></div><b aria-hidden="true">→</b></a>
-<div class="agriculture-links" role="group" aria-label="Bidang pertanian">
-  <a class="entry" href="/tg2-pertanian.html"><div><small lang="ja">農業</small><h4>TG2 Pertanian</h4><p>Modul pembelajaran pertanian</p></div><b aria-hidden="true">→</b></a>
-  <a class="entry livestock-link" href="/tg2-peternakan.html"><div><small lang="ja">畜産農業</small><h4>TG2 Peternakan</h4></div><b aria-hidden="true">→</b></a>
-</div>
-<a class="entry" href="/tg2-perikanan.html"><div><small lang="ja">漁業</small><h4>TG2 Perikanan</h4><p>Penangkapan ikan dan budi daya perairan</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-kebersihan-gedung.html"><div><small lang="ja">ビルクリーニング</small><h4>TG2 Kebersihan Gedung</h4><p>Pembersihan lantai, kaca, dan fasilitas gedung</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-manufaktur-produk-industri.html"><div><small lang="ja">工業製品製造業</small><h4>TG2 Manufaktur Produk Industri</h4><p>Produksi, perakitan, dan pemeriksaan produk</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-pembuatan-kapal.html"><div><small lang="ja">造船・舶用工業</small><h4>TG2 Pembuatan Kapal</h4><p>Pembuatan lambung dan perlengkapan kapal</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-perawatan-otomotif.html"><div><small lang="ja">自動車整備</small><h4>TG2 Perawatan Otomotif</h4><p>Pemeriksaan dan perawatan kendaraan</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-penerbangan.html"><div><small lang="ja">航空</small><h4>TG2 Penerbangan</h4><p>Layanan darat dan pemeliharaan pesawat</p></div><b aria-hidden="true">→</b></a>
-<a class="entry" href="/tg2-perhotelan.html"><div><small lang="ja">宿泊</small><h4>TG2 Perhotelan</h4><p>Layanan tamu, reservasi, dan kamar hotel</p></div><b aria-hidden="true">→</b></a>
-</div></section></main><footer id="kontak" class="mb-footer">
+</div><div class="wrap hero-layout"><h1><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1><p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p></div><img class="hero-portrait" src="/assets/branding/potret-kiri.webp" width="800" height="800" alt="Potret MANABIGON" fetchpriority="high"></section><section id="jalur-belajar" class="catalog program-catalog" aria-labelledby="judul-program">
+  <svg class="catalog-wave" viewBox="0 0 270 135" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#waves"/></svg>
+  <svg class="catalog-blossom" viewBox="0 0 162 116" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#blossoms"/></svg>
+  <svg class="catalog-wave lower" viewBox="0 0 270 135" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#waves"/></svg>
+  <svg class="catalog-blossom lower" viewBox="0 0 162 116" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#blossoms"/></svg>
+  <div class="program-inner">
+    <h2 id="judul-program">Pilih program belajar</h2>
+    <a class="program-card" href="/jlpt.html">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#book"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">日本語能力試験</span>
+        <span class="program-name">JLPT</span>
+        <span class="program-description">Persiapan ujian bahasa Jepang (N5–N1)</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#book"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+    </a>
+    <h3 id="bidang-tg2">11 Bidang Tokutei Ginou 2</h3>
+    <div class="program-grid" role="group" aria-labelledby="bidang-tg2">
+    <a class="program-card" href="/tg2-pengolahan-makanan.html">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#food"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">飲食料品製造業</span>
+        <span class="program-name">TG2 Pengolahan Makanan dan Minuman</span>
+        <span class="program-description">Modul, bank soal, CBT, dan kelas online</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#food"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+    </a>
+    <a class="program-card" href="/tg2-restoran.html">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#restaurant"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">外食業</span>
+        <span class="program-name">TG2 Restoran</span>
+        <span class="program-description">Buku latihan soal dan simulasi CBT restoran</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#restaurant"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+    </a>
+    <a class="program-card" href="/tg2-konstruksi.html">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#construction"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">建設</span>
+        <span class="program-name">TG2 Konstruksi</span>
+        <span class="program-description">Buku latihan soal konstruksi</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#construction"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+    </a>
+    <details class="program-branches">
+      <summary class="program-card">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#farm"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">農業・畜産業</span>
+        <span class="program-name">TG2 Pertanian dan Peternakan</span>
+        <span class="program-description">Modul pembelajaran pertanian dan peternakan</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#farm"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+      </summary>
+      <div class="program-options">
+        <a href="/tg2-pertanian.html">Materi pertanian</a>
+        <a href="/tg2-peternakan.html">Materi peternakan</a>
+      </div>
+    </details>
+    <a class="program-card" href="/tg2-perikanan.html">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#fish"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">漁業</span>
+        <span class="program-name">TG2 Perikanan</span>
+        <span class="program-description">Penangkapan ikan dan budi daya perairan</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#fish"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+    </a>
+    <a class="program-card" href="/tg2-kebersihan-gedung.html">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#cleaning"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">ビルクリーニング</span>
+        <span class="program-name">TG2 Kebersihan Gedung</span>
+        <span class="program-description">Pembersihan lantai, kaca, dan fasilitas gedung</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#cleaning"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+    </a>
+    <a class="program-card" href="/tg2-manufaktur-produk-industri.html">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#industry"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">工業製品製造業</span>
+        <span class="program-name">TG2 Manufaktur Produk Industri</span>
+        <span class="program-description">Produksi, perakitan, dan pemeriksaan produk</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#industry"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+    </a>
+    <a class="program-card" href="/tg2-pembuatan-kapal.html">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#ship"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">造船・舶用工業</span>
+        <span class="program-name">TG2 Pembuatan Kapal</span>
+        <span class="program-description">Pembuatan lambung dan perlengkapan kapal</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#ship"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+    </a>
+    <a class="program-card" href="/tg2-perawatan-otomotif.html">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#car"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">自動車整備</span>
+        <span class="program-name">TG2 Perawatan Otomotif</span>
+        <span class="program-description">Pemeriksaan dan perawatan kendaraan</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#car"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+    </a>
+    <a class="program-card" href="/tg2-penerbangan.html">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#plane"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">航空</span>
+        <span class="program-name">TG2 Penerbangan</span>
+        <span class="program-description">Layanan darat dan pemeliharaan pesawat</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#plane"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+    </a>
+    <a class="program-card" href="/tg2-perhotelan.html">
+      <span class="program-badge" aria-hidden="true">
+        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
+        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#hotel"/></svg>
+      </span>
+      <span class="program-copy">
+        <span class="program-ja" lang="ja">宿泊</span>
+        <span class="program-name">TG2 Perhotelan</span>
+        <span class="program-description">Layanan tamu, reservasi, dan kamar hotel</span>
+      </span>
+      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#hotel"/></svg>
+      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
+    </a>
+    </div>
+    <p class="catalog-signature"><strong>MANABIGON</strong><span>Belajar lebih terarah, melangkah lebih percaya diri.</span></p>
+  </div>
+</section></main><footer id="kontak" class="mb-footer">
   <div class="mb-footer-inner">
     <div class="mb-social" role="navigation" aria-label="Media sosial MANABIGON">
       <a href="https://www.instagram.com/manabigonlearn/" target="_blank" rel="noopener noreferrer" aria-label="manabigonlearn di Instagram"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="/assets/branding/footer-social.svg#instagram"/></svg><span>manabigonlearn</span></a>
@@ -212,7 +351,7 @@ if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-
       observer.unobserve(target);
     });
   }, { threshold: 0.12 });
-  document.querySelectorAll('#jalur-belajar h2, #jalur-belajar .entry').forEach(item => observer.observe(item));
+  document.querySelectorAll('#jalur-belajar h2, #jalur-belajar .program-card').forEach(item => observer.observe(item));
 }
 
 
