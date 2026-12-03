@@ -45,7 +45,7 @@
 #history .reset-history-btn{color:#9d1431;border-color:#cf9ba6}
 @media(max-width:600px){.reset-history-heading{align-items:flex-start;flex-direction:column}}
 #resetStatus:empty{display:none}
-</style><script defer src="/assets/cbt/kosakata.js"></script><link rel="stylesheet" href="/assets/branding/bidang-tg2.css"></head><body class="tg2-page"><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/akun-cbt-tg2-restoran.html">Akun saya</a></nav></div></header><main><div class="wrap exam-intro"><a href="/tg2-restoran.html">← Kembali ke TG2 Restoran</a><h1>Simulasi CBT TG2 Restoran</h1><button class="btn" data-kosakata="restoran" aria-haspopup="dialog" hidden>Flashcard Kosakata</button></div>
+</style><script defer src="/assets/cbt/kosakata.js"></script><link rel="stylesheet" href="/assets/branding/bidang-tg2.css"><link rel="stylesheet" href="/assets/i18n/language.css"><script defer src="/assets/i18n/language.js"></script></head><body class="tg2-page"><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/akun-cbt-tg2-restoran.html">Akun saya</a></nav></div></header><main><div class="wrap exam-intro"><a href="/tg2-restoran.html">← Kembali ke TG2 Restoran</a><h1>Simulasi CBT TG2 Restoran</h1><button class="btn" data-kosakata="restoran" aria-haspopup="dialog" hidden>Flashcard Kosakata</button></div>
 <section class="cbt-section"><div class="wrap"><p id="status" role="status" class="cbt-status"></p><div id="choices">
 <div class="cbt-heading"><div><h2>Ruang ujian MANABIGON</h2><p class="muted">55 soal · 70 menit · Pembahasan setelah ujian selesai.</p></div><a class="btn outline" href="/akun-cbt-tg2-restoran.html">Akun saya</a></div>
 <article id="publicDemo" class="cbt-lobby-card"><h3>Demo CBT gratis</h3><p>5 soal pilihan · 7 menit</p><button id="demo" class="btn">Mulai demo gratis</button></article>
@@ -133,6 +133,7 @@ function translationSection(text){
 }
 
 function show(state){
+ window.ManabigonLanguage?.clearReview();
  clearInterval(timer);exam=state;panel.replaceChildren();panel.hidden=false;
  const heading=node('h2',(state.admin_test?'Uji admin · ':'')+(state.finished?'Hasil latihan':state.title));
  if(state.finished){
@@ -201,7 +202,13 @@ function show(state){
  });
  const end=node('button',state.finished?'Kembali ke pilihan simulasi':'Selesai dan lihat hasil');end.className='btn';panel.append(end);
  end.onclick=()=>{if(state.finished){panel.hidden=true;exam=null;el('choices').hidden=false;el('choices').scrollIntoView();status('');if(state.set)refreshLobby().catch(()=>{})}else complete(true)};
- el('choices').hidden=true;panel.scrollIntoView();
+ el('choices').hidden=true;
+ if (state.set && state.id && state.finished) {
+  window.ManabigonLanguage?.bindReview(panel,lang=>rpc('cbt_review_translations',{
+   p_attempt_id:state.id,p_field:'restoran',p_lang:lang,p_set:state.set,p_admin_test:Boolean(state.admin_test)
+  }),()=>exam===state && !panel.hidden && Boolean(accountId));
+ }
+ panel.scrollIntoView();
 }
 function updateProgress(state){
  if(exam!==state||state.finished)return;
@@ -226,7 +233,7 @@ function save(no,choice,card){
 }
 async function complete(ask){
  if(!exam||exam.finished||saving)return;
- if(ask&&!window.confirm('Kumpulkan jawaban dan akhiri latihan?'))return;
+ if(ask&&!window.confirm(window.ManabigonLanguage?.t('Kumpulkan jawaban dan akhiri latihan?') || 'Kumpulkan jawaban dan akhiri latihan?'))return;
  saving=true;
  try{
   await pending;const s=exam;
@@ -249,7 +256,7 @@ function sectionButton(label,action,outline=false){
 let resetInProgress=false;
 async function resetAdminTests(latestId){
  if(!accountId || !access.admin || !testMode || resetInProgress || opening || !latestId)return;
- if(!window.confirm('Reset semua uji CBT Restoran milik Anda? Jawaban dan hasil akan dihapus, termasuk uji yang masih berjalan.'))return;
+ if(!window.confirm(window.ManabigonLanguage?.t('Reset semua uji CBT Restoran milik Anda? Jawaban dan hasil akan dihapus, termasuk uji yang masih berjalan.') || 'Reset semua uji CBT Restoran milik Anda? Jawaban dan hasil akan dihapus, termasuk uji yang masih berjalan.'))return;
  const actor=accountId, current=()=>accountId===actor && access.admin && testMode;
  const notice=el('resetStatus');
  resetInProgress=true;
@@ -326,6 +333,7 @@ el('confirmStart').onclick=()=>{
 el('cancelStart').onclick=()=>el('startDialog').close();
 el('examMode').onchange=()=>{el('resetStatus').textContent='';testMode=el('examMode').value==='admin';el('packages').replaceChildren();el('history').replaceChildren();refreshLobby().catch(e=>status(e.message))};
 function leavePremium(){
+ window.ManabigonLanguage?.clearReview();
  if(!exam?.set)return;
  clearInterval(timer);panel.replaceChildren();panel.hidden=true;exam=null;el('choices').hidden=false;
 }
@@ -420,7 +428,7 @@ async function gate(){
 }
 function checkAccess(){gate().catch(()=>status('Akses akun belum dapat diperiksa. Muat ulang untuk mencoba kembali.'))}
 el('adminForm').onsubmit=async e=>{
- e.preventDefault();const f=e.target;if(!confirm('Pembayaran telah diterima dan dicocokkan dengan akun ini?'))return;
+ e.preventDefault();const f=e.target;if(!confirm(window.ManabigonLanguage?.t('Pembayaran telah diterima dan dicocokkan dengan akun ini?') || 'Pembayaran telah diterima dan dicocokkan dengan akun ini?'))return;
  const currency=f.currency.value;
  try{await rpc('restaurant_confirm',{p_email:f.email.value,p_reference:f.receipt.value,p_currency:currency,p_amount:currency==='JPY'?8000:800000});status('Pembayaran tercatat dan paket Restoran aktif.');f.reset();await refreshReceipts()}
  catch(err){status(err.message)}

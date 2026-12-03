@@ -40,8 +40,8 @@
         background:#faf8f6;display:grid;align-content:center;justify-items:center;gap:.4rem;padding:1rem;
         overflow-wrap:anywhere}
       .word {font-size:clamp(1.5rem,6vw,2rem);line-height:1.35}
-      .hint,.count,.roman,.english,.source {font-size:.875rem}
-      .hint,.roman,.english,.source {color:#535d6d}
+      .hint,.count,.roman,.english,.original-id,.source {font-size:.875rem}
+      .hint,.roman,.english,.original-id,.source {color:#535d6d}
       .meaning {font-weight:650}
       .face span:empty {display:none}
       .controls,.top {align-items:center;gap:.45rem}
@@ -64,7 +64,7 @@
         ${deck.searchable ? '<label class="chapter">Cari kosakata<input type="search" placeholder="Tulisan Jepang, cara baca, atau arti" autocomplete="off"></label><p class="empty" role="status" hidden>Kosakata tidak ditemukan.</p>' : ''}
         <button type="button" class="face"><strong class="word" lang="ja"></strong>
           <span class="reading" lang="ja"></span><span class="roman" lang="ja-Latn"></span>
-          <span class="meaning" lang="id"></span><span class="english" lang="en"></span>
+          <span class="meaning"></span><span class="original-id" lang="id" translate="no" hidden></span><span class="english" lang="en"></span>
           <span class="source"></span><span class="hint"></span></button>
         <div class="controls"><button type="button" class="prev">← Sebelumnya</button>
           <span class="count" role="status"></span><button type="button" class="next"></button></div>
@@ -94,6 +94,7 @@
       get('.reading').textContent = flipped ? card.kana : '';
       get('.roman').textContent = flipped ? card.romaji || '' : '';
       get('.meaning').textContent = flipped ? card.id : '';
+      get('.original-id').textContent = flipped ? 'ID · ' + card.id : '';
       get('.english').textContent = flipped && card.en ? 'EN · ' + card.en : '';
       get('.hint').textContent = flipped ? 'Ketuk untuk membalik' : 'Ketuk untuk melihat bacaan dan arti';
       get('.face').setAttribute('aria-pressed', String(flipped));
@@ -158,13 +159,25 @@
       const pool = select.value === 'all' ? allCards : chapters[Number(select.value)].cards;
       const query = search ? searchText(search.value.trim()) : '';
       cards = query ? pool.filter(card =>
-        [card.word, card.kana, card.romaji || '', card.id].some(value => searchText(value).includes(query))) : pool;
+        [card.word, card.kana, card.romaji || '', card.id, window.ManabigonLanguage?.studyMeaning(trigger.dataset.kosakata,card.id) || ''].some(value => searchText(value).includes(query))) : pool;
       showCard(0);
     }
     select.onchange = filterCards;
     if (search) search.oninput = filterCards;
+    function connectLanguage() {
+      window.ManabigonLanguage.observeStudy(root,trigger.dataset.kosakata);
+      function languageChanged() {
+        get('.english').hidden = window.ManabigonLanguage.locale === 'en';
+        get('.original-id').hidden = window.ManabigonLanguage.locale === 'id';
+        if (allCards && search?.value.trim()) filterCards();
+      }
+      document.addEventListener('mb-language-change',languageChanged);
+      languageChanged();
+    }
+    if (window.ManabigonLanguage) connectLanguage();
+    else document.addEventListener('mb-language-ready',connectLanguage,{once:true});
     trigger.hidden = false;
-    trigger.onclick = () => { dialog.showModal(); openCards(); };
+    trigger.onclick = () => { dialog.showModal(); root.dispatchEvent(new Event('mb-study-open')); openCards(); };
     get('.retry').onclick = openCards;
     get('.face').onclick = () => { flipped = !flipped; render(); };
     get('.next').onclick = () => showCard((index + 1) % cards.length);

@@ -1,3 +1,11 @@
+(() => {
+  const css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = '/assets/i18n/language.css';
+  const script = document.createElement('script');
+  script.src = '/assets/i18n/language.js';
+  document.head.append(css, script);
+})();
 function resetAnswer() {
   const current = document.querySelector('.card:target') || document.querySelector('.card.start');
   document.querySelector('.picker').open = false;
