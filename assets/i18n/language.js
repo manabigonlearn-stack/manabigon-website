@@ -33,7 +33,7 @@
   const readingGuides = new Map();
   const jlptLevel = location.pathname.match(/^\/jlpt\/(n[1-5])\//i)?.[1].toLowerCase();
   const attrNames = ['aria-label','placeholder','alt','title'];
-  const skipSelector = 'script,style,noscript,svg,textarea,input,[contenteditable="true"],[translate="no"],[data-mb-guide-rendered],[lang="ja"]:not(html),[lang="ja-Latn"],.mb-language,.headline-char,.cbt-question-text';
+  const skipSelector = 'script,style,noscript,svg,textarea,input,[contenteditable="true"],[translate="no"],[data-mb-guide-rendered],[lang="ja"]:not(html),[lang="ja-Latn"],.mb-language,.cbt-question-text';
   const pending = new Set();
   let lang='id', wanted='id', persistChoice=false, generation=0, catalogs=new Map(), patterns=[], review=null, frame=0;
   let selector, badge, errorBox, errorText, retryButton, retryAction;
@@ -117,7 +117,7 @@
     if (node.nodeType===Node.TEXT_NODE) {updateText(node);return;}
     if (node.nodeType===Node.ELEMENT_NODE) {updateAttrs(node);if(node.matches(skipSelector))return;}
     const walker=document.createTreeWalker(node,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{
-      acceptNode(child){return child.nodeType===Node.ELEMENT_NODE && child.matches('script,style,noscript,svg,textarea,[translate="no"],.mb-language,.headline-char')
+      acceptNode(child){return child.nodeType===Node.ELEMENT_NODE && child.matches('script,style,noscript,svg,textarea,[translate="no"],.mb-language')
         ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;}
     });
     while(walker.nextNode()) {
