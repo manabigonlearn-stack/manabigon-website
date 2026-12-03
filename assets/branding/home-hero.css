@@ -44,17 +44,6 @@
   background-image: url("hero-kumo.webp");
   mask-image: radial-gradient(ellipse farthest-side, #000 73%, transparent 100%);
 }
-.hero-art::before {
-  content: "";
-  position: absolute;
-  top: 20%;
-  left: 27.5%;
-  width: 5.5%;
-  aspect-ratio: 87 / 84;
-  background: url("hero-momiji.webp") center / contain no-repeat;
-  mix-blend-mode: multiply;
-  mask-image: radial-gradient(ellipse, #000 62%, transparent 75%);
-}
 .hero-blossoms {
   right: 0;
   top: 0;
@@ -76,12 +65,13 @@
 .home-hero .hero-portrait {
   position: absolute;
   bottom: 0;
-  left: 0;
-  width: 45%;
+  left: 1.5%;
+  width: 36.5%;
   height: auto;
   display: block;
   pointer-events: none;
-  mask-image: linear-gradient(to bottom, #000 90%, transparent 100%);
+  -webkit-mask: url("potret-pinggang-mask.svg") center / 100% 100% no-repeat;
+  mask: url("potret-pinggang-mask.svg") center / 100% 100% no-repeat;
 }
 .home-hero .sakura { z-index: -1; }
 .hero-layout {
@@ -119,8 +109,8 @@
   .hero-stage { min-height: clamp(15rem, 66vw, 24rem); }
   .hero-layout { margin-inline: 36% 3%; padding-block: clamp(2.8rem, 13vw, 5.2rem) clamp(4rem, 18vw, 6.65rem); }
   .home-hero h1 { font-size: clamp(1.18rem, 6.2vw, 2.5rem); }
-  .home-hero .hero-layout p { margin-left: 9%; margin-right: 1%; font-size: clamp(.9rem, 2.65vw, 1.06rem); }
-  .home-hero .hero-portrait { left: 0; width: 46%; }
+  .home-hero .hero-layout p { margin-left: 11%; margin-right: 1%; font-size: clamp(.9rem, 2.65vw, 1.06rem); }
+  .home-hero .hero-portrait { left: .5%; width: 40.5%; }
   .hero-cloud { width: 17%; top: 6%; left: 23%; }
   .hero-mountain { width: 39%; }
 }
