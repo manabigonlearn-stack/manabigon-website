@@ -40,12 +40,17 @@
 #receiptList small{color:var(--muted);margin-top:.3rem}
 @media(max-width:700px){.recent-heading{flex-direction:column}#receiptList li{grid-template-columns:repeat(2,minmax(0,1fr))}#receiptList li>div:first-child{grid-column:1/-1}}
 @media(max-width:350px){#receiptList li{grid-template-columns:minmax(0,1fr)}}
+.reset-history-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65rem 1rem;margin:0 0 1rem}
+.reset-history-heading h3{margin:0}
+#history .reset-history-btn{color:#9d1431;border-color:#cf9ba6}
+@media(max-width:600px){.reset-history-heading{align-items:flex-start;flex-direction:column}}
+#resetStatus:empty{display:none}
 </style><script defer src="/assets/cbt/kosakata.js"></script></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/akun-cbt-tg2-restoran.html">Akun saya</a></nav></div></header><main><div class="wrap exam-intro"><a href="/tg2-restoran.html">← Kembali ke TG2 Restoran</a><h1>Simulasi CBT TG2 Restoran</h1><button class="btn" data-kosakata="restoran" aria-haspopup="dialog" hidden>Flashcard Kosakata</button></div>
 <section class="cbt-section"><div class="wrap"><p id="status" role="status" class="cbt-status"></p><div id="choices">
 <div class="cbt-heading"><div><h2>Ruang ujian MANABIGON</h2><p class="muted">55 soal · 70 menit · Pembahasan setelah ujian selesai.</p></div><a class="btn outline" href="/akun-cbt-tg2-restoran.html">Akun saya</a></div>
 <article id="publicDemo" class="cbt-lobby-card"><h3>Demo CBT gratis</h3><p>5 soal pilihan · 7 menit</p><button id="demo" class="btn">Mulai demo gratis</button></article>
 <article id="purchase" class="cbt-lobby-card"><h3>CBT Premium Restoran</h3><p id="accessMessage">Masuk dengan akun yang didaftarkan saat memesan paket Restoran.</p><p>Akses satu tahun sejak aktivasi.</p><div class="cbt-lobby-actions"><a id="signin" class="btn" href="/akun-cbt-tg2-restoran.html">Masuk atau daftar akun</a><a class="btn" href="https://wa.me/6285121396259?text=Halo%20admin%20MANABIGON%2C%20saya%20ingin%20memesan%20CBT%20Premium%20TG2%20Restoran.%20Email%20akun%20saya%3A%20">Pesan paket Restoran</a></div></article>
-<div id="lobby" hidden><div class="cbt-lobby-card"><h3 id="lobbyHeading"></h3><p class="muted">Pilih satu paket. Jawaban benar dan pembahasan tersedia setelah ujian selesai.</p><label id="modeControl" hidden>Mode ujian <select id="examMode"><option value="member">Peserta</option><option value="admin">Uji admin</option></select></label></div><div id="packages"></div><div id="history" class="cbt-history"></div></div>
+<div id="lobby" hidden><div class="cbt-lobby-card"><h3 id="lobbyHeading"></h3><p class="muted">Pilih satu paket. Jawaban benar dan pembahasan tersedia setelah ujian selesai.</p><label id="modeControl" hidden>Mode ujian <select id="examMode"><option value="member">Peserta</option><option value="admin">Uji admin</option></select></label></div><div id="packages"></div><div id="history" class="cbt-history"></div><p role="status" id="resetStatus"></p></div>
 <p><a href="https://otaff.or.jp/tokutei/gaisyoku-2/" rel="noopener">Panduan resmi ujian restoran dari OTAFF ↗</a></p><form class="cbt-lobby-card" id="adminForm" hidden><h2>Aktivasi pembayaran Restoran</h2><p>Konfirmasi pembayaran yang telah diterima. Masa akses satu tahun mulai saat aktivasi.</p><label>Email akun peserta<input name="email" type="email" required></label><label>Referensi bukti pembayaran<input name="receipt" maxlength="160" required></label><label>Pembayaran terverifikasi<select name="currency"><option value="JPY">¥8.000</option><option value="IDR">Rp800.000</option></select></label><button class="btn">Aktifkan paket Restoran</button></form>
 <section class="cbt-lobby-card" id="aktivasi-restoran" aria-labelledby="recentHeading" hidden>
   <div class="recent-heading"><div><h2 id="recentHeading">Aktivasi terbaru CBT Restoran</h2><p>20 pembayaran terakhir yang sudah dikonfirmasi.</p></div>
@@ -241,6 +246,31 @@ let access={active:false,admin:false}, testMode=false, selected=null, opening=fa
 function sectionButton(label,action,outline=false){
  const b=node('button',label);b.type='button';b.className=outline?'btn outline':'btn';b.onclick=action;return b;
 }
+let resetInProgress=false;
+async function resetAdminTests(latestId){
+ if(!accountId || !access.admin || !testMode || resetInProgress || opening || !latestId)return;
+ if(!window.confirm('Reset semua uji CBT Restoran milik Anda? Jawaban dan hasil akan dihapus, termasuk uji yang masih berjalan.'))return;
+ const actor=accountId, current=()=>accountId===actor && access.admin && testMode;
+ const notice=el('resetStatus');
+ resetInProgress=true;
+ el('packages').inert=el('history').inert=true;
+ el('examMode').disabled=true;
+ notice.textContent='Mereset riwayat uji admin…';
+ try{
+  const count=await rpc('restaurant_admin_reset_tests',{p_latest_attempt:latestId});
+  if(!current())return;
+  ++lobbyVersion;
+  paintLobby([]);
+  notice.textContent=count>0?'Reset selesai. '+count+' sesi uji admin dihapus.':'Riwayat uji sudah diperbarui.';
+  try{await refreshLobby()}catch{if(current())notice.textContent+=' Muat ulang halaman untuk memperbarui daftar.'}
+ }catch{
+  if(current())notice.textContent='Reset belum dapat dipastikan. Muat ulang halaman untuk memeriksa riwayat.';
+ }finally{
+  resetInProgress=false;
+  el('packages').inert=el('history').inert=false;
+  el('examMode').disabled=false;
+ }
+}
 function paintLobby(rows){
  const list=el('packages'), history=el('history');
  list.replaceChildren();history.replaceChildren();
@@ -257,8 +287,13 @@ function paintLobby(rows){
    el('confirmStart').textContent=testMode?'Mulai uji admin':'Mulai ujian';el('startDialog').showModal();
   }));list.append(card);
  }
- history.append(node('h3',testMode?'Riwayat uji admin':'Riwayat ujian'));
- if(!rows.length){history.append(node('p','Hasil ujian Anda akan muncul di sini.'));return}
+ const heading=node('h3',testMode?'Riwayat uji admin':'Riwayat ujian');
+ if(testMode && access.admin && rows.length){
+  const bar=node('div','');bar.className='reset-history-heading';
+  const reset=sectionButton('Reset riwayat uji admin',()=>resetAdminTests(rows[0].id),true);
+  reset.classList.add('reset-history-btn');bar.append(heading,reset);history.append(bar);
+ }else history.append(heading);
+ if(!rows.length){history.append(node('p',testMode?'Belum ada riwayat uji admin.':'Hasil ujian Anda akan muncul di sini.'));return}
  const ul=node('ul','');ul.className='cbt-history-list';
  for(const r of rows){
   const li=node('li',''), detail=node('div','');
@@ -274,7 +309,7 @@ async function refreshLobby(){
  if(version===lobbyVersion&&actor===accountId)paintLobby(rows);
 }
 async function openSession(set,id=null){
- if(opening)return;
+ if(opening || resetInProgress)return;
  const actor=accountId,test=testMode;
  opening=true;
  try{
@@ -289,7 +324,7 @@ el('confirmStart').onclick=()=>{
  if(request&&request.actor===accountId&&request.test===testMode)openSession(request.set);
 };
 el('cancelStart').onclick=()=>el('startDialog').close();
-el('examMode').onchange=()=>{testMode=el('examMode').value==='admin';el('packages').replaceChildren();el('history').replaceChildren();refreshLobby().catch(e=>status(e.message))};
+el('examMode').onchange=()=>{el('resetStatus').textContent='';testMode=el('examMode').value==='admin';el('packages').replaceChildren();el('history').replaceChildren();refreshLobby().catch(e=>status(e.message))};
 function leavePremium(){
  if(!exam?.set)return;
  clearInterval(timer);panel.replaceChildren();panel.hidden=true;exam=null;el('choices').hidden=false;
@@ -346,7 +381,7 @@ async function refreshReceipts(){
 el('reloadReceipts').onclick=refreshReceipts;
 
 function conceal(){
- hideReceipts();
+ el('resetStatus').textContent='';hideReceipts();
  ++lobbyVersion;access={active:false,admin:false};testMode=false;
  el('lobby').hidden=el('adminForm').hidden=true;el('purchase').hidden=false;
  el('history').replaceChildren();el('packages').replaceChildren();
@@ -369,7 +404,7 @@ async function gate(){
  if(!actor){conceal();el('accessMessage').textContent='Masuk dengan akun yang didaftarkan saat memesan paket Restoran.';return}
  const next=await rpc('restaurant_access');if(ticket!==gateVersion)return;
  const changed=next.admin!==access.admin||next.active!==access.active;access=next;
- if(changed)testMode=access.admin;
+ if(changed){testMode=access.admin;el('resetStatus').textContent=''}
  const allowed=access.active||access.admin;
  el('lobby').hidden=!allowed;el('purchase').hidden=allowed;el('adminForm').hidden=!access.admin;
  el('modeControl').hidden=!(access.active&&access.admin);el('examMode').value=testMode?'admin':'member';
