@@ -1,0 +1,242 @@
+/* Shared proportions for the site header and the JLPT practice header. */
+:root { --brand-header-height: 64px; }
+
+header {
+  --header-padding: 16px;
+  --header-gap: clamp(8px, 2.1vw, 10px);
+  --header-logo: clamp(150px, 40vw, 160px);
+  --header-control: 38px;
+  --header-language: 52px;
+  --header-account: 88px;
+  --header-radius: 10px;
+  --header-font: clamp(12px, 3.2vw, 13px);
+  --header-menu-icon: 24px;
+}
+
+@media (min-width: 641px) {
+  :root { --brand-header-height: clamp(64px, calc(37.33px + 4.167vw), 80px); }
+  header {
+    --header-padding: clamp(16px, calc(4.167vw - 10.67px), 32px);
+    --header-gap: clamp(10px, 1.563vw, 16px);
+    --header-logo: clamp(160px, calc(13.02vw + 76.67px), 230px);
+    --header-control: clamp(38px, calc(31.33px + 1.042vw), 42px);
+    --header-language: clamp(52px, calc(32px + 3.125vw), 64px);
+    --header-account: clamp(88px, calc(41.33px + 7.292vw), 116px);
+    --header-radius: clamp(10px, calc(6.67px + .521vw), 12px);
+    --header-font: clamp(13px, calc(10.5px + .391vw), 15px);
+    --header-menu-icon: clamp(24px, calc(17.33px + 1.042vw), 28px);
+  }
+}
+
+/* The 1px bottom border belongs to the header, outside the flex row. */
+header > .bar, header.top > .wrap {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: var(--header-gap);
+  width: 100%;
+  max-width: none;
+  height: calc(var(--brand-header-height) - 1px);
+  min-height: calc(var(--brand-header-height) - 1px);
+  margin: 0;
+  padding: 0 var(--header-padding);
+}
+
+header :is(.bar, .wrap) > a.brand {
+  display: flex;
+  flex: 0 1 var(--header-logo);
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  width: var(--header-logo);
+  min-height: 44px;
+  margin-inline-end: auto;
+  padding: 0;
+}
+header :is(.bar, .wrap) > .brand img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+}
+
+header .bar > .home-actions,
+header .bar > nav,
+header.top .wrap > nav {
+  gap: var(--header-gap);
+  flex-wrap: nowrap;
+}
+header .bar > .home-actions { display: flex; align-items: center; }
+header .bar > .jlpt-link { flex: none; margin-inline-start: 0; }
+
+header .bar > nav a,
+header.top .wrap > nav a,
+header .bar > .jlpt-link {
+  box-sizing: border-box;
+  align-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  font-size: var(--header-font);
+  white-space: nowrap;
+}
+
+header :is(.bar, .wrap) a:is(.account, .navcta),
+.tg2-page header .wrap a.navcta {
+  display: inline-flex;
+  flex: 0 0 auto;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: max-content;
+  min-width: var(--header-account);
+  max-width: none;
+  min-height: 0;
+  height: var(--header-control);
+  margin: 0;
+  padding: 0 .55em;
+  overflow: visible;
+  white-space: nowrap;
+  border-radius: var(--header-radius);
+  font-size: var(--header-font);
+  line-height: 1.45;
+}
+
+/* Extend the hit area above and below the visible account button. */
+header :is(.bar, .wrap) a:is(.account, .navcta)::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  height: 44px;
+  transform: translateY(-50%);
+}
+.tg2-page header :is(.account, .navcta)::after {
+  right: 0;
+  bottom: 0;
+  border-end-end-radius: var(--header-radius);
+}
+
+header .mb-language {
+  flex: 0 0 var(--header-language);
+  box-sizing: border-box;
+  width: var(--header-language);
+  min-width: var(--header-language);
+  height: var(--header-control);
+  min-height: 0;
+  padding: 0;
+  font-size: var(--header-font);
+}
+header .mb-language select {
+  inset: 50% 0 auto;
+  height: 44px;
+  transform: translateY(-50%);
+}
+/* Flashcard pages historically hide the brand caption with a .bar b rule. */
+header .mb-language > b { display: inline; }
+
+header :is(.home-menu, .header-overflow) .menu-toggle {
+  width: 44px;
+  height: 44px;
+  margin-inline: calc((var(--header-menu-icon) - 44px) / 2);
+}
+header :is(.home-menu, .header-overflow) .menu-toggle span {
+  box-sizing: border-box;
+  display: block;
+  width: var(--header-menu-icon);
+  height: calc(var(--header-menu-icon) * .75);
+  border-block: 2px solid currentColor;
+  background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat;
+  font-size: 0;
+}
+/* Keep the hamburger hit area separate from the adjacent account button. */
+header .bar > .home-actions { column-gap: max(10px, var(--header-gap)); }
+
+@media (max-width: 640px) {
+  html:is([lang="ja"], [lang="my"]) header :is(.bar, .wrap) a:is(.account, .navcta) {
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+}
+
+/* Measure using the requested logo width before moving secondary links. */
+header .header-measuring > a.brand { flex-shrink: 0; }
+header .bar > .header-inline-nav,
+header.top .wrap > .header-inline-nav {
+  position: static;
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+  flex: none;
+  border: 0;
+  padding: 0;
+}
+header .bar > nav.header-nav-empty,
+header.top .wrap > nav.header-nav-empty,
+header .header-overflow[hidden],
+header .header-overflow nav[hidden] { display: none; }
+header .bar > a.account { text-decoration: none; }
+header .header-overflow { position: relative; flex: none; z-index: 5; }
+header:has(.header-overflow) { position: relative; z-index: 5; }
+header.top:has(.header-overflow) { position: sticky; z-index: 10; }
+header .header-overflow .menu-toggle {
+  display: grid;
+  place-items: center;
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+header .header-overflow nav {
+  position: absolute;
+  inset: calc(100% + 4px) 0 auto auto;
+  display: grid;
+  justify-content: stretch;
+  gap: 0;
+  width: max-content;
+  min-width: 9rem;
+  max-width: calc(100vw - 2 * var(--header-padding));
+  max-height: min(65dvh, 24rem);
+  overflow: auto;
+  padding: 4px 8px;
+  border: 1px solid var(--site-line, #dbe2ea);
+  border-radius: var(--header-radius);
+  color: inherit;
+  background: var(--site-header, white);
+  box-shadow: 0 5px 16px #10244318;
+}
+header .header-overflow nav a:not([hidden]) {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  margin: 0;
+  padding: 0 8px;
+  font-size: var(--header-font);
+  text-decoration: none;
+}
+header .header-overflow nav a:hover { text-decoration: underline; }
+header :is(.home-menu, .header-overflow) .menu-toggle[aria-expanded="true"] span {
+  width: var(--header-menu-icon);
+  height: var(--header-menu-icon);
+  border: none;
+  background:
+    linear-gradient(45deg, transparent calc(50% - 1px), currentColor 0 calc(50% + 1px), transparent 0),
+    linear-gradient(-45deg, transparent calc(50% - 1px), currentColor 0 calc(50% + 1px), transparent 0);
+}
+header .header-overflow .menu-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 1px; }
+header :is(.bar, .wrap) > .header-overflow { margin-inline-start: max(0px, calc(10px - var(--header-gap))); }
+
+@media (scripting: none) {
+  header .bar:has(.home-menu) {
+    height: auto;
+    flex-wrap: wrap;
+  }
+  header .bar > .home-actions { flex-wrap: wrap; }
+}
