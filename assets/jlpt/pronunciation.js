@@ -2,7 +2,7 @@
   const level = location.pathname.match(/\/jlpt\/(n[1-5])\//i)?.[1].toLowerCase();
   if (!level) return;
 
-  const studyCards = {n5: 100, n4: 200};
+  const studyCards = {n5: 100, n4: 200, n3: 650};
   const speedKey = 'manabigon-jlpt-audio-speed';
   const rates = ['0.75', '0.85', '1'];
   const stop = 'Hentikan audio';
