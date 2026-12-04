@@ -12,3 +12,60 @@ body details.flash, body .picker { background: #181818; border-color: #494949; }
 body details.flash > summary:hover, body .tiles a:hover, body .range-list a:hover { background: #303030; }
 body .example, body .tiles a { background: #222; border-color: #494949; }
 body .range-list a[aria-current="page"] { background: #383838; border-color: #bbb; }
+
+.jlpt-audio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: .8rem;
+}
+.jlpt-audio-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: .5rem 1rem;
+  border: 1px solid #6c5057;
+  border-radius: 2rem;
+  background: #251c1e;
+  color: #ffe0e6;
+  font: 600 .95rem/1.45 system-ui, sans-serif;
+  cursor: pointer;
+}
+.jlpt-audio-play::before {
+  content: "";
+  flex: none;
+  border-block: .32rem solid transparent;
+  border-left: .52rem solid currentColor;
+}
+.jlpt-audio-play[data-playing="true"]::before {
+  width: .63rem;
+  height: .63rem;
+  border: 0;
+  background: currentColor;
+}
+.jlpt-audio-play:enabled:hover { background: #3a252b; }
+.jlpt-audio-play:focus-visible { outline: 3px solid #ffb4c4; outline-offset: 3px; }
+.jlpt-audio-play:disabled { opacity: .65; cursor: default; }
+.jlpt-audio-status {
+  max-width: 100%;
+  color: #e4d5d9;
+  font-size: .94rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+.jlpt-audio-status:not(:empty) { margin-top: .4rem; }
+.jlpt-audio-credit {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: .5rem;
+  color: #d4c5c9;
+  font-size: .9rem;
+  text-underline-offset: .2em;
+}
+.jlpt-audio-credit:focus-visible { outline: 2px solid #ffb4c4; outline-offset: 2px; }
