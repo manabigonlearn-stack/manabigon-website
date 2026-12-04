@@ -45,7 +45,7 @@
 #history .reset-history-btn{color:#9d1431;border-color:#cf9ba6}
 @media(max-width:600px){.reset-history-heading{align-items:flex-start;flex-direction:column}}
 #resetStatus:empty{display:none}
-</style><script defer src="/assets/cbt/kosakata.js"></script><link rel="stylesheet" href="/assets/branding/bidang-tg2.css"><link rel="stylesheet" href="/assets/i18n/language.css"><script defer src="/assets/i18n/language.js"></script></head><body class="tg2-page"><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/akun-cbt-tg2-restoran.html">Akun saya</a></nav></div></header><main><div class="wrap exam-intro"><a href="/tg2-restoran.html">← Kembali ke TG2 Restoran</a><h1>Simulasi CBT TG2 Restoran</h1><button class="btn" data-kosakata="restoran" aria-haspopup="dialog" hidden>Flashcard Kosakata</button></div>
+</style><script defer src="/assets/cbt/kosakata.js"></script><link rel="stylesheet" href="/assets/branding/bidang-tg2.css"><link rel="stylesheet" href="/assets/i18n/language.css"><script defer src="/assets/i18n/language.js"></script><script src="/assets/cbt/browser-identity.js"></script></head><body class="tg2-page"><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav><a href="/#jalur-belajar">Program</a><a class="account" href="/akun-cbt-tg2-restoran.html">Akun saya</a></nav></div></header><main><div class="wrap exam-intro"><a href="/tg2-restoran.html">← Kembali ke TG2 Restoran</a><h1>Simulasi CBT TG2 Restoran</h1><button class="btn" data-kosakata="restoran" aria-haspopup="dialog" hidden>Flashcard Kosakata</button></div>
 <section class="cbt-section"><div class="wrap"><p id="status" role="status" class="cbt-status"></p><div id="choices">
 <div class="cbt-heading"><div><h2>Ruang ujian MANABIGON</h2><p class="muted">55 soal · 70 menit · Pembahasan setelah ujian selesai.</p></div><a class="btn outline" href="/akun-cbt-tg2-restoran.html">Akun saya</a></div>
 <article id="publicDemo" class="cbt-lobby-card"><h3>Demo CBT gratis</h3><p>5 soal pilihan · 7 menit</p><button id="demo" class="btn">Mulai demo gratis</button></article>
@@ -400,7 +400,8 @@ async function gate(){
  if(!window.supabase){status('Layanan akun belum termuat. Muat ulang untuk mengakses CBT Premium.');return}
  const ticket=++gateVersion;
  if(!client){
-  client=window.supabase.createClient('https://fsmkqbctsmjuxmegsutt.supabase.co','sb_publishable_WiQ1L5L9kie0zQR7HBfsCg_n4dvOkHI');
+  const device=window.ManabigonBrowserIdentity();
+  client=window.supabase.createClient('https://fsmkqbctsmjuxmegsutt.supabase.co','sb_publishable_WiQ1L5L9kie0zQR7HBfsCg_n4dvOkHI',{global:{headers:device.token?{'x-manabigon-device':device.token}:{}}});
   client.auth.onAuthStateChange((event,session)=>{
    if(event==='SIGNED_OUT'||(event==='SIGNED_IN' && accountId!==session?.user?.id))setTimeout(checkAccess,0);
   });
@@ -417,7 +418,7 @@ async function gate(){
  el('lobby').hidden=!allowed;el('purchase').hidden=allowed;el('adminForm').hidden=!access.admin;
  el('modeControl').hidden=!(access.active&&access.admin);el('examMode').value=testMode?'admin':'member';
  if(exam?.set && !(exam.admin_test?access.admin:access.active))leavePremium();
- if(!allowed){el('packages').replaceChildren();el('history').replaceChildren();el('accessMessage').textContent='Akun sudah masuk. Pesan paket Restoran, lalu konfirmasikan pembayaran kepada admin.'}
+ if(!allowed){el('packages').replaceChildren();el('history').replaceChildren();el('accessMessage').textContent=next.trial_state==='other'?'Ketiga slot browser akun uji sudah terpakai. Gunakan salah satu browser yang terdaftar.':'Akun sudah masuk. Pesan paket Restoran, lalu konfirmasikan pembayaran kepada admin.'}
  if(access.admin){
   const section=el('aktivasi-restoran'), newlyVisible=section.hidden;
   section.hidden=false;

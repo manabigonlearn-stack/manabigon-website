@@ -79,7 +79,7 @@ if (inCbtPage) {
 .exam-demo #belajar .section-head,.exam-demo #belajar .side {display:none}
 .exam-demo .learn-layout {display:block}
 .exam-page #belajar,.exam-page #akun {padding-top:16px}
-</style><script defer src="/assets/cbt/kosakata.js"></script><style>#pmAccountEntry[hidden],#pmAccountDashboard[hidden]{display:none!important}</style><link rel="stylesheet" href="/assets/branding/bidang-tg2.css"><link rel="stylesheet" href="/assets/i18n/language.css"><script defer src="/assets/i18n/language.js"></script></head><body class="tg2-page">
+</style><script defer src="/assets/cbt/kosakata.js"></script><style>#pmAccountEntry[hidden],#pmAccountDashboard[hidden]{display:none!important}</style><link rel="stylesheet" href="/assets/branding/bidang-tg2.css"><link rel="stylesheet" href="/assets/i18n/language.css"><script defer src="/assets/i18n/language.js"></script><script src="/assets/cbt/browser-identity.js"></script></head><body class="tg2-page">
 <header class="top"><div class="wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><nav aria-label="Navigasi utama" class="nav" id="nav"><a href="/">Beranda</a><a href="/#jalur-belajar">Program</a><a href="#belajar">Pratinjau TG2 PM</a><a href="#kelas">Kelas TG2 PM</a><a href="#kontak">Kontak</a><a id="adminNavLink" class="admin-only" href="#adminPanel" hidden>Panel admin</a></nav><a class="btn small navcta" href="/akun-cbt-tg2-pm.html" id="accountNav">Masuk</a></div></header>
 <main id="home"><section class="exam-intro"><div class="wrap"><a href="/tg2-pengolahan-makanan.html#program">← Kembali ke TG2 Pengolahan Makanan dan Minuman</a><h1>Simulasi CBT TG2 PM</h1><button type="button" class="btn" aria-haspopup="dialog" data-kosakata="pm" hidden>Flashcard Kosakata</button></div></section><section class="academy-home"><div class="wrap" style="padding-block:2rem"><a href="/#jalur-belajar">← Semua program</a><h1 style="font-size:clamp(2rem,4vw,3.4rem);line-height:1.12">TG2 Pengolahan Makanan dan Minuman</h1><p>飲食料品製造業 · Buku, simulasi CBT, dan kelas online</p></div></section>
 <section class="section" id="program"><div class="wrap"><div class="section-head"><div><div class="eyebrow">MANABIGON STORE · 教材</div><h2>Produk belajar</h2><p>Lihat contoh materi dan soal sebelum membeli. Buku lengkap tidak tersedia untuk diunduh di website publik.</p></div></div><div class="grid"><article class="card product" id="buku-modul"><a class="module-product-covers" data-tab-link="materi" href="#belajar" aria-label="Lihat pratinjau Buku Modul Pembelajaran TG2 PM dalam bahasa Jepang dan Indonesia"><figure><img src="assets/modul-tg2-pm/sampul-jepang.jpeg" alt="Sampul Buku Modul Pembelajaran TG2 PM bahasa Jepang" width="1170" height="1463" loading="lazy" decoding="async"/><figcaption>Bahasa Jepang</figcaption></figure><figure><img src="assets/modul-tg2-pm/sampul-indonesia.jpeg" alt="Sampul Buku Modul Pembelajaran TG2 PM bahasa Indonesia" width="1080" height="1350" loading="lazy" decoding="async"/><figcaption>Bahasa Indonesia</figcaption></figure></a><span class="product-kind">BUKU CETAK · JEPANG &amp; INDONESIA</span><h3>Buku Modul Pembelajaran TG2 PM</h3><p>Lihat sampul dan cuplikan isi modul bahasa Jepang serta bahasa Indonesia untuk mengenali materi sebelum memesan.</p><div class="product-price book-price-contact">Hubungi admin di WhatsApp</div><a class="btn outline" data-tab-link="materi" href="#belajar">Lihat pratinjau modul</a><a class="btn" href="https://wa.me/6285121396259?text=Halo%20admin%20MANABIGON%2C%20saya%20ingin%20menanyakan%20harga%20Buku%20Modul%20Pembelajaran%20TG2%20PM.%20Mohon%20informasi%20harga%2C%20stok%2C%20pengiriman%2C%20dan%20cara%20pemesanan.%20Terima%20kasih." target="_blank" rel="noopener noreferrer">Tanya harga di WhatsApp</a></article>
@@ -276,20 +276,10 @@ $('#bookPreview').addEventListener('close',()=>{if(previewTrigger?.isConnected)p
 const el=id=>document.getElementById(id), redirect=location.origin+'/akun-cbt-tg2-pm.html';
 const form=el('authForm'), submit=el('authSubmit'), email=el('authEmail'), password=el('authPassword'), confirm=el('authConfirm');
 let client, mode='login', ready=false, busy=false, recovery=false, currentUser=null, generation=0, currentAuthSession=null;
-const device=prepareDeviceIdentity();
+const device=window.ManabigonBrowserIdentity();
 const cbt=createPremiumUI();
 const admin=createAdminUI();
-function prepareDeviceIdentity(){
- const storageKey='manabigon-cbt-device-v1';
- try{
-  if(!window.crypto?.getRandomValues)throw new Error('Crypto unavailable');
-  let token=localStorage.getItem(storageKey);
-  if(token!==null&&!/^[a-f0-9]{64}$/.test(token))throw new Error('Invalid stored token');
-  if(!token){const bytes=new Uint8Array(32);window.crypto.getRandomValues(bytes);token=Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('');localStorage.setItem(storageKey,token);}
-  if(localStorage.getItem(storageKey)!==token)throw new Error('Storage unavailable');
-  return {token,error:null};
- }catch{return {token:null,error:'Browser ini belum dapat menyimpan identitas perangkat. Buka website di browser biasa (bukan mode privat), izinkan penyimpanan situs, lalu muat ulang. Jika tetap gagal, hubungi admin.'};}
-}
+
 const initialParams=new URLSearchParams(location.hash.slice(1));
 const recoveryHint=initialParams.get('type')==='recovery';
 const redirectError=initialParams.has('error')||new URLSearchParams(location.search).has('error');
@@ -363,8 +353,9 @@ function createPremiumUI(){
  }
 
  const paidMemberDescription='Simulasi 50 soal · 70 menit. Paket ¥8,000 atau Rp800.000 berlaku 1 tahun sejak aktivasi untuk 1 akun dan 1 perangkat. Gunakan browser yang terdaftar.';
+ const trialDescription='Akun uji CBT Premium · Maksimal 3 browser untuk PM dan Restoran.';
  const isAdminAccess=()=>deviceState?.access_type==='admin';
- function updateMemberContext(adminAccess=false){if(node('memberPlanInfo'))node('memberPlanInfo').textContent=adminAccess?'Akses uji admin untuk 50 soal selama 70 menit. Anda dapat masuk dari perangkat dan browser mana saja selama hak admin aktif. Pengujian ini tidak mencatat pembayaran.':paidMemberDescription;if(node('memberOpenCbt'))node('memberOpenCbt').textContent=adminAccess?'Uji CBT admin':'Buka ruang ujian';}
+ function updateMemberContext(adminAccess=false){if(node('memberPlanInfo'))node('memberPlanInfo').textContent=adminAccess?'Akses uji admin untuk 50 soal selama 70 menit. Anda dapat masuk dari perangkat dan browser mana saja selama hak admin aktif. Pengujian ini tidak mencatat pembayaran.':deviceState?.access_type==='trial'?trialDescription:paidMemberDescription;if(node('memberOpenCbt'))node('memberOpenCbt').textContent=adminAccess?'Uji CBT admin':'Buka ruang ujian';}
  const message=(text='',isError=false)=>{node('cbtStatus').textContent=text;node('cbtStatus').classList.toggle('error',isError);};
  const create=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined&&text!==null)n.textContent=String(text);return n;};
  const button=(text,handler,cls='btn')=>{const b=create('button',cls,text);b.type='button';b.addEventListener('click',handler);return b;};
@@ -411,7 +402,7 @@ function createPremiumUI(){
   if(adminAccess)card.append(create('span','admin-badge active','Akses uji admin'));
   card.append(create('h3','',headings[data.state]||headings.unavailable));
   const descriptions={current:adminAccess?'Anda dapat menguji CBT dari perangkat dan browser mana saja setelah masuk ke akun admin.':'1 akun digunakan pada 1 perangkat dengan browser yang terdaftar. Gunakan browser yang sama untuk melanjutkan belajar.',unregistered:'Paket CBT Anda aktif. Daftarkan browser ini untuk mengakses ujian. Pendaftaran perangkat dilakukan sekali; pergantian perangkat atau penghapusan data browser perlu bantuan admin.',other:'Akun ini terdaftar pada perangkat atau browser lain. Buka dari browser yang terdaftar. Jika ingin berganti perangkat, hubungi admin.',revoked:'Perangkat ini telah dinonaktifkan. Hubungi admin untuk panduan penggantian perangkat.',no_access:'Paket CBT berharga ¥8,000 atau Rp800.000, berlaku 1 tahun sejak aktivasi. Pesan melalui WhatsApp dengan email akun MANABIGON Anda. Admin mengaktifkan akses setelah pembayaran diverifikasi.',storage_blocked:device.error||'Identitas perangkat tidak dapat digunakan. Buka website di browser biasa dan izinkan penyimpanan situs. Jika tetap gagal, hubungi admin.',session_invalid:'Sesi masuk sudah berakhir atau dinonaktifkan. Keluar dari akun, lalu masuk kembali. Identitas perangkat Anda tetap tersimpan di browser ini.',unavailable:'Periksa koneksi internet, lalu coba periksa status kembali.'};
-  card.append(create('p','device-description',detail||descriptions[data.state]||descriptions.unavailable));
+  card.append(create('p','device-description',detail||(data.access_type==='trial'&&['current','other'].includes(data.state)?trialDescription:null)||descriptions[data.state]||descriptions.unavailable));
   if(data.state==='current'&&data.device_label)card.append(create('p','', 'Nama perangkat: '+data.device_label));
   if(!adminAccess&&data.access_expires_at){const stamp=new Date(data.access_expires_at);if(Number.isFinite(stamp.getTime()))card.append(create('p','', 'Masa akses sampai '+new Intl.DateTimeFormat('id-ID',{dateStyle:'long'}).format(stamp)+'.'));}
   const actions=create('div','device-actions');
