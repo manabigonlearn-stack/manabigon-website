@@ -32,12 +32,6 @@
   status.setAttribute('role', 'status');
   controls.append(speed, status);
 
-  const credit = document.createElement('a');
-  credit.className = 'jlpt-audio-credit';
-  credit.href = '/assets/jlpt/audio/credits.html';
-  credit.textContent = 'Kredit audio';
-  document.querySelector('main').append(credit);
-
   let card, pack, playback;
   function loadPack(number) {
     const study = number <= (studyCards[level] || 0);
