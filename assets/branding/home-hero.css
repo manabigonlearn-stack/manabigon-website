@@ -64,6 +64,7 @@
 }
 .home-hero .hero-portrait {
   position: absolute;
+  z-index: 1;
   bottom: 0;
   left: 1.5%;
   width: 36.5%;
@@ -77,7 +78,7 @@
 .hero-seasons {
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: 0;
   overflow: hidden;
   pointer-events: none;
   user-select: none;
@@ -86,10 +87,12 @@
   position: absolute;
   --motif-size: clamp(1.625rem, 2.5vw, 2.125rem);
   --edge: calc(.7rem + var(--motif-size) * .2);
-  top: calc(-1.5 * var(--motif-size));
+  top: 0;
   left: clamp(var(--edge), calc(var(--x) - var(--motif-size) / 2), calc(100% - var(--motif-size) - var(--edge)));
   width: var(--motif-size);
-  height: calc(100% + 3 * var(--motif-size));
+  height: 100%;
+  /* Keep the motif inside the banner when motion is reduced or animations are suspended. */
+  transform: translateY(var(--rest-y));
   animation: season-fall var(--fall) linear var(--offset) infinite;
 }
 .season-track > span {
@@ -105,14 +108,52 @@
 .season-track :is(.season-leaf, .season-autumn-leaves) { --sway: 3.6s; }
 .season-track .season-snow { --sway: 6.5s; }
 @keyframes season-fall {
-  to { transform: translateY(100%); }
+  from { transform: translateY(calc(0px - var(--motif-size) - 1rem)); }
+  to { transform: translateY(calc(100% + 1rem)); }
 }
 @keyframes season-drift {
   from { transform: translateX(-.55rem) rotate(-24deg); }
   to { transform: translateX(.7rem) rotate(31deg); }
 }
+.season-motion { display: none; }
 @media (prefers-reduced-motion: reduce) {
-  .hero-seasons { display: none; }
+  .season-motion:not(:checked) + .hero-seasons :is(.season-track, .season-track > span) {
+    animation: none;
+  }
+  .season-motion {
+    appearance: none;
+    -webkit-appearance: none;
+    position: absolute;
+    z-index: 2;
+    bottom: .5rem;
+    right: .5rem;
+    margin: 0;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-content: center;
+    color: #101d3b;
+    background: #fffaf1;
+    border: 1px solid #bd9e6b;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  .season-motion::before {
+    content: "";
+    border: solid transparent;
+    border-width: 7px 0 7px 12px;
+    border-left-color: currentColor;
+    margin-left: 3px;
+  }
+  .season-motion:checked::before {
+    width: 4px;
+    height: 14px;
+    border: solid currentColor;
+    border-width: 0 4px;
+    margin: 0;
+    box-sizing: content-box;
+  }
+  .season-motion:focus-visible { outline: 3px solid #174f91; outline-offset: 2px; }
 }
 .hero-layout {
   position: relative;
@@ -213,6 +254,7 @@
   }
   .season-track { --motif-size: clamp(1.375rem, 5.8vw, 1.625rem); }
   .season-wide { display: none; }
+  .season-motion { right: auto; left: .5rem; }
   .hero-cloud { top: 2%; left: 35%; width: 12%; }
   .hero-blossoms { width: 23%; }
   .hero-mountain { width: 24%; }
