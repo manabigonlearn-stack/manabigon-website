@@ -14,7 +14,18 @@
   const status = document.createElement('span');
   status.className = 'jlpt-audio-status';
   status.setAttribute('role', 'status');
-  controls.append(button, status);
+  const speed = document.createElement('select');
+  speed.className = 'jlpt-audio-speed';
+  speed.setAttribute('aria-label', 'Kecepatan audio');
+  const rates = ['0.75', '0.85', '1'];
+  for (const value of rates) speed.add(new Option(value + '×', value));
+  const speedKey = 'manabigon-jlpt-audio-speed';
+  speed.value = '0.85';
+  try {
+    const saved = localStorage.getItem(speedKey);
+    if (rates.includes(saved)) speed.value = saved;
+  } catch { /* Storage may be disabled. */ }
+  controls.append(button, speed, status);
 
   const credit = document.createElement('a');
   credit.className = 'jlpt-audio-credit';
@@ -24,7 +35,6 @@
 
   let card;
   let pack;
-  let audioContext;
   let playback;
 
   // Keep only the active group of 50 clips, including its in-flight request.
@@ -40,6 +50,10 @@
         if (!response.ok) throw new Error('Audio unavailable');
         return response.json();
       })
+      .then(clips => {
+        entry.clips = clips;
+        return clips;
+      })
       .catch(() => {
         if (pack === entry) pack = null;
         return null;
@@ -52,10 +66,9 @@
     playback = null;
     if (previous) {
       clearTimeout(previous.timer);
-      if (previous.source) {
-        previous.source.onended = null;
-        if (cancel) previous.source.stop();
-        previous.source.disconnect();
+      if (previous.media) {
+        previous.media.onended = previous.media.onerror = null;
+        if (cancel) previous.media.pause();
       }
       if (cancel && previous.speech) window.speechSynthesis.cancel();
     }
@@ -85,7 +98,7 @@
       const speech = new SpeechSynthesisUtterance(kana);
       speech.lang = 'ja-JP';
       if (japanese.length) speech.voice = japanese.find(voice => voice.localService) || japanese[0];
-      speech.rate = 0.9;
+      speech.rate = Number(speed.value);
       const run = {speech};
       playback = run;
       speech.onstart = () => {
@@ -119,7 +132,13 @@
     }
   }
 
-  button.addEventListener('click', async () => {
+  speed.addEventListener('change', () => {
+    try { localStorage.setItem(speedKey, speed.value); } catch { /* Optional preference. */ }
+    if (playback?.media) playback.media.playbackRate = Number(speed.value);
+    if (playback?.speech) reset(true);
+  });
+
+  button.addEventListener('click', () => {
     if (playback) {
       reset(true);
       return;
@@ -127,40 +146,39 @@
     status.textContent = '';
     const id = card.id.slice('kartu-'.length);
     const kana = card.querySelector('.reveal.reading[lang="ja"]').textContent.trim();
-    const run = {};
+    const media = new Audio();
+    const run = {media};
     playback = run;
     button.dataset.playing = 'true';
     button.textContent = stop;
     function fallback() {
       if (playback !== run) return;
+      media.onended = media.onerror = null;
+      media.pause();
       clearTimeout(run.timer);
       speakReading(kana);
     }
-    try {
-      const AudioEngine = window.AudioContext || window.webkitAudioContext;
-      if (!audioContext || audioContext.state === 'closed') audioContext = new AudioEngine();
-      // Resume on the user's click, before awaiting any network or decoding work.
-      const resumed = audioContext.resume();
-      run.timer = setTimeout(fallback, 10000);
-      const [clips] = await Promise.all([loadPack(id), resumed]);
+    function attach(clips) {
       if (playback !== run) return;
-      const encoded = clips?.[id];
-      if (!encoded) throw new Error('Missing clip');
-      const bytes = Uint8Array.from(atob(encoded), character => character.charCodeAt(0));
-      const buffer = await audioContext.decodeAudioData(bytes.buffer);
-      if (playback !== run) return;
-      const source = audioContext.createBufferSource();
-      source.buffer = buffer;
-      source.connect(audioContext.destination);
-      source.onended = () => {
-        if (playback === run) reset();
-      };
-      source.start();
-      run.source = source;
-      clearTimeout(run.timer);
-    } catch {
-      fallback();
+      if (!clips?.[id]) { fallback(); return; }
+      const source = document.createElement('source');
+      source.type = 'audio/mpeg';
+      source.src = 'data:audio/mpeg;base64,' + clips[id];
+      source.onerror = fallback;
+      media.append(source);
     }
+    media.preservesPitch = true;
+    media.defaultPlaybackRate = media.playbackRate = Number(speed.value);
+    media.onended = () => { if (playback === run) reset(); };
+    media.onerror = fallback;
+    run.timer = setTimeout(fallback, 10000);
+    const ready = loadPack(id);
+    if (pack?.clips) attach(pack.clips);
+    else ready.then(attach);
+    if (playback !== run) return;
+    // Keep play() inside the tap even when the pack is still downloading.
+    // Appending a source above starts the queued media request when it is ready.
+    media.play().then(() => clearTimeout(run.timer), fallback);
   });
 
   window.addEventListener('hashchange', showCard);
