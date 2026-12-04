@@ -71,7 +71,7 @@ body .range-list a[aria-current="page"] { background: #383838; border-color: #bb
   overflow-wrap: anywhere;
   text-align: center;
 }
-.jlpt-audio-status:empty { display: none; }
+.jlpt-audio-status:empty { position: absolute; }
 .jlpt-audio-credit {
   display: inline-flex;
   align-items: center;

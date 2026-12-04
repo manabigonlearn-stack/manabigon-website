@@ -5,6 +5,7 @@
   const studyCards = {n5: 100, n4: 200, n3: 650, n2: 1000, n1: 2000};
   const speedKey = 'manabigon-jlpt-audio-speed';
   const rates = ['0.75', '0.85', '1'];
+  const cancel = 'Batalkan audio';
   const stop = 'Hentikan audio';
   const unavailable = 'Audio bahasa Jepang belum tersedia. Aktifkan suara bahasa Jepang di perangkat atau coba browser lain.';
   const controls = document.createElement('div');
@@ -63,6 +64,7 @@
   function reset() {
     const run = playback;
     playback = null;
+    status.textContent = '';
     if (!run) return;
     clearTimeout(run.timer);
     if (run.media) {
@@ -76,7 +78,6 @@
 
   function showCard() {
     reset();
-    status.textContent = '';
     const target = document.getElementById(location.hash.slice(1));
     card = target?.matches('.card') ? target : document.querySelector('.card.start');
     if (!card) return;
@@ -97,15 +98,21 @@
   function play(button) {
     const same = playback?.button === button;
     reset();
-    status.textContent = '';
     if (same || !card) return;
     const id = card.id.slice(6);
     const entry = loadPack(Number(id));
     const run = {button};
     playback = run;
     button.dataset.playing = 'true';
-    button.textContent = stop;
+    button.textContent = cancel;
+    status.textContent = 'Memuat audio…';
 
+    function started() {
+      if (playback !== run) return;
+      clearTimeout(run.timer);
+      button.textContent = stop;
+      status.textContent = '';
+    }
     function fail() {
       if (playback !== run) return;
       reset();
@@ -129,7 +136,7 @@
         utterance.lang = 'ja-JP';
         if (ja.length) utterance.voice = ja.find(voice => voice.localService) || ja[0];
         utterance.rate = Number(speed.value);
-        utterance.onstart = () => clearTimeout(run.timer);
+        utterance.onstart = started;
         utterance.onend = () => { if (playback === run) reset(); };
         utterance.onerror = fail;
         run.timer = setTimeout(fail, 8000);
@@ -159,7 +166,7 @@
     else entry.ready.then(attach);
     if (playback !== run || run.speech) return;
     // Reserve media playback during the tap, including when the pack is still loading.
-    media.play().then(() => { if (!run.speech) clearTimeout(run.timer); }, speak);
+    media.play().then(() => { if (!run.speech) started(); }, speak);
   }
   word.addEventListener('click', () => play(word));
   example.addEventListener('click', () => play(example));
