@@ -2,7 +2,7 @@
   const level = location.pathname.match(/\/jlpt\/(n[1-5])\//i)?.[1].toLowerCase();
   if (!level) return;
 
-  const studyCards = {n5: 100, n4: 200, n3: 650, n2: 500, n1: 100};
+  const studyCards = {n5: 100, n4: 200, n3: 650, n2: 1000, n1: 2000};
   const speedKey = 'manabigon-jlpt-audio-speed';
   const rates = ['0.75', '0.85', '1'];
   const stop = 'Hentikan audio';
@@ -48,13 +48,15 @@
     pack?.controller.abort();
     const entry = {path, study, controller: new AbortController()};
     pack = entry;
+    const downloadTimer = setTimeout(() => entry.controller.abort(), 30000);
     entry.ready = fetch('/assets/jlpt/audio/' + path + '.json', {signal: entry.controller.signal})
       .then(response => {
         if (!response.ok) throw new Error('Audio unavailable');
         return response.json();
       })
       .then(data => entry.clips = study ? data.cards : data)
-      .catch(() => { if (pack === entry) pack = null; return null; });
+      .catch(() => { if (pack === entry) pack = null; return null; })
+      .finally(() => clearTimeout(downloadTimer));
     return entry;
   }
 
@@ -150,9 +152,9 @@
       source.type = 'audio/mpeg';
       source.src = 'data:audio/mpeg;base64,' + clip;
       source.onerror = speak;
+      run.timer = setTimeout(speak, 10000);
       media.append(source);
     }
-    run.timer = setTimeout(speak, 10000);
     if (entry.clips) attach(entry.clips);
     else entry.ready.then(attach);
     if (playback !== run || run.speech) return;
