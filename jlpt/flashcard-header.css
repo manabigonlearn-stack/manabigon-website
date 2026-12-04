@@ -69,3 +69,10 @@ body .range-list a[aria-current="page"] { background: #383838; border-color: #bb
   text-underline-offset: .2em;
 }
 .jlpt-audio-credit:focus-visible { outline: 2px solid #ffb4c4; outline-offset: 2px; }
+
+/* The visible face can follow a horizontal gesture while the page scrolls vertically. */
+.deck { overflow-x: clip; }
+.deck .card { position: relative; }
+.jlpt-face { position: relative; touch-action: pan-y pinch-zoom; }
+.jlpt-dragging { user-select: none; -webkit-user-select: none; }
+.jlpt-peek { position: absolute; inset-inline: 0; pointer-events: none; }

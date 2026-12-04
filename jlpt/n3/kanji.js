@@ -6,7 +6,9 @@
   script.src = '/assets/i18n/language.js';
   const audio = document.createElement('script');
   audio.src = '/assets/jlpt/pronunciation.js';
-  document.head.append(css, script, audio);
+  const swipe = document.createElement('script');
+  swipe.src = '/assets/jlpt/swipe.js';
+  document.head.append(css, script, audio, swipe);
 })();
 function resetAnswer() {
   const current = document.querySelector('.card:target') || document.querySelector('.card.start');
