@@ -1,4 +1,4 @@
-import {kanjiLevelIndex, supplementalStart} from './kanji-level-index.js';
+import {kanjiEnrichmentIndex, kanjiLevelIndex, supplementalStart} from './kanji-level-index.js';
 
 await (async () => {
   const route = location.pathname.match(/^\/jlpt\/(n[1-5])\/(flashcard-kanji|latihan-\d+)(?:\.html)?\/?$/);
@@ -20,7 +20,8 @@ await (async () => {
   };
   const cardReferences = new Map();
   const chapters = Object.fromEntries(Object.entries(kanjiLevelIndex).map(([level, groups]) => {
-    const references = Object.entries(groups).flatMap(([source, numbers]) =>
+    const sourceGroups = [...Object.entries(groups), [level, kanjiEnrichmentIndex[level] || []]];
+    const references = sourceGroups.flatMap(([source, numbers]) =>
       numbers.map(number => ({source, number, id: cardId(source, number)})));
     return [level, Array.from({length: Math.ceil(references.length / chapterSize)}, (_, index) => {
       const group = references.slice(index * chapterSize, (index + 1) * chapterSize);
@@ -93,6 +94,20 @@ await (async () => {
     th: 'ยังไม่มีคำแปลภาษาไทย',
   };
   const additionalMeanings = new Map();
+  const enrichmentLabel = {
+    id: 'Kanji pengayaan',
+    en: 'Extra kanji',
+    ja: '発展漢字',
+    my: 'ထပ်ဆောင်း ခန်းဂျီး',
+    th: 'คันจิเสริม',
+  };
+  const enrichmentDraftLabel = {
+    id: 'Kanji pengayaan · Draf terjemahan',
+    en: 'Extra kanji · Draft translation',
+    ja: '発展漢字・翻訳確認中',
+    my: 'ထပ်ဆောင်း ခန်းဂျီး · ဘာသာပြန်မူကြမ်း',
+    th: 'คันจิเสริม · ฉบับร่างคำแปล',
+  };
 
   function showAdditionalMeanings() {
     const locale = window.ManabigonLanguage?.locale || document.documentElement.lang || 'id';
@@ -131,6 +146,13 @@ await (async () => {
     additionalMeanings.set(card.querySelector('.meaning'), {id: row.meaning, en: row.english, ...row.translations});
     text('.jlpt-extra-on', row.on.join('、') || '—');
     text('.jlpt-extra-kun', row.kun.join('、') || '—');
+    if (row.enrichment) {
+      const note = document.createElement('p');
+      note.className = 'jlpt-name-note';
+      note.translate = false;
+      card.querySelector('.example').prepend(note);
+      additionalMeanings.set(note, row.translationReview ? enrichmentDraftLabel : enrichmentLabel);
+    }
     if (row.example) {
       const example = card.querySelector('.example');
       const term = document.createElement('p');
@@ -140,6 +162,10 @@ await (async () => {
       reading.textContent = row.example.reading;
       vocabulary.append(row.example.word, reading);
       term.append(vocabulary);
+      if (row.example.audio) {
+        card.dataset.vocabularyWord = row.example.word;
+        card.dataset.vocabularyReading = row.example.reading;
+      }
       if (row.example.meanings) {
         const gloss = document.createElement('span');
         gloss.translate = false;
