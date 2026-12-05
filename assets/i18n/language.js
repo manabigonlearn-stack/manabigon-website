@@ -278,8 +278,41 @@
     if(!name || activeBundles.has(name)) return;
     activeBundles.add(name);if(wanted!=='id')choose(wanted,persistChoice);
   }
+  async function kanjiExampleLanguages(example, bundle) {
+    const translation = [...example.querySelectorAll('p.translation')].map(line => [...line.childNodes].map(node => {
+      if (node.nodeType === Node.ELEMENT_NODE && node.matches('[data-speaker]')) {
+        return {speaker: node.textContent};
+      }
+      return {text: originals.get(node)?.source ?? node.textContent};
+    }));
+    const resolve = (line, dictionary) => {
+      const parts = line.map(({speaker, text}) => {
+        if (speaker !== undefined) return speaker;
+        const key = norm(text);
+        if (!dictionary || !key) return text;
+        if (!Object.hasOwn(dictionary, key)) return null;
+        return text.match(/^\s*/)[0] + dictionary[key] + text.match(/\s*$/)[0];
+      });
+      return parts.includes(null) ? null : parts.join('').trim();
+    };
+    const join = lines => lines.length && !lines.includes(null) ? lines.join('\n') : '';
+    const result = {
+      id: join(translation.map(line => resolve(line))),
+      ja: join([...example.querySelectorAll('p.japanese')].map(line => {
+        const copy = line.cloneNode(true);
+        copy.querySelectorAll('rt, rp').forEach(annotation => annotation.remove());
+        return copy.textContent.trim();
+      })),
+    };
+    await Promise.all(['en', 'my', 'th'].map(async locale => {
+      const dictionary = await fetchJSON('/assets/i18n/' + locale + '/' + bundle + '.json');
+      result[locale] = join(translation.map(line => resolve(line, dictionary)));
+    }));
+    return result;
+  }
   window.ManabigonLanguage={
     t:translate,get locale(){return lang;},
+    kanjiExampleLanguages,
     studyMeaning(deck,source){return translate(source,catalogs.get('vocab-'+deck));},
     observeStudy(root,deck){
       const bundle='vocab-'+deck;

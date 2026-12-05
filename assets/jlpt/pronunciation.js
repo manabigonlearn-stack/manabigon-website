@@ -18,13 +18,13 @@
     controls.append(button);
     return button;
   }
-  const wordLabel = 'Dengarkan pelafalan';
+  const wordLabel = 'Dengarkan kosakata';
   const exampleLabel = 'Dengarkan contoh kalimat';
-  const vocabularyLabel = 'Dengarkan kosakata';
+  const kanjiLabel = 'Dengarkan kanji';
   const word = makeButton(wordLabel);
   const example = makeButton(exampleLabel);
-  const vocabulary = makeButton(vocabularyLabel);
-  const labels = new Map([[word, wordLabel], [example, exampleLabel], [vocabulary, vocabularyLabel]]);
+  const vocabulary = makeButton(kanjiLabel);
+  const labels = new Map([[word, wordLabel], [example, exampleLabel], [vocabulary, kanjiLabel]]);
   const speed = document.createElement('select');
   speed.className = 'jlpt-audio-speed';
   speed.setAttribute('aria-label', 'Kecepatan audio');
@@ -87,7 +87,7 @@
     if (!card || card.closest('[hidden]')) return;
     example.hidden = !card.querySelector('.example .japanese');
     example.style.display = example.hidden ? 'none' : '';
-    vocabulary.hidden = !card.dataset.vocabularyReading;
+    vocabulary.hidden = !card.dataset.kanjiReading;
     vocabulary.style.display = vocabulary.hidden ? 'none' : '';
     card.querySelector('nav').before(controls);
     const {level: source, number} = cardAudio();
@@ -114,15 +114,19 @@
     status.textContent = '';
     if (same || !card) return;
     if (button !== word) card.querySelector('details.flash').open = true;
-    let reading, displayedText;
-    if (button === word) {
+    let reading, displayedText, kind;
+    const hasKanjiAudio = Boolean(card.dataset.kanjiReading);
+    if (button === example) {
+      kind = 'sentence';
+      displayedText = exampleText(false);
+    } else if (button === word) {
+      kind = hasKanjiAudio ? 'vocabulary' : 'word';
       reading = card.querySelector('.reveal.reading').textContent.trim();
       displayedText = card.querySelector('.reveal.word').textContent.trim();
-    } else if (button === vocabulary) {
-      reading = card.dataset.vocabularyReading;
-      displayedText = card.dataset.vocabularyWord;
     } else {
-      displayedText = exampleText(false);
+      kind = 'word';
+      reading = card.dataset.kanjiReading;
+      displayedText = card.dataset.kanjiWord;
     }
     const {level: source, number} = cardAudio();
     const entry = loadPack(source, number);
@@ -174,9 +178,9 @@
       let clip = row;
       if (entry.study) {
         // A cached pack may still contain the previous wording of a revised card.
-        if (button === word) {
+        if (kind === 'word') {
           clip = row?.word === displayedText && row.reading === reading ? row.wordAudio : null;
-        } else if (button === vocabulary) {
+        } else if (kind === 'vocabulary') {
           clip = row?.vocabulary === displayedText && row.vocabularyReading === reading ? row.vocabularyAudio : null;
         } else {
           clip = row?.sentence === displayedText ? row.sentenceAudio : null;

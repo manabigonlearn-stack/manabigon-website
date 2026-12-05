@@ -95,18 +95,28 @@ await (async () => {
   };
   const additionalMeanings = new Map();
   const enrichmentLabel = {
-    id: 'Kanji pengayaan',
-    en: 'Extra kanji',
-    ja: '発展漢字',
-    my: 'ထပ်ဆောင်း ခန်းဂျီး',
-    th: 'คันจิเสริม',
+    id: 'Kosakata pengayaan',
+    en: 'Supplementary vocabulary',
+    ja: '発展語彙',
+    my: 'ဖြည့်စွက် ဝေါဟာရ',
+    th: 'คำศัพท์เสริม',
   };
   const enrichmentDraftLabel = {
-    id: 'Kanji pengayaan · Draf terjemahan',
-    en: 'Extra kanji · Draft translation',
-    ja: '発展漢字・翻訳確認中',
-    my: 'ထပ်ဆောင်း ခန်းဂျီး · ဘာသာပြန်မူကြမ်း',
-    th: 'คันจิเสริม · ฉบับร่างคำแปล',
+    id: 'Kosakata pengayaan · Draf terjemahan',
+    en: 'Supplementary vocabulary · Draft translation',
+    ja: '発展語彙・翻訳確認中',
+    my: 'ဖြည့်စွက် ဝေါဟာရ · ဘာသာပြန်မူကြမ်း',
+    th: 'คำศัพท์เสริม · ฉบับร่างคำแปล',
+  };
+  const exampleLanguages = {
+    id: 'Bahasa Indonesia', en: 'English', ja: '日本語', my: 'မြန်မာဘာသာ', th: 'ภาษาไทย',
+  };
+  const exampleLanguagesLabel = {
+    id: 'Lihat contoh dalam 5 bahasa',
+    en: 'View example in 5 languages',
+    ja: '例文を5言語で見る',
+    my: 'ဥပမာဝါကျကို ဘာသာစကား ၅ မျိုးဖြင့် ကြည့်ရန်',
+    th: 'ดูตัวอย่างใน 5 ภาษา',
   };
 
   function showAdditionalMeanings() {
@@ -115,6 +125,45 @@ await (async () => {
       element.lang = locale;
       element.textContent = translations[locale] || unavailableMeaning[locale] || unavailableMeaning.id;
     }
+  }
+
+  function addExampleLanguages(example, getTranslations) {
+    const details = document.createElement('details');
+    details.className = 'jlpt-example-languages';
+    const summary = document.createElement('summary');
+    summary.translate = false;
+    additionalMeanings.set(summary, exampleLanguagesLabel);
+    const output = document.createElement('dl');
+    output.translate = false;
+    const status = document.createElement('p');
+    status.setAttribute('role', 'status');
+    details.append(summary, output, status);
+    example.append(details);
+    let loading = false;
+    details.addEventListener('toggle', async () => {
+      if (!details.open || loading || output.childElementCount) return;
+      loading = true;
+      status.textContent = '';
+      output.setAttribute('aria-busy', 'true');
+      try {
+        const translations = await getTranslations();
+        for (const [locale, name] of Object.entries(exampleLanguages)) {
+          const label = document.createElement('dt');
+          label.lang = locale;
+          label.textContent = name;
+          const value = document.createElement('dd');
+          value.lang = locale;
+          value.textContent = translations[locale] || unavailableMeaning[locale];
+          output.append(label, value);
+        }
+      } catch (error) {
+        console.error('Could not load JLPT example translations', error);
+        status.textContent = 'Tutup dan buka kembali untuk memuat terjemahan.';
+      } finally {
+        output.removeAttribute('aria-busy');
+        loading = false;
+      }
+    });
   }
 
   function additionalCard(row) {
@@ -137,15 +186,32 @@ await (async () => {
         ${row.name ? '<p class="jlpt-name-note">Kanji yang digunakan dalam nama</p>' : ''}
       </div>
     </details><nav aria-label="Pindah kartu"></nav>`;
+    const sample = row.example;
+    const termText = sample?.word || row.kanji;
+    const readingText = sample?.reading || row.reading;
+    const otherReading = termText !== row.kanji || readingText !== row.reading;
+    const romaji = sample?.romaji || (!otherReading && row.romaji);
     const text = (selector, value) => { card.querySelector(selector).textContent = value; };
-    text('.term', row.kanji);
-    text('.reveal.word', row.kanji);
-    text('.reading', row.reading);
-    if (row.romaji) text('.word-romaji span', row.romaji);
+    text('.term', termText);
+    text('.reveal.word', termText);
+    text('.reading', readingText);
+    if (romaji) text('.word-romaji span', romaji);
     else card.querySelector('.word-romaji').remove();
-    additionalMeanings.set(card.querySelector('.meaning'), {id: row.meaning, en: row.english, ...row.translations});
+    const kanjiMeanings = {id: row.meaning, en: row.english, ...row.translations};
+    additionalMeanings.set(card.querySelector('.meaning'),
+      sample?.meanings || (termText === row.kanji ? kanjiMeanings : {}));
     text('.jlpt-extra-on', row.on.join('、') || '—');
     text('.jlpt-extra-kun', row.kun.join('、') || '—');
+    if (otherReading) {
+      card.dataset.kanjiWord = row.kanji;
+      card.dataset.kanjiReading = row.reading;
+      const kanji = document.createElement('p');
+      const characters = document.createElement('span');
+      characters.lang = 'ja';
+      characters.textContent = `${row.kanji}（${row.reading}）`;
+      kanji.append(characters);
+      card.querySelector('.readings').before(kanji);
+    }
     if (row.enrichment) {
       const note = document.createElement('p');
       note.className = 'jlpt-name-note';
@@ -155,29 +221,12 @@ await (async () => {
     }
     if (row.example) {
       const example = card.querySelector('.example');
-      const term = document.createElement('p');
-      const vocabulary = document.createElement('ruby');
-      vocabulary.lang = 'ja';
-      const reading = document.createElement('rt');
-      reading.textContent = row.example.reading;
-      vocabulary.append(row.example.word, reading);
-      term.append(vocabulary);
-      if (row.example.audio) {
-        card.dataset.vocabularyWord = row.example.word;
-        card.dataset.vocabularyReading = row.example.reading;
-      }
-      if (row.example.meanings) {
-        const gloss = document.createElement('span');
-        gloss.translate = false;
-        term.append(' · ', gloss);
-        additionalMeanings.set(gloss, row.example.meanings);
-      }
       const heading = document.createElement('h2');
       heading.textContent = 'Contoh kalimat';
       const sentence = document.createElement('p');
       sentence.className = 'japanese';
       sentence.lang = 'ja';
-      for (const segment of row.example.segments) {
+      for (const segment of sample.segments) {
         if (typeof segment === 'string') {
           sentence.append(segment);
           continue;
@@ -186,13 +235,20 @@ await (async () => {
         const annotation = document.createElement('rt');
         annotation.textContent = segment[1];
         ruby.append(segment[0], annotation);
-        sentence.append(ruby);
+        if (segment[0] === sample.word) {
+          const highlight = document.createElement('mark');
+          highlight.append(ruby);
+          sentence.append(highlight);
+        } else {
+          sentence.append(ruby);
+        }
       }
       const translation = document.createElement('p');
       translation.className = 'translation';
       translation.translate = false;
-      additionalMeanings.set(translation, row.example.translations);
-      example.append(term, heading, sentence, translation);
+      additionalMeanings.set(translation, sample.translations);
+      example.append(heading, sentence, translation);
+      addExampleLanguages(example, () => sample.translations);
     }
     return card;
   }
@@ -222,7 +278,23 @@ await (async () => {
       card.classList.remove('start');
       card.dataset.audioLevel = source;
       card.dataset.audioNumber = number;
-      if (!extra) card.dataset.kanjiBundle = source === 'n1' && number > 2000 ? 'kanji-n1-41' : 'kanji-' + source;
+      if (!extra) {
+        card.dataset.kanjiBundle = source === 'n1' && number > 2000 ? 'kanji-n1-41' : 'kanji-' + source;
+        const prompt = card.querySelector('.term.prompt');
+        const word = card.querySelector('.reveal.word')?.textContent.trim();
+        if (word) {
+          prompt.textContent = word;
+          card.querySelector('.clue.prompt')?.remove();
+          card.querySelector('.flash > summary').setAttribute('aria-label', `Buka atau tutup jawaban kosakata ${word}`);
+        }
+        const example = card.querySelector('.example');
+        if (example?.querySelector('.japanese')) {
+          addExampleLanguages(example, () => window.ManabigonLanguage.kanjiExampleLanguages(example, card.dataset.kanjiBundle));
+        }
+      }
+      const summary = card.querySelector('.flash > summary');
+      const length = [...summary.querySelector('.term.prompt').textContent.trim()].length;
+      summary.style.setProperty('--jlpt-word-length', Math.max(1, length));
       return card;
     });
   }
@@ -239,7 +311,7 @@ await (async () => {
   overview.setAttribute('aria-label', 'Bab flashcard');
   const header = section('section', 'jlpt-chapter-header');
   const chapterPicker = section('nav', 'jlpt-chapter-picker');
-  chapterPicker.setAttribute('aria-label', 'Pilih kanji dalam bab');
+  chapterPicker.setAttribute('aria-label', 'Pilih kosakata dalam bab');
   const result = section('section', 'jlpt-chapter-result');
   result.setAttribute('aria-labelledby', 'jlpt-result-title');
   picker.before(overview, header, chapterPicker, result);
@@ -291,7 +363,7 @@ await (async () => {
   }
   function showOverview() {
     overview.hidden = false;
-    title.textContent = `Flashcard JLPT ${level.toUpperCase()}`;
+    title.textContent = `Flashcard Kosakata JLPT ${level.toUpperCase()}`;
     document.title = `${title.textContent} · MANABIGON`;
     overview.innerHTML = `<div class="jlpt-level-progress">${tally(stats(chapters[level]))}</div>
       <ol class="jlpt-chapter-list">${chapters[level].map((range, index) => {
