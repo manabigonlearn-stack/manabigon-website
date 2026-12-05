@@ -20,8 +20,11 @@
   }
   const wordLabel = 'Dengarkan pelafalan';
   const exampleLabel = 'Dengarkan contoh kalimat';
+  const vocabularyLabel = 'Dengarkan kosakata';
   const word = makeButton(wordLabel);
   const example = makeButton(exampleLabel);
+  const vocabulary = makeButton(vocabularyLabel);
+  const labels = new Map([[word, wordLabel], [example, exampleLabel], [vocabulary, vocabularyLabel]]);
   const speed = document.createElement('select');
   speed.className = 'jlpt-audio-speed';
   speed.setAttribute('aria-label', 'Kecepatan audio');
@@ -66,7 +69,7 @@
     }
     if (run.speech) window.speechSynthesis.cancel();
     run.button.dataset.playing = 'false';
-    run.button.textContent = run.button === word ? wordLabel : exampleLabel;
+    run.button.textContent = labels.get(run.button);
   }
 
   function cardAudio() {
@@ -84,6 +87,8 @@
     if (!card || card.closest('[hidden]')) return;
     example.hidden = !card.querySelector('.example .japanese');
     example.style.display = example.hidden ? 'none' : '';
+    vocabulary.hidden = !card.dataset.vocabularyReading;
+    vocabulary.style.display = vocabulary.hidden ? 'none' : '';
     card.querySelector('nav').before(controls);
     const {level: source, number} = cardAudio();
     const entry = loadPack(source, number);
@@ -108,9 +113,17 @@
     reset();
     status.textContent = '';
     if (same || !card) return;
-    if (button === example) card.querySelector('details.flash').open = true;
-    const reading = card.querySelector('.reveal.reading').textContent.trim();
-    const displayedText = button === word ? card.querySelector('.reveal.word').textContent.trim() : exampleText(false);
+    if (button !== word) card.querySelector('details.flash').open = true;
+    let reading, displayedText;
+    if (button === word) {
+      reading = card.querySelector('.reveal.reading').textContent.trim();
+      displayedText = card.querySelector('.reveal.word').textContent.trim();
+    } else if (button === vocabulary) {
+      reading = card.dataset.vocabularyReading;
+      displayedText = card.dataset.vocabularyWord;
+    } else {
+      displayedText = exampleText(false);
+    }
     const {level: source, number} = cardAudio();
     const entry = loadPack(source, number);
     const run = {button};
@@ -135,7 +148,7 @@
         const voices = synth.getVoices();
         const ja = voices.filter(voice => /^ja(?:[-_]|$)/i.test(voice.lang));
         if (voices.length && !ja.length) { fail(); return; }
-        const text = button === word ? reading : exampleText(true);
+        const text = reading ?? exampleText(true);
         const utterance = new SpeechSynthesisUtterance(text);
         run.speech = utterance;
         utterance.lang = 'ja-JP';
@@ -161,9 +174,13 @@
       let clip = row;
       if (entry.study) {
         // A cached pack may still contain the previous wording of a revised card.
-        clip = button === word
-          ? (row?.word === displayedText && row.reading === reading ? row.wordAudio : null)
-          : (row?.sentence === displayedText ? row.sentenceAudio : null);
+        if (button === word) {
+          clip = row?.word === displayedText && row.reading === reading ? row.wordAudio : null;
+        } else if (button === vocabulary) {
+          clip = row?.vocabulary === displayedText && row.vocabularyReading === reading ? row.vocabularyAudio : null;
+        } else {
+          clip = row?.sentence === displayedText ? row.sentenceAudio : null;
+        }
       }
       if (!clip) { speak(); return; }
       const source = document.createElement('source');
@@ -181,6 +198,7 @@
   }
   word.addEventListener('click', () => play(word));
   example.addEventListener('click', () => play(example));
+  vocabulary.addEventListener('click', () => play(vocabulary));
   speed.addEventListener('change', () => {
     savedSpeed = speed.value;
     try { localStorage.setItem(speedKey, speed.value); } catch { /* Optional preference. */ }
