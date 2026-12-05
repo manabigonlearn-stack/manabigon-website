@@ -278,8 +278,33 @@
     if(!name || activeBundles.has(name)) return;
     activeBundles.add(name);if(wanted!=='id')choose(wanted,persistChoice);
   }
+  // Capture the Indonesian source, even when the site translator has already run.
+  function bindJlptCardText(element, bundle) {
+    const parts = [...element.childNodes].map(node => {
+      if (node.nodeType === Node.ELEMENT_NODE && node.matches('[data-speaker]')) {
+        return {speaker: node.cloneNode(true)};
+      }
+      return {source: originals.get(node)?.source ?? node.textContent};
+    });
+    element.translate = false;
+    return (unavailable, visible = true) => {
+      if (!visible) { element.replaceChildren(); return; }
+      const dictionary = catalogs.get(bundle);
+      const rendered = parts.map(({speaker, source}) => {
+        if (speaker) return speaker.cloneNode(true);
+        const key = norm(source);
+        if (lang === 'id' || !key) return source;
+        const value = dictionary && Object.hasOwn(dictionary, key) && dictionary[key];
+        return typeof value === 'string' && value.trim()
+          ? source.match(/^\s*/)[0] + value + source.match(/\s*$/)[0]
+          : null;
+      });
+      element.replaceChildren(...(rendered.includes(null) ? [unavailable] : rendered));
+    };
+  }
   window.ManabigonLanguage={
     t:translate,get locale(){return lang;},
+    bindJlptCardText,
     studyMeaning(deck,source){return translate(source,catalogs.get('vocab-'+deck));},
     observeStudy(root,deck){
       const bundle='vocab-'+deck;
