@@ -4,8 +4,6 @@
 
   const studyCards = {n5: 100, n4: 200, n3: 650, n2: 1000, n1: 2005};
   const supplementalStart = 3001;
-  const speedKey = 'manabigon-jlpt-audio-speed';
-  const rates = ['0.75', '0.85', '1'];
   const stop = 'Hentikan audio';
   const unavailable = 'Audio bahasa Jepang belum tersedia. Aktifkan suara bahasa Jepang di perangkat atau coba browser lain.';
   const controls = document.createElement('div');
@@ -20,21 +18,13 @@
   }
   const wordLabel = 'Dengarkan kosakata';
   const exampleLabel = 'Dengarkan contoh kalimat';
-  const kanjiLabel = 'Dengarkan kanji';
   const word = makeButton(wordLabel);
   const example = makeButton(exampleLabel);
-  const vocabulary = makeButton(kanjiLabel);
-  const labels = new Map([[word, wordLabel], [example, exampleLabel], [vocabulary, kanjiLabel]]);
-  const speed = document.createElement('select');
-  speed.className = 'jlpt-audio-speed';
-  speed.setAttribute('aria-label', 'Kecepatan audio');
-  for (const value of rates) speed.add(new Option(value + '×', value));
-  let savedSpeed;
-  try { savedSpeed = localStorage.getItem(speedKey); } catch { /* Optional preference. */ }
+  const labels = new Map([[word, wordLabel], [example, exampleLabel]]);
   const status = document.createElement('span');
   status.className = 'jlpt-audio-status';
   status.setAttribute('role', 'status');
-  controls.append(speed, status);
+  controls.append(status);
 
   let card, pack, playback;
   function loadPack(level, number) {
@@ -87,12 +77,9 @@
     if (!card || card.closest('[hidden]')) return;
     example.hidden = !card.querySelector('.example .japanese');
     example.style.display = example.hidden ? 'none' : '';
-    vocabulary.hidden = !card.dataset.kanjiReading;
-    vocabulary.style.display = vocabulary.hidden ? 'none' : '';
     card.querySelector('nav').before(controls);
     const {level: source, number} = cardAudio();
-    const entry = loadPack(source, number);
-    speed.value = rates.includes(savedSpeed) ? savedSpeed : (entry.study ? '1' : '0.85');
+    loadPack(source, number);
   }
 
   function exampleText(useReadings) {
@@ -119,14 +106,10 @@
     if (button === example) {
       kind = 'sentence';
       displayedText = exampleText(false);
-    } else if (button === word) {
+    } else {
       kind = hasKanjiAudio ? 'vocabulary' : 'word';
       reading = card.querySelector('.reveal.reading').textContent.trim();
       displayedText = card.querySelector('.reveal.word').textContent.trim();
-    } else {
-      kind = 'word';
-      reading = card.dataset.kanjiReading;
-      displayedText = card.dataset.kanjiWord;
     }
     const {level: source, number} = cardAudio();
     const entry = loadPack(source, number);
@@ -157,7 +140,7 @@
         run.speech = utterance;
         utterance.lang = 'ja-JP';
         if (ja.length) utterance.voice = ja.find(voice => voice.localService) || ja[0];
-        utterance.rate = Number(speed.value);
+        utterance.rate = 1;
         utterance.onstart = () => clearTimeout(run.timer);
         utterance.onend = () => { if (playback === run) reset(); };
         utterance.onerror = fail;
@@ -169,7 +152,7 @@
     const media = new Audio();
     run.media = media;
     media.preservesPitch = true;
-    media.defaultPlaybackRate = media.playbackRate = Number(speed.value);
+    media.defaultPlaybackRate = media.playbackRate = 1;
     media.onended = () => { if (playback === run) reset(); };
     media.onerror = speak;
     function attach(clips) {
@@ -202,13 +185,6 @@
   }
   word.addEventListener('click', () => play(word));
   example.addEventListener('click', () => play(example));
-  vocabulary.addEventListener('click', () => play(vocabulary));
-  speed.addEventListener('change', () => {
-    savedSpeed = speed.value;
-    try { localStorage.setItem(speedKey, speed.value); } catch { /* Optional preference. */ }
-    if (playback?.speech) reset();
-    else if (playback?.media) playback.media.playbackRate = Number(speed.value);
-  });
   window.addEventListener('hashchange', () => {
     if (!document.querySelector('.jlpt-chapter-deck')) showCard();
   });

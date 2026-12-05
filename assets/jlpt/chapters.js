@@ -93,7 +93,15 @@ await (async () => {
     my: 'မြန်မာဘာသာဖြင့် အဓိပ္ပာယ် မရရှိသေးပါ။',
     th: 'ยังไม่มีคำแปลภาษาไทย',
   };
-  const additionalMeanings = new Map();
+  const localizedCardText = new Map();
+  const legacyCardText = new Map();
+  const unavailableExample = {
+    id: 'Terjemahan contoh belum tersedia.',
+    en: 'Example translation unavailable.',
+    ja: '例文の翻訳は準備中です。',
+    my: 'ဥပမာဝါကျ ဘာသာပြန်ချက် မရရှိသေးပါ။',
+    th: 'ยังไม่มีคำแปลประโยคตัวอย่าง',
+  };
   const enrichmentLabel = {
     id: 'Kosakata pengayaan',
     en: 'Supplementary vocabulary',
@@ -108,62 +116,22 @@ await (async () => {
     my: 'ဖြည့်စွက် ဝေါဟာရ · ဘာသာပြန်မူကြမ်း',
     th: 'คำศัพท์เสริม · ฉบับร่างคำแปล',
   };
-  const exampleLanguages = {
-    id: 'Bahasa Indonesia', en: 'English', ja: '日本語', my: 'မြန်မာဘာသာ', th: 'ภาษาไทย',
-  };
-  const exampleLanguagesLabel = {
-    id: 'Lihat contoh dalam 5 bahasa',
-    en: 'View example in 5 languages',
-    ja: '例文を5言語で見る',
-    my: 'ဥပမာဝါကျကို ဘာသာစကား ၅ မျိုးဖြင့် ကြည့်ရန်',
-    th: 'ดูตัวอย่างใน 5 ภาษา',
-  };
-
-  function showAdditionalMeanings() {
-    const locale = window.ManabigonLanguage?.locale || document.documentElement.lang || 'id';
-    for (const [element, translations] of additionalMeanings) {
+  function showLocalizedCardText() {
+    const language = window.ManabigonLanguage;
+    const locale = language?.locale || 'id';
+    for (const [element, translations] of localizedCardText) {
+      const example = element.classList.contains('translation');
+      const missing = example ? unavailableExample : unavailableMeaning;
       element.lang = locale;
-      element.textContent = translations[locale] || unavailableMeaning[locale] || unavailableMeaning.id;
+      if (example) element.hidden = locale === 'ja';
+      element.textContent = element.hidden ? '' : translations?.[locale] || missing[locale] || missing.id;
     }
-  }
-
-  function addExampleLanguages(example, getTranslations) {
-    const details = document.createElement('details');
-    details.className = 'jlpt-example-languages';
-    const summary = document.createElement('summary');
-    summary.translate = false;
-    additionalMeanings.set(summary, exampleLanguagesLabel);
-    const output = document.createElement('dl');
-    output.translate = false;
-    const status = document.createElement('p');
-    status.setAttribute('role', 'status');
-    details.append(summary, output, status);
-    example.append(details);
-    let loading = false;
-    details.addEventListener('toggle', async () => {
-      if (!details.open || loading || output.childElementCount) return;
-      loading = true;
-      status.textContent = '';
-      output.setAttribute('aria-busy', 'true');
-      try {
-        const translations = await getTranslations();
-        for (const [locale, name] of Object.entries(exampleLanguages)) {
-          const label = document.createElement('dt');
-          label.lang = locale;
-          label.textContent = name;
-          const value = document.createElement('dd');
-          value.lang = locale;
-          value.textContent = translations[locale] || unavailableMeaning[locale];
-          output.append(label, value);
-        }
-      } catch (error) {
-        console.error('Could not load JLPT example translations', error);
-        status.textContent = 'Tutup dan buka kembali untuk memuat terjemahan.';
-      } finally {
-        output.removeAttribute('aria-busy');
-        loading = false;
-      }
-    });
+    for (const [element, render] of legacyCardText) {
+      const example = element.classList.contains('translation');
+      element.lang = locale;
+      if (example) element.hidden = locale === 'ja';
+      render(element.hidden ? '' : (example ? unavailableExample : unavailableMeaning)[locale], !element.hidden);
+    }
   }
 
   function additionalCard(row) {
@@ -198,7 +166,7 @@ await (async () => {
     if (romaji) text('.word-romaji span', romaji);
     else card.querySelector('.word-romaji').remove();
     const kanjiMeanings = {id: row.meaning, en: row.english, ...row.translations};
-    additionalMeanings.set(card.querySelector('.meaning'),
+    localizedCardText.set(card.querySelector('.meaning'),
       sample?.meanings || (termText === row.kanji ? kanjiMeanings : {}));
     text('.jlpt-extra-on', row.on.join('、') || '—');
     text('.jlpt-extra-kun', row.kun.join('、') || '—');
@@ -217,7 +185,7 @@ await (async () => {
       note.className = 'jlpt-name-note';
       note.translate = false;
       card.querySelector('.example').prepend(note);
-      additionalMeanings.set(note, row.translationReview ? enrichmentDraftLabel : enrichmentLabel);
+      localizedCardText.set(note, row.translationReview ? enrichmentDraftLabel : enrichmentLabel);
     }
     if (row.example) {
       const example = card.querySelector('.example');
@@ -246,9 +214,8 @@ await (async () => {
       const translation = document.createElement('p');
       translation.className = 'translation';
       translation.translate = false;
-      additionalMeanings.set(translation, sample.translations);
+      localizedCardText.set(translation, sample.translations);
       example.append(heading, sentence, translation);
-      addExampleLanguages(example, () => sample.translations);
     }
     return card;
   }
@@ -287,9 +254,11 @@ await (async () => {
           card.querySelector('.clue.prompt')?.remove();
           card.querySelector('.flash > summary').setAttribute('aria-label', `Buka atau tutup jawaban kosakata ${word}`);
         }
-        const example = card.querySelector('.example');
-        if (example?.querySelector('.japanese')) {
-          addExampleLanguages(example, () => window.ManabigonLanguage.kanjiExampleLanguages(example, card.dataset.kanjiBundle));
+        const language = window.ManabigonLanguage;
+        if (language?.bindJlptCardText) {
+          for (const element of card.querySelectorAll('.reveal.meaning, .example p.translation')) {
+            legacyCardText.set(element, language.bindJlptCardText(element, card.dataset.kanjiBundle));
+          }
         }
       }
       const summary = card.querySelector('.flash > summary');
@@ -537,9 +506,9 @@ await (async () => {
   // Keep the fallback card last so existing :target rules show only one card.
   selection[0].classList.add('start');
   deck.replaceChildren(...selection.slice(1), selection[0]);
-  if (additionalMeanings.size) {
-    document.addEventListener('mb-language-change', showAdditionalMeanings);
-    showAdditionalMeanings();
+  if (localizedCardText.size || legacyCardText.size) {
+    document.addEventListener('mb-language-change', showLocalizedCardText);
+    showLocalizedCardText();
   }
   queue = review ? selection.filter(card => mode === 'semua' || mastery(card.id) !== true) : [];
 

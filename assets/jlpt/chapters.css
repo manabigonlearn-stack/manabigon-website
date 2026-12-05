@@ -164,17 +164,4 @@ body :is(#jlpt-chapters, #jlpt-chapter-header, #jlpt-chapter-result, .deck, .pic
   font-size: min(clamp(2.8rem, 12vw, 4.5rem), var(--jlpt-word-fit));
   overflow-wrap: anywhere;
 }
-.jlpt-example-languages {
-  margin-top: .85rem;
-  padding-top: .7rem;
-  border-top: 1px solid #514652;
-}
-.jlpt-example-languages > summary {
-  width: fit-content;
-  padding: .25rem 0;
-  color: #fbe3eb;
-  cursor: pointer;
-}
-.jlpt-example-languages dl { margin: .65rem 0 .2rem; }
-.jlpt-example-languages dt { margin: .65rem 0 .15rem; font-weight: 700; }
-.jlpt-example-languages dd { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.jlpt-chapter-deck .translation[hidden] { display: none !important; }
