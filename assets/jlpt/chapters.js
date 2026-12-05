@@ -190,7 +190,7 @@ await (async () => {
     const termText = sample?.word || row.kanji;
     const readingText = sample?.reading || row.reading;
     const otherReading = termText !== row.kanji || readingText !== row.reading;
-    const romaji = sample?.romaji || (!otherReading && row.romaji);
+    const romaji = sample?.romaji || (readingText === row.reading ? row.romaji : undefined);
     const text = (selector, value) => { card.querySelector(selector).textContent = value; };
     text('.term', termText);
     text('.reveal.word', termText);
