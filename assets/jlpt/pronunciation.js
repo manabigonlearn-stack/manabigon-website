@@ -79,13 +79,17 @@
     speed.value = rates.includes(savedSpeed) ? savedSpeed : (entry.study ? '1' : '0.85');
   }
 
-  function readingForExample() {
-    const copy = card.querySelector('.japanese').cloneNode(true);
-    for (const ruby of copy.querySelectorAll('ruby')) {
-      const reading = [...ruby.querySelectorAll('rt')].map(rt => rt.textContent).join('');
-      if (reading) ruby.replaceWith(reading);
-    }
-    return copy.textContent.trim();
+  function exampleText(useReadings) {
+    return [...card.querySelectorAll('.example .japanese')].map(line => {
+      const copy = line.cloneNode(true);
+      for (const label of copy.querySelectorAll('[data-speaker]')) label.remove();
+      for (const ruby of copy.querySelectorAll('ruby')) {
+        const reading = [...ruby.querySelectorAll('rt')].map(rt => rt.textContent).join('');
+        if (useReadings && reading) ruby.replaceWith(reading);
+        else for (const annotation of ruby.querySelectorAll('rt, rp')) annotation.remove();
+      }
+      return copy.textContent.trim();
+    }).join('\n');
   }
 
   function play(button) {
@@ -93,6 +97,9 @@
     reset();
     status.textContent = '';
     if (same || !card) return;
+    if (button === example) card.querySelector('details.flash').open = true;
+    const reading = card.querySelector('.reveal.reading').textContent.trim();
+    const displayedText = button === word ? card.querySelector('.reveal.word').textContent.trim() : exampleText(false);
     const id = card.id.slice(6);
     const entry = loadPack(Number(id));
     const run = {button};
@@ -117,7 +124,7 @@
         const voices = synth.getVoices();
         const ja = voices.filter(voice => /^ja(?:[-_]|$)/i.test(voice.lang));
         if (voices.length && !ja.length) { fail(); return; }
-        const text = button === word ? card.querySelector('.reveal.reading').textContent.trim() : readingForExample();
+        const text = button === word ? reading : exampleText(true);
         const utterance = new SpeechSynthesisUtterance(text);
         run.speech = utterance;
         utterance.lang = 'ja-JP';
@@ -140,7 +147,13 @@
     function attach(clips) {
       if (playback !== run || run.speech) return;
       const row = clips?.[id];
-      const clip = entry.study ? row?.[button === word ? 'wordAudio' : 'sentenceAudio'] : row;
+      let clip = row;
+      if (entry.study) {
+        // A cached pack may still contain the previous wording of a revised card.
+        clip = button === word
+          ? (row?.word === displayedText && row.reading === reading ? row.wordAudio : null)
+          : (row?.sentence === displayedText ? row.sentenceAudio : null);
+      }
       if (!clip) { speak(); return; }
       const source = document.createElement('source');
       source.type = 'audio/mpeg';
