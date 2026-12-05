@@ -32,6 +32,7 @@
   const studyRoots = new WeakMap();
   const readingGuides = new Map();
   const jlptLevel = location.pathname.match(/^\/jlpt\/(n[1-5])\//i)?.[1].toLowerCase();
+  const jlptBundle = jlptLevel && (document.documentElement.dataset.kanjiBundle || 'kanji-' + jlptLevel);
   const attrNames = ['aria-label','placeholder','alt','title'];
   const skipSelector = 'script,style,noscript,svg,textarea,input,[contenteditable="true"],[translate="no"],[data-mb-guide-rendered],[lang="ja"]:not(html),[lang="ja-Latn"],.mb-language,.cbt-question-text';
   const pending = new Set();
@@ -92,7 +93,7 @@
     }
     let dictionary=privateMap(node);
     if (!dictionary && el.closest('.meaning,.kanji-meaning,.card .translation')) {
-      const bundle=studyRoots.get(el.getRootNode()) || (jlptLevel && 'kanji-'+jlptLevel);
+      const bundle=studyRoots.get(el.getRootNode()) || el.closest('.card[data-kanji-bundle]')?.dataset.kanjiBundle || jlptBundle;
       dictionary=catalogs.get(bundle);
     }
     const value=translate(record.source,dictionary);
@@ -292,6 +293,13 @@
     },
     clearReview(){review=null;}
   };
+  function registerKanjiBundles() {
+    const oldCount=activeBundles.size;
+    for (const card of document.querySelectorAll('.card[data-kanji-bundle]')) {
+      activeBundles.add(card.dataset.kanjiBundle);
+    }
+    return activeBundles.size!==oldCount;
+  }
   function start() {
     const bar=document.querySelector('header .bar, header .wrap') || document.querySelector('header');
     if (!bar)return;
@@ -304,7 +312,14 @@
     retryButton.onclick=()=>{errorBox.hidden=true;retryAction?.();};
     for(const [v,label] of Object.entries(names)){const option=new Option(label,v);option.lang=v;selector.add(option);}
     selector.onchange=()=>choose(selector.value);
-    if(jlptLevel){activeBundles.add('kanji-'+jlptLevel);collectReadingGuides();}
+    if(jlptBundle){
+      activeBundles.add(jlptBundle);
+      collectReadingGuides();
+      registerKanjiBundles();
+      document.addEventListener('mb-jlpt-deck-ready',()=>{
+        if(registerKanjiBundles() && wanted!=='id')choose(wanted,persistChoice);
+      });
+    }
     observe(document.head);observe(document.body);
     apply();choose(readLanguage(),false);
     if (slot === bar && !document.documentElement.classList.contains('exam-page')) {

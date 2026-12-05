@@ -1,32 +1,206 @@
-(() => {
+import {kanjiLevelIndex, supplementalStart} from './kanji-level-index.js';
+
+await (async () => {
   const route = location.pathname.match(/^\/jlpt\/(n[1-5])\/(flashcard-kanji|latihan-\d+)(?:\.html)?\/?$/);
   if (!route) return;
 
-  const [, level, currentPage] = route;
+  const [, sourceLevel, currentPage] = route;
   const deck = document.querySelector('.deck');
-  const cards = [...deck.querySelectorAll('.card')].sort((a, b) => number(a) - number(b));
-  const levelPath = '/jlpt/' + level + '/';
-  const overviewUrl = levelPath + 'flashcard-kanji.html';
+  const cards = [...deck.querySelectorAll('.card')].sort((a, b) => cardNumber(a.id) - cardNumber(b.id));
   const params = new URLSearchParams(location.search);
   const chapterSize = 25;
-  const levelCards = {n5: 100, n4: 200, n3: 650, n2: 1000, n1: 2000};
-  const allIds = Array.from({length: levelCards[level]}, (_, index) => 'kartu-' + (index + 1));
-  const chapterCount = Math.ceil(allIds.length / chapterSize);
+  const coreCounts = {n5: 100, n4: 200, n3: 350, n2: 350, n1: 1000};
+  // Original reinforcement cards repeat the same kanji in the same order.
+  const variants = {
+    n5: [['n3', 551], ['n2', 901], ['n1', 1901]],
+    n4: [['n3', 351], ['n2', 701], ['n1', 1701]],
+    n3: [['n2', 351], ['n1', 1351]],
+    n2: [['n1', 1001]],
+    n1: []
+  };
+  const cardReferences = new Map();
+  const chapters = Object.fromEntries(Object.entries(kanjiLevelIndex).map(([level, groups]) => {
+    const references = Object.entries(groups).flatMap(([source, numbers]) =>
+      numbers.map(number => ({source, number, id: cardId(source, number)})));
+    return [level, Array.from({length: Math.ceil(references.length / chapterSize)}, (_, index) => {
+      const group = references.slice(index * chapterSize, (index + 1) * chapterSize);
+      for (const ref of group) {
+        ref.level = level;
+        ref.chapter = index + 1;
+        cardReferences.set(ref.id, ref);
+      }
+      return group;
+    })];
+  }));
   const chapter = Number(params.get('bab'));
-  const inChapter = Number.isInteger(chapter) && chapter > 0 && chapter <= chapterCount;
-  const storageKey = `manabigon-jlpt-${level}-mastery`;
+  const level = sourceLevel;
+  const overviewUrl = pageUrl(level, 'flashcard-kanji');
   const mode = params.get('mode');
+  const inChapter = currentPage === 'flashcard-kanji' && params.get('level') === level &&
+    Number.isInteger(chapter) && chapter > 0 && chapter <= chapters[level].length;
   const review = inChapter && ['latihan', 'semua'].includes(mode);
+  const currentGroup = inChapter ? chapters[level][chapter - 1] : null;
 
-  // Keep existing links to individual cards and paginated decks working.
-  if (!inChapter && (currentPage !== 'flashcard-kanji' || cards.some(card => '#' + card.id === location.hash))) return;
-
-  const selectionIds = inChapter ? chapterCards(chapter) : [];
-  if (inChapter && currentPage !== chapterPage(chapter)) {
-    location.replace(chapterUrl(chapter, review ? mode : '') + location.hash);
-    return;
+  function cardNumber(id) {
+    return Number(id.slice(6));
   }
-  const selection = cards.filter(card => selectionIds.includes(card.id));
+  function cardId(source, number) {
+    return `kartu-${source}-${number}`;
+  }
+  function cardPage(source, number) {
+    if (source === 'n5' || source === 'n4' || number <= 50) return 'flashcard-kanji';
+    return 'latihan-' + String(Math.ceil(number / 50)).padStart(2, '0');
+  }
+  function pageUrl(source, page) {
+    return `/jlpt/${source}/${page}.html`;
+  }
+  function chapterUrl(value, studyMode = '', targetLevel = level) {
+    return `${pageUrl(targetLevel, 'flashcard-kanji')}?level=${targetLevel}&bab=${value}${studyMode ? '&mode=' + studyMode : ''}`;
+  }
+
+  function locateCard(source, position) {
+    const direct = cardReferences.get(cardId(source, position));
+    if (direct) return direct;
+    for (const [target, copies] of Object.entries(variants)) {
+      const copy = copies.find(([origin, first]) =>
+        origin === source && first <= position && position < first + coreCounts[target]);
+      if (copy) return cardReferences.get(cardId(target, position - copy[1] + 1));
+    }
+    return null;
+  }
+
+  // Redirect original bookmarks by card identity, since chapters can span source decks.
+  const oldId = /^#kartu-\d+$/.test(location.hash) ? cardNumber(location.hash.slice(1)) : 0;
+  const modern = cardReferences.get(location.hash.slice(1));
+  if (oldId || !inChapter || (modern && (modern.level !== level || modern.chapter !== chapter))) {
+    const oldStart = !inChapter && !params.has('level') && Number.isInteger(chapter) &&
+      chapter > 0 && chapter <= 80 ? (chapter - 1) * chapterSize + 1 : 0;
+    const firstOnPage = currentPage !== 'flashcard-kanji' ? cardNumber(cards[0].id) : 0;
+    const position = oldId || oldStart || firstOnPage;
+    const found = modern || (position ? locateCard(sourceLevel, position) : null);
+    if (found) {
+      const hash = location.hash === '#selesai' ? '#selesai' : '#' + found.id;
+      location.replace(chapterUrl(found.chapter, ['latihan', 'semua'].includes(mode) ? mode : '', found.level) + hash);
+      return;
+    }
+  }
+
+  const unavailableMeaning = {
+    id: 'Arti belum tersedia.',
+    en: 'Meaning unavailable.',
+    ja: '日本語の意味は準備中です。',
+    my: 'မြန်မာဘာသာဖြင့် အဓိပ္ပာယ် မရရှိသေးပါ။',
+    th: 'ยังไม่มีคำแปลภาษาไทย',
+  };
+  const additionalMeanings = new Map();
+
+  function showAdditionalMeanings() {
+    const locale = window.ManabigonLanguage?.locale || document.documentElement.lang || 'id';
+    for (const [element, translations] of additionalMeanings) {
+      element.lang = locale;
+      element.textContent = translations[locale] || unavailableMeaning[locale] || unavailableMeaning.id;
+    }
+  }
+
+  function additionalCard(row) {
+    const card = document.createElement('article');
+    card.className = 'card';
+    card.innerHTML = `<details class="flash">
+      <summary>
+        <span class="term prompt" lang="ja"></span>
+        <span class="hint">Ketuk untuk melihat jawaban</span>
+        <span class="reveal reading" lang="ja"></span>
+        <span class="reveal word" lang="ja"></span>
+        <span class="reveal word-romaji">Romaji · <span lang="ja-Latn"></span></span>
+        <span class="reveal meaning" translate="no"></span>
+      </summary>
+      <div class="example">
+        <dl class="readings">
+          <div><dt>On’yomi</dt><dd class="jlpt-extra-on" lang="ja"></dd></div>
+          <div><dt>Kun’yomi</dt><dd class="jlpt-extra-kun" lang="ja"></dd></div>
+        </dl>
+        ${row.name ? '<p class="jlpt-name-note">Kanji yang digunakan dalam nama</p>' : ''}
+      </div>
+    </details><nav aria-label="Pindah kartu"></nav>`;
+    const text = (selector, value) => { card.querySelector(selector).textContent = value; };
+    text('.term', row.kanji);
+    text('.reveal.word', row.kanji);
+    text('.reading', row.reading);
+    if (row.romaji) text('.word-romaji span', row.romaji);
+    else card.querySelector('.word-romaji').remove();
+    additionalMeanings.set(card.querySelector('.meaning'), {id: row.meaning, en: row.english, ...row.translations});
+    text('.jlpt-extra-on', row.on.join('、') || '—');
+    text('.jlpt-extra-kun', row.kun.join('、') || '—');
+    if (row.example) {
+      const example = card.querySelector('.example');
+      const term = document.createElement('p');
+      const vocabulary = document.createElement('ruby');
+      vocabulary.lang = 'ja';
+      const reading = document.createElement('rt');
+      reading.textContent = row.example.reading;
+      vocabulary.append(row.example.word, reading);
+      term.append(vocabulary);
+      if (row.example.meanings) {
+        const gloss = document.createElement('span');
+        gloss.translate = false;
+        term.append(' · ', gloss);
+        additionalMeanings.set(gloss, row.example.meanings);
+      }
+      const heading = document.createElement('h2');
+      heading.textContent = 'Contoh kalimat';
+      const sentence = document.createElement('p');
+      sentence.className = 'japanese';
+      sentence.lang = 'ja';
+      for (const segment of row.example.segments) {
+        if (typeof segment === 'string') {
+          sentence.append(segment);
+          continue;
+        }
+        const ruby = document.createElement('ruby');
+        const annotation = document.createElement('rt');
+        annotation.textContent = segment[1];
+        ruby.append(segment[0], annotation);
+        sentence.append(ruby);
+      }
+      const translation = document.createElement('p');
+      translation.className = 'translation';
+      translation.translate = false;
+      additionalMeanings.set(translation, row.example.translations);
+      example.append(term, heading, sentence, translation);
+    }
+    return card;
+  }
+
+  async function loadCards(group) {
+    const documents = new Map([[pageUrl(sourceLevel, currentPage), document]]);
+    const paths = group.map(({source, number}) => number >= supplementalStart
+      ? `/assets/jlpt/kanji-tambahan-${source}.json` : pageUrl(source, cardPage(source, number)));
+    await Promise.all([...new Set(paths)].filter(path => !documents.has(path)).map(async path => {
+      const response = await fetch(path);
+      if (!response.ok) throw new Error('Could not load ' + path);
+      const data = path.endsWith('.json') ? await response.json()
+        : new DOMParser().parseFromString(await response.text(), 'text/html');
+      documents.set(path, data);
+    }));
+
+    const selection = group.map(({source, number, id}, index) => {
+      const data = documents.get(paths[index]);
+      const extra = number >= supplementalStart;
+      const entry = extra ? data[number] : data.getElementById('kartu-' + number);
+      if (!entry) throw new Error('Missing ' + id);
+      return {entry, source, number, id, extra};
+    });
+    return selection.map(({entry, source, number, id, extra}) => {
+      const card = extra ? additionalCard(entry) : entry.ownerDocument === document ? entry : document.adoptNode(entry);
+      card.id = id;
+      card.classList.remove('start');
+      card.dataset.audioLevel = source;
+      card.dataset.audioNumber = number;
+      if (!extra) card.dataset.kanjiBundle = source === 'n1' && number > 2000 ? 'kanji-n1-41' : 'kanji-' + source;
+      return card;
+    });
+  }
+  let selection = [];
   const picker = document.querySelector('.picker');
   const title = document.querySelector('main > h1');
   function section(tag, id) {
@@ -44,58 +218,63 @@
   result.setAttribute('aria-labelledby', 'jlpt-result-title');
   picker.before(overview, header, chapterPicker, result);
 
-  let saved;
+  const saved = {};
   let storageFailed = false;
-  try {
-    saved = readProgress();
-  } catch {
-    storageFailed = true;
+  for (const source of Object.keys(coreCounts)) {
+    try {
+      saved[source] = readProgress(source);
+    } catch {
+      saved[source] = {};
+      storageFailed = true;
+    }
   }
-  const mastered = new Set(allIds.filter(id => saved?.[id] === true));
-  const queue = review ? selection.filter(card => mode === 'semua' || !mastered.has(card.id)) : [];
+  let queue = [];
   let answered = 0;
   let known = 0;
 
-  function readProgress() {
-    const value = JSON.parse(localStorage.getItem(storageKey) || '{}');
+  function storageKey(source) {
+    return `manabigon-jlpt-${source}-mastery`;
+  }
+  function readProgress(source) {
+    const value = JSON.parse(localStorage.getItem(storageKey(source)) || '{}');
     return value && typeof value === 'object' && !Array.isArray(value) ? value : {};
   }
-  function number(card) {
-    return Number(card.id.slice(6));
+  function mastery(id) {
+    const {source, number} = cardReferences.get(id);
+    const current = saved[source]['kartu-' + number];
+    if (typeof current === 'boolean') return current;
+    if (number > coreCounts[source]) return undefined;
+    let attempted = false;
+    for (const [origin, first] of variants[source]) {
+      const previous = saved[origin]['kartu-' + (first + number - 1)];
+      if (previous === true) return true;
+      if (previous === false) attempted = true;
+    }
+    return attempted ? false : undefined;
   }
-  function chapterCards(value) {
-    const start = (value - 1) * chapterSize;
-    return allIds.slice(start, start + chapterSize);
+  function stats(groups) {
+    const statuses = groups.flat().map(({id}) => mastery(id));
+    const count = statuses.filter(status => status === true).length;
+    const total = statuses.length;
+    const started = statuses.some(status => typeof status === 'boolean');
+    return {count, total, started, percent: Math.round(count * 100 / total)};
   }
-  function chapterPage(value) {
-    // N1–N3 store two 25-card chapters per existing HTML page.
-    const pageNumber = allIds.length > 200 ? Math.ceil(value / 2) : 1;
-    return pageNumber === 1 ? 'flashcard-kanji' : 'latihan-' + String(pageNumber).padStart(2, '0');
-  }
-  function chapterUrl(value, mode = '') {
-    return levelPath + chapterPage(value) + '.html?bab=' + value + (mode ? '&mode=' + mode : '');
-  }
-  function stats(items) {
-    const count = items.filter(id => mastered.has(id)).length;
-    return {count, total: items.length, percent: Math.round(count * 100 / items.length)};
-  }
-  function tally(items) {
-    const {count, total, percent} = stats(items);
+  function tally({count, total, percent}) {
     return `<span>${count}/${total} kartu hafal</span><strong>${percent}%</strong>
       <progress aria-label="Progres hafalan" value="${count}" max="${total}"></progress>`;
   }
   function showOverview() {
     overview.hidden = false;
-    overview.innerHTML = `<div class="jlpt-level-progress">${tally(allIds)}</div>
-      <ol class="jlpt-chapter-list">${Array.from({length: chapterCount}, (_, index) => {
+    title.textContent = `Flashcard JLPT ${level.toUpperCase()}`;
+    document.title = `${title.textContent} · MANABIGON`;
+    overview.innerHTML = `<div class="jlpt-level-progress">${tally(stats(chapters[level]))}</div>
+      <ol class="jlpt-chapter-list">${chapters[level].map((range, index) => {
         const value = index + 1;
-        const items = chapterCards(value);
-        const {count, total} = stats(items);
-        const started = items.some(id => typeof saved?.[id] === 'boolean');
-        const state = count === total ? 'Selesai' : started ? 'Sedang dipelajari' : 'Belum dimulai';
+        const progress = stats([range]);
+        const state = progress.count === progress.total ? 'Selesai' : progress.started ? 'Sedang dipelajari' : 'Belum dimulai';
         return `<li><a class="jlpt-chapter-tile" href="${chapterUrl(value)}">
           <span class="jlpt-chapter-name"><b>Bab ${value}</b><span class="jlpt-chapter-state">${state}</span></span>
-          <span class="jlpt-chapter-meter">${tally(items)}</span>
+          <span class="jlpt-chapter-meter">${tally(progress)}</span>
         </a></li>`;
       }).join('')}</ol>`;
   }
@@ -128,7 +307,8 @@
     }
   }
   function showResult() {
-    const {count, total} = stats(selectionIds);
+    const progress = stats([currentGroup]);
+    const {count, total} = progress;
     const complete = count === total;
     const round = review && history.state?.jlptRound;
     const completed = round?.answered || 0;
@@ -141,7 +321,7 @@
 
     if (review && complete) {
       message = `Hebat! Kamu sudah hafal semua ${total} kartu di bab ini.`;
-      if (chapter < chapterCount) {
+      if (chapter < chapters[level].length) {
         primaryUrl = chapterUrl(chapter + 1);
         primaryLabel = `Lanjut ke Bab ${chapter + 1}`;
       } else {
@@ -156,7 +336,7 @@
     result.innerHTML = `<div class="jlpt-result-content">
       <span class="jlpt-result-emblem" aria-hidden="true">🎉</span>
       <h2 id="jlpt-result-title" tabindex="-1">${heading}</h2><p>${message}</p>
-      <div class="jlpt-chapter-meter">${tally(selectionIds)}</div>
+      <div class="jlpt-chapter-meter">${tally(stats([currentGroup]))}</div>
       ${finishedRound ? `<p class="jlpt-review-score">Sesi ini · Sudah hafal ${remembered} · Belum hafal ${completed - remembered}</p>` : ''}
       </div>
       <div class="jlpt-chapter-actions">
@@ -173,7 +353,7 @@
     header.innerHTML = `<div class="jlpt-chapter-links">
       <a class="jlpt-chapter-back" href="${overviewUrl}">← Daftar bab</a>
       ${review || finished ? '' : `<a class="jlpt-chapter-back" href="${chapterUrl(chapter, 'latihan')}">Latihan hafalan</a>`}
-      </div>${finished ? '' : `<div class="jlpt-chapter-meter">${tally(selectionIds)}</div>`}
+      </div>${finished ? '' : `<div class="jlpt-chapter-meter">${tally(stats([currentGroup]))}</div>`}
       ${storageFailed ? '<p role="status">Progres belum bisa disimpan di browser ini.</p>' : ''}`;
 
     if (!review) updateChapterPicker();
@@ -182,10 +362,16 @@
         history.replaceState({...history.state, jlptRound: {answered, known}}, '');
       }
       showResult();
+      document.dispatchEvent(new Event('mb-jlpt-card-shown'));
       return;
     }
 
     const active = review ? queue[answered] : selection.includes(current) ? current : selection[0];
+    // The deck can be mounted after the browser resolves the fragment.
+    for (const card of selection) {
+      card.hidden = card !== active;
+      card.style.display = card.hidden ? 'none' : 'block';
+    }
     if (!active || active !== current) {
       location.replace('#' + (active?.id || 'selesai'));
       return;
@@ -196,31 +382,27 @@
     const positionLabel = `Kartu ${position} dari ${total}`;
     active.setAttribute('aria-label', positionLabel);
     header.insertAdjacentHTML('beforeend', `<p class="jlpt-card-position">${positionLabel}</p>`);
-    if (!review) return;
-
-    header.insertAdjacentHTML('beforeend', `<p class="jlpt-review-score">Sudah hafal ${known} · Belum hafal ${answered - known}</p>`);
-    reviewActions.hidden = false;
-    active.append(reviewActions);
+    if (review) {
+      header.insertAdjacentHTML('beforeend', `<p class="jlpt-review-score">Sudah hafal ${known} · Belum hafal ${answered - known}</p>`);
+      reviewActions.hidden = false;
+      active.append(reviewActions);
+    }
+    document.dispatchEvent(new Event('mb-jlpt-card-shown'));
   }
   function grade(remembered) {
     const active = queue[answered];
     if (!active || '#' + active.id !== location.hash || deck.hidden) return;
 
-    if (remembered) {
-      mastered.add(active.id);
-      known++;
-    } else {
-      mastered.delete(active.id);
-    }
+    if (remembered) known++;
+    const {source, number} = cardReferences.get(active.id);
+    const storageId = 'kartu-' + number;
+    saved[source][storageId] = remembered;
     try {
-      // Read again so progress from other tabs on different cards is preserved.
-      const latest = readProgress();
-      latest[active.id] = remembered;
-      localStorage.setItem(storageKey, JSON.stringify(latest));
-      for (const id of allIds) {
-        if (latest[id] === true) mastered.add(id);
-        else mastered.delete(id);
-      }
+      // Keep changes saved by other tabs on other cards from the same source.
+      const latest = readProgress(source);
+      latest[storageId] = remembered;
+      localStorage.setItem(storageKey(source), JSON.stringify(latest));
+      saved[source] = latest;
       storageFailed = false;
     } catch {
       storageFailed = true;
@@ -231,8 +413,9 @@
   }
 
   picker.hidden = true;
-  const intro = document.querySelector('.deck-intro');
-  if (intro) intro.hidden = true;
+  for (const note of document.querySelectorAll('main > .deck-intro, main > p.guide, main > details.guide > p:last-child')) {
+    if (!note.closest('details') || note.textContent.trim().startsWith('Dalam latihan kumulatif')) note.hidden = true;
+  }
   if (!inChapter) {
     deck.hidden = true;
     showOverview();
@@ -241,6 +424,26 @@
     });
     return;
   }
+
+  deck.hidden = true;
+  header.hidden = false;
+  header.innerHTML = '<p role="status">Memuat flashcard…</p>';
+  try {
+    selection = await loadCards(currentGroup);
+  } catch (error) {
+    console.error(error);
+    header.innerHTML = `<p role="status">Flashcard belum bisa dimuat.</p>
+      <p><a href="${chapterUrl(chapter, review ? mode : '')}">Coba lagi</a> · <a href="${overviewUrl}">Daftar bab</a></p>`;
+    return;
+  }
+  // Keep the fallback card last so existing :target rules show only one card.
+  selection[0].classList.add('start');
+  deck.replaceChildren(...selection.slice(1), selection[0]);
+  if (additionalMeanings.size) {
+    document.addEventListener('mb-language-change', showAdditionalMeanings);
+    showAdditionalMeanings();
+  }
+  queue = review ? selection.filter(card => mode === 'semua' || mastery(card.id) !== true) : [];
 
   const reviewActions = document.createElement('div');
   reviewActions.className = 'jlpt-chapter-actions jlpt-review-actions';
@@ -252,26 +455,25 @@
   }
 
   title.textContent = `JLPT ${level.toUpperCase()} · Bab ${chapter}`;
+  document.title = `${title.textContent} · MANABIGON`;
   header.hidden = false;
   if (!review) buildChapterPicker();
   deck.classList.add('jlpt-chapter-deck');
   for (const [index, card] of selection.entries()) {
     const nav = card.querySelector('nav');
-    if (review) nav.hidden = true;
-    else if (index === 0 && nav.querySelector('a.back')) {
-      const back = document.createElement('span');
-      back.className = 'back inactive';
-      back.textContent = '← Sebelumnya';
-      nav.querySelector('a.back').replaceWith(back);
-    } else if (index === selection.length - 1) {
-      const finish = document.createElement('a');
-      finish.className = 'next';
-      finish.href = '#selesai';
-      finish.textContent = 'Selesai membaca';
-      nav.querySelector('.next').replaceWith(finish);
+    if (review) {
+      nav.hidden = true;
+      continue;
     }
+    const previous = selection[index - 1];
+    const next = selection[index + 1];
+    nav.innerHTML = `${previous ? `<a class="back" href="#${previous.id}">← Sebelumnya</a>`
+      : '<span class="back inactive" aria-disabled="true">← Sebelumnya</span>'}
+      ${next ? `<a class="next" href="#${next.id}">Berikutnya →</a>`
+      : '<a class="next" href="#selesai">Selesai membaca</a>'}`;
   }
 
   window.addEventListener('hashchange', render);
   render();
+  document.dispatchEvent(new Event('mb-jlpt-deck-ready'));
 })();
