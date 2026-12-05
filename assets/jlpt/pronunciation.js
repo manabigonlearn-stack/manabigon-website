@@ -2,7 +2,8 @@
   const level = location.pathname.match(/\/jlpt\/(n[1-5])\//i)?.[1].toLowerCase();
   if (!level) return;
 
-  const studyCards = {n5: 100, n4: 200, n3: 650, n2: 1000, n1: 2000};
+  const studyCards = {n5: 100, n4: 200, n3: 650, n2: 1000, n1: 2005};
+  const supplementalStart = 3001;
   const speedKey = 'manabigon-jlpt-audio-speed';
   const rates = ['0.75', '0.85', '1'];
   const stop = 'Hentikan audio';
@@ -33,8 +34,8 @@
   controls.append(speed, status);
 
   let card, pack, playback;
-  function loadPack(number) {
-    const study = number <= (studyCards[level] || 0);
+  function loadPack(level, number) {
+    const study = number <= (studyCards[level] || 0) || number >= supplementalStart;
     const group = Math.ceil(number / (study ? 10 : 50));
     const path = study ? 'study/' + level + '-' + String(group).padStart(3, '0')
                        : level + '-' + String(group).padStart(2, '0');
@@ -68,14 +69,24 @@
     run.button.textContent = run.button === word ? wordLabel : exampleLabel;
   }
 
+  function cardAudio() {
+    return {
+      level: card.dataset.audioLevel || level,
+      number: Number(card.dataset.audioNumber || card.id.slice(6))
+    };
+  }
+
   function showCard() {
     reset();
     status.textContent = '';
     const target = document.getElementById(location.hash.slice(1));
     card = target?.matches('.card') ? target : document.querySelector('.card.start');
     if (!card || card.closest('[hidden]')) return;
+    example.hidden = !card.querySelector('.example .japanese');
+    example.style.display = example.hidden ? 'none' : '';
     card.querySelector('nav').before(controls);
-    const entry = loadPack(Number(card.id.slice(6)));
+    const {level: source, number} = cardAudio();
+    const entry = loadPack(source, number);
     speed.value = rates.includes(savedSpeed) ? savedSpeed : (entry.study ? '1' : '0.85');
   }
 
@@ -100,8 +111,8 @@
     if (button === example) card.querySelector('details.flash').open = true;
     const reading = card.querySelector('.reveal.reading').textContent.trim();
     const displayedText = button === word ? card.querySelector('.reveal.word').textContent.trim() : exampleText(false);
-    const id = card.id.slice(6);
-    const entry = loadPack(Number(id));
+    const {level: source, number} = cardAudio();
+    const entry = loadPack(source, number);
     const run = {button};
     playback = run;
     button.dataset.playing = 'true';
@@ -146,7 +157,7 @@
     media.onerror = speak;
     function attach(clips) {
       if (playback !== run || run.speech) return;
-      const row = clips?.[id];
+      const row = clips?.[number];
       let clip = row;
       if (entry.study) {
         // A cached pack may still contain the previous wording of a revised card.
@@ -176,7 +187,10 @@
     if (playback?.speech) reset();
     else if (playback?.media) playback.media.playbackRate = Number(speed.value);
   });
-  window.addEventListener('hashchange', showCard);
+  window.addEventListener('hashchange', () => {
+    if (!document.querySelector('.jlpt-chapter-deck')) showCard();
+  });
+  document.addEventListener('mb-jlpt-card-shown', showCard);
   window.addEventListener('pagehide', reset);
   document.addEventListener('visibilitychange', () => { if (document.hidden) reset(); });
   showCard();

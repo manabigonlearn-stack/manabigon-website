@@ -1,4 +1,12 @@
 [
+{"source":"Kanji yang digunakan dalam nama","en":"Kanji used in names","ja":"人名に使われる漢字","my":"အမည်များတွင် အသုံးပြုသော ခန်းဂျိ","th":"คันจิที่ใช้ในชื่อ"},
+{"source":"Sumber data kanji dan lisensi audio","en":"Kanji data sources and audio licenses","ja":"漢字データの出典と音声ライセンス","my":"ခန်းဂျိဒေတာရင်းမြစ်များနှင့် အသံလိုင်စင်များ","th":"แหล่งข้อมูลคันจิและสัญญาอนุญาตเสียง"},
+{"source":"Memuat flashcard…","en":"Loading flashcards…","ja":"フラッシュカードを読み込んでいます…","my":"ကတ်များကို ဖွင့်နေပါသည်…","th":"กำลังโหลดแฟลชการ์ด…"},
+{"source":"Flashcard belum bisa dimuat.","en":"Could not load the flashcards.","ja":"フラッシュカードを読み込めませんでした。","my":"ကတ်များကို ဖွင့်၍ မရပါ။","th":"โหลดแฟลชการ์ดไม่ได้"},
+{"source":"Pelajari kanji dasar lewat kosakata dan contoh kalimat.","en":"Learn foundational kanji through vocabulary and example sentences.","ja":"語彙と例文を通して基本の漢字を学びます。","my":"အခြေခံခန်းဂျိကို ဝေါဟာရနှင့် ဥပမာဝါကျများဖြင့် လေ့လာပါ။","th":"เรียนคันจิพื้นฐานผ่านคำศัพท์และประโยคตัวอย่าง"},
+{"source":"Pelajari kanji {1} lewat kosakata dan contoh kalimat.","en":"Learn {1} kanji through vocabulary and example sentences.","ja":"語彙と例文を通して{1}の漢字を学びます。","my":"{1} ခန်းဂျိကို ဝေါဟာရနှင့် ဥပမာဝါကျများဖြင့် လေ့လာပါ။","th":"เรียนคันจิ {1} ผ่านคำศัพท์และประโยคตัวอย่าง"},
+{"source":"{1} Flashcard","en":"{1} flashcards","ja":"フラッシュカード{1}枚","my":"ကတ် {1} ခု","th":"แฟลชการ์ด {1} ใบ"},
+{"source":"Flashcard JLPT {1}","en":"JLPT {1} flashcards","ja":"JLPT {1} フラッシュカード","my":"JLPT {1} ကတ်များ","th":"แฟลชการ์ด JLPT {1}"},
 {"source":"Pilih kanji dalam bab","en":"Choose a kanji in this chapter","ja":"この章の漢字を選ぶ","my":"ဤအခန်းမှ ခန်းဂျိကို ရွေးပါ","th":"เลือกคันจิในบทนี้"},
 {"source":"Ringkasan bab","en":"Chapter summary","ja":"章のまとめ","my":"အခန်းအနှစ်ချုပ်","th":"สรุปบทเรียน"},
 {"source":"Siap memantapkan yang sudah kamu pelajari?","en":"Ready to put what you learned into practice?","ja":"学んだことを練習して、しっかり覚えましょう！","my":"သင်ယူခဲ့တာတွေ ပိုမှတ်မိအောင် လေ့ကျင့်ဖို့ အဆင်သင့်ဖြစ်ပြီလား။","th":"พร้อมฝึกทบทวนสิ่งที่เพิ่งเรียนไปไหม"},
