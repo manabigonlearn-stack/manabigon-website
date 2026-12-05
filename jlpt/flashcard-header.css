@@ -1,4 +1,5 @@
 @import url("/assets/branding/header.css");
+@import url("/assets/jlpt/chapters.css");
 
 header { background: #fff; color: #0c2443; border-bottom: 1px solid #dbe2ea; }
 .bar .brand { display:inline-flex; align-items:center; gap:.7rem; color:inherit; text-decoration:none; }

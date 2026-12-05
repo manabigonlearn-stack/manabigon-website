@@ -73,7 +73,7 @@
     status.textContent = '';
     const target = document.getElementById(location.hash.slice(1));
     card = target?.matches('.card') ? target : document.querySelector('.card.start');
-    if (!card) return;
+    if (!card || card.closest('[hidden]')) return;
     card.querySelector('nav').before(controls);
     const entry = loadPack(Number(card.id.slice(6)));
     speed.value = rates.includes(savedSpeed) ? savedSpeed : (entry.study ? '1' : '0.85');

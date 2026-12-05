@@ -1,6 +1,12 @@
-(() => {
+(async () => {
   const deck = document.querySelector('.deck');
-  if (!deck || !window.PointerEvent) return;
+  if (!deck) return;
+  try {
+    await import('/assets/jlpt/chapters.js');
+  } catch (error) {
+    console.error('Could not initialize JLPT chapters', error);
+  }
+  if (deck.hasAttribute('data-disable-swipe') || !window.PointerEvent) return;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let drag, pending, suppressClickUntil = 0;
   let remotePage;
@@ -15,7 +21,7 @@
   }
   function prepareCard() {
     const card = activeCard();
-    if (!card) return;
+    if (!card || deck.hidden) return;
     const flash = card.querySelector('details.flash');
     if (!flash.parentElement.matches('.jlpt-face')) {
       const face = document.createElement('div');
