@@ -112,6 +112,7 @@
       displayedText = card.querySelector('.reveal.word').textContent.trim();
     }
     const {level: source, number} = cardAudio();
+    const recordedChapter = source === 'n1' && number >= 3139 && number <= 3238;
     const entry = loadPack(source, number);
     const run = {button};
     playback = run;
@@ -125,6 +126,11 @@
     }
     function speak() {
       if (playback !== run || run.speech) return;
+      if (recordedChapter) {
+        reset();
+        status.textContent = 'Rekaman gagal dimuat. Ketuk tombol audio untuk mencoba lagi.';
+        return;
+      }
       clearTimeout(run.timer);
       if (run.media) {
         run.media.onerror = run.media.onended = null;
