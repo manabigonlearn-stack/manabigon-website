@@ -1,4 +1,4 @@
-import {kanjiEnrichmentIndex, kanjiLevelIndex, supplementalStart} from './kanji-level-index.js';
+import {kanjiCurriculum} from './kanji-curriculum.js';
 
 await (async () => {
   const route = location.pathname.match(/^\/jlpt\/(n[1-5])\/(flashcard-kanji|latihan-\d+)(?:\.html)?\/?$/);
@@ -9,6 +9,7 @@ await (async () => {
   const cards = [...deck.querySelectorAll('.card')].sort((a, b) => cardNumber(a.id) - cardNumber(b.id));
   const params = new URLSearchParams(location.search);
   const chapterSize = 25;
+  const supplementalStart = 3001;
   const coreCounts = {n5: 100, n4: 200, n3: 350, n2: 350, n1: 1000};
   // Original reinforcement cards repeat the same kanji in the same order.
   const variants = {
@@ -19,10 +20,8 @@ await (async () => {
     n1: []
   };
   const cardReferences = new Map();
-  const chapters = Object.fromEntries(Object.entries(kanjiLevelIndex).map(([level, groups]) => {
-    const sourceGroups = [...Object.entries(groups), [level, kanjiEnrichmentIndex[level] || []]];
-    const references = sourceGroups.flatMap(([source, numbers]) =>
-      numbers.map(number => ({source, number, id: cardId(source, number)})));
+  const chapters = Object.fromEntries(Object.entries(kanjiCurriculum).map(([level, cards]) => {
+    const references = cards.map(([source, number]) => ({source, number, id: cardId(source, number)}));
     return [level, Array.from({length: Math.ceil(references.length / chapterSize)}, (_, index) => {
       const group = references.slice(index * chapterSize, (index + 1) * chapterSize);
       for (const ref of group) {
@@ -334,7 +333,13 @@ await (async () => {
     overview.hidden = false;
     title.textContent = `Flashcard Kosakata JLPT ${level.toUpperCase()}`;
     document.title = `${title.textContent} · MANABIGON`;
-    overview.innerHTML = `<div class="jlpt-level-progress">${tally(stats(chapters[level]))}</div>
+    const priorLevels = Object.keys(kanjiCurriculum).filter(item => Number(item[1]) > Number(level[1]));
+    const cumulative = stats([...priorLevels.flatMap(item => chapters[item]), ...chapters[level]]);
+    const priorLinks = priorLevels.map(item => `<a href="${pageUrl(item, 'flashcard-kanji')}">${item.toUpperCase()}</a>`);
+    overview.innerHTML = `<h2>Progres kumulatif</h2>
+      <div class="jlpt-level-progress">${tally(cumulative)}</div>
+      ${priorLinks.length ? `<p>Materi level sebelumnya ${priorLinks.join(' · ')}</p>` : ''}
+      <h2>Kanji baru · ${level.toUpperCase()}</h2>
       <ol class="jlpt-chapter-list">${chapters[level].map((range, index) => {
         const value = index + 1;
         const progress = stats([range]);
