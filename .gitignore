@@ -7,3 +7,5 @@ source/
 MANABIGON_Database_06_Soal_Set1.sql
 set1.json
 set1-text-review.json
+
+dist/
