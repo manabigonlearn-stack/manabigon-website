@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Pindahkan progres JLPT | MANABIGON</title>
+  <link rel="stylesheet" href="./pindah-progres-jlpt.css">
+  <script type="module" src="./pindah-progres-jlpt.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>Pindahkan progres hafalan JLPT</h1>
+    <p>Gunakan perangkat dan browser yang biasa Anda pakai belajar. File hanya berisi tanda hafal kartu JLPT, bukan akun, kata sandi, atau hasil CBT. Jangan bagikan file ini.</p>
+    <noscript><p>Aktifkan JavaScript agar browser bisa membaca progres.</p></noscript>
+    <section id="lama" hidden>
+      <h2>1. Simpan progres dari domain lama</h2>
+      <p>Progres lama tidak dihapus.</p>
+      <button id="unduh" type="button">Unduh file progres</button>
+      <p><a href="https://manabigon.com/pindah-progres-jlpt.html">Lanjut ke domain baru</a></p>
+    </section>
+    <section id="baru" hidden>
+      <h2>2. Pulihkan progres di domain baru</h2>
+      <p>Jika kartu sudah dinilai di domain baru, nilainya tetap dipertahankan.</p>
+      <p><a href="https://www.manabigonlearn.education/pindah-progres-jlpt.html">Belum punya file progres? Unduh dari domain lama</a></p>
+      <p><label for="file">Pilih file progres JLPT</label> <input id="file" type="file" accept=".json,application/json"></p>
+      <button id="impor" type="button" disabled>Impor progres</button>
+      <p><a href="https://manabigon.com/jlpt.html">Buka flashcard JLPT</a></p>
+    </section>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
