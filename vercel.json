@@ -6,5 +6,29 @@
     }
   ],
   "buildCommand": "node scripts/build-website.mjs",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/:path((?!(?:pindah-progres-jlpt\\.(?:html|mjs|css)|pindah-progres-jlpt-core\\.mjs|akun-cbt-tg2-(?:pm|restoran)\\.html|api|\\.well-known)(?:/|$)).*)",
+      "destination": "https://manabigon.com/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.manabigonlearn.education"
+        }
+      ],
+      "statusCode": 301
+    },
+    {
+      "source": "/:path((?!(?:pindah-progres-jlpt\\.(?:html|mjs|css)|pindah-progres-jlpt-core\\.mjs|akun-cbt-tg2-(?:pm|restoran)\\.html|api|\\.well-known)(?:/|$)).*)",
+      "destination": "https://manabigon.com/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "manabigonlearn.education"
+        }
+      ],
+      "statusCode": 301
+    }
+  ]
 }
