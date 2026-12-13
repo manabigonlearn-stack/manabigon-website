@@ -14,6 +14,7 @@
     const element = document.createElement('button');
     element.type = 'button';
     element.className = 'jlpt-audio-play';
+    element.textContent = label;
     controls.append(element);
     recordings.set(element,{label,hash:null});
     element.addEventListener('click', () => play(element));
