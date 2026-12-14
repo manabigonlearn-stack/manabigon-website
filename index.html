@@ -1,11 +1,11 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JLPT dan Tokutei Ginou 2 | MANABIGON</title><meta name="description" content="Pilih program belajar bahasa Jepang dan persiapan Tokutei Ginou 2.">
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JLPT dan Tokutei Ginou 1 &amp; 2 | MANABIGON</title><meta name="description" content="Pilih program belajar bahasa Jepang dan persiapan Tokutei Ginou 1 dan 2.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="MANABIGON">
 <meta property="og:title" content="MANABIGON">
-<meta property="og:description" content="Platform pembelajaran bahasa Jepang untuk persiapan JLPT dan Tokutei Ginou 2.">
-<meta property="og:url" content="https://www.manabigonlearn.education/">
-<meta property="og:image" content="https://www.manabigonlearn.education/assets/branding/manabigon-share.jpg">
+<meta property="og:description" content="Platform pembelajaran bahasa Jepang untuk persiapan JLPT serta Tokutei Ginou 1 dan 2.">
+<meta property="og:url" content="https://manabigon.com/">
+<meta property="og:image" content="https://manabigon.com/assets/branding/manabigon-share.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1000">
 <meta property="og:image:height" content="1000">
@@ -14,7 +14,7 @@
 function openLegacyLink(){
  const hash=location.hash;
  const params=new URLSearchParams(location.search);
- if((hash && !['#home','#jalur-belajar','#bidang-tg2','#kontak'].includes(hash)) || ['code','error','token_hash'].some(key=>params.has(key))){
+ if((hash && !['#home','#jalur-belajar','#bidang-tg1','#bidang-tg2','#kontak'].includes(hash)) || ['code','error','token_hash'].some(key=>params.has(key))){
  location.replace('/tg2-pengolahan-makanan.html'+location.search+hash);
  }
 }
@@ -84,6 +84,27 @@ header { position: relative; z-index: 5; }
 
 </style><link rel="stylesheet" href="/assets/branding/tema-biru-tua.css?v=logo-bulat"><link rel="stylesheet" href="/assets/branding/footer.css"><noscript><style>.home-menu .menu-toggle{display:none}.home-menu nav[hidden]{display:flex;position:static;flex-wrap:wrap;padding:0;gap:.6rem;box-shadow:none;border:0}header .bar{flex-wrap:wrap}.home-actions{flex-wrap:wrap;max-width:100%}</style></noscript>
 <link rel="stylesheet" href="/assets/branding/program-catalog.css">
+<style>
+.level-stack {display:grid;gap:clamp(.65rem,1.75vw,1rem);margin-top:clamp(.65rem,1.75vw,1rem)}
+.level-menu,.sector-branch,.field-list li {min-width:0}
+.level-menu {scroll-margin-top:1rem}
+.level-menu>summary,.sector-branch>summary {list-style:none}
+.level-menu>summary::-webkit-details-marker,.sector-branch>summary::-webkit-details-marker {display:none}
+.level-menu>summary .arrow-icon,.sector-branch>summary .arrow-icon {transform:rotate(90deg)}
+.level-menu[open]>summary .arrow-icon,.sector-branch[open]>summary .arrow-icon {transform:rotate(-90deg)}
+.level-menu[open]>summary {border-color:#9b6a38;box-shadow:0 3px 0 #90673145,0 8px 15px #432d0c16}
+.field-list {list-style:none;margin:0;padding:clamp(.7rem,2vw,1rem) 0 clamp(.25rem,1vw,.5rem) clamp(.5rem,2vw,1.15rem);border-inline-start:2px solid #deb985}
+.field-list .program-card {min-height:4.65rem}
+.field-list .program-badge {width:clamp(2.35rem,8vw,3.6rem)}
+.field-list .program-name {font-size:clamp(1rem,3.1vw,1.18rem)}
+.field-list .sector-static {cursor:default;grid-template-columns:auto minmax(0,1fr);background:linear-gradient(104deg,#fffdf8,#fffaf1)}
+.field-list .sector-static:hover {border-color:#c49c60;box-shadow:0 3px 0 #90673130,0 7px 13px #432d0c0d}
+.driver-options {list-style:none;margin:.58rem 0 0;padding:0 .15rem .15rem .63rem;border-inline-start:2px solid #deb985;display:grid;gap:.4rem}
+.driver-options li {display:flex;flex-wrap:wrap;align-items:baseline;gap:.12rem .55rem;padding:.48rem .65rem;color:var(--ink);background:#fffaf1;border:1px solid #ddc39d;border-radius:.5rem;font-size:.9rem}
+.driver-options [lang=ja] {color:#8b3429;font-size:.8rem}
+html[lang=ja] .sector-japanese {display:none}
+@media (min-width:58rem) {.field-list{align-items:start}.field-list>li>.program-card{height:auto}}
+</style>
 <link rel="stylesheet" href="/assets/branding/home-hero.css?v=season-position-2">
 <link rel="stylesheet" href="/assets/i18n/language.css"><script defer src="/assets/i18n/language.js"></script></head><body><header><div class="bar wrap"><a class="brand" href="/" aria-label="Beranda MANABIGON"><img class="brand-logo" src="/assets/branding/manabigon-bulat.webp" width="384" height="384" alt="MANABIGON — Platform Pembelajaran Bahasa Jepang"></a><div class="home-actions"><a class="account" href="/akun-cbt.html">Akun saya</a>
 <div class="home-menu"><button type="button" class="menu-toggle" aria-label="Buka menu" aria-controls="home-navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button>
@@ -113,7 +134,7 @@ header { position: relative; z-index: 5; }
       <i class="hero-blossoms"></i><i class="hero-mountain"></i>
     </div>
     <div class="hero-layout">
-      <h1 id="hero-title"><span>Persiapan JLPT dan</span> <span>Tokutei Ginou 2</span></h1>
+      <h1 id="hero-title"><span>Persiapan JLPT dan Tokutei Ginou</span></h1>
       <p>Temukan materi bahasa Jepang dan persiapan ujian sesuai bidang kerja Anda.</p>
     </div>
     <img class="hero-portrait" src="/assets/branding/potret-pinggang.webp" width="516" height="649" alt="Potret MANABIGON" fetchpriority="high">
@@ -138,158 +159,28 @@ header { position: relative; z-index: 5; }
       <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#book"/></svg>
       <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
     </a>
-    <h3 id="bidang-tg2">11 Bidang Tokutei Ginou 2</h3>
-    <div class="program-grid" role="group" aria-labelledby="bidang-tg2">
-    <a class="program-card" href="/tg2-pengolahan-makanan.html">
-      <span class="program-badge" aria-hidden="true">
-        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
-        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#food"/></svg>
-      </span>
-      <span class="program-copy">
-        <span class="program-ja" lang="ja">飲食料品製造業</span>
-        <span class="program-name">TG2 Pengolahan Makanan dan Minuman</span>
-        <span class="program-description">Modul, bank soal, CBT, dan kelas online</span>
-      </span>
-      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#food"/></svg>
-      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
-    </a>
-    <a class="program-card" href="/tg2-restoran.html">
-      <span class="program-badge" aria-hidden="true">
-        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
-        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#restaurant"/></svg>
-      </span>
-      <span class="program-copy">
-        <span class="program-ja" lang="ja">外食業</span>
-        <span class="program-name">TG2 Restoran</span>
-        <span class="program-description">Buku latihan soal dan simulasi CBT restoran</span>
-      </span>
-      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#restaurant"/></svg>
-      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
-    </a>
-    <a class="program-card" href="/tg2-konstruksi.html">
-      <span class="program-badge" aria-hidden="true">
-        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
-        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#construction"/></svg>
-      </span>
-      <span class="program-copy">
-        <span class="program-ja" lang="ja">建設</span>
-        <span class="program-name">TG2 Konstruksi</span>
-        <span class="program-description">Buku latihan soal konstruksi</span>
-      </span>
-      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#construction"/></svg>
-      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
-    </a>
-    <details class="program-branches">
-      <summary class="program-card">
-      <span class="program-badge" aria-hidden="true">
-        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
-        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#farm"/></svg>
-      </span>
-      <span class="program-copy">
-        <span class="program-ja" lang="ja">農業・畜産業</span>
-        <span class="program-name">TG2 Pertanian dan Peternakan</span>
-        <span class="program-description">Modul pembelajaran pertanian dan peternakan</span>
-      </span>
-      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#farm"/></svg>
-      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
-      </summary>
-      <div class="program-options">
-        <a href="/tg2-pertanian.html">Materi pertanian</a>
-        <a href="/tg2-peternakan.html">Materi peternakan</a>
-      </div>
-    </details>
-    <a class="program-card" href="/tg2-perikanan.html">
-      <span class="program-badge" aria-hidden="true">
-        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
-        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#fish"/></svg>
-      </span>
-      <span class="program-copy">
-        <span class="program-ja" lang="ja">漁業</span>
-        <span class="program-name">TG2 Perikanan</span>
-        <span class="program-description">Penangkapan ikan dan budi daya perairan</span>
-      </span>
-      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#fish"/></svg>
-      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
-    </a>
-    <a class="program-card" href="/tg2-kebersihan-gedung.html">
-      <span class="program-badge" aria-hidden="true">
-        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
-        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#cleaning"/></svg>
-      </span>
-      <span class="program-copy">
-        <span class="program-ja" lang="ja">ビルクリーニング</span>
-        <span class="program-name">TG2 Kebersihan Gedung</span>
-        <span class="program-description">Pembersihan lantai, kaca, dan fasilitas gedung</span>
-      </span>
-      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#cleaning"/></svg>
-      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
-    </a>
-    <a class="program-card" href="/tg2-manufaktur-produk-industri.html">
-      <span class="program-badge" aria-hidden="true">
-        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
-        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#industry"/></svg>
-      </span>
-      <span class="program-copy">
-        <span class="program-ja" lang="ja">工業製品製造業</span>
-        <span class="program-name">TG2 Manufaktur Produk Industri</span>
-        <span class="program-description">Produksi, perakitan, dan pemeriksaan produk</span>
-      </span>
-      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#industry"/></svg>
-      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
-    </a>
-    <a class="program-card" href="/tg2-pembuatan-kapal.html">
-      <span class="program-badge" aria-hidden="true">
-        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
-        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#ship"/></svg>
-      </span>
-      <span class="program-copy">
-        <span class="program-ja" lang="ja">造船・舶用工業</span>
-        <span class="program-name">TG2 Pembuatan Kapal</span>
-        <span class="program-description">Pembuatan lambung dan perlengkapan kapal</span>
-      </span>
-      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#ship"/></svg>
-      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
-    </a>
-    <a class="program-card" href="/tg2-perawatan-otomotif.html">
-      <span class="program-badge" aria-hidden="true">
-        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
-        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#car"/></svg>
-      </span>
-      <span class="program-copy">
-        <span class="program-ja" lang="ja">自動車整備</span>
-        <span class="program-name">TG2 Perawatan Otomotif</span>
-        <span class="program-description">Pemeriksaan dan perawatan kendaraan</span>
-      </span>
-      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#car"/></svg>
-      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
-    </a>
-    <a class="program-card" href="/tg2-penerbangan.html">
-      <span class="program-badge" aria-hidden="true">
-        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
-        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#plane"/></svg>
-      </span>
-      <span class="program-copy">
-        <span class="program-ja" lang="ja">航空</span>
-        <span class="program-name">TG2 Penerbangan</span>
-        <span class="program-description">Layanan darat dan pemeliharaan pesawat</span>
-      </span>
-      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#plane"/></svg>
-      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
-    </a>
-    <a class="program-card" href="/tg2-perhotelan.html">
-      <span class="program-badge" aria-hidden="true">
-        <svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg>
-        <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#hotel"/></svg>
-      </span>
-      <span class="program-copy">
-        <span class="program-ja" lang="ja">宿泊</span>
-        <span class="program-name">TG2 Perhotelan</span>
-        <span class="program-description">Layanan tamu, reservasi, dan kamar hotel</span>
-      </span>
-      <svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#hotel"/></svg>
-      <span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span>
-    </a>
-    </div>
+    <div class="level-stack"><details class="level-menu" id="bidang-tg1" name="jalur-tokutei"><summary class="program-card"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#industry"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">特定技能1号</span><span class="program-name">Tokutei Ginou 1</span><span class="program-description">12 bidang pilihan</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#industry"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></summary><ul class="program-grid field-list"><li><div class="program-card sector-static"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#book"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">介護</span><span class="program-name">Perawatan Lansia</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#book"/></svg></div></li>
+<li><div class="program-card sector-static"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#food"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">飲食料品製造業</span><span class="program-name">Pengolahan Makanan dan Minuman</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#food"/></svg></div></li>
+<li><div class="program-card sector-static"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#farm"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">農業</span><span class="program-name">Pertanian dan Peternakan</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#farm"/></svg></div></li>
+<li><div class="program-card sector-static"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#industry"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">工業製品製造業</span><span class="program-name">Manufaktur Industri</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#industry"/></svg></div></li>
+<li><div class="program-card sector-static"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#construction"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">建設</span><span class="program-name">Konstruksi</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#construction"/></svg></div></li>
+<li><div class="program-card sector-static"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#restaurant"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">外食業</span><span class="program-name">Restoran</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#restaurant"/></svg></div></li>
+<li><div class="program-card sector-static"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#fish"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">漁業</span><span class="program-name">Perikanan</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#fish"/></svg></div></li>
+<li><div class="program-card sector-static"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#cleaning"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">ビルクリーニング</span><span class="program-name">Kebersihan Gedung</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#cleaning"/></svg></div></li>
+<li><details class="sector-branch"><summary class="program-card"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#car"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">自動車運送業</span><span class="program-name">Driver</span><span class="program-description">Truk, bus, dan taksi</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#car"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></summary><ul class="driver-options"><li><strong>TG1 Driver Truk</strong><span lang="ja" class="sector-japanese">トラック</span></li><li><strong>TG1 Driver Bus</strong><span lang="ja" class="sector-japanese">バス</span></li><li><strong>TG1 Driver Taksi</strong><span lang="ja" class="sector-japanese">タクシー</span></li></ul></details></li>
+<li><div class="program-card sector-static"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#farm"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">木材産業</span><span class="program-name">Industri Perkayuan</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#farm"/></svg></div></li>
+<li><div class="program-card sector-static"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#hotel"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">宿泊</span><span class="program-name">Perhotelan</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#hotel"/></svg></div></li>
+<li><div class="program-card sector-static"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#plane"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">航空</span><span class="program-name">Penerbangan</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#plane"/></svg></div></li></ul></details>
+<details class="level-menu" id="bidang-tg2" name="jalur-tokutei"><summary class="program-card"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#construction"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">特定技能2号</span><span class="program-name">Tokutei Ginou 2</span><span class="program-description">10 bidang pilihan</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#construction"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></summary><ul class="program-grid field-list"><li><a class="program-card" href="/tg2-pengolahan-makanan.html"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#food"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">飲食料品製造業</span><span class="program-name">Pengolahan Makanan dan Minuman</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#food"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></a></li>
+<li><details class="sector-branch"><summary class="program-card"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#farm"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">農業</span><span class="program-name">Pertanian dan Peternakan</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#farm"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></summary><div class="program-options"><a href="/tg2-pertanian.html">Materi pertanian</a><a href="/tg2-peternakan.html">Materi peternakan</a></div></details></li>
+<li><a class="program-card" href="/tg2-manufaktur-produk-industri.html"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#industry"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">工業製品製造業</span><span class="program-name">Manufaktur Industri</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#industry"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></a></li>
+<li><a class="program-card" href="/tg2-konstruksi.html"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#construction"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">建設</span><span class="program-name">Konstruksi</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#construction"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></a></li>
+<li><a class="program-card" href="/tg2-restoran.html"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#restaurant"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">外食業</span><span class="program-name">Restoran</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#restaurant"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></a></li>
+<li><a class="program-card" href="/tg2-perikanan.html"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#fish"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">漁業</span><span class="program-name">Perikanan</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#fish"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></a></li>
+<li><a class="program-card" href="/tg2-kebersihan-gedung.html"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#cleaning"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">ビルクリーニング</span><span class="program-name">Kebersihan Gedung</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#cleaning"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></a></li>
+<li><a class="program-card" href="/tg2-pembuatan-kapal.html"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#ship"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">造船・舶用工業</span><span class="program-name">Pembuatan Kapal</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#ship"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></a></li>
+<li><a class="program-card" href="/tg2-perawatan-otomotif.html"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#car"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">自動車整備</span><span class="program-name">Perawatan Kendaraan</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#car"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></a></li>
+<li><a class="program-card" href="/tg2-perhotelan.html"><span class="program-badge" aria-hidden="true"><svg class="badge-shape" viewBox="0 0 108 108" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#badge"/></svg><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#hotel"/></svg></span><span class="program-copy"><span class="program-ja sector-japanese" lang="ja">宿泊</span><span class="program-name">Perhotelan</span></span><svg class="program-watermark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#hotel"/></svg><span class="program-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/branding/program-icons.svg#arrow"/></svg></span></a></li></ul></details></div>
     <p class="catalog-signature"><strong>MANABIGON</strong><span>Belajar lebih terarah, melangkah lebih percaya diri.</span></p>
   </div>
 </section></main><footer id="kontak" class="mb-footer">
@@ -299,7 +190,7 @@ header { position: relative; z-index: 5; }
       <a href="https://www.tiktok.com/@manabigonlearn" target="_blank" rel="noopener noreferrer" aria-label="manabigonlearn di TikTok"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="/assets/branding/footer-social.svg#tiktok"/></svg><span>manabigonlearn</span></a>
     </div>
     <div class="mb-footer-meta">
-      <div><small>JLPT · Tokutei Ginou 2</small><p>© Copyright 2026 MANABIGON Platform Pembelajaran Bahasa Jepang.</p></div>
+      <div><small>JLPT · Tokutei Ginou 1 · Tokutei Ginou 2</small><p>© Copyright 2026 MANABIGON Platform Pembelajaran Bahasa Jepang.</p></div>
     </div>
   </div>
 </footer>
@@ -307,6 +198,12 @@ header { position: relative; z-index: 5; }
   <summary aria-label="Pilihan chat WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></summary>
   <a href="https://wa.me/6285121396259" target="_blank" rel="noopener noreferrer">Chat via WhatsApp</a>
 </details><script>
+function revealLinkedLevel() {
+ const id = location.hash === '#bidang-tg1' ? 'bidang-tg1' : location.hash === '#bidang-tg2' ? 'bidang-tg2' : '';
+ if (id) document.getElementById(id).open = true;
+}
+revealLinkedLevel();
+window.addEventListener('hashchange', revealLinkedLevel);
 if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
   const observer = new IntersectionObserver(entries => {
     const visible = entries.filter(entry => entry.isIntersecting);
