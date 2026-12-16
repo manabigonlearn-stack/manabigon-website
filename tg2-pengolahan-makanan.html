@@ -236,7 +236,7 @@ function orderChange(){const isCbt=$('#orderProduct').value==='cbt';$('#qtyField
 document.addEventListener('click',e=>{const b=e.target.closest('[data-order]');if(!b)return;$('#orderProduct').value=b.dataset.order;orderChange();order.showModal();});
 $('#orderProduct').addEventListener('change',orderChange);$('#orderForm').addEventListener('input',invalidateOrder);$('#orderForm').addEventListener('change',invalidateOrder);$('#orderClose').addEventListener('click',()=>order.close());
 $('#orderForm').addEventListener('submit',e=>{e.preventDefault();if(!$('#orderForm').reportValidity())return;const product=$('#orderProduct').value,name=$('#orderName').value.trim(),contact=$('#orderContact').value.trim();if(!name){$('#orderStatus').textContent='Isi nama lengkap Anda.';$('#orderName').focus();return;}let message='Halo admin MANABIGON, saya ingin memesan '+names[product]+'.\n\nNama: '+name;
-if(product==='cbt'){const currency=$('#orderCurrency').value;if(!['JPY','IDR'].includes(currency))return;message+='\nEmail akun CBT: '+$('#orderEmail').value.trim()+'\nPaket: Simulasi Ujian TG2 PM — Paket 01 (50 soal / 70 menit)\nPembayaran: '+currency+'\nMasa akses: 1 tahun sejak aktivasi\nKetentuan: maksimal dua browser terdaftar per akun. Jika kedua slot sudah terisi, hubungi admin untuk mengganti salah satunya.';}else message+='\nJumlah: '+$('#orderQty').value+' buku';if(contact)message+='\nKontak tambahan: '+contact;message+='\n\n'+(product==='cbt'?'Mohon petunjuk pembayaran dan aktivasi akun setelah pembayaran diverifikasi.':'Mohon informasi harga, stok, pengiriman, dan cara pembayaran.')+' Terima kasih.';$('#orderDraft').value=message;$('#orderWhatsApp').setAttribute('href',WHATSAPP_URL+'?text='+encodeURIComponent(message));$('#orderDraftBox').classList.remove('hidden');$('#orderStatus').textContent='Periksa pesan, lalu buka WhatsApp untuk mengirimkannya.';$('#orderDraft').focus();});
+if(product==='cbt'){const currency=$('#orderCurrency').value;if(!['JPY','IDR'].includes(currency))return;message+='\nEmail akun CBT: '+$('#orderEmail').value.trim()+'\nPaket: Simulasi Ujian TG2 PM — Paket 01 (50 soal / 70 menit)\nPembayaran: '+currency+'\nMasa akses: 1 tahun sejak aktivasi\nKetentuan: maksimal dua browser terdaftar per akun. Jika kedua slot sudah terisi, Anda dapat mengganti salah satunya setelah masuk dengan kata sandi.';}else message+='\nJumlah: '+$('#orderQty').value+' buku';if(contact)message+='\nKontak tambahan: '+contact;message+='\n\n'+(product==='cbt'?'Mohon petunjuk pembayaran dan aktivasi akun setelah pembayaran diverifikasi.':'Mohon informasi harga, stok, pengiriman, dan cara pembayaran.')+' Terima kasih.';$('#orderDraft').value=message;$('#orderWhatsApp').setAttribute('href',WHATSAPP_URL+'?text='+encodeURIComponent(message));$('#orderDraftBox').classList.remove('hidden');$('#orderStatus').textContent='Periksa pesan, lalu buka WhatsApp untuk mengirimkannya.';$('#orderDraft').focus();});
 $('#orderCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#orderDraft').value);$('#orderStatus').textContent='Pesan disalin. Kirim ke WhatsApp +62 851-2139-6259.';}catch{$('#orderDraft').focus();$('#orderDraft').select();$('#orderStatus').textContent='Salin teks yang dipilih, lalu kirim ke WhatsApp +62 851-2139-6259.';}});
 const dialog=$('#enroll');document.querySelectorAll('[data-enroll]').forEach(b=>b.addEventListener('click',()=>dialog.showModal()));$('#close').addEventListener('click',()=>dialog.close());$('#enrollForm').addEventListener('submit',e=>{e.preventDefault();$('#draft').value=`Halo admin MANABIGON, saya ingin mendaftar kelas online Tokutei Ginou 2 Pengolahan Makanan dan Minuman.\n\nNama: ${$('#name').value.trim()}\nKontak: ${$('#contact').value.trim()}\nPilihan jadwal: ${$('#day').value}\nBiaya kelas: ¥35,000\n\nMohon informasi proses pendaftaran dan pembayaran. Terima kasih.`;$('#enrollWhatsApp').setAttribute('href',WHATSAPP_URL+'?text='+encodeURIComponent($('#draft').value));$('#draftBox').classList.remove('hidden');$('#copyStatus').textContent='Periksa pesan, lalu buka WhatsApp untuk mengirimkannya.';$('#draft').focus()});$('#enrollForm').addEventListener('input',()=>{$('#draftBox').classList.add('hidden');$('#enrollWhatsApp').removeAttribute('href');});$('#enrollForm').addEventListener('change',()=>{$('#draftBox').classList.add('hidden');$('#enrollWhatsApp').removeAttribute('href');});$('#copyDraft').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#draft').value);$('#copyStatus').textContent='Pesan berhasil disalin.'}catch(e){$('#draft').focus();$('#draft').select();$('#copyStatus').textContent='Pilih dan salin pesan secara manual.'}});updateHero();switchTab(inCbtPage&&!premiumPage?'quiz':'dashboard');
 
@@ -372,7 +372,7 @@ function createPremiumUI(){
   return data;
  }
  function readableError(error){
-  const deviceErrors={MBD00:'Identitas perangkat belum tersedia. Gunakan browser biasa, izinkan penyimpanan situs, lalu muat ulang.',MBD01:'Browser untuk akun CBT ini belum didaftarkan. Pilih “Gunakan perangkat ini” setelah paket aktif.',MBD02:'Akun CBT ini terdaftar pada perangkat atau browser lain. Gunakan browser yang terdaftar atau hubungi admin.',MBD03:'Sesi masuk sudah berakhir atau dinonaktifkan. Keluar dari akun, lalu masuk kembali.',MBD04:'Perangkat ini telah dinonaktifkan oleh admin. Hubungi admin untuk panduan penggantian perangkat.',MBD05:'Belum ada paket CBT aktif untuk akun ini. Hubungi admin untuk pemesanan atau aktivasi.'};
+  const deviceErrors={MBD00:'Identitas perangkat belum tersedia. Gunakan browser biasa, izinkan penyimpanan situs, lalu muat ulang.',MBD01:'Browser untuk akun CBT ini belum didaftarkan. Pilih “Gunakan perangkat ini” setelah paket aktif.',MBD02:'Slot browser penuh. Periksa status perangkat untuk melihat pilihan penggantian.',MBD03:'Sesi masuk sudah berakhir atau dinonaktifkan. Keluar dari akun, lalu masuk kembali.',MBD04:'Akses browser ini tidak aktif. Periksa status perangkat atau hubungi admin jika diblokir.',MBD05:'Belum ada paket CBT aktif untuk akun ini. Hubungi admin untuk pemesanan atau aktivasi.'};
   if(deviceErrors[error?.code])return deviceErrors[error.code];
   if(error?.code==='42501'||error?.code==='PGRST301')return 'Akses ujian belum tersedia untuk akun ini. Periksa paket atau masuk kembali.';
   if(error?.code==='PGRST202'||error?.code==='42883')return 'Fitur CBT belum selesai disiapkan. Hubungi admin MANABIGON.';
@@ -401,7 +401,7 @@ function createPremiumUI(){
   const headings={current:adminAccess?'Akses admin aktif di browser ini':'Browser belajar sudah terdaftar',unregistered:'Daftarkan perangkat belajar Anda',other:'Gunakan perangkat yang terdaftar',revoked:'Perangkat ini dinonaktifkan',no_access:'Aktifkan paket CBT Anda',storage_blocked:'Gunakan browser yang dapat menyimpan data',session_invalid:'Masuk kembali ke akun Anda',unavailable:'Status perangkat belum dapat diperiksa'};
   if(adminAccess)card.append(create('span','admin-badge active','Akses uji admin'));
   card.append(create('h3','',headings[data.state]||headings.unavailable));
-  const descriptions={current:adminAccess?'Anda dapat menguji CBT dari perangkat dan browser mana saja setelah masuk ke akun admin.':'Browser ini siap digunakan. Anda bisa mendaftarkan satu browser lain jika masih ada slot kosong.',unregistered:'Paket CBT Anda aktif. Daftarkan browser ini untuk mengisi slot yang tersedia. Gunakan nama yang mudah dikenali, misalnya Safari iPhone atau Chrome Laptop.',other:'Dua slot browser sudah terisi. Untuk memakai browser baru, minta admin mengosongkan salah satu slot. Browser lain dan jawaban yang sudah tersimpan tidak berubah.',revoked:'Perangkat ini telah dinonaktifkan. Hubungi admin untuk panduan penggantian perangkat.',no_access:'Paket CBT berlaku 1 tahun sejak aktivasi. Pesan melalui WhatsApp dengan email akun MANABIGON Anda. Admin mengaktifkan akses setelah pembayaran diverifikasi.',storage_blocked:device.error||'Identitas perangkat tidak dapat digunakan. Buka website di browser biasa dan izinkan penyimpanan situs. Jika tetap gagal, hubungi admin.',session_invalid:'Sesi masuk sudah berakhir atau dinonaktifkan. Keluar dari akun, lalu masuk kembali. Identitas perangkat Anda tetap tersimpan di browser ini.',unavailable:'Periksa koneksi internet, lalu coba periksa status kembali.'};
+  const descriptions={current:adminAccess?'Anda dapat menguji CBT dari perangkat dan browser mana saja setelah masuk ke akun admin.':'Browser ini siap digunakan. Anda bisa mendaftarkan satu browser lain jika masih ada slot kosong.',unregistered:'Paket CBT Anda aktif. Daftarkan browser ini untuk mengisi slot yang tersedia. Gunakan nama yang mudah dikenali, misalnya Safari iPhone atau Chrome Laptop.',other:data.can_replace===true?'Dua slot sudah terisi. Pilih satu slot untuk dipindahkan ke browser ini. Slot lain dan jawaban yang sudah tersimpan tidak berubah.':'Slot browser penuh. Hubungi admin jika perlu bantuan.',revoked:'Perangkat ini telah dinonaktifkan. Hubungi admin untuk panduan penggantian perangkat.',no_access:'Paket CBT berlaku 1 tahun sejak aktivasi. Pesan melalui WhatsApp dengan email akun MANABIGON Anda. Admin mengaktifkan akses setelah pembayaran diverifikasi.',storage_blocked:device.error||'Identitas perangkat tidak dapat digunakan. Buka website di browser biasa dan izinkan penyimpanan situs. Jika tetap gagal, hubungi admin.',session_invalid:'Sesi masuk sudah berakhir atau dinonaktifkan. Keluar dari akun, lalu masuk kembali. Identitas perangkat Anda tetap tersimpan di browser ini.',unavailable:'Periksa koneksi internet, lalu coba periksa status kembali.'};
   card.append(create('p','device-description',detail||(data.access_type==='trial'&&['current','other'].includes(data.state)?trialDescription:null)||descriptions[data.state]||descriptions.unavailable));
   if(data.access_type==='paid'&&data.slot_limit===2&&Array.isArray(data.active_slots)){
    card.append(create('p','','Slot terpakai: '+data.active_slots.length+' dari 2. Safari dan Chrome dihitung terpisah, meskipun pada perangkat yang sama.'));
@@ -413,6 +413,16 @@ function createPremiumUI(){
    const field=create('div','field'),label=create('label','','Nama perangkat'),input=create('input');label.htmlFor='cbtDeviceLabel';input.id='cbtDeviceLabel';input.type='text';input.maxLength=80;input.value='Perangkat belajar saya';input.autocomplete='off';field.append(label,input);card.append(field);
    actions.append(button('Gunakan perangkat ini',registerDevice));
   }
+  if(data.state==='other'&&data.access_type==='paid'&&data.can_replace===true&&Array.isArray(data.active_slots)){
+   const slots=data.active_slots.filter(d=>d&&(d.slot===1||d.slot===2)&&typeof d.registered_at==='string'&&!d.current);
+   const field=create('div','field'),label=create('label','','Slot yang akan diganti'),choice=create('select');
+   label.htmlFor='cbtReplaceSlot';choice.id='cbtReplaceSlot';const placeholder=create('option','','Pilih satu slot');placeholder.value='';choice.append(placeholder);
+   slots.forEach(d=>{const option=create('option','','Slot '+d.slot+' · '+(d.label||'Browser terdaftar'));option.value=String(d.slot);choice.append(option);});
+   const nameLabel=create('label','','Nama browser baru'),name=create('input');nameLabel.htmlFor='cbtReplacementLabel';name.id='cbtReplacementLabel';name.type='text';name.maxLength=80;name.value='Browser belajar saya';name.autocomplete='off';
+   const warning=create('p','device-description','Pastikan jawaban di browser lama sudah tersimpan. Jika sedang ujian, waktu tetap berjalan.');
+   const move=button('Ganti slot ini',()=>replaceDevice(data,slots.find(d=>String(d.slot)===choice.value),name.value,actions));move.disabled=true;choice.addEventListener('change',()=>{move.disabled=!choice.value;});
+   field.append(label,choice,nameLabel,name,warning);card.append(field);actions.append(move);
+  }
   if(data.state==='no_access'){const buy=button('Pesan paket CBT',()=>{});buy.dataset.order='cbt';actions.append(buy);}
   if(data.state==='session_invalid')actions.append(button('Keluar untuk masuk kembali',()=>node('authLogout').click()));
   if(data.state!=='current'&&data.state!=='storage_blocked')actions.append(button('Periksa status kembali',()=>checkDevice(true),'btn outline'));
@@ -421,6 +431,35 @@ function createPremiumUI(){
   node('cbtLobby').hidden=data.state!=='current';
   const statusText={current:adminAccess?'Akses uji admin aktif.':'Paket CBT aktif · browser ini terdaftar.',unregistered:data.eligible?'Paket aktif · perangkat belum didaftarkan.':'Periksa status paket dan perangkat.',other:'Akun menggunakan perangkat atau browser lain.',revoked:'Perangkat dinonaktifkan. Hubungi admin.',no_access:'Belum ada paket CBT aktif.',storage_blocked:'Browser belum dapat menyimpan identitas perangkat.',session_invalid:'Sesi masuk berakhir. Silakan masuk kembali.',unavailable:'Status perangkat belum dapat diperiksa.'};
   node('memberAccess').textContent=statusText[data.state]||statusText.unavailable;
+ }
+ async function replaceDevice(snapshot,slot,label,actions){
+  if(!owner||deviceState!==snapshot||snapshot.can_replace!==true||!slot||!device.token)return;
+  const clean=String(label??'').trim();
+  if(!clean||clean.length>80){message('Isi nama browser baru, maksimal 80 karakter.',true);return;}
+  try{if(localStorage.getItem('manabigon-cbt-device-v1')!==device.token){message('Data browser berubah. Muat ulang sebelum memindahkan slot.',true);return;}}catch{message('Izinkan penyimpanan situs di browser biasa sebelum memindahkan slot.',true);return;}
+  if(!window.confirm('Pindahkan slot '+slot.slot+' ('+(slot.label||'browser lama')+') ke browser ini? Browser lama tidak lagi memiliki akses di slot ini.'))return;
+  const t=epoch;
+  const controls=Array.from(node('cbtDevicePanel').querySelectorAll('button,select,input'));
+  controls.forEach(x=>x.disabled=true);message('Memindahkan slot…');
+  try{
+   const data=await rpc('cbt_move_browser',{p_slot:slot.slot,p_expected_registered_at:slot.registered_at,p_label:clean},t);
+   if(stale(t))return;
+   if(data?.state!=='current')throw new Error('Slot belum dikonfirmasi');
+   renderDevice(data);if(premiumPage)await loadLobby(true);
+   if(!stale(t))message('Slot '+slot.slot+' sudah dipindahkan. Browser lain tetap aktif.');
+  }catch(error){
+   if(error.stale||stale(t))return;
+   if(error.code==='MBD06'){
+    message('Masuk kembali dengan kata sandi di browser ini, lalu pilih slot lagi.',true);
+    if(!actions.querySelector('[data-move-sign-in]')){
+     const retry=button('Keluar untuk masuk kembali',()=>node('authLogout').click(),'btn outline');retry.dataset.moveSignIn='1';actions.append(retry);
+    }
+   }else if(error.code==='MBD07'){
+    await checkDevice(false);if(!stale(t))message('Daftar slot berubah. Periksa lagi sebelum mengganti browser.',true);
+   }else {message(readableError(error),true);}
+  }finally{
+   if(!stale(t)&&deviceState===snapshot)controls.forEach(x=>x.disabled=false);
+  }
  }
  async function checkDevice(restore=true){
   if(!owner)return;
