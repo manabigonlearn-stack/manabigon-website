@@ -18,7 +18,21 @@ function stopAudio(){seq++;pending=false;if(audio){audio.pause();audio=null}}
 function move(){stopAudio();translation=false;dialog=null;stash();render(true)}
 function finish(){state.phase='result';move()}
 function tick(){if(state?.phase!=='exam'){clock.hidden=true;return}const left=Math.max(0,state.end-Date.now());if(!left){finish();return}const seconds=Math.ceil(left/1000);clock.hidden=false;clock.textContent=Math.floor(seconds/60).toString().padStart(2,'0')+':'+(seconds%60).toString().padStart(2,'0');clock.classList.toggle('urgent',seconds<=300)}
-function intro(){return '<section class="hero"><p class="kicker">MANABIGON · Latihan CBT</p><h1>Simulasi JFT-Basic</h1><p>Satu tes dengan soal campuran A1 hingga A2. Estimasi level baru muncul setelah tes selesai.</p><div class="metrics"><span class="chip">50 soal</span><span class="chip">60 menit</span><span class="chip">4 bagian</span></div></section><section class="panel rules-panel">'+title('Sebelum mulai')+'<ol class="parts">'+names.map(x=>'<li><strong>'+h(x)+'</strong></li>').join('')+'</ol><ul class="rules"><li>Waktu 60 menit berlaku untuk seluruh tes, termasuk saat halaman dimuat ulang di tab ini.</li><li>Bagian yang sudah selesai terkunci. Untuk Menyimak, Anda hanya bisa maju dan audio maksimal dua kali per layar.</li><li>Petunjuk tersedia dalam bahasa Inggris dengan pilihan bahasa Indonesia. Teks soal tetap dalam format yang dipakai untuk latihan.</li></ul>'+btn('Mulai simulasi','start:jft','primary')+'</section>'}
+const uiLanguageKey='manabigon-language';
+const uiNames={id:'Bahasa Indonesia',en:'English',ja:'日本語',my:'မြန်မာဘာသာ',th:'ภาษาไทย'};
+const introCopy={
+ id:{label:'Bahasa tampilan',tag:'Latihan CBT',home:'Kembali ke beranda MANABIGON',heading:'Simulasi JFT-Basic',metrics:['50 soal','60 menit','4 bagian'],before:'Sebelum mulai',parts:names,rules:['Waktu 60 menit berlaku untuk seluruh tes, termasuk saat halaman dimuat ulang di tab ini.','Bagian yang sudah selesai terkunci. Untuk Menyimak, Anda hanya bisa maju dan audio maksimal dua kali per layar.','Saat ujian, petunjuk tampil dalam bahasa Inggris dan tersedia dalam bahasa Indonesia. Teks soal tetap seperti aslinya.'],start:'Mulai simulasi',foot:['Latihan orisinal MANABIGON, bukan soal resmi.','Format resmi','Contoh resmi','Kredit audio']},
+ en:{label:'Display language',tag:'CBT practice',home:'Back to the MANABIGON homepage',heading:'JFT-Basic Practice Test',metrics:['50 questions','60 minutes','4 sections'],before:'Before you start',parts:['Script and Vocabulary','Conversation and Expression','Listening Comprehension','Reading Comprehension'],rules:['You have 60 minutes for the entire test. Reloading this tab does not reset the timer.','Completed sections are locked. In Listening, you can only move forward and can play the audio up to twice per screen.','During the test, instructions are in English, with an Indonesian option. The question text stays unchanged.'],start:'Start practice test',foot:['Original MANABIGON practice material, not official exam questions.','Official format','Official samples','Audio credits']},
+ ja:{label:'表示言語',tag:'CBT練習',home:'MANABIGONのホームに戻る',heading:'JFT-Basic 模擬試験',metrics:['50問','60分','4セクション'],before:'始める前に',parts:['文字と語彙','会話と表現','聴解','読解'],rules:['試験全体の制限時間は60分です。このタブを再読み込みしても、残り時間はリセットされません。','終了したセクションには戻れません。聴解では前の画面に戻れず、音声は1画面につき2回まで再生できます。','試験中の説明は英語で表示され、インドネシア語でも確認できます。問題文は変更されません。'],start:'模擬試験を始める',foot:['MANABIGONのオリジナル練習問題です。公式問題ではありません。','公式の試験形式','公式のサンプル問題','音声クレジット']},
+ my:{label:'ပြသမည့် ဘာသာစကား',tag:'CBT လေ့ကျင့်မှု',home:'MANABIGON ပင်မစာမျက်နှာသို့ ပြန်သွားရန်',heading:'JFT-Basic အစမ်းစာမေးပွဲ',metrics:['မေးခွန်း ၅၀','မိနစ် ၆၀','အပိုင်း ၄ ပိုင်း'],before:'မစတင်မီ',parts:['အက္ခရာနှင့် ဝေါဟာရ','စကားပြောနှင့် အသုံးအနှုန်း','နားထောင်နားလည်မှု','ဖတ်ရှုနားလည်မှု'],rules:['စာမေးပွဲတစ်ခုလုံးအတွက် မိနစ် ၆၀ ရပါမည်။ ဤတက်ဘ်ကို ပြန်ဖွင့်တင်လျှင်ပင် ကျန်ချိန်ကို အစမှ ပြန်မတွက်ပါ။','ပြီးသွားသော အပိုင်းသို့ ပြန်သွား၍မရပါ။ နားထောင်မှုအပိုင်းတွင် ရှေ့သို့သာ ဆက်သွားနိုင်ပြီး မျက်နှာပြင်တစ်ခုလျှင် အသံကို နှစ်ကြိမ်အထိ ဖွင့်နိုင်ပါသည်။','စာမေးပွဲအတွင်း ညွှန်ကြားချက်များကို အင်္ဂလိပ်ဘာသာဖြင့် ပြသပြီး အင်ဒိုနီးရှားဘာသာဖြင့်လည်း ကြည့်နိုင်ပါသည်။ မေးခွန်းစာသားများ မပြောင်းလဲပါ။'],start:'အစမ်းစာမေးပွဲ စတင်ရန်',foot:['MANABIGON ၏ ကိုယ်ပိုင်လေ့ကျင့်ခန်းများ ဖြစ်ပြီး တရားဝင်စာမေးပွဲမေးခွန်းများ မဟုတ်ပါ။','တရားဝင် စာမေးပွဲပုံစံ','တရားဝင် နမူနာမေးခွန်းများ','အသံဆိုင်ရာ အချက်အလက်']},
+ th:{label:'ภาษาที่แสดง',tag:'แบบฝึกหัด CBT',home:'กลับหน้าแรก MANABIGON',heading:'แบบทดสอบจำลอง JFT-Basic',metrics:['50 ข้อ','60 นาที','4 ส่วน'],before:'ก่อนเริ่มทำแบบทดสอบ',parts:['ตัวอักษรและคำศัพท์','บทสนทนาและสำนวน','การฟัง','การอ่าน'],rules:['มีเวลา 60 นาทีสำหรับการทดสอบทั้งหมด การโหลดแท็บนี้ใหม่จะไม่รีเซ็ตเวลา','เมื่อจบแต่ละส่วนแล้วจะย้อนกลับไม่ได้ ในส่วนการฟังจะไปข้างหน้าได้เท่านั้นและเปิดเสียงได้สูงสุดสองครั้งต่อหน้าจอ','ระหว่างทำแบบทดสอบ คำชี้แจงจะแสดงเป็นภาษาอังกฤษและสามารถดูเป็นภาษาอินโดนีเซียได้ ข้อความในโจทย์จะไม่เปลี่ยน'],start:'เริ่มทำแบบทดสอบ',foot:['แบบฝึกหัดที่ MANABIGON จัดทำขึ้น ไม่ใช่ข้อสอบจริง','รูปแบบข้อสอบอย่างเป็นทางการ','ตัวอย่างข้อสอบอย่างเป็นทางการ','เครดิตเสียง']}
+};
+function readUiLanguage(){try{const l=localStorage.getItem(uiLanguageKey);return Object.hasOwn(uiNames,l)?l:'id'}catch{return 'id'}}
+let introLanguage=readUiLanguage();
+function intro(){
+ const c=introCopy[introLanguage];
+ return '<section class="hero"><p class="kicker">MANABIGON · '+h(c.tag)+'</p><h1 id="title" tabindex="-1">'+h(c.heading)+'</h1><div class="metrics">'+c.metrics.map(x=>'<span class="chip">'+h(x)+'</span>').join('')+'</div></section><section class="panel rules-panel"><h2>'+h(c.before)+'</h2><ol class="parts">'+c.parts.map(x=>'<li><strong>'+h(x)+'</strong></li>').join('')+'</ol><ul class="rules">'+c.rules.map(x=>'<li>'+h(x)+'</li>').join('')+'</ul>'+btn(c.start,'start:jft','primary')+'</section>';
+}
 function estimateLevel(correct,total){
  const score=total>0?Math.round(10+240*correct/total):10;
  return {score,level:score>=200?'A2.2':score>=175?'A2.1':score>=145?'A1':'Belum mencapai A1'};
@@ -68,9 +82,17 @@ function review(){
 }
 function dialogMarkup(){return dialog?'<div class="veil"><div class="panel modal" role="alertdialog" aria-modal="true" aria-labelledby="warn"><h2 id="warn">'+h(dialog.text)+'</h2><div class="buttons">'+btn('Periksa lagi','cancel')+btn('Lanjutkan','ok','primary')+'</div></div></div>':''}
 function render(focus=false){
- const y=window.scrollY;
+ const y=window.scrollY, locale=state?'id':introLanguage, ui=introCopy[locale];
+ document.documentElement.lang=locale;
+ document.querySelector('.brand')?.setAttribute('aria-label',ui.home);
+ const tag=document.querySelector('.examtag');if(tag)tag.textContent=ui.tag;
+ const languageBox=document.querySelector('#jft-language-box'), languageSelect=document.querySelector('#jft-intro-language');
+ if(languageBox)languageBox.hidden=!!state;
+ if(languageSelect){languageSelect.value=introLanguage;languageSelect.setAttribute('aria-label',introCopy[introLanguage].label);}
+ const badge=document.querySelector('#jft-language-badge');if(badge)badge.textContent=introLanguage.toUpperCase();
+
  app.innerHTML=(state?.phase==='exam'?exam():state?.phase==='result'?review():intro())+
- '<p class="footer">Latihan orisinal MANABIGON, bukan soal resmi. <a href="https://www.jpf.go.jp/jft-basic/id/about/index.html" target="_blank" rel="noopener">Format resmi</a> · <a href="https://www.jpf.go.jp/jft-basic/sample/q01.html" target="_blank" rel="noopener">Contoh resmi</a> · <a href="audio-credits.html">Kredit audio</a>.</p>'+dialogMarkup();
+ '<p class="footer">'+h(ui.foot[0])+' <a href="https://www.jpf.go.jp/jft-basic/id/about/index.html" target="_blank" rel="noopener">'+h(ui.foot[1])+'</a> · <a href="https://www.jpf.go.jp/jft-basic/sample/q01.html" target="_blank" rel="noopener">'+h(ui.foot[2])+'</a> · <a href="audio-credits.html">'+h(ui.foot[3])+'</a>.</p>'+dialogMarkup();
  if(focus){window.scrollTo(0,0);document.querySelector('#title')?.focus({preventScroll:true})}else if(y!==window.scrollY)window.scrollTo(0,y);
  tick();
 }
@@ -83,6 +105,12 @@ async function listen(){
  try{await track.play();if(token!==seq)return;state.plays[x.file]=(state.plays[x.file]??0)+1;stash();playUI('Sedang diputar…')}
  catch{if(token!==seq)return;pending=false;audio=null;playUI('Audio gagal dimuat. Coba lagi.')}
 }
+document.querySelector('#jft-intro-language')?.addEventListener('change',e=>{
+ if(state||e.target.id!=='jft-intro-language'||!Object.hasOwn(uiNames,e.target.value))return;
+ introLanguage=e.target.value;
+ try{localStorage.setItem(uiLanguageKey,introLanguage)}catch{}
+ render();
+});
 app.addEventListener('click',e=>{
  const b=e.target.closest('button[data-act]');if(!b||b.disabled)return;
  const [act,a,j]=b.dataset.act.split(':');
