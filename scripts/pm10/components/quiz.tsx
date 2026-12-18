@@ -103,6 +103,7 @@ export default function Quiz({connection:api}:{connection:Connection}){
  const [modal,setModal]=useState(''),dialog=useRef<HTMLDialogElement>(null);
  const phase=data.state, active=phase==='exam',review=phase==='result',catalog=phase==='catalog';
  const bar=useRef<HTMLDivElement>(null),list=useRef<HTMLDivElement>(null),panel=useRef<HTMLElement>(null);
+ const selectedCard=useRef<{index:number;scrollY:number}|null>(null);
  const gen=useRef(0), queued=useRef(Promise.resolve()), version=useRef(0),values=useRef<number[]>([]), deadline=useRef(0);
  const locked=useRef(false), last=useRef('catalog'), timerExpired=useRef(false);
  const saveError=useRef(false);
@@ -185,6 +186,7 @@ export default function Quiz({connection:api}:{connection:Connection}){
  useEffect(()=>{
   if(!active||!bar.current||!list.current||!panel.current)return;
   const toolbar=bar.current, stack=list.current, navigation=panel.current;
+  selectedCard.current=null;
   const cards=Array.from(stack.querySelectorAll<HTMLElement>('.paper'));
   let frame=0;
   function syncOffsets(){
@@ -211,7 +213,11 @@ export default function Quiz({connection:api}:{connection:Connection}){
     if(cards[i].getBoundingClientRect().top>line)break;
     visible=i;
    }
-   if(stack.getBoundingClientRect().bottom<=window.innerHeight+2)visible=cards.length-1;
+   if(window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-2)visible=cards.length-1;
+   // Two short questions can share the last screen. Honor an explicit jump until the next scroll.
+   if(selectedCard.current && Math.abs(selectedCard.current.scrollY-window.scrollY)<2){
+    visible=selectedCard.current.index;
+   }else selectedCard.current=null;
    previous=visible;pastHeader=window.scrollY>0&&toolbar.getBoundingClientRect().top<=1;
    setIndex(visible);
   }
@@ -257,6 +263,8 @@ export default function Quiz({connection:api}:{connection:Connection}){
  function jump(i:number){
   document.getElementById('soal-'+(i+1))?.scrollIntoView({block:'start',behavior:'instant'});
   document.getElementById('prompt-'+(i+1))?.focus({preventScroll:true});
+  selectedCard.current={index:i,scrollY:window.scrollY};
+  setIndex(i);
  }
  function showNumbers(){
   window.scrollTo({top:0,behavior:'instant'});

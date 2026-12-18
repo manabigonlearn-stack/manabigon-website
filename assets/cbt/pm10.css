@@ -52,7 +52,7 @@ aside,.paper,.review,.scorebox{background:var(--paper);border:1px solid var(--bo
 aside{grid-area:1/2;padding:20px 16px;position:sticky;top:calc(var(--toolbar-height,80px) + 14px)}nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:18px 0}
 nav button{background:#fffdf9;border:1px solid #cdd2d6;border-radius:10px;color:#3f526d;position:relative;min-height:44px}
 nav .filled{background:#e6f5eb;color:#17533f;border-color:#92c5af}nav button.here{background:var(--navy);color:white;border-color:var(--navy)}
-nav button i{position:absolute;top:-3px;right:-3px;background:#f3ae2f;border-radius:50%;width:11px;height:11px;border:1px solid white}
+nav button i{position:absolute;top:1px;right:1px;background:#f3ae2f;border-radius:50%;width:11px;height:11px;border:1px solid white}
 .legend{font-size:.875rem;color:var(--muted);gap:16px;margin-bottom:20px}.legend span{gap:6px}.legend i,.paperhead i,.breakdown i{border-radius:50%;display:inline-block;width:9px;height:9px;background:#398569}.legend span+span i{background:#e9a11c}
 .questionlist{grid-area:1/1;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
 .paper{scroll-margin-top:var(--question-offset,100px);padding:22px clamp(20px,3vw,35px) 28px}
