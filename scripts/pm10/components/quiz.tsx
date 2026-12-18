@@ -1,10 +1,11 @@
 "use client";
 import {useState, useEffect, useRef, type FormEvent} from 'react';
-import {Clock3, CircleCheck, LockKeyhole, LogOut, BookOpen, FileText, Bookmark, Grid2X2, ChevronRight, Check, CircleAlert, Eye, EyeOff, RotateCcw,  ClipboardCheck, ShieldCheck, Award} from 'lucide-react';
+import {ArrowLeft, Clock3, CircleCheck, LockKeyhole, LogOut, BookOpen, FileText, Bookmark, Grid2X2, ChevronRight, Check, CircleAlert, Eye, EyeOff, RotateCcw,  ClipboardCheck, ShieldCheck, Award} from 'lucide-react';
 
 import {currentLanguage,storageKey,languages,names,translator,type Lang,type Label} from './locale';
 type Item={jp:string,options:string[],pic:string,points:number,id:string,translated:string[],key:number,why:string};
-type Snapshot={state:string;access_type?:'paid'|'admin';attempt?:string;deadline?:number;answers?:number[];version?:number;server?:number;expired?:boolean;score?:number;items?:Item[];translations?:Partial<Record<Lang,Record<string,string>>>};
+type Entry={simulation:number;state:'ready'|'paused'|'result'|'unavailable';answered:number;deadline:number;score:number|null};
+type Snapshot={state:string;simulation?:number;sets?:Entry[];access_type?:'paid'|'admin';attempt?:string;deadline?:number;answers?:number[];version?:number;server?:number;expired?:boolean;score?:number;items?:Item[];translations?:Partial<Record<Lang,Record<string,string>>>};
 type Payload=Record<string,unknown>;
 export type Connection={run:(action:string,data?:Payload)=>Promise<Snapshot>;onLogout?:(cb:()=>void)=>()=>void};
 const letters='ABCD';
@@ -15,6 +16,47 @@ const home='https://manabigon.com/';
 const full=home+'simulasi-cbt-tg2-pm.html?mode=premium';
 function Illustration({q,alt}:{q:Item,alt:string}){
  return q.pic?<img className="figure" src={q.pic} alt={alt}/>:null
+}
+function Catalog({data,busy,lang,open,refresh}:{data:Snapshot,busy:boolean,lang:Lang,open:(n:number)=>void,refresh:()=>void}){
+ const t=translator(lang),sets=data.sets!;
+ const [now,setNow]=useState(data.server!);
+ const refreshed=useRef(false);
+ useEffect(()=>{
+  const start=performance.now();
+  setNow(data.server!);refreshed.current=false;
+  if(!sets.some(s=>s.state==='paused'))return;
+  function tick(){
+   const timestamp=data.server!+(performance.now()-start);
+   setNow(timestamp);
+   if(!refreshed.current&&sets.some(s=>s.state==='paused'&&s.deadline<=timestamp)){
+    refreshed.current=true;refresh();
+   }
+  }
+  const interval=setInterval(tick,1000);
+  return ()=>clearInterval(interval);
+ },[data]);
+ const finished=sets.filter(s=>s.state==='result').length;
+ return <section className="catalog">
+  <div className="catalogHero"><div className="eyebrow"><ShieldCheck/>{t(data.access_type==='admin'?'adminEnabled':'enabled')}</div>
+   <h1>{t('choose')}</h1>
+   <p>TG2 PM · {t('each')}</p>
+  </div>
+  <div className="catalogTotal"><b>{t('series')}</b><span>{t('finishedCount',finished)}</span></div>
+  <div className="catalogTrack"><i style={{width:(finished*10)+'%'}}/></div>
+  <div className="catalogGrid">
+  {sets.map(s=>{
+   const done=s.state==='result',running=s.state==='paused';
+   return <button key={s.simulation} className={'setRow '+s.state} disabled={busy||s.state==='unavailable'} onClick={()=>open(s.simulation)}>
+    <span className="setIcon">{done?<CircleCheck/>:running?<Clock3/>:<FileText/>}</span>
+    <span className="setTitle"><b>{t('testName',code(s.simulation-1))}</b>
+     <small>{running?t('progress',s.answered):done?t('points',s.score+' / 40'):s.state==='ready'?t('fresh'):t('unavailable')}</small>
+    </span>
+    {running?<span className="setAction">{t('continueTest')}<small>{timeText(Math.max(0,Math.ceil((s.deadline-now)/1000)))}</small></span>:done?<span className="setAction">{t('openResult')}</span>:null}
+    {s.state!=='unavailable'&&<ChevronRight/>}
+   </button>
+  })}
+  </div>
+ </section>
 }
 function Summary({data,retry,busy,lang}:{data:Snapshot,retry:()=>void,busy:boolean,lang:Lang}){
  const t=translator(lang);
@@ -58,11 +100,17 @@ export default function Quiz({connection:api}:{connection:Connection}){
  const [left,setLeft]=useState(840),[index,setIndex]=useState(0),[flags,setFlags]=useState<number[]>([]);
  const [answers,setAnswers]=useState<number[]>([]),[save,setSave]=useState(''),[show,setShow]=useState(false);
  const [modal,setModal]=useState(''),dialog=useRef<HTMLDialogElement>(null);
- const phase=data.state, active=phase==='exam',review=phase==='result';
+ const phase=data.state, active=phase==='exam',review=phase==='result',catalog=phase==='catalog';
  const bar=useRef<HTMLDivElement>(null),list=useRef<HTMLDivElement>(null);
  const gen=useRef(0), queued=useRef(Promise.resolve()), version=useRef(0),values=useRef<number[]>([]), deadline=useRef(0);
- const locked=useRef(false), last=useRef('status'), timerExpired=useRef(false);
+ const locked=useRef(false), last=useRef('catalog'), timerExpired=useRef(false);
+ const saveError=useRef(false);
  function change(newData:Snapshot){
+  saveError.current=false;
+  const url=new URL(location.href);
+  if(newData.simulation)url.searchParams.set('sim',String(newData.simulation));
+  else url.searchParams.delete('sim');
+  if(url.href!==location.href)history.replaceState(null,'',url.href);
   gen.current++; queued.current=Promise.resolve();setModal('');setError('');setSave('');setData(newData);
   const markerKey='pm10-flags-'+newData.attempt;
   let stored:number[]=[];
@@ -77,28 +125,31 @@ export default function Quiz({connection:api}:{connection:Connection}){
   timerExpired.current=false;deadline.current=performance.now()+Math.max(0,Number(newData.deadline)-Number(newData.server));
   setLeft(newData.deadline?Math.max(0,Math.ceil((deadline.current-performance.now())/1000)):840);
   const empty=values.current.indexOf(0);setIndex(empty<0?0:empty);
-  if(newData.state==='exam'||newData.state==='result'||newData.state==='guest')window.scrollTo({top:0});
+  window.scrollTo({top:0,behavior:'instant'});
  }
  async function run(action:string,args:Payload={}){
   if(locked.current)return;
   const ticket=gen.current;
   locked.current=true;setBusy(true);setError('');setModal('');last.current=action;
   try{
-   if(action==='submit'||action==='logout')await queued.current;
+   if(action==='submit'||action==='logout'||action==='catalog')await queued.current;
+   if(action==='catalog'&&active&&saveError.current){setError('network');return}
    if(ticket!==gen.current)return;
    const params=action==='submit'?{answers:values.current,version:version.current}:args;
-   const r=await api.run(action,{...params,attempt:data.attempt});
+   const r=await api.run(action,{simulation:data.simulation??1,...params,attempt:data.attempt});
    if(ticket!==gen.current)return;
    if(r.state==='invalidLogin'){setError('invalid');return}
-   if(r.state==='conflict'){change({state:'conflict'});return}
-   if(!['guest','denied','device','exam','result','paused','ready'].includes(r.state))throw Error();
+   if(r.state==='conflict'){change({state:'conflict',simulation:data.simulation});return}
+   if(!['guest','denied','device','exam','result','paused','ready','catalog'].includes(r.state))throw Error();
    change(r);
   }catch{
    if(ticket===gen.current)setError('network');
   }finally{locked.current=false;setBusy(false)}
  }
  useEffect(()=>{
-   void run('status');
+   const initial=Number(new URLSearchParams(location.search).get('sim'));
+   if(Number.isInteger(initial)&&initial>=1&&initial<=10)void run('status',{simulation:initial});
+   else void run('catalog');
    const off=api.onLogout?.(()=>{change({state:'guest'})});
    return ()=>{off?.()};
  },[]);
@@ -118,12 +169,12 @@ export default function Quiz({connection:api}:{connection:Connection}){
   async function verify(){
    const tickGen=gen.current;
    try {
-    const res=await api.run('status');
+    const res=await api.run('status',{simulation:data.simulation});
     if(tickGen!==gen.current)return;
     if(res.state==='paused'&&res.attempt===data.attempt){
      deadline.current=Math.min(deadline.current,performance.now()+res.deadline!-res.server!);tick()
     } else if(['denied','device','guest','result'].includes(res.state))change(res);
-    else change({state:'conflict'});
+    else change({state:'conflict',simulation:data.simulation});
    } catch { /* Submissions and auto-save also check access. */ }
   }
   document.addEventListener('visibilitychange',onBack);window.addEventListener('online',onOnline);window.addEventListener('beforeunload',unload);
@@ -163,19 +214,19 @@ export default function Quiz({connection:api}:{connection:Connection}){
  },[active,data.attempt,data.answers]);
  function persist(){
   const ticket=gen.current, snapshot=values.current;
-  setSave('saving');
+  setError('');setSave('saving');
   queued.current=queued.current.then(async()=>{
    if(ticket!==gen.current||snapshot!==values.current)return;
    try{
-    const result=await api.run('save',{attempt:data.attempt,answers:snapshot,version:version.current});
+    const result=await api.run('save',{simulation:data.simulation,attempt:data.attempt,answers:snapshot,version:version.current});
     if(ticket!==gen.current)return;
     if(result.state!=='saved'){
-     if(['guest','denied','device','result','conflict'].includes(result.state)){change(result);return}
+     if(['guest','denied','device','result','conflict'].includes(result.state)){change(result.state==='conflict'?{...result,simulation:data.simulation}:result);return}
      throw Error()
     }
     version.current=result.version!;
-    if(snapshot===values.current)setSave('saved');
-   }catch{if(ticket===gen.current && snapshot===values.current)setSave('failed')}
+    if(snapshot===values.current){saveError.current=false;setSave('saved')}
+   }catch{if(ticket===gen.current && snapshot===values.current){saveError.current=true;setSave('failed')}}
   });
  }
  function answer(index:number,k:number){
@@ -200,7 +251,7 @@ export default function Quiz({connection:api}:{connection:Connection}){
   void run('login',{email:form.get('email'),password:form.get('password')})
  }
  const admin=data.access_type==='admin';
- const loggedIn=['exam','ready','result','paused','device','denied'].includes(phase);
+ const loggedIn=['catalog','exam','ready','result','paused','device','denied'].includes(phase);
  return <>
  <header><div className="header"><a href={home} aria-label={t('home')}><img src="/assets/branding/manabigon-bulat.webp" alt="MANABIGON"/></a>
  <div className="tools">
@@ -208,11 +259,16 @@ export default function Quiz({connection:api}:{connection:Connection}){
  <select aria-label={t('language')} title={t('language')} value={lang} onChange={e=>switchLanguage(e.target.value as Lang)}>
  {languages.map((l,i)=><option key={l} lang={l} value={l}>{names[i]}</option>)}</select></label>
  {loggedIn&&<button className="textbtn quit" aria-label={t('logout')} disabled={busy} onClick={()=>active?setModal('exit'):void run('logout')}><LogOut/><span>{t('logout')}</span></button>}</div></div></header>
- <main className={active?'taking':review?'report':'welcome'}>
- {error&&<div className="error" role="alert">{t(error)} {error==='network'&&last.current!=='login'&&<button onClick={()=>void run(last.current==='logout'?'logout':active&&left&&last.current==='submit'?'submit':active?'resume':'status')} disabled={busy}>{t('again')}</button>}</div>}
- {!active&&!review&&<section className="hero">
+ <main className={active?'taking':review?'report':catalog?'seriesPage':'welcome'}>
+ {error&&<div className="error" role="alert">{t(error)} {error==='network'&&last.current!=='login'&&<button onClick={()=>active&&saveError.current?persist():void run(last.current==='logout'?'logout':active&&left&&last.current==='submit'?'submit':active?'resume':'catalog')} disabled={busy}>{t('again')}</button>}</div>}
+ {catalog&&<Catalog data={data} lang={lang} busy={busy} open={simulation=>void run('status',{simulation})} refresh={()=>void run('catalog')}/>}
+ {data.simulation&&loggedIn&&<div className="seriesNav">
+ <button type="button" className="textbtn" disabled={busy} onClick={()=>active?setModal('catalog'):void run('catalog')}><ArrowLeft/>{t('allTests')}</button>
+ <strong>{t('testName',code(data.simulation-1))}</strong>
+ </div>}
+ {!active&&!review&&!catalog&&<section className="hero">
  <div className="cover">
- <span className="eyebrow"><span className="sun"/>Tokutei Ginou 2</span>
+ <span className="eyebrow"><span className="sun"/>{data.simulation?'Tokutei Ginou 2':t('series')}</span>
  <h1>{t('title')}<br/>TG2 PM</h1><p>{t('field')}</p>
  <div className="metrics"><span><FileText/>{t('questions')}</span><span><Clock3/>{t('minutes')}</span></div>
  </div>
@@ -237,7 +293,7 @@ export default function Quiz({connection:api}:{connection:Connection}){
  </div></section>}
  {active&&data.items&&<><div className="statusbar" ref={bar}>
  <button className="numbers" onClick={showNumbers} aria-label={t('question',index+1)+', '+t('list')}><Grid2X2/>{code(index)}/10</button>
- <span className="smalltitle">{admin?t('adminMode'):'CBT Premium'} · TG2 PM</span>
+ <span className="smalltitle">TG2 PM · {t('testName',code((data.simulation??1)-1))}</span>
  <div className="answerstatus"><strong>{t('progress',tally(answers))}</strong>
  <div className="saveline" role="status">{save==='saving'?t('saving'):save==='saved'?<><CircleCheck/>{t('saved')}</>:save==='failed'?<button onClick={persist} disabled={!left||busy}><CircleAlert/>{t('saveAgain')}</button>:''}</div></div>
  <div className={'timer '+(left<=120?'alert':'')} role="timer" aria-label={t('time')}><Clock3/>{timeText(left)}</div>
@@ -265,9 +321,9 @@ export default function Quiz({connection:api}:{connection:Connection}){
  <footer><div><span>© MANABIGON</span><span>{admin?t('adminMode'):'CBT Premium'} · TG2 PM</span></div></footer>
  <dialog ref={dialog} onCancel={()=>setModal('')} aria-labelledby="confirmTitle">
  <div className="dialogbody">{modal==='exit'?<LogOut/>:modal==='retry'?<Award/>:<BookOpen/>}
- <h2 id="confirmTitle">{t(modal==='exit'?'logoutAsk':modal==='retry'?'retryAsk':'submitAsk')}</h2>
- {modal==='exit'?<p>{t('logoutInfo')}</p>:modal==='retry'?<p>{t('retryInfo')}</p>:<><p>{t('progress',tally(answers))} {10-tally(answers)>0&&t('unanswered',10-tally(answers))} {flags.length>0&&t('flagged',flags.length)}</p><p>{t('noChange')}</p></>}
- <div className="bottom"><button className="secondary" onClick={()=>setModal('')}>{t('back')}</button><button className="primary" disabled={busy} onClick={()=>void run(modal==='exit'?'logout':modal==='retry'?'retry':'submit')}>{t(modal==='exit'?'logout':modal==='retry'?'restart':'submit')}</button></div>
+ <h2 id="confirmTitle">{t(modal==='catalog'?'backPrompt':modal==='exit'?'logoutAsk':modal==='retry'?'retryAsk':'submitAsk')}</h2>
+ {modal==='catalog'?<p>{t('backInfo')}</p>:modal==='exit'?<p>{t('logoutInfo')}</p>:modal==='retry'?<p>{t('retryInfo')}</p>:<><p>{t('progress',tally(answers))} {10-tally(answers)>0&&t('unanswered',10-tally(answers))} {flags.length>0&&t('flagged',flags.length)}</p><p>{t('noChange')}</p></>}
+ <div className="bottom"><button className="secondary" onClick={()=>setModal('')}>{t('back')}</button><button className="primary" disabled={busy} onClick={()=>void run(modal==='catalog'?'catalog':modal==='exit'?'logout':modal==='retry'?'retry':'submit')}>{t(modal==='catalog'?'allTests':modal==='exit'?'logout':modal==='retry'?'restart':'submit')}</button></div>
  </div></dialog>
  </>
 }
