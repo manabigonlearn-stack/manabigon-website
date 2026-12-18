@@ -1,3 +1,4 @@
+import { renderFooters } from './render-footers.mjs';
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -17,6 +18,7 @@ for (const entry of readdirSync('.', {withFileTypes:true})) {
   if (entry.name.startsWith('.') || ['dist','scripts','AGENTS.md','vercel.json'].includes(entry.name)) continue;
   cpSync(entry.name, join(output,entry.name), {recursive:true, filter:path => path !== oldAudio});
 }
+renderFooters(output);
 mkdirSync(destination, {recursive:true});
 cpSync(join(oldAudio,'credits.html'), join(output,oldAudio,'credits.html'));
 

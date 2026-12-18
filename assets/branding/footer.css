@@ -16,18 +16,82 @@ footer.mb-footer {
 .mb-social a { gap: 8px; color: var(--site-text); text-decoration: none; }
 .mb-social svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
 .mb-footer-meta { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; font-size: .9375rem; }
-.mb-footer-meta p { margin: 0; color: inherit; }
-.mb-footer-meta small { display: block; margin-bottom: 4px; font-size: .875rem; }
+.mb-footer-meta p { margin: 0; line-height: inherit; color: inherit; }
+.mb-footer-meta small { display: block; margin: 0 0 4px; font-size: .875rem; line-height: inherit; color: inherit; }
 .mb-footer-meta a, .mb-social a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .mb-footer a:focus-visible { outline: 2px solid var(--site-accent); outline-offset: 3px; }
 @media (max-width: 800px) {
-  footer.mb-footer { padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px)); }
-  footer.mb-footer#kontak { padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px)); }
+  footer.mb-footer { padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px)); }
 }
 @media (max-width: 600px) {
   .mb-footer-meta { flex-direction: column; align-items: start; }
 }
-@media (max-width: 380px) {
-  .mb-social { column-gap: 12px; }
-  .mb-social a { gap: 6px; font-size: .9375rem; }
+@media (max-width: 448px) {
+  .mb-social { column-gap: 3vw; margin-inline: -2vw; }
+  .mb-social a { gap: 6px; font-size: clamp(.84rem, 3.65vw, 1rem); }
 }
+
+.whatsapp-float {
+  position: fixed;
+  margin: 0; padding: 0; border: 0; background: none;
+  right: calc(16px + env(safe-area-inset-right, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 5;
+}
+.whatsapp-float summary {
+  display: grid;
+  place-items: center;
+  list-style: none;
+  width: 56px;
+  height: 56px;
+  border: 1px solid #dce9df;
+  border-radius: 50%;
+  background: white;
+  color: #259f48;
+  cursor: pointer;
+  box-shadow: 0 3px 12px #08265035;
+}
+.whatsapp-float summary::-webkit-details-marker { display: none; }
+.whatsapp-float svg { width: 36px; height: 36px; fill: currentColor; }
+.whatsapp-float a {
+  position: absolute;
+  right: calc(100% + 9px);
+  bottom: 5px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: #188246;
+  color: white;
+  max-width: calc(100vw - 104px);
+  width: max-content;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+  text-decoration: none;
+  box-shadow: 0 3px 12px #08265035;
+}
+.whatsapp-float :focus-visible { outline: 3px solid #102849; outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .whatsapp-float { animation: chat-arrive .6s ease-out; }
+  .whatsapp-float[open] a { animation: chat-label-in .2s ease-out; }
+  @keyframes chat-arrive { from { transform: translateY(12px); opacity: .3; } }
+  @keyframes chat-label-in { from { transform: translateX(6px); opacity: .3; } }
+}
+
+/* On content pages keep chat at the bottom of the footer, clear of exam controls. */
+footer.mb-footer { position: relative; }
+.mb-footer .whatsapp-float { position: absolute; }
+.mb-footer .whatsapp-float a { color: #fff; text-decoration: none; }
+footer.mb-footer:not(#kontak) .mb-footer-meta { padding-right: 76px; }
+@media(max-width:800px) {
+  footer.mb-footer:not(#kontak) .mb-footer-meta { padding-right: 0; }
+}
+.mb-footer[data-standalone] {
+  --site-inset: #f6eddf;
+  --site-line: #d7c4a5;
+  --site-text: #15253e;
+  --site-muted: #514b45;
+  --site-accent: #a50c31;
+}
+.mb-program-links { width: min(1080px,90%); margin: 0 auto 24px; font-size: .9375rem; }

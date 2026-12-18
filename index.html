@@ -38,51 +38,8 @@ header { position: relative; z-index: 5; }
 @keyframes heading-in {from{opacity:0;transform:translateY(.24em)}to{opacity:1;transform:translateY(0)}}
 @keyframes card-in {from{opacity:.3;transform:translateY(10px)}to{opacity:1;transform:none}}
 
-.whatsapp-float {
-  position: fixed;
-  right: calc(16px + env(safe-area-inset-right, 0px));
-  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
-  z-index: 5;
-}
-.whatsapp-float summary {
-  display: grid;
-  place-items: center;
-  list-style: none;
-  width: 56px;
-  height: 56px;
-  border: 1px solid #dce9df;
-  border-radius: 50%;
-  background: white;
-  color: #259f48;
-  cursor: pointer;
-  box-shadow: 0 3px 12px #08265035;
-}
-.whatsapp-float summary::-webkit-details-marker { display: none; }
-.whatsapp-float svg { width: 36px; height: 36px; fill: currentColor; }
-.whatsapp-float a {
-  position: absolute;
-  right: calc(100% + 9px);
-  bottom: 5px;
-  display: inline-flex;
-  align-items: center;
-  min-height: 46px;
-  padding: 0 16px;
-  border-radius: 999px;
-  background: #188246;
-  color: white;
-  white-space: nowrap;
-  text-decoration: none;
-  box-shadow: 0 3px 12px #08265035;
-}
-.whatsapp-float :focus-visible { outline: 3px solid #102849; outline-offset: 3px; }
-@media (prefers-reduced-motion: no-preference) {
-  .whatsapp-float { animation: chat-arrive .6s ease-out; }
-  .whatsapp-float[open] a { animation: chat-label-in .2s ease-out; }
-  @keyframes chat-arrive { from { transform: translateY(12px); opacity: .3; } }
-  @keyframes chat-label-in { from { transform: translateX(6px); opacity: .3; } }
-}
 
-</style><link rel="stylesheet" href="/assets/branding/tema-biru-tua.css?v=logo-bulat"><link rel="stylesheet" href="/assets/branding/footer.css"><noscript><style>.home-menu .menu-toggle{display:none}.home-menu nav[hidden]{display:flex;position:static;flex-wrap:wrap;padding:0;gap:.6rem;box-shadow:none;border:0}header .bar{flex-wrap:wrap}.home-actions{flex-wrap:wrap;max-width:100%}</style></noscript>
+</style><link rel="stylesheet" href="/assets/branding/tema-biru-tua.css?v=logo-bulat"><link rel="stylesheet" href="/assets/branding/footer.css?v=2"><noscript><style>.home-menu .menu-toggle{display:none}.home-menu nav[hidden]{display:flex;position:static;flex-wrap:wrap;padding:0;gap:.6rem;box-shadow:none;border:0}header .bar{flex-wrap:wrap}.home-actions{flex-wrap:wrap;max-width:100%}</style></noscript>
 <link rel="stylesheet" href="/assets/branding/program-catalog.css">
 <style>
 .level-stack {display:grid;gap:clamp(.65rem,1.75vw,1rem);margin-top:clamp(.65rem,1.75vw,1rem)}
@@ -281,14 +238,4 @@ document.addEventListener('keydown', event => {
 setMenuOpen(false);
 window.addEventListener('pageshow', () => setMenuOpen(false));
 
-const whatsappMenu = document.querySelector('.whatsapp-float');
-document.addEventListener('click', event => {
-  if (whatsappMenu.open && !whatsappMenu.contains(event.target)) whatsappMenu.open = false;
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && whatsappMenu.open) {
-    if (whatsappMenu.contains(document.activeElement)) whatsappMenu.querySelector('summary').focus();
-    whatsappMenu.open = false;
-  }
-});
-</script><script src="/assets/i18n/home-jft-copy.js?v=1"></script></body></html>
+</script><script src="/assets/i18n/home-jft-copy.js?v=2"></script></body></html>
