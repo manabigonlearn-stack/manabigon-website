@@ -28,13 +28,13 @@ if(!sdk||!browser?.token) {
    if(action==='login'){
     const {error}=await client.auth.signInWithPassword({email:String(p.email||'').trim(),password:p.password});
     if(error){if(error.code==='invalid_credentials'||error.code==='email_not_confirmed')return {state:'invalidLogin'};throw error;}
-    action='status';
+    action='catalog';
    }
    const {data:{session}}=await client.auth.getSession();
    if(!session)return {state:'guest'};
    if(thisOwner && thisOwner!==session.user.id && action!=='status')return {state:'guest'};
    thisOwner=session.user.id;
-   const {data,error}=await client.rpc('cbt_pm_short',{p_action:action,p_attempt:p.attempt??null,p_version:p.version??null,p_answers:p.answers??null});
+   const {data,error}=await client.rpc('cbt_pm_short_series',{p_simulation:p.simulation??1,p_action:action,p_attempt:p.attempt??null,p_version:p.version??null,p_answers:p.answers??null});
    if(!error)return data;
    if(['MBD03','PGRST301'].includes(error.code))return {state:'guest'};
    if(['MBD00','MBD01','MBD02','MBD04'].includes(error.code))return {state:'device'};
