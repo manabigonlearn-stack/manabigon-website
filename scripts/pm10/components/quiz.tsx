@@ -4,7 +4,7 @@ import {Clock3, CircleCheck, LockKeyhole, LogOut, BookOpen, FileText, Bookmark, 
 
 import {currentLanguage,storageKey,languages,names,translator,type Lang,type Label} from './locale';
 type Item={jp:string,options:string[],pic:string,points:number,id:string,translated:string[],key:number,why:string};
-type Snapshot={state:string;attempt?:string;deadline?:number;answers?:number[];version?:number;server?:number;expired?:boolean;score?:number;items?:Item[];translations?:Partial<Record<Lang,Record<string,string>>>};
+type Snapshot={state:string;access_type?:'paid'|'admin';attempt?:string;deadline?:number;answers?:number[];version?:number;server?:number;expired?:boolean;score?:number;items?:Item[];translations?:Partial<Record<Lang,Record<string,string>>>};
 type Payload=Record<string,unknown>;
 export type Connection={run:(action:string,data?:Payload)=>Promise<Snapshot>;onLogout?:(cb:()=>void)=>()=>void};
 const letters='ABCD';
@@ -199,6 +199,7 @@ export default function Quiz({connection:api}:{connection:Connection}){
   e.preventDefault();const form=new FormData(e.currentTarget);
   void run('login',{email:form.get('email'),password:form.get('password')})
  }
+ const admin=data.access_type==='admin';
  const loggedIn=['exam','ready','result','paused','device','denied'].includes(phase);
  return <>
  <header><div className="header"><a href={home} aria-label={t('home')}><img src="/assets/branding/manabigon-bulat.webp" alt="MANABIGON"/></a>
@@ -226,7 +227,7 @@ export default function Quiz({connection:api}:{connection:Connection}){
  {phase==='device'&&<><h2>{t('device')}</h2><p>{t('deviceInfo')}</p><a href={full} className="primary wide">{t('manage')}</a></>}
  {phase==='conflict'&&<><h2>{t('conflict')}</h2><p>{t('reloadInfo')}</p><button className="primary wide" disabled={busy} onClick={()=>void run('resume')}>{t('reload')}</button></>}
  {(phase==='ready'||phase==='paused')&&<><h2>{t(phase==='ready'?'ready':'resume')}</h2>
- <div className="ok"><ShieldCheck/>{t('enabled')}</div>
+ <div className="ok"><ShieldCheck/>{t(admin?'adminEnabled':'enabled')}</div>
  <p>{phase==='ready'?t('guide'):t('progress',tally(data.answers!))+' · '+t('keepTime')}</p>
  <p>{t('scroll')}</p>
  {phase==='paused'&&<div className="resumeclock"><Clock3/>{t('time')} {timeText(left)}</div>}
@@ -236,7 +237,7 @@ export default function Quiz({connection:api}:{connection:Connection}){
  </div></section>}
  {active&&data.items&&<><div className="statusbar" ref={bar}>
  <button className="numbers" onClick={showNumbers} aria-label={t('question',index+1)+', '+t('list')}><Grid2X2/>{code(index)}/10</button>
- <span className="smalltitle">CBT Premium · TG2 PM</span>
+ <span className="smalltitle">{admin?t('adminMode'):'CBT Premium'} · TG2 PM</span>
  <div className="answerstatus"><strong>{t('progress',tally(answers))}</strong>
  <div className="saveline" role="status">{save==='saving'?t('saving'):save==='saved'?<><CircleCheck/>{t('saved')}</>:save==='failed'?<button onClick={persist} disabled={!left||busy}><CircleAlert/>{t('saveAgain')}</button>:''}</div></div>
  <div className={'timer '+(left<=120?'alert':'')} role="timer" aria-label={t('time')}><Clock3/>{timeText(left)}</div>
@@ -261,7 +262,7 @@ export default function Quiz({connection:api}:{connection:Connection}){
  </div></div></>}
  {review&&<Summary lang={lang} data={data} busy={busy} retry={()=>setModal('retry')}/>}
  </main>
- <footer><div><span>© MANABIGON</span><span>CBT Premium · TG2 PM</span></div></footer>
+ <footer><div><span>© MANABIGON</span><span>{admin?t('adminMode'):'CBT Premium'} · TG2 PM</span></div></footer>
  <dialog ref={dialog} onCancel={()=>setModal('')} aria-labelledby="confirmTitle">
  <div className="dialogbody">{modal==='exit'?<LogOut/>:modal==='retry'?<Award/>:<BookOpen/>}
  <h2 id="confirmTitle">{t(modal==='exit'?'logoutAsk':modal==='retry'?'retryAsk':'submitAsk')}</h2>
