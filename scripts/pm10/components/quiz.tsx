@@ -87,6 +87,7 @@ export default function Quiz({connection:api}:{connection:Connection}){
  const t=translator(lang);
  useEffect(()=>{
   document.documentElement.lang=lang;
+  document.dispatchEvent(new CustomEvent('mb-language-change',{detail:{lang}}));
   document.title=translator(lang)('title')+' TG2 PM · '+translator(lang)('questions')+' | MANABIGON';
  },[lang]);
  useEffect(()=>{
@@ -101,7 +102,8 @@ export default function Quiz({connection:api}:{connection:Connection}){
  const [answers,setAnswers]=useState<number[]>([]),[save,setSave]=useState(''),[show,setShow]=useState(false);
  const [modal,setModal]=useState(''),dialog=useRef<HTMLDialogElement>(null);
  const phase=data.state, active=phase==='exam',review=phase==='result',catalog=phase==='catalog';
- const bar=useRef<HTMLDivElement>(null),list=useRef<HTMLDivElement>(null);
+ const bar=useRef<HTMLDivElement>(null),list=useRef<HTMLDivElement>(null),panel=useRef<HTMLElement>(null);
+ const selectedCard=useRef<{index:number;scrollY:number}|null>(null);
  const gen=useRef(0), queued=useRef(Promise.resolve()), version=useRef(0),values=useRef<number[]>([]), deadline=useRef(0);
  const locked=useRef(false), last=useRef('catalog'), timerExpired=useRef(false);
  const saveError=useRef(false);
@@ -182,14 +184,29 @@ export default function Quiz({connection:api}:{connection:Connection}){
  },[phase,data.attempt,save]);
  useEffect(()=>{if(modal)dialog.current?.showModal();else dialog.current?.close()},[modal]);
  useEffect(()=>{
-  if(!active||!bar.current||!list.current)return;
-  const toolbar=bar.current, stack=list.current;
+  if(!active||!bar.current||!list.current||!panel.current)return;
+  const toolbar=bar.current, stack=list.current, navigation=panel.current;
+  selectedCard.current=null;
   const cards=Array.from(stack.querySelectorAll<HTMLElement>('.paper'));
   let frame=0;
+  function syncOffsets(){
+   const height=toolbar.offsetHeight;
+   // A sticky row above the questions takes up space. A sidebar does not.
+   const row=navigation.offsetWidth===stack.offsetWidth&&getComputedStyle(navigation).position==='sticky';
+   const offset=height+(row?navigation.offsetHeight:0)+14;
+   toolbar.parentElement?.style.setProperty('--toolbar-height',height+'px');
+   stack.style.setProperty('--question-offset',offset+'px');
+   return offset;
+  }
+  let offset=syncOffsets(),width=window.innerWidth,previous=0,pastHeader=false;
   function measure(){
    frame=0;
-   const offset=toolbar.offsetHeight+14;
-   stack.style.setProperty('--question-offset',offset+'px');
+   // Reflowing from one column to two changes the height of every preceding card.
+   if(width!==window.innerWidth){
+    width=window.innerWidth;
+    offset=syncOffsets();
+    if(pastHeader)cards[previous]?.scrollIntoView({block:'start',behavior:'instant'});
+   }
    const line=offset+(window.innerHeight-offset)*0.3;
    let visible=0;
    for(let i=1;i<cards.length;i++){
@@ -197,14 +214,19 @@ export default function Quiz({connection:api}:{connection:Connection}){
     visible=i;
    }
    if(window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-2)visible=cards.length-1;
+   // Two short questions can share the last screen. Honor an explicit jump until the next scroll.
+   if(selectedCard.current && Math.abs(selectedCard.current.scrollY-window.scrollY)<2){
+    visible=selectedCard.current.index;
+   }else selectedCard.current=null;
+   previous=visible;pastHeader=window.scrollY>0&&toolbar.getBoundingClientRect().top<=1;
    setIndex(visible);
   }
   function schedule(){if(!frame)frame=requestAnimationFrame(measure)}
   measure();
   const firstBlank=data.answers?.indexOf(0)??-1;
   if(firstBlank>0)cards[firstBlank]?.scrollIntoView({block:'start',behavior:'instant'});
-  const resize=new ResizeObserver(schedule);
-  resize.observe(toolbar);resize.observe(stack);
+  const resize=new ResizeObserver(()=>{offset=syncOffsets();schedule()});
+  resize.observe(toolbar);resize.observe(stack);resize.observe(navigation);
   window.addEventListener('scroll',schedule,{passive:true});
   window.addEventListener('resize',schedule);
   return ()=>{
@@ -241,6 +263,8 @@ export default function Quiz({connection:api}:{connection:Connection}){
  function jump(i:number){
   document.getElementById('soal-'+(i+1))?.scrollIntoView({block:'start',behavior:'instant'});
   document.getElementById('prompt-'+(i+1))?.focus({preventScroll:true});
+  selectedCard.current={index:i,scrollY:window.scrollY};
+  setIndex(i);
  }
  function showNumbers(){
   window.scrollTo({top:0,behavior:'instant'});
@@ -299,7 +323,7 @@ export default function Quiz({connection:api}:{connection:Connection}){
  <div className={'timer '+(left<=120?'alert':'')} role="timer" aria-label={t('time')}><Clock3/>{timeText(left)}</div>
  <div className="progress"><i style={{width:tally(answers)*10+'%'}}/></div></div>
  <div className="examgrid">
- <aside><div className="navtitle"><b>{t('numbers')}</b><span>{tally(answers)}/10</span></div>
+ <aside ref={panel}><div className="navtitle"><b>{t('numbers')}</b><span>{tally(answers)}/10</span></div>
  <nav aria-label={t('list')}>{answers.map((a,i)=><button key={i} className={(a?'filled ':'')+(index===i?'here':'')} aria-current={index===i?'step':undefined} aria-label={t('question',i+1)+', '+t(a?'answered':'empty')+(flags.includes(i)?', '+t('marked'):'')} onClick={()=>jump(i)}>{i+1}{flags.includes(i)&&<i/>}</button>)}</nav>
  <div className="legend"><span><i/>{t('answered')}</span><span><i/>{t('marked')}</span></div>
  <button className="secondary wide" disabled={busy||!left} onClick={()=>setModal('finish')}>{t('finish')}</button></aside>
@@ -317,8 +341,8 @@ export default function Quiz({connection:api}:{connection:Connection}){
  {(!left||busy)&&<p role="status">{t(left?'busy':'checkingResult')}</p>}
  </div></div></>}
  {review&&<Summary lang={lang} data={data} busy={busy} retry={()=>setModal('retry')}/>}
+ {admin&&<small className="hint">{t('adminMode')} · TG2 PM</small>}
  </main>
- <footer><div><span>© MANABIGON</span><span>{admin?t('adminMode'):'CBT Premium'} · TG2 PM</span></div></footer>
  <dialog ref={dialog} onCancel={()=>setModal('')} aria-labelledby="confirmTitle">
  <div className="dialogbody">{modal==='exit'?<LogOut/>:modal==='retry'?<Award/>:<BookOpen/>}
  <h2 id="confirmTitle">{t(modal==='catalog'?'backPrompt':modal==='exit'?'logoutAsk':modal==='retry'?'retryAsk':'submitAsk')}</h2>
