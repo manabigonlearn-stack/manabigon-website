@@ -24,9 +24,126 @@ const introCopy={
  id:{label:'Bahasa tampilan',tag:'Latihan CBT',home:'Kembali ke beranda MANABIGON',heading:'Simulasi JFT-Basic',metrics:['50 soal','60 menit','4 bagian'],before:'Sebelum mulai',parts:names,rules:['Waktu 60 menit berlaku untuk seluruh tes, termasuk saat halaman dimuat ulang di tab ini.','Bagian yang sudah selesai terkunci. Untuk Menyimak, Anda hanya bisa maju dan audio maksimal dua kali per layar.','Petunjuk langsung tampil dalam bahasa Indonesia. Teks dan pilihan jawaban berbahasa Jepang tetap seperti aslinya.'],start:'Mulai simulasi',foot:['Latihan orisinal MANABIGON, bukan soal resmi.','Format resmi','Contoh resmi','Kredit audio']},
  en:{label:'Display language',tag:'CBT practice',home:'Back to the MANABIGON homepage',heading:'JFT-Basic Practice Test',metrics:['50 questions','60 minutes','4 sections'],before:'Before you start',parts:['Script and Vocabulary','Conversation and Expression','Listening Comprehension','Reading Comprehension'],rules:['You have 60 minutes for the entire test. Reloading this tab does not reset the timer.','Completed sections are locked. In Listening, you can only move forward and can play the audio up to twice per screen.','During the test, instructions are in English, with an Indonesian option. The question text stays unchanged.'],start:'Start practice test',foot:['Original MANABIGON practice material, not official exam questions.','Official format','Official samples','Audio credits']},
  ja:{label:'表示言語',tag:'CBT練習',home:'MANABIGONのホームに戻る',heading:'JFT-Basic 模擬試験',metrics:['50問','60分','4セクション'],before:'始める前に',parts:['文字と語彙','会話と表現','聴解','読解'],rules:['試験全体の制限時間は60分です。このタブを再読み込みしても、残り時間はリセットされません。','終了したセクションには戻れません。聴解では前の画面に戻れず、音声は1画面につき2回まで再生できます。','試験中の説明は英語で表示され、インドネシア語でも確認できます。問題文は変更されません。'],start:'模擬試験を始める',foot:['MANABIGONのオリジナル練習問題です。公式問題ではありません。','公式の試験形式','公式のサンプル問題','音声クレジット']},
- my:{label:'ပြသမည့် ဘာသာစကား',tag:'CBT လေ့ကျင့်မှု',home:'MANABIGON ပင်မစာမျက်နှာသို့ ပြန်သွားရန်',heading:'JFT-Basic အစမ်းစာမေးပွဲ',metrics:['မေးခွန်း ၅၀','မိနစ် ၆၀','အပိုင်း ၄ ပိုင်း'],before:'မစတင်မီ',parts:['အက္ခရာနှင့် ဝေါဟာရ','စကားပြောနှင့် အသုံးအနှုန်း','နားထောင်နားလည်မှု','ဖတ်ရှုနားလည်မှု'],rules:['စာမေးပွဲတစ်ခုလုံးအတွက် မိနစ် ၆၀ ရပါမည်။ ဤတက်ဘ်ကို ပြန်ဖွင့်တင်လျှင်ပင် ကျန်ချိန်ကို အစမှ ပြန်မတွက်ပါ။','ပြီးသွားသော အပိုင်းသို့ ပြန်သွား၍မရပါ။ နားထောင်မှုအပိုင်းတွင် ရှေ့သို့သာ ဆက်သွားနိုင်ပြီး မျက်နှာပြင်တစ်ခုလျှင် အသံကို နှစ်ကြိမ်အထိ ဖွင့်နိုင်ပါသည်။','စာမေးပွဲအတွင်း ညွှန်ကြားချက်များကို အင်္ဂလိပ်ဘာသာဖြင့် ပြသပြီး အင်ဒိုနီးရှားဘာသာဖြင့်လည်း ကြည့်နိုင်ပါသည်။ မေးခွန်းစာသားများ မပြောင်းလဲပါ။'],start:'အစမ်းစာမေးပွဲ စတင်ရန်',foot:['MANABIGON ၏ ကိုယ်ပိုင်လေ့ကျင့်ခန်းများ ဖြစ်ပြီး တရားဝင်စာမေးပွဲမေးခွန်းများ မဟုတ်ပါ။','တရားဝင် စာမေးပွဲပုံစံ','တရားဝင် နမူနာမေးခွန်းများ','အသံဆိုင်ရာ အချက်အလက်']},
- th:{label:'ภาษาที่แสดง',tag:'แบบฝึกหัด CBT',home:'กลับหน้าแรก MANABIGON',heading:'แบบทดสอบจำลอง JFT-Basic',metrics:['50 ข้อ','60 นาที','4 ส่วน'],before:'ก่อนเริ่มทำแบบทดสอบ',parts:['ตัวอักษรและคำศัพท์','บทสนทนาและสำนวน','การฟัง','การอ่าน'],rules:['มีเวลา 60 นาทีสำหรับการทดสอบทั้งหมด การโหลดแท็บนี้ใหม่จะไม่รีเซ็ตเวลา','เมื่อจบแต่ละส่วนแล้วจะย้อนกลับไม่ได้ ในส่วนการฟังจะไปข้างหน้าได้เท่านั้นและเปิดเสียงได้สูงสุดสองครั้งต่อหน้าจอ','ระหว่างทำแบบทดสอบ คำชี้แจงจะแสดงเป็นภาษาอังกฤษและสามารถดูเป็นภาษาอินโดนีเซียได้ ข้อความในโจทย์จะไม่เปลี่ยน'],start:'เริ่มทำแบบทดสอบ',foot:['แบบฝึกหัดที่ MANABIGON จัดทำขึ้น ไม่ใช่ข้อสอบจริง','รูปแบบข้อสอบอย่างเป็นทางการ','ตัวอย่างข้อสอบอย่างเป็นทางการ','เครดิตเสียง']}
+ my:{label:'ပြသမည့် ဘာသာစကား',tag:'CBT လေ့ကျင့်မှု',home:'MANABIGON ပင်မစာမျက်နှာသို့ ပြန်သွားရန်',heading:'JFT-Basic အစမ်းစာမေးပွဲ',metrics:['မေးခွန်း ၅၀','မိနစ် ၆၀','အပိုင်း ၄ ပိုင်း'],before:'မစတင်မီ',parts:['အက္ခရာနှင့် ဝေါဟာရ','စကားပြောနှင့် အသုံးအနှုန်း','နားထောင်နားလည်မှု','ဖတ်ရှုနားလည်မှု'],rules:['စာမေးပွဲတစ်ခုလုံးအတွက် မိနစ် ၆၀ ရပါမည်။ ဤတက်ဘ်ကို ပြန်ဖွင့်တင်လျှင်ပင် ကျန်ချိန်ကို အစမှ ပြန်မတွက်ပါ။','ပြီးသွားသော အပိုင်းသို့ ပြန်သွား၍မရပါ။ နားထောင်မှုအပိုင်းတွင် ရှေ့သို့သာ ဆက်သွားနိုင်ပြီး မျက်နှာပြင်တစ်ခုလျှင် အသံကို နှစ်ကြိမ်အထိ ဖွင့်နိုင်ပါသည်။','ညွှန်ကြားချက်များကို မြန်မာဘာသာဖြင့် အလိုအလျောက် ပြပါမည်။ ဂျပန်ဘာသာဖြင့် ရေးထားသော မေးခွန်းနှင့် အဖြေရွေးချယ်စရာများကို မပြောင်းလဲပါ။'],start:'အစမ်းစာမေးပွဲ စတင်ရန်',foot:['MANABIGON ၏ ကိုယ်ပိုင်လေ့ကျင့်ခန်းများ ဖြစ်ပြီး တရားဝင်စာမေးပွဲမေးခွန်းများ မဟုတ်ပါ။','တရားဝင် စာမေးပွဲပုံစံ','တရားဝင် နမူနာမေးခွန်းများ','အသံဆိုင်ရာ အချက်အလက်']},
+ th:{label:'ภาษาที่แสดง',tag:'แบบฝึกหัด CBT',home:'กลับหน้าแรก MANABIGON',heading:'แบบทดสอบจำลอง JFT-Basic',metrics:['50 ข้อ','60 นาที','4 ส่วน'],before:'ก่อนเริ่มทำแบบทดสอบ',parts:['ตัวอักษรและคำศัพท์','บทสนทนาและสำนวน','การฟัง','การอ่าน'],rules:['มีเวลา 60 นาทีสำหรับการทดสอบทั้งหมด การโหลดแท็บนี้ใหม่จะไม่รีเซ็ตเวลา','เมื่อจบแต่ละส่วนแล้วจะย้อนกลับไม่ได้ ในส่วนการฟังจะไปข้างหน้าได้เท่านั้นและเปิดเสียงได้สูงสุดสองครั้งต่อหน้าจอ','คำชี้แจงจะแสดงเป็นภาษาไทยโดยอัตโนมัติ โจทย์และตัวเลือกที่เป็นภาษาญี่ปุ่นจะไม่เปลี่ยน'],start:'เริ่มทำแบบทดสอบ',foot:['แบบฝึกหัดที่ MANABIGON จัดทำขึ้น ไม่ใช่ข้อสอบจริง','รูปแบบข้อสอบอย่างเป็นทางการ','ตัวอย่างข้อสอบอย่างเป็นทางการ','เครดิตเสียง']}
 };
+const localizedGuidance={
+ "Look at the picture and choose the correct word.": {
+  "th": "ดูภาพแล้วเลือกคำที่ถูกต้อง",
+  "my": "ပုံကိုကြည့်ပြီး မှန်ကန်သော စကားလုံးကို ရွေးပါ။"
+ },
+ "Look at the picture. What are the people doing?": {
+  "th": "ดูภาพ แล้วตอบว่าคนในภาพกำลังทำอะไร",
+  "my": "ပုံကိုကြည့်ပါ။ ပုံထဲက လူတွေ ဘာလုပ်နေကြပါသလဲ။"
+ },
+ "Choose the word that best completes the sentence.": {
+  "th": "เลือกคำที่เติมลงในประโยคได้เหมาะสมที่สุด",
+  "my": "ဝါကျကို အပြည့်စုံဆုံး ဖြစ်စေမည့် စကားလုံးကို ရွေးပါ။"
+ },
+ "Choose the correct reading of the marked word.": {
+  "th": "เลือกคำอ่านที่ถูกต้องของคำที่ทำเครื่องหมายไว้",
+  "my": "အမှတ်အသားပြထားသော စကားလုံး၏ မှန်ကန်သည့် ဖတ်ပုံကို ရွေးပါ။"
+ },
+ "Choose the option that best completes the conversation.": {
+  "th": "เลือกคำตอบที่เติมบทสนทนาได้เหมาะสมที่สุด",
+  "my": "စကားပြောခန်းကို အပြည့်စုံဆုံး ဖြစ်စေမည့် အဖြေကို ရွေးပါ။"
+ },
+ "You will hear two people talking about a picnic.": {
+  "th": "คุณจะได้ฟังคนสองคนคุยกันเรื่องการไปปิกนิก",
+  "my": "ပျော်ပွဲစားထွက်မည့်အကြောင်း လူနှစ်ယောက် ပြောနေသည်ကို နားထောင်ရပါမည်။"
+ },
+ "Listen and choose the correct picture.": {
+  "th": "ฟังแล้วเลือกภาพที่ถูกต้อง",
+  "my": "နားထောင်ပြီး မှန်ကန်သော ပုံကို ရွေးပါ။"
+ },
+ "You will hear two people deciding where to meet.": {
+  "th": "คุณจะได้ฟังคนสองคนคุยกันว่าจะนัดเจอกันที่ไหน",
+  "my": "ဘယ်နေရာမှာ တွေ့ကြမလဲဆိုတာ လူနှစ်ယောက် ဆွေးနွေးနေသည်ကို နားထောင်ရပါမည်။"
+ },
+ "You will hear two people preparing a room for guests.": {
+  "th": "คุณจะได้ฟังคนสองคนเตรียมห้องสำหรับแขก",
+  "my": "ဧည့်သည်များအတွက် အခန်းပြင်ဆင်နေသည့် လူနှစ်ယောက်၏ စကားပြောခန်းကို နားထောင်ရပါမည်။"
+ },
+ "You will hear a customer and a shop assistant.": {
+  "th": "คุณจะได้ฟังบทสนทนาระหว่างลูกค้ากับพนักงานร้าน",
+  "my": "ဖောက်သည်တစ်ဦးနှင့် ဆိုင်ဝန်ထမ်းတစ်ဦးတို့၏ စကားပြောခန်းကို နားထောင်ရပါမည်။"
+ },
+ "You will hear a customer ordering a drink.": {
+  "th": "คุณจะได้ฟังลูกค้าสั่งเครื่องดื่ม",
+  "my": "ဖောက်သည်တစ်ဦး သောက်စရာမှာယူနေသည်ကို နားထောင်ရပါမည်။"
+ },
+ "You will hear a conversation at a library.": {
+  "th": "คุณจะได้ฟังบทสนทนาที่ห้องสมุด",
+  "my": "စာကြည့်တိုက်ထဲက စကားပြောခန်းတစ်ခုကို နားထောင်ရပါမည်။"
+ },
+ "You will hear an announcement at a bus terminal. Answer both questions.": {
+  "th": "คุณจะได้ฟังประกาศที่สถานีขนส่งรถโดยสาร ตอบคำถามทั้งสองข้อ",
+  "my": "ဘတ်စ်ကားဂိတ်မှ ကြေညာချက်တစ်ခုကို နားထောင်ရပါမည်။ မေးခွန်းနှစ်ခုလုံးကို ဖြေပါ။"
+ },
+ "You will hear a swimming pool announcement. Answer both questions.": {
+  "th": "คุณจะได้ฟังประกาศที่สระว่ายน้ำ ตอบคำถามทั้งสองข้อ",
+  "my": "ရေကူးကန်မှ ကြေညာချက်တစ်ခုကို နားထောင်ရပါမည်။ မေးခွန်းနှစ်ခုလုံးကို ဖြေပါ။"
+ },
+ "Read the text and answer the questions.": {
+  "th": "อ่านข้อความแล้วตอบคำถาม",
+  "my": "စာကိုဖတ်ပြီး မေးခွန်းများကို ဖြေပါ။"
+ },
+ "Look at the information and answer the questions.": {
+  "th": "ดูข้อมูลแล้วตอบคำถาม",
+  "my": "အချက်အလက်များကို ကြည့်ပြီး မေးခွန်းများကို ဖြေပါ။"
+ },
+ "What will the woman bring to the picnic?": {
+  "th": "ผู้หญิงจะนำอะไรไปปิกนิก",
+  "my": "အမျိုးသမီးက ပျော်ပွဲစားကို ဘာယူလာမလဲ။"
+ },
+ "What time will they meet tomorrow?": {
+  "th": "พรุ่งนี้ทั้งสองคนจะเจอกันกี่โมง",
+  "my": "မနက်ဖြန် သူတို့ ဘယ်နှနာရီမှာ တွေ့ကြမလဲ။"
+ },
+ "Where will they meet tomorrow?": {
+  "th": "พรุ่งนี้ทั้งสองคนจะเจอกันที่ไหน",
+  "my": "မနက်ဖြန် သူတို့ ဘယ်နေရာမှာ တွေ့ကြမလဲ။"
+ },
+ "What will the man do before the guests arrive?": {
+  "th": "ผู้ชายจะทำอะไรก่อนแขกมาถึง",
+  "my": "ဧည့်သည်များ မရောက်ခင် အမျိုးသားက ဘာလုပ်မလဲ။"
+ },
+ "Which bag will the customer buy?": {
+  "th": "ลูกค้าจะซื้อกระเป๋าใบไหน",
+  "my": "ဖောက်သည်က ဘယ်အိတ်ကို ဝယ်မလဲ။"
+ },
+ "How many rolls does the customer ask for?": {
+  "th": "ลูกค้าขอขนมปังกี่ชิ้น",
+  "my": "ဖောက်သည်က ပေါင်မုန့် ဘယ်နှလုံး တောင်းပါသလဲ။"
+ },
+ "What will the customer drink?": {
+  "th": "ลูกค้าจะดื่มอะไร",
+  "my": "ဖောက်သည်က ဘာသောက်မလဲ။"
+ },
+ "Where should the visitor return the book?": {
+  "th": "ผู้ใช้ห้องสมุดควรคืนหนังสือที่ไหน",
+  "my": "စာကြည့်တိုက်သို့ လာသူက စာအုပ်ကို ဘယ်နေရာမှာ ပြန်အပ်ရမလဲ။"
+ },
+ "Which bus bay should passengers go to?": {
+  "th": "ผู้โดยสารควรไปที่ช่องจอดรถโดยสารหมายเลขเท่าไร",
+  "my": "ခရီးသည်တွေ ဘတ်စ်ကားတက်ရမည့် ဘယ်နံပါတ်ဂိတ်ကို သွားရမလဲ။"
+ },
+ "What should passengers have in their hands while waiting?": {
+  "th": "ระหว่างรอ ผู้โดยสารควรถืออะไรไว้ในมือ",
+  "my": "စောင့်နေစဉ် ခရီးသည်တွေ လက်ထဲမှာ ဘာကိုင်ထားရမလဲ။"
+ },
+ "Where should swimmers return the locker key?": {
+  "th": "ผู้ใช้สระว่ายน้ำควรคืนกุญแจล็อกเกอร์ที่ไหน",
+  "my": "ရေကူးသူတွေ ပစ္စည်းသိမ်းဗီရိုသော့ကို ဘယ်နေရာမှာ ပြန်အပ်ရမလဲ။"
+ },
+ "What time will the swimming pool close today?": {
+  "th": "วันนี้สระว่ายน้ำจะปิดกี่โมง",
+  "my": "ဒီနေ့ ရေကူးကန် ဘယ်နှနာရီမှာ ပိတ်မလဲ။"
+ }
+};
+function guide(english,indonesian,lang){
+ return lang==='id'?indonesian||english:localizedGuidance[english]?.[lang]||english;
+}
 function readUiLanguage(){try{const l=localStorage.getItem(uiLanguageKey);return Object.hasOwn(uiNames,l)?l:'id'}catch{return 'id'}}
 let introLanguage=readUiLanguage();
 function intro(){
@@ -56,15 +173,16 @@ function prompt(x){if(x.svg)return '<div class="illustration">'+x.svg+'</div>';i
 function exam(){
  const x=screen(), s=state.s, i=state.i, listen=s===2, count=x.items.length, first=qno(0)+1, last=i===active().length-1;
  // Keep an attempt's instruction language on reload. Older attempts use the saved display preference.
- const indonesian=(state.language??introLanguage)==='id';
- const primary=indonesian?'id':'en', secondary=indonesian?'en':'id';
+ const selected=state.language??introLanguage;
+ const localized=['id','th','my'].includes(selected);
+ const primary=localized?selected:'en', secondary=localized?'en':'id';
  const total=n(data[state.mode]);
  const ranges=count===1?first:(first+'–'+(first+count-1));
  const status=active().map((block,k)=>{const start=before(s,k),span=block.items.length,done=state.a.slice(start,start+span).filter(y=>y!==null).length;return btn(String(start+1)+(span>1?'–'+(start+span):''),'go:'+k,(done===span?'done ':'')+(state.flags.includes(start)?'flagged':''),'aria-label="Soal '+(start+1)+(span>1?' sampai '+(start+span):'')+', '+(done===span?'lengkap':done?'sebagian dijawab':'belum dijawab')+'" '+(k===i?'aria-current="step"':''))}).join('');
- return '<section class="panel"><div class="row topline"><div><div class="kicker">'+h(catalog[state.mode].short)+' · Bagian '+(s+1)+' dari 4</div>'+title(names[s])+'<p class="sub">Soal '+ranges+' dari '+total+'</p></div>'+btn(indonesian?'English':'Bahasa Indonesia','lang','','aria-expanded="'+translation+'" aria-controls="translation"')+'</div>'+
- '<p lang="'+primary+'" class="instruction">'+h(x[primary]||x.en)+'</p><p lang="'+secondary+'" id="translation" class="trans" '+(translation?'':'hidden')+'>'+h(x[secondary])+'</p>'+
+ return '<section class="panel"><div class="row topline"><div><div class="kicker">'+h(catalog[state.mode].short)+' · Bagian '+(s+1)+' dari 4</div>'+title(names[s])+'<p class="sub">Soal '+ranges+' dari '+total+'</p></div>'+btn(uiNames[secondary],'lang','','aria-expanded="'+translation+'" aria-controls="translation"')+'</div>'+
+ '<p lang="'+primary+'" class="instruction">'+h(guide(x.en,x.id,primary))+'</p><p lang="'+secondary+'" id="translation" class="trans" '+(translation?'':'hidden')+'>'+h(guide(x.en,x.id,secondary))+'</p>'+
  (listen?audioBox(x):prompt(x))+
- x.items.map((q,j)=>'<div class="subitem" role="group" aria-label="Soal '+(first+j)+'">'+(q.q?'<h3 lang="'+(listen?primary:'ja')+'">'+(count>1?(first+j)+'. ':'')+marked(listen&&indonesian?q.id||q.q:q.q)+'</h3>':'')+(listen&&q.id?'<p lang="'+secondary+'" class="trans question-translation" '+(translation?'':'hidden')+'>'+h(indonesian?q.q:q.id)+'</p>':'')+'<div class="options '+(q.visuals?'visual-options':'')+'">'+q.a.map((a,k)=>choice({...q,_j:j},k,a)).join('')+'</div></div>').join('')+
+ x.items.map((q,j)=>'<div class="subitem" role="group" aria-label="Soal '+(first+j)+'">'+(q.q?'<h3 lang="'+(listen?primary:'ja')+'">'+(count>1?(first+j)+'. ':'')+marked(listen?guide(q.q,q.id,primary):q.q)+'</h3>':'')+(listen&&q.id?'<p lang="'+secondary+'" class="trans question-translation" '+(translation?'':'hidden')+'>'+h(guide(q.q,q.id,secondary))+'</p>':'')+'<div class="options '+(q.visuals?'visual-options':'')+'">'+q.a.map((a,k)=>choice({...q,_j:j},k,a)).join('')+'</div></div>').join('')+
  '<div class="row navbox"><div class="buttons">'+(listen?'':btn('Sebelumnya','go:'+(i-1),'',i===0?'disabled':''))+(!last?btn('Berikutnya','go:'+(i+1),'primary'):'')+'</div>'+(!listen||last?btn(s===3?'Akhiri ujian':'Selesaikan bagian','advance',last?'primary':''):'')+'</div>'+
  (listen?'<p class="sub">Setelah melanjutkan, layar Menyimak ini tidak bisa dibuka lagi.</p>':'<div class="map">'+btn(state.flags.includes(qno(0))?'Hapus tanda tinjau':'Tandai untuk ditinjau','flag',state.flags.includes(qno(0))?'flagged':'','aria-pressed="'+state.flags.includes(qno(0))+'"')+'<p class="sub">Navigasi soal bagian ini</p><div class="qnav">'+status+'</div></div>')+'</section>';
 }
