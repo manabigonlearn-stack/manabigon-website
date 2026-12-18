@@ -23,6 +23,29 @@
     if (!deck) continue;
     const host = document.createElement('div');
     trigger.after(host);
+    // The PM exam header also links to the separate, sign-in protected short practice.
+    if (trigger.dataset.kosakata === 'pm' && trigger.closest('.exam-intro') &&
+        document.documentElement.classList.contains('exam-premium')) {
+      const link = document.createElement('a');
+      link.href = '/simulasi-cbt-tg2-pm-10.html';
+      link.className = 'btn outline';
+      link.setAttribute('translate', 'no');
+      link.style.cssText = 'margin-block-start:.6rem;max-width:100%;white-space:normal;text-align:center';
+      const captions = {
+        id: 'Simulasi Premium · 10 soal · 14 menit',
+        en: 'Premium practice · 10 questions · 14 minutes',
+        ja: 'Premium 模擬試験 · 全10問 · 14分',
+        my: 'Premium လေ့ကျင့်စာမေးပွဲ · မေးခွန်း 10 ခု · 14 မိနစ်',
+        th: 'แบบทดสอบ Premium · 10 ข้อ · 14 นาที'
+      };
+      const refresh = () => {
+        const lang = document.documentElement.lang;
+        link.textContent = Object.hasOwn(captions, lang) ? captions[lang] : captions.id;
+      };
+      refresh();
+      document.addEventListener('mb-language-change', refresh);
+      host.after(link);
+    }
     const root = host.attachShadow({mode:'open'});
     root.innerHTML = `<style>
       [hidden] {display:none!important}
