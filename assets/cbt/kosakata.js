@@ -32,11 +32,11 @@
       link.setAttribute('translate', 'no');
       link.style.cssText = 'margin-block-start:.6rem;max-width:100%;white-space:normal;text-align:center';
       const captions = {
-        id: '10 simulasi Premium · 10 soal · 14 menit',
-        en: '10 Premium tests · 10 questions · 14 min',
-        ja: 'Premium 模擬試験 · 全10回・各10問・14分',
-        my: 'Premium 10 စုံ · မေးခွန်း 10 ခု · 14 မိနစ်',
-        th: 'แบบทดสอบ Premium 10 ชุด · 10 ข้อ · 14 นาที'
+        id: '25 simulasi Premium · 10 soal · 14 menit',
+        en: '25 Premium tests · 10 questions · 14 min',
+        ja: 'Premium 模擬試験 · 全25回・各10問・14分',
+        my: 'Premium 25 စုံ · မေးခွန်း 10 ခု · 14 မိနစ်',
+        th: 'แบบทดสอบ Premium 25 ชุด · 10 ข้อ · 14 นาที'
       };
       const refresh = () => {
         const lang = document.documentElement.lang;
