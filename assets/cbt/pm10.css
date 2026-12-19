@@ -287,3 +287,23 @@ html[lang=my] .setRow small{line-height:1.8}
  .catalogGrid{row-gap:10px}
  .setRow{padding-block:9px;min-height:clamp(68px,9.5svh,82px)}
 }
+
+/* Select a range without losing sight of the overall progress. */
+.rangePicker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.rangePicker button{display:flex;justify-content:center;align-items:center;gap:8px;border-radius:11px;border:1px solid var(--border);background:var(--paper);color:var(--navy);min-height:44px;font-variant-numeric:tabular-nums;font-size:1rem}
+.rangePicker button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white}
+.rangePicker button svg{width:1.05em;height:1.05em}
+.rangePicker button[aria-pressed=false] .lucide-clock-3{color:#945708}
+.rangePicker button[aria-pressed=false] .lucide-circle-check{color:var(--green)}
+@media(hover:hover){.rangePicker button[aria-pressed=false]:hover{border-color:#768fa8;background:#f4f8fb}}
+@media(max-width:440px){
+ .rangePicker{gap:5px;margin-bottom:12px}
+ .rangePicker button{font-size:.9rem;gap:4px}
+ .catalogTotal{flex-wrap:wrap;gap:3px 8px}
+}
+@media(min-width:960px) and (max-height:880px){
+ .rangePicker{margin-bottom:10px}
+ .catalogTrack{margin-bottom:10px}
+ .seriesPage{margin-top:14px}
+ .catalogGrid{row-gap:8px}
+}

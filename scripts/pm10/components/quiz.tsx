@@ -9,6 +9,7 @@ type Snapshot={state:string;simulation?:number;sets?:Entry[];access_type?:'paid'
 type Payload=Record<string,unknown>;
 export type Connection={run:(action:string,data?:Payload)=>Promise<Snapshot>;onLogout?:(cb:()=>void)=>()=>void};
 const letters='ABCD';
+const testCount=25, groupSize=10;
 function timeText(t:number){return [Math.floor(t/60),t%60].map(n=>String(n).padStart(2,'0')).join(':')}
 const tally=(a:number[])=>a.filter(Boolean).length;
 const code=(i:number)=>String(i+1).padStart(2,'0');
@@ -17,8 +18,14 @@ const full=home+'simulasi-cbt-tg2-pm.html?mode=premium';
 function Illustration({q,alt}:{q:Item,alt:string}){
  return q.pic?<img className="figure" src={q.pic} alt={alt}/>:null
 }
-function Catalog({data,busy,lang,open,refresh}:{data:Snapshot,busy:boolean,lang:Lang,open:(n:number)=>void,refresh:()=>void}){
+function Catalog({data,busy,lang,open,refresh,preferred}:{data:Snapshot,busy:boolean,lang:Lang,open:(n:number)=>void,refresh:()=>void,preferred:number}){
  const t=translator(lang),sets=data.sets!;
+ const groups=Array.from({length:Math.ceil(sets.length/groupSize)},(_,i)=>sets.slice(i*groupSize,(i+1)*groupSize));
+ const [page,setPage]=useState(()=>{
+  const target=sets.find(s=>s.simulation===preferred)??sets.find(s=>s.state==='paused')??sets.find(s=>s.state==='ready');
+  return target?Math.floor(sets.indexOf(target)/groupSize):0;
+ });
+ const current=Math.min(page,groups.length-1);
  const [now,setNow]=useState(data.server!);
  const refreshed=useRef(false);
  useEffect(()=>{
@@ -41,10 +48,21 @@ function Catalog({data,busy,lang,open,refresh}:{data:Snapshot,busy:boolean,lang:
    <h1>{t('choose')}</h1>
    <p>TG2 PM · {t('each')}</p>
   </div>
-  <div className="catalogTotal"><b>{t('series')}</b><span>{t('finishedCount',finished)}</span></div>
-  <div className="catalogTrack"><i style={{width:(finished*10)+'%'}}/></div>
-  <div className="catalogGrid">
-  {sets.map(s=>{
+  <div className="catalogTotal"><b>{t('series',sets.length)}</b><span>{t('finishedCount',finished,sets.length)}</span></div>
+  <div className="catalogTrack"><i style={{width:(sets.length?finished*100/sets.length:0)+'%'}}/></div>
+  {groups.length>1&&<div className="rangePicker" role="group" aria-label={t('allTests')}>
+   {groups.map((group,i)=>{
+    const range=code(group[0].simulation-1)+'–'+code(group[group.length-1].simulation-1);
+    const paused=group.some(s=>s.state==='paused'),done=group.every(s=>s.state==='result');
+    const label=t('testName',range)+(paused?' · '+t('continueTest'):done?' · '+t('done'):'');
+    return <button type="button" key={range} aria-controls="testCards" aria-pressed={i===current}
+     aria-label={label} title={label} disabled={busy} onClick={()=>setPage(i)}>
+     {paused?<Clock3/>:done?<CircleCheck/>:null}{range}
+    </button>
+   })}
+  </div>}
+  <div className="catalogGrid" id="testCards">
+  {groups[current]?.map(s=>{
    const done=s.state==='result',running=s.state==='paused';
    return <button key={s.simulation} className={'setRow '+s.state} disabled={busy||s.state==='unavailable'} onClick={()=>open(s.simulation)}>
     <span className="setIcon">{done?<CircleCheck/>:running?<Clock3/>:<FileText/>}</span>
@@ -104,13 +122,17 @@ export default function Quiz({connection:api}:{connection:Connection}){
  const phase=data.state, active=phase==='exam',review=phase==='result',catalog=phase==='catalog';
  const bar=useRef<HTMLDivElement>(null),list=useRef<HTMLDivElement>(null),panel=useRef<HTMLElement>(null);
  const selectedCard=useRef<{index:number;scrollY:number}|null>(null);
+ const preferredTest=useRef(0);
  const gen=useRef(0), queued=useRef(Promise.resolve()), version=useRef(0),values=useRef<number[]>([]), deadline=useRef(0);
  const locked=useRef(false), last=useRef('catalog'), timerExpired=useRef(false);
  const saveError=useRef(false);
  function change(newData:Snapshot){
   saveError.current=false;
   const url=new URL(location.href);
-  if(newData.simulation)url.searchParams.set('sim',String(newData.simulation));
+  if(newData.simulation){
+   preferredTest.current=newData.simulation;
+   url.searchParams.set('sim',String(newData.simulation));
+  }
   else url.searchParams.delete('sim');
   if(url.href!==location.href)history.replaceState(null,'',url.href);
   gen.current++; queued.current=Promise.resolve();setModal('');setError('');setSave('');setData(newData);
@@ -138,6 +160,7 @@ export default function Quiz({connection:api}:{connection:Connection}){
    if(action==='catalog'&&active&&saveError.current){setError('network');return}
    if(ticket!==gen.current)return;
    const params=action==='submit'?{answers:values.current,version:version.current}:args;
+   if(action==='logout')preferredTest.current=0;
    const r=await api.run(action,{simulation:data.simulation??1,...params,attempt:data.attempt});
    if(ticket!==gen.current)return;
    if(r.state==='invalidLogin'){setError('invalid');return}
@@ -150,7 +173,10 @@ export default function Quiz({connection:api}:{connection:Connection}){
  }
  useEffect(()=>{
    const initial=Number(new URLSearchParams(location.search).get('sim'));
-   if(Number.isInteger(initial)&&initial>=1&&initial<=10)void run('status',{simulation:initial});
+   if(Number.isInteger(initial)&&initial>=1&&initial<=testCount){
+    preferredTest.current=initial;
+    void run('status',{simulation:initial});
+   }
    else void run('catalog');
    const off=api.onLogout?.(()=>{change({state:'guest'})});
    return ()=>{off?.()};
@@ -285,14 +311,14 @@ export default function Quiz({connection:api}:{connection:Connection}){
  {loggedIn&&<button className="textbtn quit" aria-label={t('logout')} disabled={busy} onClick={()=>active?setModal('exit'):void run('logout')}><LogOut/><span>{t('logout')}</span></button>}</div></div></header>
  <main className={active?'taking':review?'report':catalog?'seriesPage':'welcome'}>
  {error&&<div className="error" role="alert">{t(error)} {error==='network'&&last.current!=='login'&&<button onClick={()=>active&&saveError.current?persist():void run(last.current==='logout'?'logout':active&&left&&last.current==='submit'?'submit':active?'resume':'catalog')} disabled={busy}>{t('again')}</button>}</div>}
- {catalog&&<Catalog data={data} lang={lang} busy={busy} open={simulation=>void run('status',{simulation})} refresh={()=>void run('catalog')}/>}
+ {catalog&&<Catalog data={data} lang={lang} preferred={preferredTest.current} busy={busy} open={simulation=>void run('status',{simulation})} refresh={()=>void run('catalog')}/>}
  {data.simulation&&loggedIn&&<div className="seriesNav">
  <button type="button" className="textbtn" disabled={busy} onClick={()=>active?setModal('catalog'):void run('catalog')}><ArrowLeft/>{t('allTests')}</button>
  <strong>{t('testName',code(data.simulation-1))}</strong>
  </div>}
  {!active&&!review&&!catalog&&<section className="hero">
  <div className="cover">
- <span className="eyebrow"><span className="sun"/>{data.simulation?'Tokutei Ginou 2':t('series')}</span>
+ <span className="eyebrow"><span className="sun"/>{data.simulation?'Tokutei Ginou 2':t('series',testCount)}</span>
  <h1>{t('title')}<br/>TG2 PM</h1><p>{t('field')}</p>
  <div className="metrics"><span><FileText/>{t('questions')}</span><span><Clock3/>{t('minutes')}</span></div>
  </div>

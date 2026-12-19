@@ -7,12 +7,12 @@ export function currentLanguage():Lang{
  return 'id';
 }
 const copy={
-  series:["10 simulasi","10 practice tests","模擬試験 全10回","လေ့ကျင့်စာမေးပွဲ 10 စုံ","แบบทดสอบ 10 ชุด"],
+  series:["{n} simulasi","{n} practice tests","模擬試験 全{n}回","လေ့ကျင့်စာမေးပွဲ {n} စုံ","แบบทดสอบ {n} ชุด"],
   each:["Masing-masing 10 soal dalam 14 menit.","10 questions in 14 minutes per test.","各回10問、制限時間14分です。","တစ်စုံလျှင် မေးခွန်း 10 ခု၊ အချိန် 14 မိနစ်။","แต่ละชุดมี 10 ข้อ ใช้เวลา 14 นาที"],
   choose:["Pilih simulasi","Choose a practice test","模擬試験を選択","လေ့ကျင့်စာမေးပွဲ ရွေးပါ","เลือกชุดข้อสอบ"],
   testName:["Simulasi {n}","Practice test {n}","模擬試験 {n}","လေ့ကျင့်စာမေးပွဲ {n}","ชุดที่ {n}"],
   allTests:["Daftar simulasi","All practice tests","模擬試験一覧","စာမေးပွဲစာရင်း","รายการชุดข้อสอบ"],
-  finishedCount:["{n} dari 10 selesai","{n} of 10 completed","10回中{n}回完了","10 စုံအနက် {n} စုံ ပြီးပါပြီ","ทำเสร็จ {n} จาก 10 ชุด"],
+  finishedCount:["{n} dari {total} selesai","{n} of {total} completed","{total}回中{n}回完了","{total} စုံအနက် {n} စုံ ပြီးပါပြီ","ทำเสร็จ {n} จาก {total} ชุด"],
   fresh:["Belum dimulai","Not started","未受験","မစရသေးပါ","ยังไม่เริ่ม"],
   openResult:["Lihat hasil","Results","結果を見る","ရလဒ်ကြည့်ရန်","ดูผล"],
   continueTest:["Lanjutkan","Resume","再開","ဆက်ဖြေရန်","ทำต่อ"],
@@ -108,5 +108,5 @@ const copy={
 export type Label=keyof typeof copy;
 export function translator(lang:Lang){
  const pos=languages.indexOf(lang);
- return (name:Label,n?:string|number)=>copy[name][pos].replace('{n}',String(n??''));
+ return (name:Label,n?:string|number,total?:number)=>copy[name][pos].replace('{n}',String(n??'')).replace('{total}',String(total??''));
 }
