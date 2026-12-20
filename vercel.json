@@ -29,6 +29,11 @@
         }
       ],
       "statusCode": 301
+    },
+    {
+      "source": "/store.html",
+      "destination": "/tg2-pengolahan-makanan.html",
+      "permanent": false
     }
   ]
 }
