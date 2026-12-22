@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Layanan darat dan pemeliharaan pesawat",
+    "cards": [
+      {
+        "word": "航空機",
+        "kana": "こうくうき",
+        "romaji": "kōkūki",
+        "id": "pesawat udara",
+        "en": "aircraft",
+        "ja": "空を飛行する機体",
+        "my": "လေထဲတွင် ပျံသန်းသော ယာဉ်",
+        "th": "อากาศยาน"
+      },
+      {
+        "word": "機体",
+        "kana": "きたい",
+        "romaji": "kitai",
+        "id": "badan atau struktur pesawat",
+        "en": "airframe",
+        "ja": "航空機の本体となる構造",
+        "my": "လေယာဉ်၏ အဓိကကိုယ်ထည်ဖွဲ့စည်းပုံ",
+        "th": "โครงสร้างตัวอากาศยาน"
+      },
+      {
+        "word": "滑走路",
+        "kana": "かっそうろ",
+        "romaji": "kassōro",
+        "id": "landasan pacu",
+        "en": "runway",
+        "ja": "航空機が離陸や着陸に使う場所",
+        "my": "လေယာဉ် အတက်အဆင်း ပြုလုပ်သည့် ပြေးလမ်း",
+        "th": "ทางวิ่งขึ้นลงอากาศยาน"
+      },
+      {
+        "word": "誘導路",
+        "kana": "ゆうどうろ",
+        "romaji": "yūdōro",
+        "id": "jalur taksi pesawat",
+        "en": "taxiway",
+        "ja": "航空機が地上を移動するための通路",
+        "my": "လေယာဉ် မြေပြင်တွင် ရွေ့လျားရာ လမ်း",
+        "th": "ทางขับอากาศยาน"
+      },
+      {
+        "word": "駐機場",
+        "kana": "ちゅうきじょう",
+        "romaji": "chūkijō",
+        "id": "area parkir pesawat",
+        "en": "aircraft parking area",
+        "ja": "航空機を駐機させる場所",
+        "my": "လေယာဉ် ရပ်နားသည့် နေရာ",
+        "th": "ลานจอดอากาศยาน"
+      },
+      {
+        "word": "地上支援",
+        "kana": "ちじょうしえん",
+        "romaji": "chijō shien",
+        "id": "dukungan operasional darat",
+        "en": "ground support",
+        "ja": "航空機の地上運用を支援する業務",
+        "my": "လေယာဉ် မြေပြင်လုပ်ငန်းများကို အထောက်အပံ့ပေးခြင်း",
+        "th": "งานสนับสนุนอากาศยานภาคพื้น"
+      },
+      {
+        "word": "マーシャリング",
+        "kana": "まーしゃりんぐ",
+        "romaji": "māsharingu",
+        "id": "pemanduan pesawat di darat dengan isyarat",
+        "en": "aircraft marshalling",
+        "ja": "合図で地上の航空機を誘導すること",
+        "my": "အချက်ပြ၍ မြေပြင်လေယာဉ်ကို လမ်းညွှန်ခြင်း",
+        "th": "การให้สัญญาณนำอากาศยานภาคพื้น"
+      },
+      {
+        "word": "プッシュバック",
+        "kana": "ぷっしゅばっく",
+        "romaji": "pusshubakku",
+        "id": "pendorongan pesawat mundur dari tempat parkir",
+        "en": "aircraft pushback",
+        "ja": "駐機位置から航空機を後方へ移動させること",
+        "my": "ရပ်နားနေရာမှ လေယာဉ်ကို နောက်သို့ ရွှေ့ခြင်း",
+        "th": "การดันอากาศยานถอยออกจากหลุมจอด"
+      },
+      {
+        "word": "牽引車",
+        "kana": "けんいんしゃ",
+        "romaji": "ken'insha",
+        "id": "kendaraan penarik",
+        "en": "towing tractor",
+        "ja": "航空機や台車などを引いて移動させる車両",
+        "my": "လေယာဉ် သို့မဟုတ် တွန်းလှည်းကို ဆွဲယူသည့် ယာဉ်",
+        "th": "รถลากจูง"
+      },
+      {
+        "word": "輪止め",
+        "kana": "わどめ",
+        "romaji": "wadome",
+        "id": "ganjal roda",
+        "en": "wheel chock",
+        "ja": "車輪が動かないように置く止め具",
+        "my": "ဘီး မရွေ့စေရန် ထားသည့် တုံး",
+        "th": "ลิ่มหนุนล้อ"
+      },
+      {
+        "word": "手荷物",
+        "kana": "てにもつ",
+        "romaji": "tenimotsu",
+        "id": "bagasi bawaan penumpang",
+        "en": "passenger baggage",
+        "ja": "旅客が持ち運ぶ荷物",
+        "my": "ခရီးသည်၏ အထုပ်အပိုး",
+        "th": "สัมภาระผู้โดยสาร"
+      },
+      {
+        "word": "受託手荷物",
+        "kana": "じゅたくてにもつ",
+        "romaji": "jutaku tenimotsu",
+        "id": "bagasi tercatat",
+        "en": "checked baggage",
+        "ja": "航空会社が預かって輸送する旅客の荷物",
+        "my": "လေကြောင်းလိုင်းသို့ အပ်နှံပို့ဆောင်သော ခရီးသည်အထုပ်အပိုး",
+        "th": "สัมภาระที่โหลดใต้ท้องเครื่อง"
+      },
+      {
+        "word": "貨物室",
+        "kana": "かもつしつ",
+        "romaji": "kamotsushitsu",
+        "id": "ruang kargo pesawat",
+        "en": "aircraft cargo hold",
+        "ja": "航空機内で貨物などを収納する場所",
+        "my": "လေယာဉ်အတွင်း ကုန်ပစ္စည်း ထည့်သွင်းရာ ခန်း",
+        "th": "ห้องเก็บสินค้าบนอากาศยาน"
+      },
+      {
+        "word": "搭載",
+        "kana": "とうさい",
+        "romaji": "tōsai",
+        "id": "pemuatan ke pesawat",
+        "en": "loading onto aircraft",
+        "ja": "貨物や機器などを航空機に載せること",
+        "my": "လေယာဉ်ပေါ်သို့ ကုန်ပစ္စည်း သို့မဟုတ် ကိရိယာ တင်ခြင်း",
+        "th": "การบรรทุกสินค้าหรืออุปกรณ์ขึ้นอากาศยาน"
+      },
+      {
+        "word": "取り卸し",
+        "kana": "とりおろし",
+        "romaji": "torioroshi",
+        "id": "pembongkaran muatan pesawat",
+        "en": "unloading from aircraft",
+        "ja": "積んだ貨物などを機内から降ろすこと",
+        "my": "လေယာဉ်မှ တင်ထားသည့် ကုန်ပစ္စည်း ချခြင်း",
+        "th": "การขนสินค้าลงจากอากาศยาน"
+      },
+      {
+        "word": "ベルトローダー",
+        "kana": "べるとろーだー",
+        "romaji": "beruto rōdā",
+        "id": "alat konveyor pemuat bagasi",
+        "en": "belt loader",
+        "ja": "ベルトで荷物を航空機に積み降ろしする機材",
+        "my": "ခါးပတ်စက်ဖြင့် လေယာဉ်မှ အထုပ်အပိုး တင်ချသည့် ကိရိယာ",
+        "th": "รถสายพานขนถ่ายสัมภาระ"
+      },
+      {
+        "word": "異物",
+        "kana": "いぶつ",
+        "romaji": "ibutsu",
+        "id": "benda asing di area kerja",
+        "en": "foreign object",
+        "ja": "作業場所に本来あるべきでない物",
+        "my": "လုပ်ငန်းခွင်တွင် ရှိမနေသင့်သော ပြင်ပပစ္စည်း",
+        "th": "สิ่งแปลกปลอมในพื้นที่ปฏิบัติงาน"
+      },
+      {
+        "word": "整備",
+        "kana": "せいび",
+        "romaji": "seibi",
+        "id": "pemeliharaan pesawat",
+        "en": "aircraft maintenance",
+        "ja": "航空機を適切な状態に保つための作業",
+        "my": "လေယာဉ်ကို သင့်တော်သော အခြေအနေတွင် ထိန်းသိမ်းသည့် အလုပ်",
+        "th": "การซ่อมบำรุงอากาศยาน"
+      },
+      {
+        "word": "目視点検",
+        "kana": "もくしてんけん",
+        "romaji": "mokushi tenken",
+        "id": "pemeriksaan visual",
+        "en": "visual inspection",
+        "ja": "目で見て状態を確認する点検",
+        "my": "မျက်စိဖြင့် ကြည့်ရှုစစ်ဆေးခြင်း",
+        "th": "การตรวจสอบด้วยสายตา"
+      },
+      {
+        "word": "締結",
+        "kana": "ていけつ",
+        "romaji": "teiketsu",
+        "id": "pengencangan sambungan mekanis",
+        "en": "mechanical fastening",
+        "ja": "部品をボルトなどで結合すること",
+        "my": "ဘောလ် စသည့် အရာဖြင့် အစိတ်အပိုင်းများ ချိတ်ဆက်ခြင်း",
+        "th": "การยึดชิ้นส่วนด้วยสลักเกลียวหรืออุปกรณ์ยึด"
+      },
+      {
+        "word": "締付けトルク",
+        "kana": "しめつけとるく",
+        "romaji": "shimetsuke toruku",
+        "id": "torsi pengencangan",
+        "en": "tightening torque",
+        "ja": "ボルトなどを締め付ける回転力のモーメント",
+        "my": "ဘောလ်များကို တင်းကျပ်စေသည့် လှည့်အားမိုမင့်",
+        "th": "แรงบิดที่ใช้ขันยึด"
+      },
+      {
+        "word": "電気計測",
+        "kana": "でんきけいそく",
+        "romaji": "denki keisoku",
+        "id": "pengukuran listrik",
+        "en": "electrical measurement",
+        "ja": "電圧や電流などを測定すること",
+        "my": "လျှပ်စစ်ဗို့အားနှင့် လျှပ်စီးကြောင်း စသည့် အရာများ တိုင်းတာခြင်း",
+        "th": "การวัดค่าทางไฟฟ้า"
+      },
+      {
+        "word": "工具管理",
+        "kana": "こうぐかんり",
+        "romaji": "kōgu kanri",
+        "id": "pengelolaan alat kerja",
+        "en": "tool control",
+        "ja": "工具の所在や状態を把握すること",
+        "my": "ကိရိယာများ၏ တည်နေရာနှင့် အခြေအနေကို စီမံစစ်ဆေးခြင်း",
+        "th": "การควบคุมและตรวจนับเครื่องมือ"
+      },
+      {
+        "word": "作業記録",
+        "kana": "さぎょうきろく",
+        "romaji": "sagyō kiroku",
+        "id": "catatan pekerjaan",
+        "en": "work record",
+        "ja": "行った作業の内容を残した記録",
+        "my": "ဆောင်ရွက်ခဲ့သော အလုပ်အကြောင်း မှတ်တမ်း",
+        "th": "บันทึกการปฏิบัติงาน"
+      },
+      {
+        "word": "保護具",
+        "kana": "ほごぐ",
+        "romaji": "hogogu",
+        "id": "alat pelindung diri",
+        "en": "protective equipment",
+        "ja": "作業者の身体を危険から守るための用具",
+        "my": "အလုပ်သမားကို အန္တရာယ်မှ ကာကွယ်ပေးသည့် ပစ္စည်း",
+        "th": "อุปกรณ์ป้องกันผู้ปฏิบัติงาน"
+      }
+    ],
+    "titles": {
+      "id": "Layanan darat dan pemeliharaan pesawat",
+      "en": "Ground handling and aircraft maintenance",
+      "ja": "空港地上業務と航空機整備",
+      "my": "လေဆိပ်မြေပြင်လုပ်ငန်းနှင့် လေယာဉ်ထိန်းသိမ်းရေး",
+      "th": "งานภาคพื้นและการซ่อมบำรุงอากาศยาน"
+    }
+  }
+]

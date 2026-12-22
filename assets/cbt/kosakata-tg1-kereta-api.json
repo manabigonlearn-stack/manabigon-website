@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Operasi dan peralatan kereta api",
+    "cards": [
+      {
+        "word": "鉄道",
+        "kana": "てつどう",
+        "romaji": "tetsudō",
+        "id": "perkeretaapian",
+        "en": "railway",
+        "ja": "軌条上などを走る車両で旅客や貨物を運ぶ交通",
+        "my": "ရထားလမ်းပေါ်တွင် ခရီးသည်နှင့် ကုန်စည် ပို့ဆောင်ရေး",
+        "th": "การขนส่งทางรถไฟ"
+      },
+      {
+        "word": "駅係員",
+        "kana": "えきかかりいん",
+        "romaji": "eki kakariin",
+        "id": "petugas stasiun",
+        "en": "station attendant",
+        "ja": "駅で案内や旅客対応などを担当する人",
+        "my": "ဘူတာတွင် ခရီးသည် လမ်းညွှန်ဝန်ဆောင်သူ",
+        "th": "เจ้าหน้าที่สถานี"
+      },
+      {
+        "word": "車掌",
+        "kana": "しゃしょう",
+        "romaji": "shashō",
+        "id": "kondektur kereta",
+        "en": "train conductor",
+        "ja": "列車で乗客対応や運行に関する業務を行う人",
+        "my": "ရထားပေါ်တွင် ခရီးသည်နှင့် ပြေးဆွဲမှုဆိုင်ရာ တာဝန်ထမ်းဆောင်သူ",
+        "th": "พนักงานประจำขบวนรถไฟ"
+      },
+      {
+        "word": "運転士",
+        "kana": "うんてんし",
+        "romaji": "untenshi",
+        "id": "masinis",
+        "en": "train driver",
+        "ja": "列車などを運転する担当者",
+        "my": "ရထားမောင်းနှင်သူ",
+        "th": "พนักงานขับรถไฟ"
+      },
+      {
+        "word": "改札",
+        "kana": "かいさつ",
+        "romaji": "kaisatsu",
+        "id": "pemeriksaan tiket di gerbang",
+        "en": "ticket gate inspection",
+        "ja": "乗車券の確認を行うことやその場所",
+        "my": "ယာဉ်စီးလက်မှတ် စစ်ဆေးခြင်း သို့မဟုတ် စစ်ဆေးရာဂိတ်",
+        "th": "การตรวจตั๋วหรือประตูตรวจตั๋ว"
+      },
+      {
+        "word": "乗車券",
+        "kana": "じょうしゃけん",
+        "romaji": "jōshaken",
+        "id": "tiket perjalanan",
+        "en": "train ticket",
+        "ja": "列車に乗るための券",
+        "my": "ရထားစီးရန် လက်မှတ်",
+        "th": "ตั๋วโดยสารรถไฟ"
+      },
+      {
+        "word": "ホーム",
+        "kana": "ほーむ",
+        "romaji": "hōmu",
+        "id": "peron stasiun",
+        "en": "station platform",
+        "ja": "駅で乗客が列車に乗り降りする場所",
+        "my": "ဘူတာတွင် ရထားအတက်အဆင်း ပြုလုပ်သည့် စင်္ကြံ",
+        "th": "ชานชาลา"
+      },
+      {
+        "word": "列車",
+        "kana": "れっしゃ",
+        "romaji": "ressha",
+        "id": "rangkaian kereta",
+        "en": "train",
+        "ja": "鉄道を運行する車両または車両の編成",
+        "my": "ရထားလမ်းပေါ် ပြေးဆွဲသော ယာဉ် သို့မဟုတ် ယာဉ်တွဲများ",
+        "th": "ขบวนรถไฟ"
+      },
+      {
+        "word": "軌道",
+        "kana": "きどう",
+        "romaji": "kidō",
+        "id": "jalur rel kereta",
+        "en": "railway track",
+        "ja": "車両が走るためのレールなどの構造",
+        "my": "ရထားပြေးဆွဲရန် သံလမ်းနှင့် အဆောက်အဦများ",
+        "th": "โครงสร้างทางราง"
+      },
+      {
+        "word": "レール",
+        "kana": "れーる",
+        "romaji": "rēru",
+        "id": "batang rel",
+        "en": "rail",
+        "ja": "鉄道車両の車輪が走る鋼製の軌条",
+        "my": "ရထားဘီး ပြေးဆွဲသည့် သံမဏိလမ်းတန်း",
+        "th": "รางเหล็กสำหรับล้อรถไฟ"
+      },
+      {
+        "word": "まくらぎ",
+        "kana": "まくらぎ",
+        "romaji": "makuragi",
+        "id": "bantalan rel",
+        "en": "railway sleeper",
+        "ja": "レールを支え間隔を保つ部材",
+        "my": "သံလမ်းများကို ထောက်၍ အကွာအဝေး ထိန်းထားသော အစိတ်အပိုင်း",
+        "th": "หมอนรองรางรถไฟ"
+      },
+      {
+        "word": "道床",
+        "kana": "どうしょう",
+        "romaji": "dōshō",
+        "id": "lapisan penopang jalur rel",
+        "en": "track bed",
+        "ja": "まくらぎなどを支える軌道の基礎部分",
+        "my": "သံလမ်းအောက်ခံများကို ထောက်ထားသည့် လမ်းအခြေခံအပိုင်း",
+        "th": "ชั้นรองรับทางรถไฟ"
+      },
+      {
+        "word": "分岐器",
+        "kana": "ぶんきき",
+        "romaji": "bunkiki",
+        "id": "wesel atau perangkat percabangan rel",
+        "en": "railway turnout",
+        "ja": "列車を別の線路へ進ませるための設備",
+        "my": "ရထားကို အခြားသံလမ်းသို့ ပြောင်းပေးသည့် စနစ်",
+        "th": "ประแจรางรถไฟ"
+      },
+      {
+        "word": "踏切",
+        "kana": "ふみきり",
+        "romaji": "fumikiri",
+        "id": "perlintasan sebidang",
+        "en": "level crossing",
+        "ja": "道路と鉄道線路が同じ高さで交差する場所",
+        "my": "ကားလမ်းနှင့် ရထားလမ်း တစ်ပြင်တည်း ဖြတ်ဆုံရာနေရာ",
+        "th": "ทางข้ามทางรถไฟระดับเดียวกับถนน"
+      },
+      {
+        "word": "信号機",
+        "kana": "しんごうき",
+        "romaji": "shingōki",
+        "id": "sinyal kereta",
+        "en": "railway signal",
+        "ja": "列車の運行に必要な指示を示す装置",
+        "my": "ရထားပြေးဆွဲမှုအတွက် အချက်ပြပေးသည့် ကိရိယာ",
+        "th": "สัญญาณรถไฟ"
+      },
+      {
+        "word": "架線",
+        "kana": "かせん",
+        "romaji": "kasen",
+        "id": "kabel listrik atas kereta",
+        "en": "overhead line",
+        "ja": "鉄道車両に電力を供給するため上方に張った電線など",
+        "my": "ရထားသို့ လျှပ်စစ်ပေးရန် အပေါ်တွင် ဆွဲထားသော ကြိုး",
+        "th": "สายไฟเหนือทางรถไฟ"
+      },
+      {
+        "word": "パンタグラフ",
+        "kana": "ぱんたぐらふ",
+        "romaji": "pantagurafu",
+        "id": "pantograf pengumpul arus",
+        "en": "pantograph",
+        "ja": "架線から電力を受け取る車両上の装置",
+        "my": "အပေါ်လျှပ်စစ်ကြိုးမှ လျှပ်စစ်ရယူသည့် ရထားပေါ်ကိရိယာ",
+        "th": "แพนโทกราฟรับกระแสไฟจากสายเหนือราง"
+      },
+      {
+        "word": "車輪",
+        "kana": "しゃりん",
+        "romaji": "sharin",
+        "id": "roda kereta",
+        "en": "railway wheel",
+        "ja": "レール上を転がる車両の輪",
+        "my": "သံလမ်းပေါ် လည်ပတ်သွားသော ရထားဘီး",
+        "th": "ล้อรถไฟ"
+      },
+      {
+        "word": "台車",
+        "kana": "だいしゃ",
+        "romaji": "daisha",
+        "id": "bogie penopang badan kereta",
+        "en": "railway bogie",
+        "ja": "車輪やばねなどを備え車体を支える構造",
+        "my": "ဘီးနှင့် စပရင်များပါ၍ ရထားကိုယ်ထည် ထောက်ထားသော ဖွဲ့စည်းပုံ",
+        "th": "โบกี้รองรับตัวรถไฟ"
+      },
+      {
+        "word": "連結器",
+        "kana": "れんけつき",
+        "romaji": "renketsuki",
+        "id": "alat penyambung gerbong",
+        "en": "railway coupler",
+        "ja": "車両同士をつなぐ装置",
+        "my": "ရထားတွဲများ ချိတ်ဆက်သည့် ကိရိယာ",
+        "th": "อุปกรณ์พ่วงขบวนรถ"
+      },
+      {
+        "word": "車体",
+        "kana": "しゃたい",
+        "romaji": "shatai",
+        "id": "badan gerbong",
+        "en": "rail vehicle body",
+        "ja": "旅客室などを含む車両の本体",
+        "my": "ခရီးသည်ခန်း စသည့် အခန်းများပါဝင်သော ရထားတွဲကိုယ်ထည်",
+        "th": "ตัวถังรถไฟ"
+      },
+      {
+        "word": "車両点検",
+        "kana": "しゃりょうてんけん",
+        "romaji": "sharyō tenken",
+        "id": "pemeriksaan kondisi kereta",
+        "en": "rail vehicle inspection",
+        "ja": "車両の状態や機能を確認すること",
+        "my": "ရထားတွဲ အခြေအနေနှင့် လုပ်ဆောင်ချက်များ စစ်ဆေးခြင်း",
+        "th": "การตรวจสภาพตัวรถไฟ"
+      },
+      {
+        "word": "指差し確認",
+        "kana": "ゆびさしかくにん",
+        "romaji": "yubisashi kakunin",
+        "id": "pemeriksaan dengan menunjuk objek",
+        "en": "pointing confirmation",
+        "ja": "確認対象を指で示して確実に確認すること",
+        "my": "စစ်ဆေးမည့်အရာကို လက်ညှိုးထိုး၍ အတည်ပြုခြင်း",
+        "th": "การชี้นิ้วเพื่อยืนยันจุดตรวจ"
+      },
+      {
+        "word": "遅延",
+        "kana": "ちえん",
+        "romaji": "chien",
+        "id": "keterlambatan perjalanan",
+        "en": "service delay",
+        "ja": "列車の運行が予定時刻より遅れること",
+        "my": "ရထား သတ်မှတ်ချိန်ထက် နောက်ကျခြင်း",
+        "th": "การเดินรถล่าช้ากว่ากำหนด"
+      },
+      {
+        "word": "車内清掃",
+        "kana": "しゃないせいそう",
+        "romaji": "shanai seisō",
+        "id": "pembersihan bagian dalam kereta",
+        "en": "train interior cleaning",
+        "ja": "列車内の汚れやごみを取り除く作業",
+        "my": "ရထားအတွင်း အညစ်အကြေးနှင့် အမှိုက် ရှင်းလင်းခြင်း",
+        "th": "การทำความสะอาดภายในรถไฟ"
+      }
+    ],
+    "titles": {
+      "id": "Operasi dan peralatan kereta api",
+      "en": "Railway operations and equipment",
+      "ja": "鉄道の運行と設備",
+      "my": "ရထားပြေးဆွဲမှုနှင့် ကိရိယာပစ္စည်းများ",
+      "th": "การเดินรถไฟและอุปกรณ์"
+    }
+  }
+]

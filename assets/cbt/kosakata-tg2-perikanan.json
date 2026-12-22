@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Manajemen penangkapan dan budidaya",
+    "cards": [
+      {
+        "word": "漁場選定",
+        "kana": "ぎょじょうせんてい",
+        "romaji": "gyojō sentei",
+        "id": "pemilihan daerah tangkap",
+        "en": "fishing ground selection",
+        "ja": "魚群や海況などから操業場所を選ぶこと",
+        "my": "ငါးအုပ်နှင့် ပင်လယ်အခြေအနေအရ ငါးဖမ်းရာနေရာ ရွေးချယ်ခြင်း",
+        "th": "การเลือกแหล่งทำประมง"
+      },
+      {
+        "word": "海況",
+        "kana": "かいきょう",
+        "romaji": "kaikyō",
+        "id": "kondisi perairan laut",
+        "en": "sea conditions",
+        "ja": "海水温や潮流などの海の状態",
+        "my": "ရေအပူချိန်နှင့် ရေစီးကြောင်း စသည့် ပင်လယ်အခြေအနေ",
+        "th": "สภาพทะเล"
+      },
+      {
+        "word": "潮流",
+        "kana": "ちょうりゅう",
+        "romaji": "chōryū",
+        "id": "arus pasang surut",
+        "en": "tidal current",
+        "ja": "潮の満ち引きに伴う海水の流れ",
+        "my": "ဒီရေအတက်အကျကြောင့် ဖြစ်သော ရေစီးကြောင်း",
+        "th": "กระแสน้ำขึ้นลง"
+      },
+      {
+        "word": "操業計画",
+        "kana": "そうぎょうけいかく",
+        "romaji": "sōgyō keikaku",
+        "id": "rencana operasi penangkapan",
+        "en": "fishing operation plan",
+        "ja": "漁労作業の日程や方法などを決める計画",
+        "my": "ငါးဖမ်းလုပ်ငန်းအချိန်နှင့် နည်းလမ်း စီစဉ်ခြင်း",
+        "th": "แผนปฏิบัติการทำประมง"
+      },
+      {
+        "word": "漁獲量",
+        "kana": "ぎょかくりょう",
+        "romaji": "gyokakuryō",
+        "id": "volume hasil tangkapan",
+        "en": "catch quantity",
+        "ja": "漁業で捕獲した水産物の量",
+        "my": "ဖမ်းယူရရှိသော ရေထွက်ပစ္စည်းပမာဏ",
+        "th": "ปริมาณสัตว์น้ำที่จับได้"
+      },
+      {
+        "word": "漁獲努力量",
+        "kana": "ぎょかくどりょくりょう",
+        "romaji": "gyokaku doryokuryō",
+        "id": "upaya penangkapan ikan",
+        "en": "fishing effort",
+        "ja": "操業時間や漁具数など漁獲に投入した努力の量",
+        "my": "ငါးဖမ်းချိန်နှင့် ငါးဖမ်းကိရိယာအရေအတွက် စသည့် အားထုတ်မှုပမာဏ",
+        "th": "ปริมาณความพยายามในการทำประมง"
+      },
+      {
+        "word": "混獲",
+        "kana": "こんかく",
+        "romaji": "konkaku",
+        "id": "tangkapan sampingan",
+        "en": "bycatch",
+        "ja": "目的の魚種以外の生物が一緒に捕獲されること",
+        "my": "ရည်ရွယ်ငါးမျိုးမဟုတ်သော ရေသတ္တဝါများ တွဲဖမ်းမိခြင်း",
+        "th": "การจับสัตว์น้ำพลอยได้"
+      },
+      {
+        "word": "資源管理",
+        "kana": "しげんかんり",
+        "romaji": "shigen kanri",
+        "id": "pengelolaan sumber daya perikanan",
+        "en": "fishery resource management",
+        "ja": "水産資源を持続的に利用できるよう管理すること",
+        "my": "ရေထွက်သယံဇာတကို ရေရှည်အသုံးပြုနိုင်အောင် စီမံခြင်း",
+        "th": "การจัดการทรัพยากรประมง"
+      },
+      {
+        "word": "漁具保守",
+        "kana": "ぎょぐほしゅ",
+        "romaji": "gyogu hoshu",
+        "id": "pemeliharaan alat tangkap",
+        "en": "fishing gear maintenance",
+        "ja": "漁具を使える状態に維持するための作業",
+        "my": "ငါးဖမ်းကိရိယာများကို အသုံးပြုနိုင်အောင် ထိန်းသိမ်းခြင်း",
+        "th": "การบำรุงรักษาเครื่องมือประมง"
+      },
+      {
+        "word": "鮮度管理",
+        "kana": "せんどかんり",
+        "romaji": "sendo kanri",
+        "id": "pengendalian kesegaran ikan",
+        "en": "freshness management",
+        "ja": "漁獲後の水産物の鮮度を保つ管理",
+        "my": "ဖမ်းယူပြီးသော ရေထွက်ပစ္စည်း လတ်ဆတ်မှု ထိန်းသိမ်းခြင်း",
+        "th": "การจัดการความสดของสัตว์น้ำ"
+      },
+      {
+        "word": "活け締め",
+        "kana": "いけじめ",
+        "romaji": "ikejime",
+        "id": "penyembelihan ikan hidup untuk menjaga mutu",
+        "en": "dispatching live fish for quality",
+        "ja": "鮮度を保つ目的などで活魚を速やかに締めること",
+        "my": "လတ်ဆတ်မှု ထိန်းသိမ်းရန် ငါးရှင်ကို လျင်မြန်စွာ သတ်ခြင်း",
+        "th": "การทำให้ปลามีชีวิตตายอย่างรวดเร็วเพื่อรักษาคุณภาพ"
+      },
+      {
+        "word": "冷海水",
+        "kana": "れいかいすい",
+        "romaji": "reikaisui",
+        "id": "air laut dingin",
+        "en": "chilled seawater",
+        "ja": "漁獲物の冷却などに用いる低温の海水",
+        "my": "ငါးဖမ်းရရှိမှုများ အအေးခံရန် အပူချိန်နိမ့် ပင်လယ်ရေ",
+        "th": "น้ำทะเลเย็นสำหรับแช่สัตว์น้ำ"
+      },
+      {
+        "word": "養殖密度",
+        "kana": "ようしょくみつど",
+        "romaji": "yōshoku mitsudo",
+        "id": "kepadatan budidaya",
+        "en": "aquaculture stocking density",
+        "ja": "養殖水域の面積や体積に対する飼育生物の数や重量",
+        "my": "မွေးမြူရေဧရိယာ သို့မဟုတ် ထုထည်အလိုက် ရေသတ္တဝါ အရေအတွက် သို့မဟုတ် အလေးချိန်",
+        "th": "ความหนาแน่นของสัตว์น้ำที่เลี้ยง"
+      },
+      {
+        "word": "種苗管理",
+        "kana": "しゅびょうかんり",
+        "romaji": "shubyō kanri",
+        "id": "pengelolaan benih budidaya",
+        "en": "aquaculture seed management",
+        "ja": "養殖に用いる稚魚などの健康や数量を管理すること",
+        "my": "မွေးမြူရန် ငါးသားပေါက်များ၏ ကျန်းမာရေးနှင့် အရေအတွက် စီမံခြင်း",
+        "th": "การจัดการลูกพันธุ์สัตว์น้ำ"
+      },
+      {
+        "word": "給餌計画",
+        "kana": "きゅうじけいかく",
+        "romaji": "kyūji keikaku",
+        "id": "rencana pemberian pakan",
+        "en": "feeding plan",
+        "ja": "飼育生物に与える餌の量や時期などを定める計画",
+        "my": "မွေးမြူရေသတ္တဝါအတွက် အစာပမာဏနှင့် အချိန် စီစဉ်ခြင်း",
+        "th": "แผนการให้อาหารสัตว์น้ำ"
+      },
+      {
+        "word": "増肉係数",
+        "kana": "ぞうにくけいすう",
+        "romaji": "zōniku keisū",
+        "id": "rasio konversi pakan ikan",
+        "en": "feed conversion ratio in aquaculture",
+        "ja": "魚の増重量に対する使用飼料量の比",
+        "my": "ငါးအလေးချိန်တိုးမှုအပေါ် သုံးစွဲသော အစာပမာဏအချိုး",
+        "th": "อัตราการเปลี่ยนอาหารเป็นน้ำหนักปลา"
+      },
+      {
+        "word": "溶存酸素濃度",
+        "kana": "ようぞんさんそのうど",
+        "romaji": "yōzon sanso nōdo",
+        "id": "Konsentrasi oksigen terlarut",
+        "en": "Dissolved oxygen concentration",
+        "ja": "水中に溶けている酸素の単位体積当たりの量",
+        "my": "ရေထုထည်တစ်ယူနစ်တွင် ပျော်ဝင်နေသော အောက်ဆီဂျင်ပမာဏ",
+        "th": "ความเข้มข้นของออกซิเจนที่ละลายในน้ำ"
+      },
+      {
+        "word": "水質管理",
+        "kana": "すいしつかんり",
+        "romaji": "suishitsu kanri",
+        "id": "pengelolaan kualitas air",
+        "en": "water quality management",
+        "ja": "水温や溶存酸素など飼育水の状態を管理すること",
+        "my": "မွေးမြူရေ၏ အပူချိန်နှင့် ပျော်ဝင်အောက်ဆီဂျင် စသည့် အခြေအနေ စီမံခြင်း",
+        "th": "การจัดการคุณภาพน้ำ"
+      },
+      {
+        "word": "赤潮監視",
+        "kana": "あかしおかんし",
+        "romaji": "akashio kanshi",
+        "id": "Pemantauan fenomena pasang merah",
+        "en": "Red tide monitoring",
+        "ja": "海水の変色やプランクトンの増殖などを継続して監視すること",
+        "my": "ပင်လယ်ရေ အရောင်ပြောင်းမှုနှင့် ပလန်တွန်တိုးပွားမှုကို ဆက်တိုက် စောင့်ကြည့်ခြင်း",
+        "th": "การเฝ้าระวังน้ำทะเลเปลี่ยนสีและการเพิ่มจำนวนของแพลงก์ตอน"
+      },
+      {
+        "word": "魚病",
+        "kana": "ぎょびょう",
+        "romaji": "gyobyō",
+        "id": "penyakit ikan",
+        "en": "fish disease",
+        "ja": "魚類に生じる病気",
+        "my": "ငါးတွင် ဖြစ်ပေါ်သော ရောဂါ",
+        "th": "โรคปลา"
+      },
+      {
+        "word": "へい死",
+        "kana": "へいし",
+        "romaji": "heishi",
+        "id": "kematian ikan atau ternak air",
+        "en": "aquaculture mortality",
+        "ja": "飼育中の魚介類などが死亡すること",
+        "my": "မွေးမြူနေသော ရေသတ္တဝါ သေဆုံးခြင်း",
+        "th": "การตายของสัตว์น้ำที่เลี้ยง"
+      },
+      {
+        "word": "生残率",
+        "kana": "せいざんりつ",
+        "romaji": "seizanritsu",
+        "id": "tingkat kelangsungan hidup",
+        "en": "survival rate",
+        "ja": "一定期間に生き残った個体の割合",
+        "my": "သတ်မှတ်ကာလအတွင်း အသက်ရှင်ကျန်ရှိသော အကောင်အချိုး",
+        "th": "อัตราการรอดชีวิต"
+      },
+      {
+        "word": "選別出荷",
+        "kana": "せんべつしゅっか",
+        "romaji": "senbetsu shukka",
+        "id": "penyortiran untuk pengiriman",
+        "en": "graded shipment",
+        "ja": "大きさや品質などで分けて出荷すること",
+        "my": "အရွယ်အစားနှင့် အရည်အသွေးအလိုက် ခွဲပြီး ပို့ဆောင်ခြင်း",
+        "th": "การคัดเกรดเพื่อจัดส่ง"
+      },
+      {
+        "word": "漁労長",
+        "kana": "ぎょろうちょう",
+        "romaji": "gyorōchō",
+        "id": "kepala operasi penangkapan",
+        "en": "fishing operations leader",
+        "ja": "漁労作業を指揮する責任者",
+        "my": "ငါးဖမ်းလုပ်ငန်းကို ဦးဆောင်ကြီးကြပ်သူ",
+        "th": "หัวหน้าปฏิบัติการประมง"
+      },
+      {
+        "word": "作業日誌",
+        "kana": "さぎょうにっし",
+        "romaji": "sagyō nisshi",
+        "id": "jurnal operasional harian",
+        "en": "daily work log",
+        "ja": "操業や飼育管理などの作業内容を日々記録する帳簿",
+        "my": "ငါးဖမ်းခြင်းနှင့် မွေးမြူရေးအလုပ်များ နေ့စဉ်မှတ်တမ်း",
+        "th": "สมุดบันทึกการปฏิบัติงานประจำวัน"
+      }
+    ],
+    "titles": {
+      "id": "Manajemen penangkapan dan budidaya",
+      "en": "Fishing and aquaculture management",
+      "ja": "漁労・養殖の管理",
+      "my": "ငါးဖမ်းခြင်းနှင့် ရေသတ္တဝါမွေးမြူရေး စီမံမှု",
+      "th": "การจัดการประมงและเพาะเลี้ยงสัตว์น้ำ"
+    }
+  }
+]

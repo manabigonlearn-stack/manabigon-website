@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Operasional bus dan pelayanan penumpang",
+    "cards": [
+      {
+        "word": "乗合バス",
+        "kana": "のりあいばす",
+        "romaji": "noriai basu",
+        "id": "Bus angkutan penumpang umum",
+        "en": "Public route bus",
+        "ja": "一般の利用者を路線などで運ぶバス",
+        "my": "အများပြည်သူ ခရီးသည်များကို တင်ဆောင်သည့် ဘတ်စ်ကား",
+        "th": "รถโดยสารประจำทาง"
+      },
+      {
+        "word": "貸切バス",
+        "kana": "かしきりばす",
+        "romaji": "kashikiri basu",
+        "id": "bus sewaan rombongan",
+        "en": "charter bus",
+        "ja": "団体などが専用に借りるバス",
+        "my": "အဖွဲ့လိုက် သီးသန့်ငှားရမ်းသည့် ဘတ်စ်ကား",
+        "th": "รถบัสเช่าเหมาคัน"
+      },
+      {
+        "word": "停留所",
+        "kana": "ていりゅうじょ",
+        "romaji": "teiryūjo",
+        "id": "halte bus",
+        "en": "bus stop",
+        "ja": "バスの乗降場所",
+        "my": "ဘတ်စ်ကား အတက်အဆင်းမှတ်တိုင်",
+        "th": "ป้ายรถเมล์"
+      },
+      {
+        "word": "路線",
+        "kana": "ろせん",
+        "romaji": "rosen",
+        "id": "rute layanan bus",
+        "en": "bus route",
+        "ja": "バスが運行する経路",
+        "my": "ဘတ်စ်ကား ပြေးဆွဲရာ လမ်းကြောင်း",
+        "th": "เส้นทางเดินรถ"
+      },
+      {
+        "word": "時刻表",
+        "kana": "じこくひょう",
+        "romaji": "jikokuhyō",
+        "id": "jadwal waktu keberangkatan",
+        "en": "timetable",
+        "ja": "運行時刻を示す表",
+        "my": "ယာဉ်ထွက်ချိန်နှင့် ဆိုက်ချိန်ဇယား",
+        "th": "ตารางเวลาเดินรถ"
+      },
+      {
+        "word": "終点",
+        "kana": "しゅうてん",
+        "romaji": "shūten",
+        "id": "halte atau terminal terakhir",
+        "en": "route terminus",
+        "ja": "路線の最後の停留所など",
+        "my": "လမ်းကြောင်း၏ နောက်ဆုံးမှတ်တိုင်",
+        "th": "จุดปลายทางของเส้นทาง"
+      },
+      {
+        "word": "乗降",
+        "kana": "じょうこう",
+        "romaji": "jōkō",
+        "id": "naik dan turun kendaraan",
+        "en": "boarding and alighting",
+        "ja": "乗客が乗ったり降りたりすること",
+        "my": "ခရီးသည် ယာဉ်ပေါ်တက်ခြင်းနှင့် ဆင်းခြင်း",
+        "th": "การขึ้นและลงรถ"
+      },
+      {
+        "word": "乗車口",
+        "kana": "じょうしゃぐち",
+        "romaji": "jōshaguchi",
+        "id": "pintu naik penumpang",
+        "en": "boarding entrance",
+        "ja": "乗客が車内に入るための入口",
+        "my": "ခရီးသည် တက်ရန် တံခါး",
+        "th": "ประตูขึ้นรถ"
+      },
+      {
+        "word": "降車口",
+        "kana": "こうしゃぐち",
+        "romaji": "kōshaguchi",
+        "id": "pintu turun penumpang",
+        "en": "exit for alighting",
+        "ja": "乗客が降りるための出口",
+        "my": "ခရီးသည် ဆင်းရန် တံခါး",
+        "th": "ประตูลงรถ"
+      },
+      {
+        "word": "降車ボタン",
+        "kana": "こうしゃぼたん",
+        "romaji": "kōsha botan",
+        "id": "tombol permintaan turun",
+        "en": "stop request button",
+        "ja": "降りたいことを運転者に知らせるボタン",
+        "my": "ဆင်းလိုကြောင်း ယာဉ်မောင်းကို အသိပေးသည့် ခလုတ်",
+        "th": "ปุ่มกดขอลงรถ"
+      },
+      {
+        "word": "整理券",
+        "kana": "せいりけん",
+        "romaji": "seiriken",
+        "id": "tiket nomor penanda halte naik",
+        "en": "boarding fare ticket",
+        "ja": "乗車した区間を示す番号などの券",
+        "my": "တက်ခဲ့သည့် မှတ်တိုင်ကို ဖော်ပြသော နံပါတ်လက်မှတ်",
+        "th": "ตั๋วหมายเลขระบุจุดที่ขึ้นรถ"
+      },
+      {
+        "word": "運賃箱",
+        "kana": "うんちんばこ",
+        "romaji": "unchinbako",
+        "id": "kotak pembayaran tarif bus",
+        "en": "fare box",
+        "ja": "運賃を入れる機器",
+        "my": "ယာဉ်စီးခ ထည့်သွင်းသည့် သေတ္တာ",
+        "th": "กล่องรับค่าโดยสาร"
+      },
+      {
+        "word": "両替",
+        "kana": "りょうがえ",
+        "romaji": "ryōgae",
+        "id": "penukaran uang pecahan",
+        "en": "making change",
+        "ja": "お金を別の額面の硬貨などに換えること",
+        "my": "ငွေကို အခြားတန်ဖိုး ငွေစေ့များအဖြစ် လဲလှယ်ခြင်း",
+        "th": "การแลกเงินเป็นชนิดย่อย"
+      },
+      {
+        "word": "定期券",
+        "kana": "ていきけん",
+        "romaji": "teikiken",
+        "id": "tiket langganan angkutan",
+        "en": "commuter pass",
+        "ja": "一定期間使える乗車券",
+        "my": "သတ်မှတ်ကာလအတွင်း သုံးနိုင်သော ယာဉ်စီးလက်မှတ်",
+        "th": "บัตรโดยสารแบบประจำช่วงเวลา"
+      },
+      {
+        "word": "車内放送",
+        "kana": "しゃないほうそう",
+        "romaji": "shanai hōsō",
+        "id": "pengumuman di dalam bus",
+        "en": "onboard announcement",
+        "ja": "車内で乗客に情報を伝える放送",
+        "my": "ယာဉ်အတွင်း ခရီးသည်များသို့ ကြေညာခြင်း",
+        "th": "การประกาศภายในรถ"
+      },
+      {
+        "word": "発車",
+        "kana": "はっしゃ",
+        "romaji": "hassha",
+        "id": "keberangkatan kendaraan",
+        "en": "vehicle departure",
+        "ja": "車両が出発すること",
+        "my": "ယာဉ် စတင်ထွက်ခွာခြင်း",
+        "th": "การออกรถ"
+      },
+      {
+        "word": "停車",
+        "kana": "ていしゃ",
+        "romaji": "teisha",
+        "id": "penghentian kendaraan",
+        "en": "vehicle stop",
+        "ja": "車両を止めること",
+        "my": "ယာဉ်ကို ရပ်တန့်ခြင်း",
+        "th": "การหยุดรถ"
+      },
+      {
+        "word": "車いす",
+        "kana": "くるまいす",
+        "romaji": "kurumaisu",
+        "id": "kursi roda",
+        "en": "wheelchair",
+        "ja": "移動を助ける車輪付きのいす",
+        "my": "ဘီးတပ်ကုလားထိုင်",
+        "th": "รถเข็นผู้พิการ"
+      },
+      {
+        "word": "スロープ",
+        "kana": "すろーぷ",
+        "romaji": "surōpu",
+        "id": "jalur landai akses kursi roda",
+        "en": "access ramp",
+        "ja": "段差を越えるための傾斜路",
+        "my": "အနိမ့်အမြင့်ကို ကျော်ရန် ဆင်ခြေလျှောလမ်း",
+        "th": "ทางลาดสำหรับขึ้นลง"
+      },
+      {
+        "word": "優先席",
+        "kana": "ゆうせんせき",
+        "romaji": "yūsenseki",
+        "id": "kursi prioritas",
+        "en": "priority seat",
+        "ja": "配慮を必要とする人を優先する座席",
+        "my": "အထူးအကူအညီလိုသူများအတွက် ဦးစားပေးထိုင်ခုံ",
+        "th": "ที่นั่งสำหรับผู้มีความจำเป็นพิเศษ"
+      },
+      {
+        "word": "手荷物",
+        "kana": "てにもつ",
+        "romaji": "tenimotsu",
+        "id": "barang bawaan penumpang",
+        "en": "passenger baggage",
+        "ja": "乗客が持参する荷物",
+        "my": "ခရီးသည် ယူဆောင်လာသော အထုပ်အပိုး",
+        "th": "สัมภาระของผู้โดยสาร"
+      },
+      {
+        "word": "忘れ物",
+        "kana": "わすれもの",
+        "romaji": "wasuremono",
+        "id": "barang tertinggal",
+        "en": "lost property",
+        "ja": "乗客が置き忘れた物",
+        "my": "ခရီးသည် မေ့ကျန်ခဲ့သော ပစ္စည်း",
+        "th": "สิ่งของที่ลืมไว้"
+      },
+      {
+        "word": "非常口",
+        "kana": "ひじょうぐち",
+        "romaji": "hijōguchi",
+        "id": "pintu keluar darurat",
+        "en": "emergency exit",
+        "ja": "緊急時に避難するための出口",
+        "my": "အရေးပေါ်ထွက်ပေါက်",
+        "th": "ทางออกฉุกเฉิน"
+      },
+      {
+        "word": "急病人",
+        "kana": "きゅうびょうにん",
+        "romaji": "kyūbyōnin",
+        "id": "orang yang mendadak sakit",
+        "en": "person taken suddenly ill",
+        "ja": "突然体調が悪くなった人",
+        "my": "ရုတ်တရက် နေမကောင်းဖြစ်သူ",
+        "th": "ผู้ที่เจ็บป่วยกะทันหัน"
+      },
+      {
+        "word": "運賃収受",
+        "kana": "うんちんしゅうじゅ",
+        "romaji": "unchin shūju",
+        "id": "penerimaan pembayaran tarif",
+        "en": "fare collection",
+        "ja": "乗客から運賃を受け取ること",
+        "my": "ခရီးသည်ထံမှ ယာဉ်စီးခ ကောက်ခံခြင်း",
+        "th": "การเก็บค่าโดยสาร"
+      }
+    ],
+    "titles": {
+      "id": "Operasional bus dan pelayanan penumpang",
+      "en": "Bus operations and passenger service",
+      "ja": "バスの運行と接遇",
+      "my": "ဘတ်စ်ကားပြေးဆွဲမှုနှင့် ခရီးသည်ဝန်ဆောင်မှု",
+      "th": "การเดินรถบัสและบริการผู้โดยสาร"
+    }
+  }
+]

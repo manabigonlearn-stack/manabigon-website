@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Dasar pembuatan kapal dan keselamatan",
+    "cards": [
+      {
+        "word": "造船",
+        "kana": "ぞうせん",
+        "romaji": "zōsen",
+        "id": "pembuatan kapal",
+        "en": "shipbuilding",
+        "ja": "船舶を建造すること",
+        "my": "သင်္ဘောတည်ဆောက်ခြင်း",
+        "th": "การต่อเรือ"
+      },
+      {
+        "word": "船体",
+        "kana": "せんたい",
+        "romaji": "sentai",
+        "id": "badan kapal",
+        "en": "ship hull",
+        "ja": "船の主要な構造部分",
+        "my": "သင်္ဘော၏ အဓိကကိုယ်ထည်",
+        "th": "ตัวเรือ"
+      },
+      {
+        "word": "船首",
+        "kana": "せんしゅ",
+        "romaji": "senshu",
+        "id": "haluan kapal",
+        "en": "bow",
+        "ja": "船の前端部分",
+        "my": "သင်္ဘော၏ ရှေ့ပိုင်း",
+        "th": "หัวเรือ"
+      },
+      {
+        "word": "船尾",
+        "kana": "せんび",
+        "romaji": "senbi",
+        "id": "buritan kapal",
+        "en": "stern",
+        "ja": "船の後端部分",
+        "my": "သင်္ဘော၏ နောက်ပိုင်း",
+        "th": "ท้ายเรือ"
+      },
+      {
+        "word": "甲板",
+        "kana": "かんぱん",
+        "romaji": "kanpan",
+        "id": "geladak kapal",
+        "en": "deck",
+        "ja": "船内外の床となる水平な構造",
+        "my": "သင်္ဘော၏ အလျားလိုက် ကြမ်းပြင်",
+        "th": "ดาดฟ้าเรือ"
+      },
+      {
+        "word": "鋼板",
+        "kana": "こうはん",
+        "romaji": "kōhan",
+        "id": "pelat baja",
+        "en": "steel plate",
+        "ja": "鋼で作られた板状の材料",
+        "my": "သံမဏိပြား",
+        "th": "แผ่นเหล็กกล้า"
+      },
+      {
+        "word": "罫書き",
+        "kana": "けがき",
+        "romaji": "kegaki",
+        "id": "penandaan garis kerja pada bahan",
+        "en": "layout marking",
+        "ja": "加工位置などを材料に線で示すこと",
+        "my": "ပစ္စည်းပေါ်တွင် ပြုပြင်ရမည့်နေရာ မျဉ်းမှတ်ခြင်း",
+        "th": "การขีดเส้นกำหนดตำแหน่งบนชิ้นงาน"
+      },
+      {
+        "word": "切断",
+        "kana": "せつだん",
+        "romaji": "setsudan",
+        "id": "pemotongan material",
+        "en": "material cutting",
+        "ja": "材料を必要な形に切り分けること",
+        "my": "ပစ္စည်းကို လိုအပ်သောပုံစံအတိုင်း ဖြတ်တောက်ခြင်း",
+        "th": "การตัดวัสดุ"
+      },
+      {
+        "word": "曲げ加工",
+        "kana": "まげかこう",
+        "romaji": "mage kakō",
+        "id": "pembentukan dengan pembengkokan",
+        "en": "bending process",
+        "ja": "材料を曲げて形を整える加工",
+        "my": "ပစ္စည်းကို ကွေး၍ ပုံဖော်ခြင်း",
+        "th": "การดัดขึ้นรูป"
+      },
+      {
+        "word": "仮付け溶接",
+        "kana": "かりづけようせつ",
+        "romaji": "karizuke yōsetsu",
+        "id": "las ikat sementara",
+        "en": "tack welding",
+        "ja": "部材の位置を保つための短い予備的な溶接",
+        "my": "အစိတ်အပိုင်းနေရာ မရွေ့စေရန် ယာယီဂဟေဆက်ခြင်း",
+        "th": "การเชื่อมแต้มยึดชั่วคราว"
+      },
+      {
+        "word": "溶接",
+        "kana": "ようせつ",
+        "romaji": "yōsetsu",
+        "id": "pengelasan",
+        "en": "welding",
+        "ja": "材料を熱などで接合する加工",
+        "my": "ပစ္စည်းများကို အပူစသည်ဖြင့် ဂဟေဆက်ခြင်း",
+        "th": "การเชื่อมโลหะ"
+      },
+      {
+        "word": "溶接ビード",
+        "kana": "ようせつびーど",
+        "romaji": "yōsetsu bīdo",
+        "id": "jalur hasil las",
+        "en": "weld bead",
+        "ja": "溶接により形成された盛り上がった接合部",
+        "my": "ဂဟေဆက်ပြီး ဖြစ်ပေါ်လာသည့် ဂဟေကြောင်း",
+        "th": "แนวเนื้อเชื่อม"
+      },
+      {
+        "word": "溶接面",
+        "kana": "ようせつめん",
+        "romaji": "yōsetsumen",
+        "id": "pelindung muka pengelasan",
+        "en": "welding face shield",
+        "ja": "溶接時に顔や目を守る保護具",
+        "my": "ဂဟေဆက်ရာတွင် မျက်နှာနှင့် မျက်စိကာကွယ်သည့် ပစ္စည်း",
+        "th": "หน้ากากป้องกันงานเชื่อม"
+      },
+      {
+        "word": "研磨",
+        "kana": "けんま",
+        "romaji": "kenma",
+        "id": "penggerindaan atau pemolesan",
+        "en": "grinding or polishing",
+        "ja": "表面を削ったり滑らかにしたりする加工",
+        "my": "မျက်နှာပြင်ကို တိုက်စား၍ ချောမွေ့စေခြင်း",
+        "th": "การเจียรหรือขัดผิว"
+      },
+      {
+        "word": "防錆",
+        "kana": "ぼうせい",
+        "romaji": "bōsei",
+        "id": "pencegahan karat",
+        "en": "rust prevention",
+        "ja": "金属がさびるのを防ぐこと",
+        "my": "သတ္တု သံချေးမတက်စေရန် ကာကွယ်ခြင်း",
+        "th": "การป้องกันสนิม"
+      },
+      {
+        "word": "塗装",
+        "kana": "とそう",
+        "romaji": "tosō",
+        "id": "pengecatan",
+        "en": "painting and coating",
+        "ja": "表面に塗料を塗ること",
+        "my": "မျက်နှာပြင်ကို ဆေးသုတ်ခြင်း",
+        "th": "การทาสีหรือเคลือบผิว"
+      },
+      {
+        "word": "配管",
+        "kana": "はいかん",
+        "romaji": "haikan",
+        "id": "instalasi perpipaan",
+        "en": "piping",
+        "ja": "液体や気体を通す管を設置すること",
+        "my": "အရည် သို့မဟုတ် ဓာတ်ငွေ့ စီးဆင်းရန် ပိုက်တပ်ဆင်ခြင်း",
+        "th": "การติดตั้งระบบท่อ"
+      },
+      {
+        "word": "主機",
+        "kana": "しゅき",
+        "romaji": "shuki",
+        "id": "mesin penggerak utama kapal",
+        "en": "main propulsion engine",
+        "ja": "船の推進力を生み出す主要な機関",
+        "my": "သင်္ဘောကို မောင်းနှင်ပေးသည့် ပင်မစက်",
+        "th": "เครื่องจักรขับเคลื่อนหลักของเรือ"
+      },
+      {
+        "word": "推進器",
+        "kana": "すいしんき",
+        "romaji": "suishinki",
+        "id": "alat propulsi kapal",
+        "en": "marine propulsor",
+        "ja": "船を進ませるための装置",
+        "my": "သင်္ဘောကို ရှေ့သို့ မောင်းနှင်ပေးသည့် ကိရိယာ",
+        "th": "อุปกรณ์ขับเคลื่อนเรือ"
+      },
+      {
+        "word": "軸受",
+        "kana": "じくうけ",
+        "romaji": "jikuuke",
+        "id": "bantalan poros",
+        "en": "shaft bearing",
+        "ja": "回転軸を支える機械部品",
+        "my": "လည်ပတ်ဝင်ရိုးကို ထောက်ပံ့သည့် စက်အစိတ်အပိုင်း",
+        "th": "ตลับลูกปืนหรือแบริ่งรองรับเพลา"
+      },
+      {
+        "word": "電気配線",
+        "kana": "でんきはいせん",
+        "romaji": "denki haisen",
+        "id": "pemasangan kabel listrik",
+        "en": "electrical wiring",
+        "ja": "電気を伝える線を配置すること",
+        "my": "လျှပ်စစ်စီးဆင်းရန် ဝါယာကြိုး တပ်ဆင်ခြင်း",
+        "th": "การเดินสายไฟ"
+      },
+      {
+        "word": "玉掛け",
+        "kana": "たまかけ",
+        "romaji": "tamakake",
+        "id": "pengaitan beban pada alat angkat",
+        "en": "slinging loads",
+        "ja": "クレーンなどで荷をつるために用具を掛ける作業",
+        "my": "ကရိန်းဖြင့် ဝန်မတင်ရန် ချိတ်ကြိုးတပ်ခြင်း",
+        "th": "การคล้องอุปกรณ์ยกเข้ากับสิ่งของ"
+      },
+      {
+        "word": "吊り荷",
+        "kana": "つりに",
+        "romaji": "tsurini",
+        "id": "beban tergantung",
+        "en": "suspended load",
+        "ja": "クレーンなどでつり上げられている荷物",
+        "my": "ကရိန်းဖြင့် မြှောက်ဆွဲထားသော ဝန်",
+        "th": "สิ่งของที่แขวนยกอยู่"
+      },
+      {
+        "word": "火気作業",
+        "kana": "かきさぎょう",
+        "romaji": "kaki sagyō",
+        "id": "pekerjaan yang menggunakan sumber panas atau api",
+        "en": "hot work",
+        "ja": "火花や高温などが発生する作業",
+        "my": "မီးပွား သို့မဟုတ် အပူမြင့် ဖြစ်ပေါ်သည့် အလုပ်",
+        "th": "งานที่ก่อให้เกิดประกายไฟหรือความร้อน"
+      },
+      {
+        "word": "寸法検査",
+        "kana": "すんぽうけんさ",
+        "romaji": "sunpō kensa",
+        "id": "pemeriksaan dimensi",
+        "en": "dimensional inspection",
+        "ja": "製品の長さや幅などを確認する検査",
+        "my": "ထုတ်ကုန် အလျားအနံ စသည့် အတိုင်းအတာ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบขนาดชิ้นงาน"
+      }
+    ],
+    "titles": {
+      "id": "Dasar pembuatan kapal dan keselamatan",
+      "en": "Shipbuilding and safety basics",
+      "ja": "造船作業と安全の基本",
+      "my": "သင်္ဘောတည်ဆောက်ရေးနှင့် ဘေးကင်းရေး အခြေခံ",
+      "th": "พื้นฐานงานต่อเรือและความปลอดภัย"
+    }
+  }
+]

@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Pengolahan kayu dan bahan",
+    "cards": [
+      {
+        "word": "原木",
+        "kana": "げんぼく",
+        "romaji": "genboku",
+        "id": "kayu gelondongan bahan baku",
+        "en": "raw logs",
+        "ja": "加工する前の丸太",
+        "my": "မပြုပြင်ရသေးသော သစ်လုံး",
+        "th": "ไม้ซุงดิบ"
+      },
+      {
+        "word": "製材",
+        "kana": "せいざい",
+        "romaji": "seizai",
+        "id": "penggergajian kayu",
+        "en": "sawmilling",
+        "ja": "丸太から板や角材を作ること",
+        "my": "သစ်လုံးမှ ပျဉ်ပြားနှင့် သစ်ချောင်းများ ထုတ်လုပ်ခြင်း",
+        "th": "การเลื่อยแปรรูปไม้"
+      },
+      {
+        "word": "板材",
+        "kana": "いたざい",
+        "romaji": "itazai",
+        "id": "papan kayu",
+        "en": "wooden boards",
+        "ja": "板状に加工された木材",
+        "my": "ပျဉ်ပြားပုံစံ ပြုပြင်ထားသော သစ်သား",
+        "th": "ไม้แผ่น"
+      },
+      {
+        "word": "角材",
+        "kana": "かくざい",
+        "romaji": "kakuzai",
+        "id": "balok kayu persegi",
+        "en": "square timber",
+        "ja": "四角い断面を持つ木材",
+        "my": "လေးထောင့် ဖြတ်ပိုင်းရှိသော သစ်တုံး",
+        "th": "ไม้เหลี่ยม"
+      },
+      {
+        "word": "木口",
+        "kana": "こぐち",
+        "romaji": "koguchi",
+        "id": "permukaan ujung potongan kayu",
+        "en": "end grain",
+        "ja": "木材を繊維に直角に切った面",
+        "my": "သစ်သားမျှင်နှင့် ထောင့်မှန်ဖြတ်ထားသော မျက်နှာပြင်",
+        "th": "หน้าตัดปลายไม้"
+      },
+      {
+        "word": "木目",
+        "kana": "もくめ",
+        "romaji": "mokume",
+        "id": "pola serat kayu",
+        "en": "wood grain",
+        "ja": "木材の繊維などによる模様",
+        "my": "သစ်သား၏ အမျှင်ကြောင်းပုံစံ",
+        "th": "ลายไม้"
+      },
+      {
+        "word": "節",
+        "kana": "ふし",
+        "romaji": "fushi",
+        "id": "mata kayu",
+        "en": "wood knot",
+        "ja": "枝の付け根が木材に残った部分",
+        "my": "သစ်ကိုင်းအခြေ သစ်သားတွင် ကျန်ရှိသော အပိုင်း",
+        "th": "ตาไม้"
+      },
+      {
+        "word": "樹皮",
+        "kana": "じゅひ",
+        "romaji": "juhi",
+        "id": "kulit batang pohon",
+        "en": "tree bark",
+        "ja": "樹木の幹などの外側を覆う部分",
+        "my": "သစ်ပင်ပင်စည်၏ အပြင်ဘက်အခေါက်",
+        "th": "เปลือกไม้"
+      },
+      {
+        "word": "剥皮",
+        "kana": "はくひ",
+        "romaji": "hakuhi",
+        "id": "pengupasan kulit kayu",
+        "en": "debarking",
+        "ja": "原木の樹皮を取り除くこと",
+        "my": "သစ်လုံးမှ အခေါက်ကို ဖယ်ရှားခြင်း",
+        "th": "การลอกเปลือกไม้"
+      },
+      {
+        "word": "帯のこ",
+        "kana": "おびのこ",
+        "romaji": "obinoko",
+        "id": "gergaji pita",
+        "en": "band saw",
+        "ja": "帯状の刃を回転させて切るのこぎり",
+        "my": "ပတ်ကြိုးပုံစံ ဓားသွားဖြင့် ဖြတ်သည့် လွှ",
+        "th": "เลื่อยสายพาน"
+      },
+      {
+        "word": "丸のこ",
+        "kana": "まるのこ",
+        "romaji": "marunoko",
+        "id": "gergaji bundar",
+        "en": "circular saw",
+        "ja": "円形の刃で材料を切るのこぎり",
+        "my": "စက်ဝိုင်းပုံ ဓားသွားဖြင့် ဖြတ်သည့် လွှ",
+        "th": "เลื่อยวงเดือน"
+      },
+      {
+        "word": "切削",
+        "kana": "せっさく",
+        "romaji": "sessaku",
+        "id": "pemesinan dengan pemotongan",
+        "en": "cutting and machining",
+        "ja": "刃物などで材料を削る加工",
+        "my": "ဓားသွားဖြင့် ပစ္စည်းကို ဖြတ်တောက်ပုံဖော်ခြင်း",
+        "th": "การตัดเฉือนวัสดุ"
+      },
+      {
+        "word": "乾燥",
+        "kana": "かんそう",
+        "romaji": "kansō",
+        "id": "pengeringan kayu",
+        "en": "wood drying",
+        "ja": "木材の水分を減らすこと",
+        "my": "သစ်သားအတွင်း ရေဓာတ် လျှော့ချခြင်း",
+        "th": "การอบหรือผึ่งไม้ให้แห้ง"
+      },
+      {
+        "word": "含水率",
+        "kana": "がんすいりつ",
+        "romaji": "gansuiritsu",
+        "id": "kadar air kayu",
+        "en": "wood moisture content",
+        "ja": "木材に含まれる水分の割合",
+        "my": "သစ်သားအတွင်း ပါဝင်သော ရေဓာတ်အချိုး",
+        "th": "ค่าความชื้นในไม้"
+      },
+      {
+        "word": "反り",
+        "kana": "そり",
+        "romaji": "sori",
+        "id": "kelengkungan kayu",
+        "en": "wood warping",
+        "ja": "木材が弓なりなどに変形すること",
+        "my": "သစ်သား ကွေးကောက်ပုံပျက်ခြင်း",
+        "th": "การโก่งงอของไม้"
+      },
+      {
+        "word": "割れ",
+        "kana": "われ",
+        "romaji": "ware",
+        "id": "retakan kayu",
+        "en": "wood split",
+        "ja": "木材の一部が裂けた状態",
+        "my": "သစ်သား အက်ကွဲနေသော အခြေအနေ",
+        "th": "รอยแตกแยกในไม้"
+      },
+      {
+        "word": "単板",
+        "kana": "たんぱん",
+        "romaji": "tanpan",
+        "id": "lembar venir kayu",
+        "en": "wood veneer",
+        "ja": "薄い板状に加工した木材",
+        "my": "ပါးလွှာသော သစ်ပြား",
+        "th": "แผ่นไม้วีเนียร์"
+      },
+      {
+        "word": "合板",
+        "kana": "ごうはん",
+        "romaji": "gōhan",
+        "id": "kayu lapis",
+        "en": "plywood",
+        "ja": "複数の単板を接着して作る板",
+        "my": "သစ်ပြားပါးများ ကော်ကပ်ထားသော အထပ်သား",
+        "th": "ไม้อัด"
+      },
+      {
+        "word": "集成材",
+        "kana": "しゅうせいざい",
+        "romaji": "shūseizai",
+        "id": "kayu laminasi rekat",
+        "en": "glued laminated timber",
+        "ja": "木材の板などを接着して作った材料",
+        "my": "သစ်ပြားများကို ကော်ကပ်၍ ဖွဲ့စည်းထားသော သစ်သား",
+        "th": "ไม้ประสานแบบแผ่นชั้นติดกาว"
+      },
+      {
+        "word": "木材チップ",
+        "kana": "もくざいちっぷ",
+        "romaji": "mokuzai chippu",
+        "id": "serpihan kayu",
+        "en": "wood chips",
+        "ja": "木材を細かく砕いたもの",
+        "my": "သစ်သားကို အစိတ်အပိုင်းငယ်များ ခွဲထားခြင်း",
+        "th": "ชิ้นไม้สับ"
+      },
+      {
+        "word": "接着剤",
+        "kana": "せっちゃくざい",
+        "romaji": "setchakuzai",
+        "id": "bahan perekat",
+        "en": "adhesive",
+        "ja": "材料同士を貼り合わせるための薬剤",
+        "my": "ပစ္စည်းများ ချိတ်ဆက်ရန် ကော်ပစ္စည်း",
+        "th": "สารยึดติดหรือกาว"
+      },
+      {
+        "word": "寸法",
+        "kana": "すんぽう",
+        "romaji": "sunpō",
+        "id": "ukuran dimensi",
+        "en": "dimensions",
+        "ja": "長さや幅などの数値",
+        "my": "အလျား၊ အနံ စသည့် အတိုင်းအတာ",
+        "th": "ขนาดมิติ"
+      },
+      {
+        "word": "選別",
+        "kana": "せんべつ",
+        "romaji": "senbetsu",
+        "id": "penyortiran kayu",
+        "en": "timber sorting",
+        "ja": "木材を品質や種類などで分けること",
+        "my": "သစ်သားကို အရည်အသွေး သို့မဟုတ် အမျိုးအစားအလိုက် ခွဲခြားခြင်း",
+        "th": "การคัดแยกไม้"
+      },
+      {
+        "word": "木くず",
+        "kana": "きくず",
+        "romaji": "kikuzu",
+        "id": "sisa potongan kayu",
+        "en": "wood waste",
+        "ja": "木材加工で生じる小さな残材",
+        "my": "သစ်သားပြုပြင်ရာမှ ထွက်သော အကြွင်းအကျန်",
+        "th": "เศษไม้จากการแปรรูป"
+      },
+      {
+        "word": "集じん装置",
+        "kana": "しゅうじんそうち",
+        "romaji": "shūjin sōchi",
+        "id": "alat pengumpul debu",
+        "en": "dust collection equipment",
+        "ja": "加工などで発生する粉じんを集める装置",
+        "my": "ထွက်လာသော ဖုန်မှုန့်များ စုဆောင်းသည့် ကိရိယာ",
+        "th": "เครื่องดักเก็บฝุ่น"
+      }
+    ],
+    "titles": {
+      "id": "Pengolahan kayu dan bahan",
+      "en": "Wood processing and materials",
+      "ja": "木材加工と材料",
+      "my": "သစ်သားပြုပြင်ထုတ်လုပ်မှုနှင့် ပစ္စည်းများ",
+      "th": "การแปรรูปไม้และวัสดุ"
+    }
+  }
+]

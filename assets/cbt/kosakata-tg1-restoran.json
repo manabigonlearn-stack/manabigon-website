@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Pelayanan, dapur dan higiene",
+    "cards": [
+      {
+        "word": "接客",
+        "kana": "せっきゃく",
+        "romaji": "sekkyaku",
+        "id": "Pelayanan pelanggan",
+        "en": "Customer service",
+        "ja": "お客様に対応すること",
+        "my": "ဖောက်သည်များကို ဝန်ဆောင်မှုပေးခြင်း",
+        "th": "การบริการลูกค้า"
+      },
+      {
+        "word": "来店",
+        "kana": "らいてん",
+        "romaji": "raiten",
+        "id": "Kedatangan pelanggan ke restoran",
+        "en": "Visit to the restaurant",
+        "ja": "お客様が店に来ること",
+        "my": "ဖောက်သည် ဆိုင်သို့လာခြင်း",
+        "th": "การมาที่ร้าน"
+      },
+      {
+        "word": "予約",
+        "kana": "よやく",
+        "romaji": "yoyaku",
+        "id": "Reservasi",
+        "en": "Reservation",
+        "ja": "席などを前もって確保すること",
+        "my": "ကြိုတင်စာရင်းပေးခြင်း",
+        "th": "การจอง"
+      },
+      {
+        "word": "案内",
+        "kana": "あんない",
+        "romaji": "annai",
+        "id": "Mengantar pelanggan ke tempat duduk",
+        "en": "Seating or guiding customers",
+        "ja": "お客様を席などへ導くこと",
+        "my": "ဖောက်သည်ကို နေရာသို့ လမ်းညွှန်ခြင်း",
+        "th": "การพาลูกค้าไปยังที่นั่ง"
+      },
+      {
+        "word": "満席",
+        "kana": "まんせき",
+        "romaji": "manseki",
+        "id": "Semua tempat duduk terisi",
+        "en": "Full seating",
+        "ja": "すべての席が埋まっている状態",
+        "my": "ထိုင်ခုံအားလုံး ပြည့်နေခြင်း",
+        "th": "ที่นั่งเต็ม"
+      },
+      {
+        "word": "注文",
+        "kana": "ちゅうもん",
+        "romaji": "chūmon",
+        "id": "Pesanan pelanggan",
+        "en": "Order",
+        "ja": "料理や飲み物を依頼すること",
+        "my": "အစားအစာနှင့် သောက်စရာ မှာယူခြင်း",
+        "th": "การสั่งอาหาร"
+      },
+      {
+        "word": "配膳",
+        "kana": "はいぜん",
+        "romaji": "haizen",
+        "id": "Penyajian hidangan ke meja",
+        "en": "Serving dishes",
+        "ja": "料理を食卓へ運んで出すこと",
+        "my": "ဟင်းလျာများကို စားပွဲသို့ ပို့ဆောင်ခြင်း",
+        "th": "การเสิร์ฟอาหาร"
+      },
+      {
+        "word": "下膳",
+        "kana": "げぜん",
+        "romaji": "gezen",
+        "id": "Mengangkat peralatan makan setelah digunakan",
+        "en": "Clearing used tableware",
+        "ja": "食べ終わった食器を片付けること",
+        "my": "စားပြီးသော ပန်းကန်ခွက်ယောက်များ သိမ်းဆည်းခြင်း",
+        "th": "การเก็บภาชนะหลังรับประทาน"
+      },
+      {
+        "word": "会計",
+        "kana": "かいけい",
+        "romaji": "kaikei",
+        "id": "Pembayaran tagihan",
+        "en": "Payment and checkout",
+        "ja": "飲食代を精算すること",
+        "my": "စားသောက်ဖိုး ငွေရှင်းခြင်း",
+        "th": "การชำระค่าอาหาร"
+      },
+      {
+        "word": "領収書",
+        "kana": "りょうしゅうしょ",
+        "romaji": "ryōshūsho",
+        "id": "Kuitansi pembayaran",
+        "en": "Receipt",
+        "ja": "代金を受け取ったことを示す書類",
+        "my": "ငွေလက်ခံဖြတ်ပိုင်း",
+        "th": "ใบเสร็จรับเงิน"
+      },
+      {
+        "word": "おしぼり",
+        "kana": "おしぼり",
+        "romaji": "oshibori",
+        "id": "Handuk kecil untuk tangan",
+        "en": "Hand towel",
+        "ja": "手を拭くための小さなタオル",
+        "my": "လက်သုတ်ပဝါငယ်",
+        "th": "ผ้าเช็ดมือ"
+      },
+      {
+        "word": "食器",
+        "kana": "しょっき",
+        "romaji": "shokki",
+        "id": "Peralatan makan",
+        "en": "Tableware",
+        "ja": "料理を盛ったり食べたりする器具",
+        "my": "ပန်းကန်ခွက်ယောက်များ",
+        "th": "ภาชนะสำหรับรับประทานอาหาร"
+      },
+      {
+        "word": "厨房",
+        "kana": "ちゅうぼう",
+        "romaji": "chūbō",
+        "id": "Dapur restoran",
+        "en": "Kitchen",
+        "ja": "飲食店で料理を作る場所",
+        "my": "စားသောက်ဆိုင် မီးဖိုချောင်",
+        "th": "ห้องครัวร้านอาหาร"
+      },
+      {
+        "word": "下ごしらえ",
+        "kana": "したごしらえ",
+        "romaji": "shitagoshirae",
+        "id": "Persiapan bahan sebelum memasak",
+        "en": "Food preparation",
+        "ja": "調理の前に食材を整えること",
+        "my": "မချက်ပြုတ်မီ အစားအစာ ပြင်ဆင်ခြင်း",
+        "th": "การเตรียมวัตถุดิบก่อนปรุง"
+      },
+      {
+        "word": "切り方",
+        "kana": "きりかた",
+        "romaji": "kirikata",
+        "id": "Cara memotong bahan",
+        "en": "Cutting method",
+        "ja": "食材を切る方法",
+        "my": "အစားအစာ ဖြတ်တောက်နည်း",
+        "th": "วิธีหั่นวัตถุดิบ"
+      },
+      {
+        "word": "加熱調理",
+        "kana": "かねつちょうり",
+        "romaji": "kanetsu chōri",
+        "id": "Memasak dengan panas",
+        "en": "Heat cooking",
+        "ja": "熱を加えて料理を作ること",
+        "my": "အပူပေး၍ ချက်ပြုတ်ခြင်း",
+        "th": "การปรุงอาหารด้วยความร้อน"
+      },
+      {
+        "word": "盛り付け",
+        "kana": "もりつけ",
+        "romaji": "moritsuke",
+        "id": "Penataan hidangan di piring",
+        "en": "Plating",
+        "ja": "料理を皿などに整えて盛ること",
+        "my": "ပန်းကန်ပေါ် ဟင်းလျာ စီစဉ်တင်ခြင်း",
+        "th": "การจัดอาหารใส่จาน"
+      },
+      {
+        "word": "食物アレルギー",
+        "kana": "しょくもつあれるぎー",
+        "romaji": "shokumotsu arerugī",
+        "id": "Alergi makanan",
+        "en": "Food allergy",
+        "ja": "食べ物に対するアレルギー反応",
+        "my": "အစားအစာဓာတ်မတည့်မှု",
+        "th": "การแพ้อาหาร"
+      },
+      {
+        "word": "手洗い",
+        "kana": "てあらい",
+        "romaji": "tearai",
+        "id": "Pencucian tangan",
+        "en": "Handwashing",
+        "ja": "手を洗って清潔にすること",
+        "my": "လက်ဆေးခြင်း",
+        "th": "การล้างมือ"
+      },
+      {
+        "word": "食中毒",
+        "kana": "しょくちゅうどく",
+        "romaji": "shokuchūdoku",
+        "id": "Keracunan makanan",
+        "en": "Food poisoning",
+        "ja": "食品が原因で起こる健康被害",
+        "my": "အစားအစာ အဆိပ်သင့်ခြင်း",
+        "th": "อาหารเป็นพิษ"
+      },
+      {
+        "word": "二次汚染",
+        "kana": "にじおせん",
+        "romaji": "niji osen",
+        "id": "Kontaminasi sekunder",
+        "en": "Secondary contamination",
+        "ja": "汚染が別の食品や器具などに移ること",
+        "my": "အစားအစာ သို့မဟုတ် ကိရိယာသို့ ညစ်ညမ်းမှု ကူးပြောင်းခြင်း",
+        "th": "การปนเปื้อนทุติยภูมิ"
+      },
+      {
+        "word": "冷蔵庫",
+        "kana": "れいぞうこ",
+        "romaji": "reizōko",
+        "id": "Lemari pendingin",
+        "en": "Refrigerator",
+        "ja": "食品などを冷やして保存する機器",
+        "my": "ရေခဲသေတ္တာ",
+        "th": "ตู้เย็น"
+      },
+      {
+        "word": "洗浄",
+        "kana": "せんじょう",
+        "romaji": "senjō",
+        "id": "Pencucian untuk menghilangkan kotoran",
+        "en": "Washing and cleaning",
+        "ja": "汚れを洗い落とすこと",
+        "my": "အညစ်အကြေး ဆေးကြောဖယ်ရှားခြင်း",
+        "th": "การล้างทำความสะอาด"
+      },
+      {
+        "word": "消毒",
+        "kana": "しょうどく",
+        "romaji": "shōdoku",
+        "id": "Disinfeksi",
+        "en": "Disinfection",
+        "ja": "病原微生物を減らして感染を防ぐこと",
+        "my": "ရောဂါပိုးသတ်ခြင်း",
+        "th": "การฆ่าเชื้อเพื่อป้องกันการติดเชื้อ"
+      },
+      {
+        "word": "苦情",
+        "kana": "くじょう",
+        "romaji": "kujō",
+        "id": "Keluhan pelanggan",
+        "en": "Customer complaint",
+        "ja": "サービスなどについての不満の申し出",
+        "my": "ဖောက်သည်၏ မကျေနပ်ချက်",
+        "th": "ข้อร้องเรียนของลูกค้า"
+      }
+    ],
+    "titles": {
+      "id": "Pelayanan, dapur dan higiene",
+      "en": "Service, kitchen and hygiene",
+      "ja": "接客・調理・衛生",
+      "my": "ဖောက်သည်ဝန်ဆောင်မှု၊ ချက်ပြုတ်ခြင်းနှင့် သန့်ရှင်းရေး",
+      "th": "การบริการ การปรุงอาหาร และสุขอนามัย"
+    }
+  }
+]

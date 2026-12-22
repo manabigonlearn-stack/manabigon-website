@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Kosakata umum bekerja di gudang",
+    "cards": [
+      {
+        "word": "物流倉庫",
+        "kana": "ぶつりゅうそうこ",
+        "romaji": "butsuryū sōko",
+        "id": "gudang logistik",
+        "en": "logistics warehouse",
+        "ja": "貨物の保管や入出庫などを行う施設",
+        "my": "ကုန်စည် သိုလှောင်၊ လက်ခံ၊ ထုတ်ယူရာ သိုလှောင်ရုံ",
+        "th": "คลังสินค้าด้านโลจิสติกส์"
+      },
+      {
+        "word": "入庫",
+        "kana": "にゅうこ",
+        "romaji": "nyūko",
+        "id": "pemasukan barang ke gudang",
+        "en": "warehousing inbound",
+        "ja": "貨物を倉庫に受け入れること",
+        "my": "ကုန်စည်ကို သိုလှောင်ရုံထဲ လက်ခံခြင်း",
+        "th": "การรับสินค้าเข้าคลัง"
+      },
+      {
+        "word": "出庫",
+        "kana": "しゅっこ",
+        "romaji": "shukko",
+        "id": "pengeluaran barang dari gudang",
+        "en": "warehouse outbound",
+        "ja": "保管した貨物を倉庫から出すこと",
+        "my": "သိုလှောင်ထားသော ကုန်စည်ကို ထုတ်ယူခြင်း",
+        "th": "การนำสินค้าออกจากคลัง"
+      },
+      {
+        "word": "保管",
+        "kana": "ほかん",
+        "romaji": "hokan",
+        "id": "penyimpanan barang",
+        "en": "storage",
+        "ja": "物品を適切な状態で置いて管理すること",
+        "my": "ကုန်ပစ္စည်းကို သင့်တော်သည့် အခြေအနေဖြင့် ထားသိုထိန်းသိမ်းခြင်း",
+        "th": "การเก็บรักษาสินค้า"
+      },
+      {
+        "word": "検収",
+        "kana": "けんしゅう",
+        "romaji": "kenshū",
+        "id": "verifikasi penerimaan sesuai pesanan",
+        "en": "acceptance inspection",
+        "ja": "届いた貨物が注文内容に合うか確認して受け取ること",
+        "my": "ရောက်ရှိသည့် ကုန်ပစ္စည်း မှာယူမှုနှင့် ကိုက်ညီကြောင်း စစ်ဆေးလက်ခံခြင်း",
+        "th": "การตรวจรับสินค้าตามรายการสั่งซื้อ"
+      },
+      {
+        "word": "検品",
+        "kana": "けんぴん",
+        "romaji": "kenpin",
+        "id": "pemeriksaan kondisi barang",
+        "en": "goods inspection",
+        "ja": "貨物の状態や数量などを確認すること",
+        "my": "ကုန်ပစ္စည်းအခြေအနေ၊ အရေအတွက် စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบสภาพและจำนวนสินค้า"
+      },
+      {
+        "word": "仕分け",
+        "kana": "しわけ",
+        "romaji": "shiwake",
+        "id": "penyortiran barang",
+        "en": "goods sorting",
+        "ja": "種類や届け先などで貨物を分けること",
+        "my": "ကုန်ပစ္စည်းကို အမျိုးအစား သို့မဟုတ် ပို့မည့်နေရာအလိုက် ခွဲခြားခြင်း",
+        "th": "การคัดแยกสินค้าตามประเภทหรือปลายทาง"
+      },
+      {
+        "word": "ピッキング",
+        "kana": "ぴっきんぐ",
+        "romaji": "pikkingu",
+        "id": "pengambilan barang sesuai pesanan",
+        "en": "order picking",
+        "ja": "指示に従い保管場所から必要な貨物を集めること",
+        "my": "ညွှန်ကြားချက်အတိုင်း သိုလှောင်ရာမှ လိုအပ်သော ကုန်ပစ္စည်းများ စုယူခြင်း",
+        "th": "การหยิบสินค้าตามคำสั่งซื้อ"
+      },
+      {
+        "word": "流通加工",
+        "kana": "りゅうつうかこう",
+        "romaji": "ryūtsū kakō",
+        "id": "pengolahan tambahan dalam distribusi",
+        "en": "distribution processing",
+        "ja": "流通途中で包装やラベル貼りなどを行うこと",
+        "my": "ဖြန့်ဖြူးစဉ် ထုပ်ပိုးခြင်းနှင့် တံဆိပ်ကပ်ခြင်း စသည့် လုပ်ငန်းများ",
+        "th": "การเพิ่มงานแปรรูประหว่างกระจายสินค้า"
+      },
+      {
+        "word": "梱包",
+        "kana": "こんぽう",
+        "romaji": "konpō",
+        "id": "pengemasan untuk pengiriman",
+        "en": "packing for shipment",
+        "ja": "貨物を輸送に適した状態に包むこと",
+        "my": "ကုန်ပစ္စည်းကို သယ်ယူရန် သင့်တော်အောင် ထုပ်ပိုးခြင်း",
+        "th": "การบรรจุหีบห่อเพื่อจัดส่ง"
+      },
+      {
+        "word": "荷札",
+        "kana": "にふだ",
+        "romaji": "nifuda",
+        "id": "label barang kiriman",
+        "en": "cargo tag",
+        "ja": "荷物の届け先などを表示する札",
+        "my": "ကုန်ပစ္စည်းပို့ရမည့်နေရာ ဖော်ပြသော တံဆိပ်",
+        "th": "ป้ายกำกับสินค้า"
+      },
+      {
+        "word": "バーコード",
+        "kana": "ばーこーど",
+        "romaji": "bākōdo",
+        "id": "kode batang",
+        "en": "barcode",
+        "ja": "情報を読み取れるように線などで表したコード",
+        "my": "အချက်အလက် ဖတ်ယူရန် မျဉ်းကြောင်းများဖြင့် ဖော်ပြသည့် ကုဒ်",
+        "th": "บาร์โค้ด"
+      },
+      {
+        "word": "在庫",
+        "kana": "ざいこ",
+        "romaji": "zaiko",
+        "id": "stok barang",
+        "en": "inventory",
+        "ja": "保管されていて利用や出荷ができる物品",
+        "my": "သိုလှောင်ထားပြီး အသုံးပြုရန် သို့မဟုတ် ပို့ရန် ရှိသော ပစ္စည်း",
+        "th": "สินค้าคงคลัง"
+      },
+      {
+        "word": "棚卸し",
+        "kana": "たなおろし",
+        "romaji": "tanaoroshi",
+        "id": "stock opname",
+        "en": "physical inventory count",
+        "ja": "保管している品目と数量を実際に確認すること",
+        "my": "သိုလှောင်ထားသော ပစ္စည်းအမျိုးအစားနှင့် အရေအတွက်ကို လက်တွေ့ ရေတွက်စစ်ဆေးခြင်း",
+        "th": "การตรวจนับสินค้าคงคลังจริง"
+      },
+      {
+        "word": "先入れ先出し",
+        "kana": "さきいれさきだし",
+        "romaji": "sakiire sakidashi",
+        "id": "barang masuk pertama dikeluarkan pertama",
+        "en": "first in, first out",
+        "ja": "先に入庫した物から先に出庫する方法",
+        "my": "အရင်ဝင်လာသော ပစ္စည်းကို အရင်ထုတ်သည့် နည်းလမ်း",
+        "th": "เข้าก่อนออกก่อน"
+      },
+      {
+        "word": "保管棚",
+        "kana": "ほかんだな",
+        "romaji": "hokandana",
+        "id": "rak penyimpanan",
+        "en": "storage rack",
+        "ja": "貨物を乗せて保管する棚",
+        "my": "ကုန်ပစ္စည်း ထားသိုသည့် စင်",
+        "th": "ชั้นวางสินค้าคลัง"
+      },
+      {
+        "word": "パレット",
+        "kana": "ぱれっと",
+        "romaji": "paretto",
+        "id": "palet barang",
+        "en": "pallet",
+        "ja": "荷物をまとめて運ぶための台",
+        "my": "ကုန်ပစ္စည်းများ စုပေါင်းသယ်ရန် အောက်ခံပြား",
+        "th": "พาเลทวางสินค้า"
+      },
+      {
+        "word": "台車",
+        "kana": "だいしゃ",
+        "romaji": "daisha",
+        "id": "troli pengangkut",
+        "en": "transport trolley",
+        "ja": "荷物を運ぶための車輪付きの台",
+        "my": "ကုန်ပစ္စည်းသယ်ရန် ဘီးတပ်လှည်း",
+        "th": "รถเข็นขนสินค้า"
+      },
+      {
+        "word": "フォークリフト",
+        "kana": "ふぉーくりふと",
+        "romaji": "fōkurifuto",
+        "id": "forklift",
+        "en": "forklift",
+        "ja": "つめで荷物を持ち上げて運ぶ車両",
+        "my": "ခွသွားဖြင့် ကုန်ပစ္စည်း မြှောက်သယ်သည့် ယာဉ်",
+        "th": "รถยกสินค้า"
+      },
+      {
+        "word": "積み替え",
+        "kana": "つみかえ",
+        "romaji": "tsumikae",
+        "id": "pemindahan muatan ke tempat atau kendaraan lain",
+        "en": "cargo transshipment",
+        "ja": "荷物を別の台や車両などに載せ替えること",
+        "my": "ကုန်ကို အခြားယာဉ် သို့မဟုတ် အောက်ခံပေါ် ပြောင်းတင်ခြင်း",
+        "th": "การถ่ายสินค้าไปยังพาหนะหรือแท่นอื่น"
+      },
+      {
+        "word": "荷崩れ",
+        "kana": "にくずれ",
+        "romaji": "nikuzure",
+        "id": "runtuhnya susunan barang",
+        "en": "load collapse",
+        "ja": "積んだ荷物がずれたり崩れたりすること",
+        "my": "စီထားသော ကုန်ပစ္စည်းများ ရွေ့လျား သို့မဟုတ် ပြိုကျခြင်း",
+        "th": "การเลื่อนหรือพังทลายของกองสินค้า"
+      },
+      {
+        "word": "誤出荷",
+        "kana": "ごしゅっか",
+        "romaji": "goshukka",
+        "id": "kesalahan pengiriman",
+        "en": "incorrect shipment",
+        "ja": "間違った品物や数量などを出荷すること",
+        "my": "မှားယွင်းသော ကုန်ပစ္စည်း သို့မဟုတ် အရေအတွက် ပို့ဆောင်ခြင်း",
+        "th": "การจัดส่งสินค้าผิดรายการหรือจำนวน"
+      },
+      {
+        "word": "欠品",
+        "kana": "けっぴん",
+        "romaji": "keppin",
+        "id": "stok barang tidak tersedia",
+        "en": "stockout",
+        "ja": "必要な品物の在庫が不足していること",
+        "my": "လိုအပ်သော ပစ္စည်း လက်ကျန်မရှိခြင်း သို့မဟုတ် မလုံလောက်ခြင်း",
+        "th": "สินค้าขาดสต็อก"
+      },
+      {
+        "word": "破損",
+        "kana": "はそん",
+        "romaji": "hason",
+        "id": "kerusakan barang",
+        "en": "cargo damage",
+        "ja": "貨物などが壊れたり傷ついたりすること",
+        "my": "ကုန်ပစ္စည်း ပျက်စီးခြင်း သို့မဟုတ် ထိခိုက်ခြင်း",
+        "th": "สินค้าเสียหาย"
+      },
+      {
+        "word": "作業通路",
+        "kana": "さぎょうつうろ",
+        "romaji": "sagyō tsūro",
+        "id": "jalur lalu lintas kerja gudang",
+        "en": "work aisle",
+        "ja": "作業員や運搬機器が通るための通路",
+        "my": "အလုပ်သမားနှင့် သယ်ဆောင်စက်များ သွားလာရာ လမ်းကြောင်း",
+        "th": "ทางเดินปฏิบัติงานในคลัง"
+      }
+    ],
+    "titles": {
+      "id": "Kosakata umum bekerja di gudang",
+      "en": "General warehouse work vocabulary",
+      "ja": "倉庫作業の一般語彙",
+      "my": "သိုလှောင်ရုံလုပ်ငန်း အထွေထွေဝေါဟာရ",
+      "th": "คำศัพท์ทั่วไปด้านงานคลังสินค้า"
+    }
+  }
+]

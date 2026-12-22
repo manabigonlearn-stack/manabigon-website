@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Pelayanan taksi dan tarif",
+    "cards": [
+      {
+        "word": "空車",
+        "kana": "くうしゃ",
+        "romaji": "kūsha",
+        "id": "taksi kosong siap menerima penumpang",
+        "en": "taxi available for hire",
+        "ja": "乗客がおらず営業できるタクシー",
+        "my": "ခရီးသည် မရှိ၍ ငှားစီးနိုင်သော တက္ကစီ",
+        "th": "แท็กซี่ว่างพร้อมรับผู้โดยสาร"
+      },
+      {
+        "word": "実車",
+        "kana": "じっしゃ",
+        "romaji": "jissha",
+        "id": "taksi sedang mengangkut penumpang",
+        "en": "occupied taxi",
+        "ja": "乗客を乗せて営業中のタクシー",
+        "my": "ခရီးသည် တင်ဆောင်နေသော တက္ကစီ",
+        "th": "แท็กซี่ที่กำลังให้บริการผู้โดยสาร"
+      },
+      {
+        "word": "迎車",
+        "kana": "げいしゃ",
+        "romaji": "geisha",
+        "id": "penjemputan taksi sesuai pesanan",
+        "en": "taxi dispatched for pickup",
+        "ja": "依頼を受けて客を迎えに行くこと",
+        "my": "အမှာစာအရ ခရီးသည် ကြိုရန်သွားခြင်း",
+        "th": "การส่งแท็กซี่ไปรับผู้โดยสารตามที่เรียก"
+      },
+      {
+        "word": "配車",
+        "kana": "はいしゃ",
+        "romaji": "haisha",
+        "id": "pengalokasian kendaraan",
+        "en": "vehicle dispatch",
+        "ja": "依頼に応じて車両を割り当てること",
+        "my": "တောင်းဆိုမှုအရ ယာဉ်တစ်စီးကို ခွဲဝေစီစဉ်ပေးခြင်း",
+        "th": "การจัดรถตามคำขอ"
+      },
+      {
+        "word": "予約",
+        "kana": "よやく",
+        "romaji": "yoyaku",
+        "id": "pemesanan terlebih dahulu",
+        "en": "advance booking",
+        "ja": "利用する日時などを前もって決めること",
+        "my": "အသုံးပြုမည့် အချိန်ကို ကြိုတင်မှာယူခြင်း",
+        "th": "การจองล่วงหน้า"
+      },
+      {
+        "word": "乗り場",
+        "kana": "のりば",
+        "romaji": "noriba",
+        "id": "pangkalan naik taksi",
+        "en": "taxi stand",
+        "ja": "客がタクシーに乗る場所",
+        "my": "တက္ကစီတက်စီးရာ နေရာ",
+        "th": "จุดขึ้นรถแท็กซี่"
+      },
+      {
+        "word": "乗客",
+        "kana": "じょうきゃく",
+        "romaji": "jōkyaku",
+        "id": "penumpang",
+        "en": "passenger",
+        "ja": "車両に乗って移動する客",
+        "my": "ယာဉ်စီးခရီးသည်",
+        "th": "ผู้โดยสาร"
+      },
+      {
+        "word": "目的地",
+        "kana": "もくてきち",
+        "romaji": "mokutekichi",
+        "id": "tempat tujuan",
+        "en": "destination",
+        "ja": "客が行こうとしている場所",
+        "my": "ခရီးသည် သွားလိုသည့် နေရာ",
+        "th": "จุดหมายปลายทาง"
+      },
+      {
+        "word": "経路",
+        "kana": "けいろ",
+        "romaji": "keiro",
+        "id": "jalur perjalanan",
+        "en": "travel route",
+        "ja": "目的地まで通る道筋",
+        "my": "ခရီးဆုံးသို့ သွားရာ လမ်းကြောင်း",
+        "th": "เส้นทางไปยังจุดหมาย"
+      },
+      {
+        "word": "迂回",
+        "kana": "うかい",
+        "romaji": "ukai",
+        "id": "memutar melalui jalur alternatif",
+        "en": "detour",
+        "ja": "別の道を通って回り道すること",
+        "my": "အခြားလမ်းမှ ပတ်သွားခြင်း",
+        "th": "การใช้เส้นทางอ้อม"
+      },
+      {
+        "word": "渋滞",
+        "kana": "じゅうたい",
+        "romaji": "jūtai",
+        "id": "kemacetan lalu lintas",
+        "en": "traffic congestion",
+        "ja": "車が混み合い進みにくい状態",
+        "my": "ယာဉ်ကြောပိတ်ဆို့မှု",
+        "th": "การจราจรติดขัด"
+      },
+      {
+        "word": "初乗り運賃",
+        "kana": "はつのりうんちん",
+        "romaji": "hatsunori unchin",
+        "id": "tarif awal taksi",
+        "en": "initial fare",
+        "ja": "乗車時の基本となる運賃",
+        "my": "တက္ကစီ စတင်စီးခ အခြေခံနှုန်း",
+        "th": "ค่าโดยสารเริ่มต้น"
+      },
+      {
+        "word": "加算運賃",
+        "kana": "かさんうんちん",
+        "romaji": "kasan unchin",
+        "id": "tarif tambahan sesuai perjalanan",
+        "en": "incremental fare",
+        "ja": "距離や時間などに応じて加わる運賃",
+        "my": "အကွာအဝေး သို့မဟုတ် အချိန်အလိုက် တိုးသည့် စီးခ",
+        "th": "ค่าโดยสารที่เพิ่มตามระยะทางหรือเวลา"
+      },
+      {
+        "word": "深夜割増",
+        "kana": "しんやわりまし",
+        "romaji": "shin'ya warimashi",
+        "id": "kenaikan tarif larut malam",
+        "en": "late-night surcharge",
+        "ja": "深夜の時間帯に運賃を割り増すこと",
+        "my": "ညဉ့်နက်ချိန် ယာဉ်စီးခ ထပ်တိုးခြင်း",
+        "th": "การคิดค่าโดยสารเพิ่มช่วงดึก"
+      },
+      {
+        "word": "タクシーメーター",
+        "kana": "たくしーめーたー",
+        "romaji": "takushī mētā",
+        "id": "argometer taksi",
+        "en": "taxi meter",
+        "ja": "運賃を計算・表示する機器",
+        "my": "ယာဉ်စီးခ တွက်ချက်ဖော်ပြသည့် မီတာ",
+        "th": "มิเตอร์คำนวณค่าโดยสารแท็กซี่"
+      },
+      {
+        "word": "有料道路",
+        "kana": "ゆうりょうどうろ",
+        "romaji": "yūryō dōro",
+        "id": "jalan berbayar",
+        "en": "toll road",
+        "ja": "通行に料金が必要な道路",
+        "my": "ဖြတ်သန်းခ ပေးရသော လမ်း",
+        "th": "ถนนที่เก็บค่าผ่านทาง"
+      },
+      {
+        "word": "領収書",
+        "kana": "りょうしゅうしょ",
+        "romaji": "ryōshūsho",
+        "id": "kuitansi pembayaran",
+        "en": "payment receipt",
+        "ja": "代金を受け取ったことを証明する書類",
+        "my": "ငွေပေးချေမှု လက်ခံဖြတ်ပိုင်း",
+        "th": "ใบเสร็จรับเงิน"
+      },
+      {
+        "word": "釣銭",
+        "kana": "つりせん",
+        "romaji": "tsurisen",
+        "id": "uang kembalian",
+        "en": "change given to a customer",
+        "ja": "受け取った金額から代金を引いて返す金銭",
+        "my": "ပေးငွေမှ ကျသင့်ငွေ နုတ်ပြီး ပြန်အမ်းငွေ",
+        "th": "เงินทอน"
+      },
+      {
+        "word": "決済",
+        "kana": "けっさい",
+        "romaji": "kessai",
+        "id": "penyelesaian pembayaran",
+        "en": "payment transaction",
+        "ja": "代金の支払いを完了すること",
+        "my": "ငွေပေးချေမှု ပြီးမြောက်ခြင်း",
+        "th": "การชำระเงิน"
+      },
+      {
+        "word": "接遇",
+        "kana": "せつぐう",
+        "romaji": "setsugū",
+        "id": "pelayanan dengan sopan",
+        "en": "courteous customer service",
+        "ja": "相手に配慮して丁寧に応対すること",
+        "my": "ဖောက်သည်ကို ယဉ်ကျေးစွာ ဂရုစိုက်ဆက်ဆံခြင်း",
+        "th": "การบริการลูกค้าอย่างสุภาพและเอาใจใส่"
+      },
+      {
+        "word": "身だしなみ",
+        "kana": "みだしなみ",
+        "romaji": "midashinami",
+        "id": "kerapian penampilan",
+        "en": "personal grooming",
+        "ja": "清潔で適切な服装や外見を整えること",
+        "my": "သန့်ရှင်းသပ်ရပ်သော ဝတ်စားဆင်ယင်မှု",
+        "th": "การแต่งกายและดูแลบุคลิกให้เรียบร้อย"
+      },
+      {
+        "word": "自動ドア",
+        "kana": "じどうどあ",
+        "romaji": "jidō doa",
+        "id": "pintu yang dioperasikan otomatis",
+        "en": "automatic door",
+        "ja": "運転者の操作などで自動的に開閉するドア",
+        "my": "အလိုအလျောက် ဖွင့်ပိတ်နိုင်သည့် တံခါး",
+        "th": "ประตูเปิดปิดอัตโนมัติ"
+      },
+      {
+        "word": "トランク",
+        "kana": "とらんく",
+        "romaji": "toranku",
+        "id": "bagasi mobil",
+        "en": "car luggage compartment",
+        "ja": "車の荷物収納部分",
+        "my": "ကား၏ အထုပ်အပိုးထည့်ခန်း",
+        "th": "ช่องเก็บสัมภาระท้ายรถ"
+      },
+      {
+        "word": "遺失物",
+        "kana": "いしつぶつ",
+        "romaji": "ishitsubutsu",
+        "id": "barang hilang atau tertinggal",
+        "en": "lost property",
+        "ja": "持ち主がなくした物や置き忘れた物",
+        "my": "ပိုင်ရှင် ပျောက်ဆုံး သို့မဟုတ် မေ့ကျန်ခဲ့သော ပစ္စည်း",
+        "th": "ทรัพย์สินที่สูญหายหรือถูกลืมไว้"
+      },
+      {
+        "word": "乗車拒否",
+        "kana": "じょうしゃきょひ",
+        "romaji": "jōsha kyohi",
+        "id": "penolakan mengangkut penumpang",
+        "en": "refusal of carriage",
+        "ja": "客の乗車の申し出を断ること",
+        "my": "ခရီးသည် စီးနင်းရန်တောင်းဆိုမှုကို ငြင်းပယ်ခြင်း",
+        "th": "การปฏิเสธรับผู้โดยสาร"
+      }
+    ],
+    "titles": {
+      "id": "Pelayanan taksi dan tarif",
+      "en": "Taxi service and fares",
+      "ja": "タクシーの接遇と運賃",
+      "my": "တက္ကစီဝန်ဆောင်မှုနှင့် ယာဉ်စီးခ",
+      "th": "การบริการแท็กซี่และค่าโดยสาร"
+    }
+  }
+]

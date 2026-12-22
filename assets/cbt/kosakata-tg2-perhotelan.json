@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Manajemen reservasi, layanan dan staf hotel",
+    "cards": [
+      {
+        "word": "客室稼働率",
+        "kana": "きゃくしつかどうりつ",
+        "romaji": "kyakushitsu kadōritsu",
+        "id": "tingkat hunian kamar",
+        "en": "room occupancy rate",
+        "ja": "販売可能な客室数に対する販売済み客室数の割合",
+        "my": "ရောင်းချနိုင်သော အခန်းအရေအတွက်အပေါ် ရောင်းချပြီးသော အခန်းအချိုး",
+        "th": "อัตราการเข้าพักของห้องพัก"
+      },
+      {
+        "word": "平均客室単価",
+        "kana": "へいきんきゃくしつたんか",
+        "romaji": "heikin kyakushitsu tanka",
+        "id": "harga rata-rata kamar terjual",
+        "en": "average daily room rate",
+        "ja": "客室売上を販売済み客室数で割った平均価格",
+        "my": "အခန်းရောင်းရငွေကို ရောင်းပြီးအခန်းအရေအတွက်ဖြင့် စားထားသော ပျမ်းမျှဈေး",
+        "th": "ราคาห้องพักเฉลี่ยต่อห้องที่ขายได้"
+      },
+      {
+        "word": "客室売上",
+        "kana": "きゃくしつうりあげ",
+        "romaji": "kyakushitsu uriage",
+        "id": "pendapatan penjualan kamar",
+        "en": "room revenue",
+        "ja": "客室の販売によって得られる売上",
+        "my": "အခန်းရောင်းချခြင်းမှ ရရှိသော ဝင်ငွေ",
+        "th": "รายได้จากการขายห้องพัก"
+      },
+      {
+        "word": "需要予測",
+        "kana": "じゅようよそく",
+        "romaji": "juyō yosoku",
+        "id": "perkiraan permintaan",
+        "en": "demand forecasting",
+        "ja": "今後の宿泊需要などを予測すること",
+        "my": "အနာဂတ် တည်းခိုမှုဝယ်လိုအား ခန့်မှန်းခြင်း",
+        "th": "การพยากรณ์ความต้องการเข้าพัก"
+      },
+      {
+        "word": "販売戦略",
+        "kana": "はんばいせんりゃく",
+        "romaji": "hanbai senryaku",
+        "id": "strategi penjualan",
+        "en": "sales strategy",
+        "ja": "宿泊商品などを効果的に販売するための方針",
+        "my": "တည်းခိုရေးအစီအစဉ်များကို ထိရောက်စွာ ရောင်းချရန် မူဝါဒ",
+        "th": "กลยุทธ์การขาย"
+      },
+      {
+        "word": "販売チャネル",
+        "kana": "はんばいちゃねる",
+        "romaji": "hanbai chaneru",
+        "id": "saluran penjualan",
+        "en": "sales channel",
+        "ja": "予約サイトや直接販売など商品を販売する経路",
+        "my": "ကြိုတင်မှာယူဝက်ဘ်ဆိုက်နှင့် တိုက်ရိုက်ရောင်းချမှု စသည့် လမ်းကြောင်း",
+        "th": "ช่องทางจำหน่ายและการจอง"
+      },
+      {
+        "word": "価格設定",
+        "kana": "かかくせってい",
+        "romaji": "kakaku settei",
+        "id": "penetapan harga",
+        "en": "pricing",
+        "ja": "需要や費用などを考慮して販売価格を決めること",
+        "my": "ဝယ်လိုအားနှင့် ကုန်ကျစရိတ် စဉ်းစား၍ ရောင်းဈေးသတ်မှတ်ခြင်း",
+        "th": "การกำหนดราคา"
+      },
+      {
+        "word": "収益管理",
+        "kana": "しゅうえきかんり",
+        "romaji": "shūeki kanri",
+        "id": "pengelolaan pendapatan",
+        "en": "revenue management",
+        "ja": "販売条件や需要などを考慮して収益を管理すること",
+        "my": "ရောင်းချမှုအခြေအနေနှင့် ဝယ်လိုအားတို့ကို စဉ်းစား၍ ဝင်ငွေ စီမံခြင်း",
+        "th": "การบริหารรายได้"
+      },
+      {
+        "word": "予約管理",
+        "kana": "よやくかんり",
+        "romaji": "yoyaku kanri",
+        "id": "manajemen reservasi",
+        "en": "reservation management",
+        "ja": "宿泊予約の状況や空室を管理すること",
+        "my": "တည်းခိုကြိုတင်မှာယူမှုနှင့် အခန်းလွတ် စီမံခြင်း",
+        "th": "การจัดการการจอง"
+      },
+      {
+        "word": "重複予約",
+        "kana": "ちょうふくよやく",
+        "romaji": "chōfuku yoyaku",
+        "id": "reservasi ganda",
+        "en": "duplicate booking",
+        "ja": "同じ客室や条件などで予約が重複していること",
+        "my": "တူညီသော အခန်း သို့မဟုတ် အခြေအနေတွင် ကြိုတင်မှာယူမှု ထပ်နေခြင်း",
+        "th": "การจองซ้ำซ้อน"
+      },
+      {
+        "word": "オーバーブッキング",
+        "kana": "おーばーぶっきんぐ",
+        "romaji": "ōbā bukkingu",
+        "id": "reservasi melebihi kapasitas",
+        "en": "overbooking",
+        "ja": "販売可能な客室数などを超えて予約を受けること",
+        "my": "ရောင်းချနိုင်သော အခန်းအရေအတွက်ထက် ပို၍ ကြိုတင်မှာယူမှု လက်ခံခြင်း",
+        "th": "การรับจองเกินจำนวนห้องที่ขายได้"
+      },
+      {
+        "word": "取消料",
+        "kana": "とりけしりょう",
+        "romaji": "torikeshi ryō",
+        "id": "biaya pembatalan",
+        "en": "cancellation charge",
+        "ja": "予約の取消しに対して発生する料金",
+        "my": "ကြိုတင်မှာယူမှု ပယ်ဖျက်သည့်အခါ ကျသင့်သော အခ",
+        "th": "ค่าธรรมเนียมการยกเลิก"
+      },
+      {
+        "word": "未着",
+        "kana": "みちゃく",
+        "romaji": "michaku",
+        "id": "tamu belum tiba",
+        "en": "guest not yet arrived",
+        "ja": "到着予定の客がまだ到着していない状態",
+        "my": "ရောက်ရှိရမည့် ဧည့်သည် မရောက်သေးသော အခြေအနေ",
+        "th": "แขกที่ยังเดินทางมาไม่ถึง"
+      },
+      {
+        "word": "不泊",
+        "kana": "ふはく",
+        "romaji": "fuhaku",
+        "id": "tamu tidak datang menginap",
+        "en": "no-show",
+        "ja": "予約した客が宿泊しないこと",
+        "my": "ကြိုတင်မှာယူထားသော ဧည့်သည် တည်းခိုရန် မလာခြင်း",
+        "th": "กรณีผู้จองไม่เข้าพัก"
+      },
+      {
+        "word": "引継ぎ",
+        "kana": "ひきつぎ",
+        "romaji": "hikitsugi",
+        "id": "serah terima informasi shift",
+        "en": "shift handover",
+        "ja": "次の担当者に客の要望や未処理事項を伝えること",
+        "my": "နောက်တာဝန်ယူသူကို ဧည့်သည်တောင်းဆိုမှုနှင့် မပြီးသေးသည့် အလုပ်များ လွှဲပြောင်းခြင်း",
+        "th": "การส่งต่องานและข้อมูลระหว่างกะ"
+      },
+      {
+        "word": "顧客満足度",
+        "kana": "こきゃくまんぞくど",
+        "romaji": "kokyaku manzokudo",
+        "id": "tingkat kepuasan pelanggan",
+        "en": "customer satisfaction",
+        "ja": "顧客が受けたサービスなどに満足する程度",
+        "my": "ဖောက်သည်က ဝန်ဆောင်မှုအပေါ် ကျေနပ်သည့် အဆင့်",
+        "th": "ระดับความพึงพอใจของลูกค้า"
+      },
+      {
+        "word": "苦情対応",
+        "kana": "くじょうたいおう",
+        "romaji": "kujō taiō",
+        "id": "penanganan keluhan",
+        "en": "complaint handling",
+        "ja": "客の不満を聞き適切な対応をとること",
+        "my": "ဧည့်သည် မကျေနပ်မှုကို နားထောင်၍ သင့်တော်စွာ တုံ့ပြန်ခြင်း",
+        "th": "การจัดการข้อร้องเรียน"
+      },
+      {
+        "word": "再発防止",
+        "kana": "さいはつぼうし",
+        "romaji": "saihatsu bōshi",
+        "id": "pencegahan masalah berulang",
+        "en": "recurrence prevention",
+        "ja": "問題の原因に対処して再び起こるのを防ぐこと",
+        "my": "ပြဿနာအကြောင်းရင်းကို ဖြေရှင်း၍ ထပ်မဖြစ်စေရန် ကာကွယ်ခြင်း",
+        "th": "การป้องกันปัญหาเกิดซ้ำ"
+      },
+      {
+        "word": "販促企画",
+        "kana": "はんそくきかく",
+        "romaji": "hansoku kikaku",
+        "id": "perencanaan promosi penjualan",
+        "en": "sales promotion planning",
+        "ja": "販売を増やすための企画を立てること",
+        "my": "ရောင်းအားတိုးရန် အစီအစဉ်ရေးဆွဲခြင်း",
+        "th": "การวางแผนส่งเสริมการขาย"
+      },
+      {
+        "word": "宴会予約",
+        "kana": "えんかいよやく",
+        "romaji": "enkai yoyaku",
+        "id": "reservasi acara jamuan",
+        "en": "banquet reservation",
+        "ja": "宴会会場やサービスなどの利用予約",
+        "my": "ဧည့်ခံပွဲနေရာနှင့် ဝန်ဆောင်မှု ကြိုတင်မှာယူခြင်း",
+        "th": "การจองงานเลี้ยง"
+      },
+      {
+        "word": "原価率",
+        "kana": "げんかりつ",
+        "romaji": "genkaritsu",
+        "id": "rasio biaya pokok terhadap penjualan",
+        "en": "cost-to-sales ratio",
+        "ja": "売上に対する原価の割合",
+        "my": "ရောင်းရငွေအပေါ် အရင်းကုန်ကျစရိတ်အချိုး",
+        "th": "อัตราส่วนต้นทุนต่อยอดขาย"
+      },
+      {
+        "word": "従業員教育",
+        "kana": "じゅうぎょういんきょういく",
+        "romaji": "jūgyōin kyōiku",
+        "id": "pelatihan karyawan",
+        "en": "employee training",
+        "ja": "従業員に必要な知識や技能を教えること",
+        "my": "ဝန်ထမ်းများကို လိုအပ်သော အသိပညာနှင့် ကျွမ်းကျင်မှု သင်ကြားပေးခြင်း",
+        "th": "การฝึกอบรมพนักงาน"
+      },
+      {
+        "word": "シフト管理",
+        "kana": "しふとかんり",
+        "romaji": "shifuto kanri",
+        "id": "manajemen jadwal kerja",
+        "en": "shift management",
+        "ja": "従業員の勤務時間や配置を管理すること",
+        "my": "ဝန်ထမ်းများ၏ အလုပ်ချိန်နှင့် တာဝန်နေရာ စီမံခြင်း",
+        "th": "การจัดการกะและกำลังคน"
+      },
+      {
+        "word": "情報共有",
+        "kana": "じょうほうきょうゆう",
+        "romaji": "jōhō kyōyū",
+        "id": "berbagi informasi operasional",
+        "en": "operational information sharing",
+        "ja": "必要な情報を関係者間で共有すること",
+        "my": "လိုအပ်သော အချက်အလက်ကို သက်ဆိုင်သူများကြား မျှဝေခြင်း",
+        "th": "การแบ่งปันข้อมูลระหว่างผู้เกี่ยวข้อง"
+      },
+      {
+        "word": "緊急時対応",
+        "kana": "きんきゅうじたいおう",
+        "romaji": "kinkyūji taiō",
+        "id": "penanganan kondisi darurat",
+        "en": "emergency response",
+        "ja": "事故や災害などの緊急事態に対処すること",
+        "my": "မတော်တဆမှု သို့မဟုတ် ဘေးအန္တရာယ် စသည့် အရေးပေါ်အခြေအနေကို တုံ့ပြန်ဆောင်ရွက်ခြင်း",
+        "th": "การรับมือเหตุฉุกเฉิน"
+      }
+    ],
+    "titles": {
+      "id": "Manajemen reservasi, layanan dan staf hotel",
+      "en": "Hotel reservation, service and staff management",
+      "ja": "宿泊予約・接客・従業員の管理",
+      "my": "ဟိုတယ်ကြိုတင်မှာယူမှု၊ ဝန်ဆောင်မှုနှင့် ဝန်ထမ်းစီမံမှု",
+      "th": "การจัดการการจอง บริการ และพนักงานโรงแรม"
+    }
+  }
+]
