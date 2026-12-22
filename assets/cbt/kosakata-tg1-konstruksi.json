@@ -98,7 +98,7 @@
         "romaji": "konkurīto",
         "id": "Beton",
         "en": "Concrete",
-        "ja": "セメントなどを混ぜて固める材料",
+        "ja": "セメント、水、砂、砂利などを混ぜて固めた材料",
         "my": "ကွန်ကရစ်",
         "th": "คอนกรีต"
       },
@@ -166,9 +166,9 @@
         "word": "水平",
         "kana": "すいへい",
         "romaji": "suihei",
-        "id": "Horisontal atau rata",
+        "id": "Horizontal atau datar",
         "en": "Horizontal or level",
-        "ja": "地面に対して平らな方向",
+        "ja": "鉛直方向に直角な方向",
         "my": "အလျားလိုက် ညီညာမှု",
         "th": "แนวระดับ"
       },
@@ -218,7 +218,7 @@
         "romaji": "seiri seiton",
         "id": "Pemilahan dan penataan tempat kerja",
         "en": "Sorting and organizing",
-        "ja": "必要な物を使いやすく整えること",
+        "ja": "不要な物を除き、必要な物を使いやすく配置すること",
         "my": "လိုအပ်သောပစ္စည်းများ စနစ်တကျ စီထားခြင်း",
         "th": "การคัดแยกและจัดระเบียบ"
       },
