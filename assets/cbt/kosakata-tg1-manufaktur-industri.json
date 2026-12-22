@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Dasar pengolahan, perakitan dan mutu",
+    "cards": [
+      {
+        "word": "製造",
+        "kana": "せいぞう",
+        "romaji": "seizō",
+        "id": "Pembuatan produk",
+        "en": "Manufacturing",
+        "ja": "製品を作ること",
+        "my": "ကုန်ပစ္စည်း ထုတ်လုပ်ခြင်း",
+        "th": "การผลิต"
+      },
+      {
+        "word": "加工",
+        "kana": "かこう",
+        "romaji": "kakō",
+        "id": "Pengolahan atau pemrosesan material",
+        "en": "Processing",
+        "ja": "材料に手を加えること",
+        "my": "ပစ္စည်း ပြုပြင်ထုတ်လုပ်ခြင်း",
+        "th": "การแปรรูปวัสดุ"
+      },
+      {
+        "word": "部品",
+        "kana": "ぶひん",
+        "romaji": "buhin",
+        "id": "Komponen",
+        "en": "Component",
+        "ja": "製品を構成する部分",
+        "my": "အစိတ်အပိုင်း",
+        "th": "ชิ้นส่วน"
+      },
+      {
+        "word": "組立て",
+        "kana": "くみたて",
+        "romaji": "kumitate",
+        "id": "Perakitan",
+        "en": "Assembly",
+        "ja": "部品を組み合わせること",
+        "my": "အစိတ်အပိုင်း တပ်ဆင်ခြင်း",
+        "th": "การประกอบ"
+      },
+      {
+        "word": "寸法",
+        "kana": "すんぽう",
+        "romaji": "sunpō",
+        "id": "Dimensi atau ukuran",
+        "en": "Dimension",
+        "ja": "長さや幅などの大きさ",
+        "my": "အလျား အနံ စသည့် အတိုင်းအတာ",
+        "th": "ขนาดหรือมิติ"
+      },
+      {
+        "word": "図面",
+        "kana": "ずめん",
+        "romaji": "zumen",
+        "id": "Gambar teknik",
+        "en": "Technical drawing",
+        "ja": "形状や寸法などを示す図",
+        "my": "နည်းပညာဆိုင်ရာ ပုံကြမ်း",
+        "th": "แบบเขียนทางเทคนิค"
+      },
+      {
+        "word": "測定",
+        "kana": "そくてい",
+        "romaji": "sokutei",
+        "id": "Pengukuran",
+        "en": "Measurement",
+        "ja": "数値を測ること",
+        "my": "တိုင်းတာခြင်း",
+        "th": "การวัด"
+      },
+      {
+        "word": "公差",
+        "kana": "こうさ",
+        "romaji": "kōsa",
+        "id": "Toleransi ukuran",
+        "en": "Dimensional tolerance",
+        "ja": "許容される寸法の変動範囲",
+        "my": "ခွင့်ပြုထားသော အတိုင်းအတာကွာခြားမှု",
+        "th": "ค่าความคลาดเคลื่อนที่ยอมรับได้"
+      },
+      {
+        "word": "ノギス",
+        "kana": "のぎす",
+        "romaji": "nogisu",
+        "id": "Jangka sorong",
+        "en": "Caliper",
+        "ja": "長さや直径などを測る器具",
+        "my": "အတိုင်းအတာတိုင်းသည့် ကယ်လီပါ",
+        "th": "เวอร์เนียร์คาลิปเปอร์"
+      },
+      {
+        "word": "旋盤",
+        "kana": "せんばん",
+        "romaji": "senban",
+        "id": "Mesin bubut",
+        "en": "Lathe",
+        "ja": "材料を回転させて加工する機械",
+        "my": "စက်ခုတ်လှည့်စက်",
+        "th": "เครื่องกลึง"
+      },
+      {
+        "word": "切削",
+        "kana": "せっさく",
+        "romaji": "sessaku",
+        "id": "Pemesinan dengan membuang material",
+        "en": "Cutting or machining",
+        "ja": "材料を削って形を整えること",
+        "my": "ပစ္စည်းကို ဖြတ်တောက်ပုံဖော်ခြင်း",
+        "th": "การตัดเฉือนวัสดุ"
+      },
+      {
+        "word": "穴あけ",
+        "kana": "あなあけ",
+        "romaji": "anaake",
+        "id": "Pengeboran lubang",
+        "en": "Drilling a hole",
+        "ja": "材料に穴を作ること",
+        "my": "အပေါက်ဖောက်ခြင်း",
+        "th": "การเจาะรู"
+      },
+      {
+        "word": "研磨",
+        "kana": "けんま",
+        "romaji": "kenma",
+        "id": "Penggosokan atau pemolesan permukaan",
+        "en": "Grinding or polishing",
+        "ja": "表面を削ったり磨いたりすること",
+        "my": "မျက်နှာပြင် ပွတ်ချောခြင်း",
+        "th": "การเจียรหรือขัดผิว"
+      },
+      {
+        "word": "溶接",
+        "kana": "ようせつ",
+        "romaji": "yōsetsu",
+        "id": "Pengelasan",
+        "en": "Welding",
+        "ja": "材料同士を接合する加工",
+        "my": "သတ္တု ဂဟေဆော်ခြင်း",
+        "th": "การเชื่อม"
+      },
+      {
+        "word": "金型",
+        "kana": "かながた",
+        "romaji": "kanagata",
+        "id": "Cetakan pembentuk",
+        "en": "Die or mold",
+        "ja": "材料を成形する型",
+        "my": "ပုံသွင်းမှို",
+        "th": "แม่พิมพ์"
+      },
+      {
+        "word": "プレス加工",
+        "kana": "ぷれすかこう",
+        "romaji": "puresu kakō",
+        "id": "Pembentukan dengan mesin tekan",
+        "en": "Press forming",
+        "ja": "圧力で材料を成形する加工",
+        "my": "ဖိအားဖြင့် ပုံသွင်းခြင်း",
+        "th": "การขึ้นรูปด้วยเครื่องอัด"
+      },
+      {
+        "word": "塗装",
+        "kana": "とそう",
+        "romaji": "tosō",
+        "id": "Pengecatan atau pelapisan",
+        "en": "Painting or coating",
+        "ja": "表面に塗料を塗ること",
+        "my": "ဆေးသုတ်ခြင်း",
+        "th": "การพ่นหรือทาสี"
+      },
+      {
+        "word": "めっき",
+        "kana": "めっき",
+        "romaji": "mekki",
+        "id": "Pelapisan logam",
+        "en": "Metal plating",
+        "ja": "表面に薄い金属層をつけること",
+        "my": "မျက်နှာပြင် သတ္တုလွှာအုပ်ခြင်း",
+        "th": "การชุบโลหะ"
+      },
+      {
+        "word": "配線",
+        "kana": "はいせん",
+        "romaji": "haisen",
+        "id": "Pemasangan kabel listrik",
+        "en": "Wiring",
+        "ja": "電線をつないで配置すること",
+        "my": "လျှပ်စစ်ဝါယာကြိုး တပ်ဆင်ခြင်း",
+        "th": "การเดินสายไฟ"
+      },
+      {
+        "word": "検査",
+        "kana": "けんさ",
+        "romaji": "kensa",
+        "id": "Inspeksi produk",
+        "en": "Inspection",
+        "ja": "製品などが基準を満たすか調べること",
+        "my": "ကုန်ပစ္စည်း စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบผลิตภัณฑ์"
+      },
+      {
+        "word": "不良品",
+        "kana": "ふりょうひん",
+        "romaji": "furyōhin",
+        "id": "Produk cacat",
+        "en": "Defective product",
+        "ja": "要求される基準を満たさない製品",
+        "my": "ချို့ယွင်းသောကုန်ပစ္စည်း",
+        "th": "สินค้ามีตำหนิ"
+      },
+      {
+        "word": "作業標準",
+        "kana": "さぎょうひょうじゅん",
+        "romaji": "sagyō hyōjun",
+        "id": "Standar kerja",
+        "en": "Work standard",
+        "ja": "作業の方法や条件を定めた基準",
+        "my": "သတ်မှတ်ထားသော အလုပ်စံနှုန်း",
+        "th": "มาตรฐานการปฏิบัติงาน"
+      },
+      {
+        "word": "機械保全",
+        "kana": "きかいほぜん",
+        "romaji": "kikai hozen",
+        "id": "Pemeliharaan mesin",
+        "en": "Machine maintenance",
+        "ja": "機械の状態を良好に保つこと",
+        "my": "စက်ပစ္စည်း ထိန်းသိမ်းခြင်း",
+        "th": "การบำรุงรักษาเครื่องจักร"
+      },
+      {
+        "word": "安全装置",
+        "kana": "あんぜんそうち",
+        "romaji": "anzen sōchi",
+        "id": "Perangkat pengaman",
+        "en": "Safety device",
+        "ja": "事故を防ぐための装置",
+        "my": "ဘေးကင်းရေး ကိရိယာ",
+        "th": "อุปกรณ์นิรภัย"
+      },
+      {
+        "word": "保護眼鏡",
+        "kana": "ほごめがね",
+        "romaji": "hogo megane",
+        "id": "Kacamata pelindung",
+        "en": "Safety glasses",
+        "ja": "目を保護する眼鏡",
+        "my": "မျက်လုံးကာကွယ်ရေး မျက်မှန်",
+        "th": "แว่นตานิรภัย"
+      }
+    ],
+    "titles": {
+      "id": "Dasar pengolahan, perakitan dan mutu",
+      "en": "Processing, assembly and quality basics",
+      "ja": "加工・組立て・品質の基本",
+      "my": "ပြုပြင်ထုတ်လုပ်မှု၊ တပ်ဆင်မှုနှင့် အရည်အသွေး အခြေခံ",
+      "th": "พื้นฐานการแปรรูป การประกอบ และคุณภาพ"
+    }
+  }
+]

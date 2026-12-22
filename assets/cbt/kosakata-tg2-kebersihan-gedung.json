@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Pengawasan mutu dan tenaga kerja kebersihan",
+    "cards": [
+      {
+        "word": "指導管理者",
+        "kana": "しどうかんりしゃ",
+        "romaji": "shidō kanrisha",
+        "id": "pengawas dan pembimbing petugas kebersihan",
+        "en": "cleaning supervisor",
+        "ja": "清掃作業者の指導と現場管理を行う担当者",
+        "my": "သန့်ရှင်းရေးအလုပ်သမားများကို လမ်းညွှန်၍ လုပ်ငန်းခွင်ကြီးကြပ်သူ",
+        "th": "ผู้ควบคุมดูแลงานทำความสะอาด"
+      },
+      {
+        "word": "作業計画",
+        "kana": "さぎょうけいかく",
+        "romaji": "sagyō keikaku",
+        "id": "rencana pekerjaan kebersihan",
+        "en": "cleaning work plan",
+        "ja": "清掃の方法・頻度・担当などを定める計画",
+        "my": "သန့်ရှင်းရေးနည်းလမ်း၊ ကြိမ်နှုန်းနှင့် တာဝန်ကို စီစဉ်ခြင်း",
+        "th": "แผนงานทำความสะอาด"
+      },
+      {
+        "word": "作業仕様書",
+        "kana": "さぎょうしようしょ",
+        "romaji": "sagyō shiyōsho",
+        "id": "dokumen spesifikasi pekerjaan",
+        "en": "work specifications",
+        "ja": "清掃範囲や方法、品質などの条件を記した文書",
+        "my": "သန့်ရှင်းရေးဧရိယာ၊ နည်းလမ်းနှင့် အရည်အသွေး သတ်မှတ်ချက်စာရွက်စာတမ်း",
+        "th": "เอกสารข้อกำหนดงานทำความสะอาด"
+      },
+      {
+        "word": "日常清掃",
+        "kana": "にちじょうせいそう",
+        "romaji": "nichijō seisō",
+        "id": "pembersihan rutin harian",
+        "en": "routine cleaning",
+        "ja": "日常的に行う清掃",
+        "my": "ပုံမှန်နေ့စဉ် ပြုလုပ်သော သန့်ရှင်းရေး",
+        "th": "การทำความสะอาดประจำวัน"
+      },
+      {
+        "word": "定期清掃",
+        "kana": "ていきせいそう",
+        "romaji": "teiki seisō",
+        "id": "pembersihan berkala",
+        "en": "periodic cleaning",
+        "ja": "決められた間隔で行う清掃",
+        "my": "သတ်မှတ်အချိန်ကာလအလိုက် လုပ်သော သန့်ရှင်းရေး",
+        "th": "การทำความสะอาดตามรอบ"
+      },
+      {
+        "word": "巡回清掃",
+        "kana": "じゅんかいせいそう",
+        "romaji": "junkai seisō",
+        "id": "pembersihan patroli area",
+        "en": "patrol cleaning",
+        "ja": "施設内を回り必要な箇所を清掃すること",
+        "my": "အဆောက်အအုံအတွင်း လှည့်လည်၍ လိုအပ်ရာကို သန့်ရှင်းခြင်း",
+        "th": "การเดินตรวจและทำความสะอาดตามจุด"
+      },
+      {
+        "word": "床材",
+        "kana": "ゆかざい",
+        "romaji": "yukazai",
+        "id": "bahan pelapis lantai",
+        "en": "flooring material",
+        "ja": "床面を構成する材料",
+        "my": "ကြမ်းပြင်ဖွဲ့စည်းထားသော ပစ္စည်း",
+        "th": "วัสดุปูพื้น"
+      },
+      {
+        "word": "洗浄力",
+        "kana": "せんじょうりょく",
+        "romaji": "senjōryoku",
+        "id": "daya pembersih",
+        "en": "cleaning power",
+        "ja": "汚れを取り除く能力",
+        "my": "အညစ်အကြေး ဖယ်ရှားနိုင်မှု",
+        "th": "ประสิทธิภาพในการขจัดคราบ"
+      },
+      {
+        "word": "希釈倍率",
+        "kana": "きしゃくばいりつ",
+        "romaji": "kishaku bairitsu",
+        "id": "faktor pengenceran",
+        "en": "dilution factor",
+        "ja": "原液を何倍の体積に薄めるかを示す値",
+        "my": "မူလအရည်ကို ထုထည်ဘယ်နှဆအထိ ကျဲအောင်လုပ်မည်ဆိုသည့် တန်ဖိုး",
+        "th": "ตัวคูณอัตราการเจือจาง"
+      },
+      {
+        "word": "水素イオン指数",
+        "kana": "すいそいおんしすう",
+        "romaji": "suiso ion shisū",
+        "id": "indeks ion hidrogen atau pH",
+        "en": "pH value",
+        "ja": "液体の酸性・アルカリ性の程度を示す指標",
+        "my": "အရည်၏ အက်ဆစ်နှင့် အယ်လ်ကာလီ အဆင့် ဖော်ပြသည့် ညွှန်ကိန်း",
+        "th": "ค่าพีเอชแสดงความเป็นกรดหรือด่าง"
+      },
+      {
+        "word": "床面洗浄",
+        "kana": "ゆかめんせんじょう",
+        "romaji": "yukamen senjō",
+        "id": "pencucian permukaan lantai",
+        "en": "floor scrubbing",
+        "ja": "床表面の汚れを洗い落とす作業",
+        "my": "ကြမ်းပြင်မျက်နှာပြင်ရှိ အညစ်အကြေး ဆေးကြောခြင်း",
+        "th": "การขัดล้างพื้น"
+      },
+      {
+        "word": "剥離洗浄",
+        "kana": "はくりせんじょう",
+        "romaji": "hakuri senjō",
+        "id": "pembersihan dengan pengupasan lapisan lama",
+        "en": "floor finish stripping",
+        "ja": "床の古い皮膜などを除去する洗浄",
+        "my": "ကြမ်းပြင်အလွှာဟောင်းများ ဖယ်ရှားဆေးကြောခြင်း",
+        "th": "การลอกสารเคลือบพื้นเก่า"
+      },
+      {
+        "word": "樹脂ワックス",
+        "kana": "じゅしわっくす",
+        "romaji": "jushi wakkusu",
+        "id": "pelapis lantai berbahan resin",
+        "en": "resin floor finish",
+        "ja": "床の保護などに用いる樹脂系の皮膜形成剤",
+        "my": "ကြမ်းပြင်ကာကွယ်ရန် သစ်စေးအခြေခံ အလွှာဖွဲ့ဆေး",
+        "th": "น้ำยาเคลือบพื้นชนิดเรซิน"
+      },
+      {
+        "word": "汚染拡大防止",
+        "kana": "おせんかくだいぼうし",
+        "romaji": "osen kakudai bōshi",
+        "id": "pencegahan penyebaran kontaminasi",
+        "en": "contamination spread prevention",
+        "ja": "汚染が他の場所や物に広がらないようにすること",
+        "my": "ညစ်ညမ်းမှု အခြားနေရာ သို့မဟုတ် ပစ္စည်းများသို့ မပျံ့စေရန် ကာကွယ်ခြင်း",
+        "th": "การป้องกันการแพร่กระจายสิ่งปนเปื้อน"
+      },
+      {
+        "word": "品質評価",
+        "kana": "ひんしつひょうか",
+        "romaji": "hinshitsu hyōka",
+        "id": "penilaian mutu kebersihan",
+        "en": "cleaning quality assessment",
+        "ja": "清掃結果が基準に適合するか評価すること",
+        "my": "သန့်ရှင်းရေးရလဒ် စံနှင့် ကိုက်ညီမှု အကဲဖြတ်ခြင်း",
+        "th": "การประเมินคุณภาพความสะอาด"
+      },
+      {
+        "word": "点検表",
+        "kana": "てんけんひょう",
+        "romaji": "tenkenhyō",
+        "id": "lembar pemeriksaan",
+        "en": "inspection checklist",
+        "ja": "確認項目と結果を記す表",
+        "my": "စစ်ဆေးရမည့်အချက်များနှင့် ရလဒ်များ မှတ်တမ်းဇယား",
+        "th": "แบบตรวจสอบรายการ"
+      },
+      {
+        "word": "作業能率",
+        "kana": "さぎょうのうりつ",
+        "romaji": "sagyō nōritsu",
+        "id": "efisiensi kerja",
+        "en": "work productivity",
+        "ja": "単位時間などにどれだけ作業できるかを表す指標",
+        "my": "အချိန်တစ်ယူနစ်အတွင်း ဆောင်ရွက်နိုင်သော အလုပ်ပမာဏညွှန်ကိန်း",
+        "th": "ประสิทธิภาพงานต่อหน่วยเวลา"
+      },
+      {
+        "word": "作業割当て",
+        "kana": "さぎょうわりあて",
+        "romaji": "sagyō wariate",
+        "id": "pembagian tugas kerja",
+        "en": "work assignment",
+        "ja": "清掃範囲や作業を各担当者に割り振ること",
+        "my": "သန့်ရှင်းရေးဧရိယာနှင့် အလုပ်များကို တာဝန်ရှိသူများအား ခွဲဝေခြင်း",
+        "th": "การมอบหมายพื้นที่และงานให้ผู้ปฏิบัติงาน"
+      },
+      {
+        "word": "勤務表",
+        "kana": "きんむひょう",
+        "romaji": "kinmuhyō",
+        "id": "jadwal kerja staf",
+        "en": "staff roster",
+        "ja": "従業員の勤務日や勤務時間を示す表",
+        "my": "ဝန်ထမ်းများ အလုပ်လုပ်ရက်နှင့် အချိန်ဇယား",
+        "th": "ตารางปฏิบัติงานของพนักงาน"
+      },
+      {
+        "word": "資機材管理",
+        "kana": "しきざいかんり",
+        "romaji": "shikizai kanri",
+        "id": "pengelolaan peralatan dan bahan",
+        "en": "equipment and materials management",
+        "ja": "清掃用の資材・機材の数量や状態を管理すること",
+        "my": "သန့်ရှင်းရေးပစ္စည်းနှင့် ကိရိယာ အရေအတွက်နှင့် အခြေအနေ စီမံခြင်း",
+        "th": "การจัดการวัสดุและเครื่องมือทำความสะอาด"
+      },
+      {
+        "word": "消耗品",
+        "kana": "しょうもうひん",
+        "romaji": "shōmōhin",
+        "id": "bahan habis pakai",
+        "en": "consumables",
+        "ja": "使用することで減少したり劣化したりする物品",
+        "my": "အသုံးပြုခြင်းဖြင့် လျော့နည်း သို့မဟုတ် ပျက်စီးလာသော ပစ္စည်း",
+        "th": "วัสดุสิ้นเปลือง"
+      },
+      {
+        "word": "安全データシート",
+        "kana": "あんぜんでーたしーと",
+        "romaji": "anzen dēta shīto",
+        "id": "lembar data keselamatan bahan kimia",
+        "en": "safety data sheet",
+        "ja": "化学物質の危険性や取扱い情報を示す文書",
+        "my": "ဓာတုပစ္စည်း အန္တရာယ်နှင့် ကိုင်တွယ်သုံးစွဲမှု အချက်အလက်စာရွက်စာတမ်း",
+        "th": "เอกสารข้อมูลความปลอดภัยของสารเคมี"
+      },
+      {
+        "word": "是正指導",
+        "kana": "ぜせいしどう",
+        "romaji": "zesei shidō",
+        "id": "bimbingan perbaikan penyimpangan",
+        "en": "corrective coaching",
+        "ja": "不適切な作業を改めるよう指導すること",
+        "my": "မသင့်တော်သော လုပ်ဆောင်မှု ပြုပြင်ရန် လမ်းညွှန်ခြင်း",
+        "th": "การแนะนำให้ปรับแก้งานที่ไม่ถูกต้อง"
+      },
+      {
+        "word": "顧客対応",
+        "kana": "こきゃくたいおう",
+        "romaji": "kokyaku taiō",
+        "id": "penanganan kebutuhan pelanggan",
+        "en": "client communication and support",
+        "ja": "顧客からの要望や問い合わせなどに応じること",
+        "my": "ဖောက်သည်တောင်းဆိုမှုနှင့် မေးမြန်းမှုများကို တုံ့ပြန်ခြင်း",
+        "th": "การตอบสนองความต้องการและข้อซักถามของลูกค้า"
+      },
+      {
+        "word": "作業報告書",
+        "kana": "さぎょうほうこくしょ",
+        "romaji": "sagyō hōkokusho",
+        "id": "laporan pelaksanaan pembersihan",
+        "en": "cleaning work report",
+        "ja": "清掃内容や点検結果などを報告する文書",
+        "my": "သန့်ရှင်းရေးအကြောင်းနှင့် စစ်ဆေးရလဒ် အစီရင်ခံစာ",
+        "th": "รายงานการทำความสะอาดและผลตรวจ"
+      }
+    ],
+    "titles": {
+      "id": "Pengawasan mutu dan tenaga kerja kebersihan",
+      "en": "Cleaning quality and workforce supervision",
+      "ja": "清掃品質と作業者の管理",
+      "my": "သန့်ရှင်းရေးအရည်အသွေးနှင့် လုပ်သားကြီးကြပ်မှု",
+      "th": "การควบคุมคุณภาพและบุคลากรทำความสะอาด"
+    }
+  }
+]

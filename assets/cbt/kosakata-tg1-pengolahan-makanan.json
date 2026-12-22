@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Produksi dan higiene pangan",
+    "cards": [
+      {
+        "word": "食品",
+        "kana": "しょくひん",
+        "romaji": "shokuhin",
+        "id": "Bahan atau produk pangan",
+        "en": "Food product",
+        "ja": "食べる物や飲む物",
+        "my": "အစားအစာ ထုတ်ကုန်",
+        "th": "ผลิตภัณฑ์อาหาร"
+      },
+      {
+        "word": "原材料",
+        "kana": "げんざいりょう",
+        "romaji": "genzairyō",
+        "id": "Bahan baku",
+        "en": "Raw materials",
+        "ja": "製品を作るための材料",
+        "my": "ကုန်ကြမ်းပစ္စည်း",
+        "th": "วัตถุดิบ"
+      },
+      {
+        "word": "下処理",
+        "kana": "したしょり",
+        "romaji": "shitashori",
+        "id": "Persiapan awal bahan",
+        "en": "Pre-processing",
+        "ja": "調理や加工の前に材料を整えること",
+        "my": "မချက်ပြုတ်မီ ကုန်ကြမ်းပြင်ဆင်ခြင်း",
+        "th": "การเตรียมวัตถุดิบเบื้องต้น"
+      },
+      {
+        "word": "加熱",
+        "kana": "かねつ",
+        "romaji": "kanetsu",
+        "id": "Pemanasan",
+        "en": "Heating",
+        "ja": "熱を加えること",
+        "my": "အပူပေးခြင်း",
+        "th": "การให้ความร้อน"
+      },
+      {
+        "word": "冷却",
+        "kana": "れいきゃく",
+        "romaji": "reikyaku",
+        "id": "Pendinginan",
+        "en": "Cooling",
+        "ja": "温度を下げること",
+        "my": "အပူချိန် လျှော့ချခြင်း",
+        "th": "การทำให้เย็น"
+      },
+      {
+        "word": "冷凍",
+        "kana": "れいとう",
+        "romaji": "reitō",
+        "id": "Pembekuan",
+        "en": "Freezing",
+        "ja": "低温で凍らせること",
+        "my": "အေးခဲစေခြင်း",
+        "th": "การแช่แข็ง"
+      },
+      {
+        "word": "解凍",
+        "kana": "かいとう",
+        "romaji": "kaitō",
+        "id": "Pencairan bahan beku",
+        "en": "Thawing",
+        "ja": "凍った物を解かすこと",
+        "my": "အေးခဲထားသောအရာကို ပျော်စေခြင်း",
+        "th": "การละลายของแช่แข็ง"
+      },
+      {
+        "word": "計量",
+        "kana": "けいりょう",
+        "romaji": "keiryō",
+        "id": "Penimbangan atau pengukuran jumlah",
+        "en": "Measuring quantities",
+        "ja": "重さや量を測ること",
+        "my": "အလေးချိန် သို့မဟုတ် ပမာဏ တိုင်းတာခြင်း",
+        "th": "การชั่งหรือตวง"
+      },
+      {
+        "word": "混合",
+        "kana": "こんごう",
+        "romaji": "kongō",
+        "id": "Pencampuran",
+        "en": "Mixing",
+        "ja": "材料を混ぜ合わせること",
+        "my": "ရောစပ်ခြင်း",
+        "th": "การผสม"
+      },
+      {
+        "word": "包装",
+        "kana": "ほうそう",
+        "romaji": "hōsō",
+        "id": "Pengemasan",
+        "en": "Packaging",
+        "ja": "製品を包むこと",
+        "my": "ထုပ်ပိုးခြင်း",
+        "th": "การบรรจุหีบห่อ"
+      },
+      {
+        "word": "衛生管理",
+        "kana": "えいせいかんり",
+        "romaji": "eisei kanri",
+        "id": "Pengelolaan higiene",
+        "en": "Hygiene management",
+        "ja": "衛生を保つための管理",
+        "my": "သန့်ရှင်းရေးနှင့် တစ်ကိုယ်ရေသန့်ရှင်းမှု စီမံခန့်ခွဲခြင်း",
+        "th": "การจัดการสุขอนามัย"
+      },
+      {
+        "word": "手洗い",
+        "kana": "てあらい",
+        "romaji": "tearai",
+        "id": "Mencuci tangan",
+        "en": "Handwashing",
+        "ja": "手を洗うこと",
+        "my": "လက်ဆေးခြင်း",
+        "th": "การล้างมือ"
+      },
+      {
+        "word": "消毒",
+        "kana": "しょうどく",
+        "romaji": "shōdoku",
+        "id": "Disinfeksi",
+        "en": "Disinfection",
+        "ja": "病原微生物を減らし感染を防ぐこと",
+        "my": "ပိုးသတ်ခြင်း",
+        "th": "การฆ่าเชื้อเพื่อป้องกันการติดเชื้อ"
+      },
+      {
+        "word": "洗浄",
+        "kana": "せんじょう",
+        "romaji": "senjō",
+        "id": "Pencucian untuk menghilangkan kotoran",
+        "en": "Cleaning by washing",
+        "ja": "汚れを洗い落とすこと",
+        "my": "အညစ်အကြေး ဆေးကြောဖယ်ရှားခြင်း",
+        "th": "การล้างทำความสะอาด"
+      },
+      {
+        "word": "異物",
+        "kana": "いぶつ",
+        "romaji": "ibutsu",
+        "id": "Benda asing",
+        "en": "Foreign material",
+        "ja": "本来入っていてはいけない物",
+        "my": "မပါဝင်သင့်သော ပြင်ပပစ္စည်း",
+        "th": "สิ่งแปลกปลอม"
+      },
+      {
+        "word": "交差汚染",
+        "kana": "こうさおせん",
+        "romaji": "kōsa osen",
+        "id": "Kontaminasi silang",
+        "en": "Cross-contamination",
+        "ja": "汚染が別の食品などに移ること",
+        "my": "အစားအစာတစ်ခုမှ အခြားတစ်ခုသို့ ညစ်ညမ်းမှု ကူးပြောင်းခြင်း",
+        "th": "การปนเปื้อนข้าม"
+      },
+      {
+        "word": "食中毒",
+        "kana": "しょくちゅうどく",
+        "romaji": "shokuchūdoku",
+        "id": "Keracunan makanan",
+        "en": "Food poisoning",
+        "ja": "食品が原因で起こる健康被害",
+        "my": "အစားအစာကြောင့် အဆိပ်သင့်ခြင်း",
+        "th": "อาหารเป็นพิษ"
+      },
+      {
+        "word": "賞味期限",
+        "kana": "しょうみきげん",
+        "romaji": "shōmi kigen",
+        "id": "Batas mutu terbaik (kemasan belum dibuka dan penyimpanan sesuai label)",
+        "en": "Best-before date (unopened and stored as directed)",
+        "ja": "未開封で表示どおりに保存したときに品質を十分に保てる期限",
+        "my": "အထုပ်မဖွင့်ဘဲ သတ်မှတ်သိုလှောင်နည်းအတိုင်း ထားသောအခါ အရည်အသွေးကို လုံလောက်စွာ ထိန်းသိမ်းနိုင်သည့် နောက်ဆုံးရက်",
+        "th": "วันที่คงคุณภาพได้ดีเมื่อยังไม่เปิดบรรจุภัณฑ์และเก็บตามฉลาก"
+      },
+      {
+        "word": "消費期限",
+        "kana": "しょうひきげん",
+        "romaji": "shōhi kigen",
+        "id": "Batas aman konsumsi (kemasan belum dibuka dan penyimpanan sesuai label)",
+        "en": "Use-by date (unopened and stored as directed)",
+        "ja": "未開封で表示どおりに保存したときに安全に食べられる期限",
+        "my": "အထုပ်မဖွင့်ဘဲ သတ်မှတ်သိုလှောင်နည်းအတိုင်း ထားသောအခါ ဘေးကင်းစွာ စားသုံးနိုင်သည့် နောက်ဆုံးရက်",
+        "th": "วันที่บริโภคได้อย่างปลอดภัยเมื่อยังไม่เปิดบรรจุภัณฑ์และเก็บตามฉลาก"
+      },
+      {
+        "word": "保管",
+        "kana": "ほかん",
+        "romaji": "hokan",
+        "id": "Penyimpanan",
+        "en": "Storage",
+        "ja": "物を決められた場所や条件で保つこと",
+        "my": "သိုလှောင်ခြင်း",
+        "th": "การเก็บรักษา"
+      },
+      {
+        "word": "温度管理",
+        "kana": "おんどかんり",
+        "romaji": "ondo kanri",
+        "id": "Pengendalian suhu",
+        "en": "Temperature control",
+        "ja": "決められた温度を管理すること",
+        "my": "အပူချိန် ထိန်းချုပ်ခြင်း",
+        "th": "การควบคุมอุณหภูมิ"
+      },
+      {
+        "word": "作業手順",
+        "kana": "さぎょうてじゅん",
+        "romaji": "sagyō tejun",
+        "id": "Urutan prosedur kerja",
+        "en": "Work procedure",
+        "ja": "仕事を進める決められた順序",
+        "my": "အလုပ်လုပ်ဆောင်ရန် အဆင့်အစဉ်",
+        "th": "ขั้นตอนการปฏิบัติงาน"
+      },
+      {
+        "word": "点検",
+        "kana": "てんけん",
+        "romaji": "tenken",
+        "id": "Pemeriksaan kondisi",
+        "en": "Inspection",
+        "ja": "異常がないか確かめること",
+        "my": "ချို့ယွင်းချက်ရှိမရှိ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบสภาพ"
+      },
+      {
+        "word": "保護具",
+        "kana": "ほごぐ",
+        "romaji": "hogogu",
+        "id": "Alat pelindung diri",
+        "en": "Protective equipment",
+        "ja": "けがなどから体を守る用具",
+        "my": "ကိုယ်ခန္ဓာကာကွယ်ရေး ပစ္စည်း",
+        "th": "อุปกรณ์ป้องกันอันตราย"
+      },
+      {
+        "word": "記録",
+        "kana": "きろく",
+        "romaji": "kiroku",
+        "id": "Pencatatan",
+        "en": "Record keeping",
+        "ja": "作業の内容や結果を書き残すこと",
+        "my": "လုပ်ငန်းနှင့်ရလဒ် မှတ်တမ်းတင်ခြင်း",
+        "th": "การบันทึกข้อมูล"
+      }
+    ],
+    "titles": {
+      "id": "Produksi dan higiene pangan",
+      "en": "Food production and hygiene",
+      "ja": "食品製造と衛生",
+      "my": "အစားအစာ ထုတ်လုပ်မှုနှင့် သန့်ရှင်းရေး",
+      "th": "การผลิตและสุขอนามัยอาหาร"
+    }
+  }
+]

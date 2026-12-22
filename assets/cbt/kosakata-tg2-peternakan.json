@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Manajemen pakan, reproduksi dan higiene ternak",
+    "cards": [
+      {
+        "word": "飼養管理",
+        "kana": "しようかんり",
+        "romaji": "shiyō kanri",
+        "id": "manajemen pemeliharaan ternak",
+        "en": "livestock husbandry management",
+        "ja": "家畜の飼育環境や健康などを管理すること",
+        "my": "မွေးမြူရေးတိရစ္ဆာန်များ၏ နေထိုင်မှုနှင့် ကျန်းမာရေးကို စီမံခြင်း",
+        "th": "การจัดการเลี้ยงดูสัตว์"
+      },
+      {
+        "word": "飼料設計",
+        "kana": "しりょうせっけい",
+        "romaji": "shiryō sekkei",
+        "id": "formulasi ransum pakan",
+        "en": "feed ration formulation",
+        "ja": "家畜の必要栄養に合わせて飼料の構成を決めること",
+        "my": "တိရစ္ဆာန်လိုအပ်သည့် အာဟာရအလိုက် အစာဖော်စပ်မှု စီစဉ်ခြင်း",
+        "th": "การออกแบบสูตรอาหารสัตว์"
+      },
+      {
+        "word": "粗飼料",
+        "kana": "そしりょう",
+        "romaji": "soshiryō",
+        "id": "pakan berserat",
+        "en": "roughage",
+        "ja": "繊維質が多い牧草などの飼料",
+        "my": "မြက်ခြောက်ကဲ့သို့ အမျှင်ဓာတ်များသော အစာ",
+        "th": "อาหารหยาบ"
+      },
+      {
+        "word": "濃厚飼料",
+        "kana": "のうこうしりょう",
+        "romaji": "nōkō shiryō",
+        "id": "pakan konsentrat",
+        "en": "concentrated feed",
+        "ja": "穀類など栄養成分が比較的濃い飼料",
+        "my": "စပါးမျိုးစေ့များကဲ့သို့ အာဟာရဓာတ် စုစည်းမှုများသော အစာ",
+        "th": "อาหารข้น"
+      },
+      {
+        "word": "サイレージ",
+        "kana": "さいれーじ",
+        "romaji": "sairēji",
+        "id": "pakan hijauan fermentasi",
+        "en": "silage",
+        "ja": "牧草などを嫌気的に発酵させた飼料",
+        "my": "မြက်စသည်တို့ကို လေမဝင်စေဘဲ အချဉ်ဖောက်ထားသော အစာ",
+        "th": "อาหารหมักจากพืชอาหารสัตว์"
+      },
+      {
+        "word": "乾物摂取量",
+        "kana": "かんぶつせっしゅりょう",
+        "romaji": "kanbutsu sesshuryō",
+        "id": "jumlah konsumsi bahan kering",
+        "en": "dry matter intake",
+        "ja": "飼料から水分を除いた摂取量",
+        "my": "အစာစားသုံးမှုမှ ရေဓာတ်ကို နုတ်ထားသည့် ပမာဏ",
+        "th": "ปริมาณการกินวัตถุแห้ง"
+      },
+      {
+        "word": "飼料要求率",
+        "kana": "しりょうようきゅうりつ",
+        "romaji": "shiryō yōkyūritsu",
+        "id": "rasio konversi pakan",
+        "en": "feed conversion ratio",
+        "ja": "単位増体量などを得るのに必要な飼料量の比",
+        "my": "အလေးချိန်တိုးမှု တစ်ယူနစ်ရရန် လိုအပ်သော အစာပမာဏအချိုး",
+        "th": "อัตราการเปลี่ยนอาหารเป็นน้ำหนักตัว"
+      },
+      {
+        "word": "増体量",
+        "kana": "ぞうたいりょう",
+        "romaji": "zōtairyō",
+        "id": "pertambahan bobot badan",
+        "en": "body weight gain",
+        "ja": "一定期間に増加した家畜の体重",
+        "my": "သတ်မှတ်ကာလအတွင်း တိရစ္ဆာန်၏ ကိုယ်အလေးချိန် တိုးလာမှုပမာဏ",
+        "th": "ปริมาณน้ำหนักตัวที่เพิ่มขึ้น"
+      },
+      {
+        "word": "繁殖管理",
+        "kana": "はんしょくかんり",
+        "romaji": "hanshoku kanri",
+        "id": "manajemen reproduksi ternak",
+        "en": "reproductive management",
+        "ja": "交配や妊娠・分娩などを管理すること",
+        "my": "မျိုးပွားခြင်း၊ ကိုယ်ဝန်နှင့် မွေးဖွားခြင်းများ စီမံခြင်း",
+        "th": "การจัดการการสืบพันธุ์"
+      },
+      {
+        "word": "発情",
+        "kana": "はつじょう",
+        "romaji": "hatsujō",
+        "id": "birahi ternak",
+        "en": "estrus",
+        "ja": "雌の家畜が交配を受け入れる生理的な状態",
+        "my": "အမတိရစ္ဆာန် မိတ်လိုက်နိုင်သည့် ဇီဝကမ္မအခြေအနေ",
+        "th": "การเป็นสัด"
+      },
+      {
+        "word": "人工授精",
+        "kana": "じんこうじゅせい",
+        "romaji": "jinkō jusei",
+        "id": "inseminasi buatan",
+        "en": "artificial insemination",
+        "ja": "自然交配によらず精液を注入して授精させる方法",
+        "my": "သဘာဝမိတ်လိုက်မှုမရှိဘဲ သုက်ရည်ထည့်၍ မျိုးအောင်စေခြင်း",
+        "th": "การผสมเทียม"
+      },
+      {
+        "word": "妊娠鑑定",
+        "kana": "にんしんかんてい",
+        "romaji": "ninshin kantei",
+        "id": "diagnosis kebuntingan",
+        "en": "pregnancy diagnosis",
+        "ja": "家畜が妊娠しているか確認すること",
+        "my": "တိရစ္ဆာန် ကိုယ်ဝန်ရှိမရှိ စစ်ဆေးခြင်း",
+        "th": "การตรวจการตั้งท้อง"
+      },
+      {
+        "word": "分娩",
+        "kana": "ぶんべん",
+        "romaji": "bunben",
+        "id": "kelahiran anak ternak",
+        "en": "parturition",
+        "ja": "母体から子が生まれること",
+        "my": "မိခင်တိရစ္ဆာန်မှ သားပေါက် မွေးဖွားခြင်း",
+        "th": "การคลอดลูก"
+      },
+      {
+        "word": "初乳",
+        "kana": "しょにゅう",
+        "romaji": "shonyū",
+        "id": "kolostrum",
+        "en": "colostrum",
+        "ja": "分娩直後に分泌される乳",
+        "my": "မွေးဖွားပြီးခါစ ထွက်လာသော ပထမနို့",
+        "th": "นมน้ำเหลือง"
+      },
+      {
+        "word": "離乳",
+        "kana": "りにゅう",
+        "romaji": "rinyū",
+        "id": "penyapihan",
+        "en": "weaning",
+        "ja": "子が乳から固形飼料などへ移行すること",
+        "my": "သားပေါက်ကို နို့မှ အစာအခဲသို့ ပြောင်းခြင်း",
+        "th": "การหย่านม"
+      },
+      {
+        "word": "乾乳",
+        "kana": "かんにゅう",
+        "romaji": "kannyū",
+        "id": "penghentian pemerahan sebelum kelahiran",
+        "en": "drying off dairy animals",
+        "ja": "次の分娩前などに搾乳を休止すること",
+        "my": "နောက်တစ်ကြိမ် မွေးဖွားမီ နို့ညှစ်ခြင်း ရပ်နားခြင်း",
+        "th": "การหยุดรีดนมก่อนคลอดครั้งถัดไป"
+      },
+      {
+        "word": "乳房炎",
+        "kana": "にゅうぼうえん",
+        "romaji": "nyūbōen",
+        "id": "mastitis atau peradangan ambing",
+        "en": "mastitis",
+        "ja": "乳房に炎症が生じる病気",
+        "my": "နို့အုံ ရောင်ရမ်းသော ရောဂါ",
+        "th": "โรคเต้านมอักเสบ"
+      },
+      {
+        "word": "暑熱対策",
+        "kana": "しょねつたいさく",
+        "romaji": "shonetsu taisaku",
+        "id": "pengendalian stres panas",
+        "en": "heat stress prevention",
+        "ja": "高温による家畜への悪影響を防ぐ対策",
+        "my": "အပူချိန်မြင့်မှုကြောင့် တိရစ္ဆာန် ထိခိုက်ခြင်း ကာကွယ်ရန် အစီအမံ",
+        "th": "มาตรการลดความเครียดจากความร้อน"
+      },
+      {
+        "word": "換気管理",
+        "kana": "かんきかんり",
+        "romaji": "kanki kanri",
+        "id": "pengelolaan ventilasi kandang",
+        "en": "ventilation management",
+        "ja": "畜舎などの空気の入れ替えを管理すること",
+        "my": "တိရစ္ဆာန်ရုံအတွင်း လေဝင်လေထွက် စီမံခြင်း",
+        "th": "การจัดการระบายอากาศในโรงเรือน"
+      },
+      {
+        "word": "飼育密度",
+        "kana": "しいくみつど",
+        "romaji": "shiiku mitsudo",
+        "id": "kepadatan pemeliharaan ternak",
+        "en": "stocking density",
+        "ja": "一定面積などに飼育する家畜の数や重量",
+        "my": "သတ်မှတ်ဧရိယာတွင် မွေးထားသော တိရစ္ဆာန် အရေအတွက် သို့မဟုတ် အလေးချိန်",
+        "th": "ความหนาแน่นของสัตว์ที่เลี้ยง"
+      },
+      {
+        "word": "隔離",
+        "kana": "かくり",
+        "romaji": "kakuri",
+        "id": "isolasi ternak",
+        "en": "isolation",
+        "ja": "疾病の拡大防止などのため家畜を別にして飼うこと",
+        "my": "ရောဂါပျံ့နှံ့မှု ကာကွယ်ရန် တိရစ္ဆာန်ကို ခွဲထားခြင်း",
+        "th": "การแยกสัตว์ออกจากฝูง"
+      },
+      {
+        "word": "防疫",
+        "kana": "ぼうえき",
+        "romaji": "bōeki",
+        "id": "pencegahan dan pengendalian penyakit menular",
+        "en": "animal disease control",
+        "ja": "伝染性疾病の侵入や拡大を防ぐこと",
+        "my": "ကူးစက်ရောဂါ ဝင်ရောက်ပျံ့နှံ့မှုကို ကာကွယ်ခြင်း",
+        "th": "การป้องกันและควบคุมโรคระบาดสัตว์"
+      },
+      {
+        "word": "飼養衛生管理",
+        "kana": "しようえいせいかんり",
+        "romaji": "shiyō eisei kanri",
+        "id": "manajemen higiene peternakan",
+        "en": "farm biosecurity management",
+        "ja": "家畜の病気の侵入・拡大を防ぐ衛生管理",
+        "my": "တိရစ္ဆာန်ရောဂါ ဝင်ရောက်ပျံ့နှံ့မှုကို ကာကွယ်သည့် သန့်ရှင်းရေး စီမံခန့်ခွဲမှု",
+        "th": "การจัดการสุขอนามัยและความปลอดภัยทางชีวภาพในฟาร์ม"
+      },
+      {
+        "word": "堆肥化",
+        "kana": "たいひか",
+        "romaji": "taihika",
+        "id": "pengomposan kotoran ternak",
+        "en": "composting",
+        "ja": "ふん尿などの有機物を発酵分解させ堆肥にすること",
+        "my": "တိရစ္ဆာန်စွန့်ပစ်ပစ္စည်း စသည့် အော်ဂဲနစ်ပစ္စည်းများကို ဆွေးမြည့်စေ၍ သဘာဝမြေဩဇာ ပြုလုပ်ခြင်း",
+        "th": "การหมักมูลสัตว์เป็นปุ๋ยหมัก"
+      },
+      {
+        "word": "飼養記録",
+        "kana": "しようきろく",
+        "romaji": "shiyō kiroku",
+        "id": "catatan pemeliharaan ternak",
+        "en": "husbandry records",
+        "ja": "給餌や健康状態などの飼養情報を記録したもの",
+        "my": "အစာကျွေးမှုနှင့် ကျန်းမာရေး အချက်အလက် စသည့် မွေးမြူမှုမှတ်တမ်း",
+        "th": "บันทึกการเลี้ยงสัตว์"
+      }
+    ],
+    "titles": {
+      "id": "Manajemen pakan, reproduksi dan higiene ternak",
+      "en": "Livestock feed, reproduction and biosecurity management",
+      "ja": "飼料・繁殖と飼養衛生管理",
+      "my": "တိရစ္ဆာန်အစာ၊ မျိုးပွားမှုနှင့် သန့်ရှင်းရေးစီမံမှု",
+      "th": "การจัดการอาหาร การสืบพันธุ์ และสุขอนามัยสัตว์"
+    }
+  }
+]

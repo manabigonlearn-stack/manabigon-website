@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Dasar perawatan dan aktivitas sehari-hari",
+    "cards": [
+      {
+        "word": "介護",
+        "kana": "かいご",
+        "romaji": "kaigo",
+        "id": "Perawatan dan pendampingan",
+        "en": "Care and support",
+        "ja": "日常生活に支援が必要な人を世話し支えること",
+        "my": "နေ့စဉ်ဘဝ စောင့်ရှောက်ကူညီမှု",
+        "th": "การดูแลและช่วยเหลือ"
+      },
+      {
+        "word": "利用者",
+        "kana": "りようしゃ",
+        "romaji": "riyōsha",
+        "id": "Pengguna layanan perawatan",
+        "en": "Care service user",
+        "ja": "介護サービスを利用する人",
+        "my": "ပြုစုစောင့်ရှောက်မှုဝန်ဆောင်မှု အသုံးပြုသူ",
+        "th": "ผู้ใช้บริการดูแล"
+      },
+      {
+        "word": "介助",
+        "kana": "かいじょ",
+        "romaji": "kaijo",
+        "id": "Bantuan melakukan aktivitas",
+        "en": "Assistance with daily activities",
+        "ja": "動作を手助けすること",
+        "my": "လှုပ်ရှားမှုများကို ကူညီပေးခြင်း",
+        "th": "การช่วยเหลือในการทำกิจกรรม"
+      },
+      {
+        "word": "自立",
+        "kana": "じりつ",
+        "romaji": "jiritsu",
+        "id": "Kemandirian",
+        "en": "Independence",
+        "ja": "自分で生活すること",
+        "my": "မိမိကိုယ်တိုင် ရပ်တည်နိုင်ခြင်း",
+        "th": "การพึ่งพาตนเอง"
+      },
+      {
+        "word": "尊厳",
+        "kana": "そんげん",
+        "romaji": "songen",
+        "id": "Martabat manusia",
+        "en": "Human dignity",
+        "ja": "人として尊重される価値",
+        "my": "လူ့ဂုဏ်သိက္ခာ",
+        "th": "ศักดิ์ศรีความเป็นมนุษย์"
+      },
+      {
+        "word": "声かけ",
+        "kana": "こえかけ",
+        "romaji": "koekake",
+        "id": "Menyapa atau memberi arahan verbal",
+        "en": "Verbal communication and prompting",
+        "ja": "声をかけて伝えること",
+        "my": "စကားပြော၍ အသိပေးကူညီခြင်း",
+        "th": "การพูดบอกหรือชวนให้ทำ"
+      },
+      {
+        "word": "見守り",
+        "kana": "みまもり",
+        "romaji": "mimamori",
+        "id": "Mengawasi untuk menjaga keselamatan",
+        "en": "Safety observation",
+        "ja": "安全を確認しながら見守ること",
+        "my": "ဘေးကင်းရေးအတွက် စောင့်ကြည့်ခြင်း",
+        "th": "การเฝ้าดูแลเพื่อความปลอดภัย"
+      },
+      {
+        "word": "移動",
+        "kana": "いどう",
+        "romaji": "idō",
+        "id": "Berpindah tempat",
+        "en": "Moving from place to place",
+        "ja": "場所を移ること",
+        "my": "တစ်နေရာမှ တစ်နေရာသို့ ရွှေ့ပြောင်းခြင်း",
+        "th": "การเคลื่อนที่"
+      },
+      {
+        "word": "移乗",
+        "kana": "いじょう",
+        "romaji": "ijō",
+        "id": "Berpindah dari tempat tidur ke kursi roda atau sebaliknya",
+        "en": "Transfer between surfaces",
+        "ja": "ベッドなどから別の場所へ乗り移ること",
+        "my": "ကုတင်နှင့် ဘီးတပ်ကုလားထိုင် စသည့် နေရာများအကြား ပြောင်းရွှေ့ခြင်း",
+        "th": "การย้ายตัวระหว่างเตียงกับรถเข็นหรือพื้นผิวอื่น"
+      },
+      {
+        "word": "車いす",
+        "kana": "くるまいす",
+        "romaji": "kurumaisu",
+        "id": "Kursi roda",
+        "en": "Wheelchair",
+        "ja": "移動を助ける車輪付きのいす",
+        "my": "ဘီးတပ်ကုလားထိုင်",
+        "th": "รถเข็นผู้ป่วย"
+      },
+      {
+        "word": "歩行",
+        "kana": "ほこう",
+        "romaji": "hokō",
+        "id": "Berjalan kaki",
+        "en": "Walking",
+        "ja": "足で歩くこと",
+        "my": "လမ်းလျှောက်ခြင်း",
+        "th": "การเดิน"
+      },
+      {
+        "word": "体位変換",
+        "kana": "たいいへんかん",
+        "romaji": "taii henkan",
+        "id": "Mengubah posisi tubuh",
+        "en": "Repositioning the body",
+        "ja": "からだの姿勢を変えること",
+        "my": "ခန္ဓာကိုယ်အနေအထား ပြောင်းပေးခြင်း",
+        "th": "การเปลี่ยนท่าทางของร่างกาย"
+      },
+      {
+        "word": "仰臥位",
+        "kana": "ぎょうがい",
+        "romaji": "gyōgai",
+        "id": "Posisi telentang",
+        "en": "Supine position",
+        "ja": "あおむけの姿勢",
+        "my": "ပက်လက်အနေအထား",
+        "th": "ท่านอนหงาย"
+      },
+      {
+        "word": "側臥位",
+        "kana": "そくがい",
+        "romaji": "sokugai",
+        "id": "Posisi berbaring miring",
+        "en": "Side-lying position",
+        "ja": "横向きに寝た姿勢",
+        "my": "ဘေးစောင်းလဲလျောင်းသည့်အနေအထား",
+        "th": "ท่านอนตะแคง"
+      },
+      {
+        "word": "座位",
+        "kana": "ざい",
+        "romaji": "zai",
+        "id": "Posisi duduk",
+        "en": "Sitting position",
+        "ja": "座っている姿勢",
+        "my": "ထိုင်နေသည့်အနေအထား",
+        "th": "ท่านั่ง"
+      },
+      {
+        "word": "食事介助",
+        "kana": "しょくじかいじょ",
+        "romaji": "shokuji kaijo",
+        "id": "Bantuan saat makan",
+        "en": "Eating assistance",
+        "ja": "食事を手助けすること",
+        "my": "အစာစားရာတွင် ကူညီပေးခြင်း",
+        "th": "การช่วยเหลือขณะรับประทานอาหาร"
+      },
+      {
+        "word": "嚥下",
+        "kana": "えんげ",
+        "romaji": "enge",
+        "id": "Menelan",
+        "en": "Swallowing",
+        "ja": "食べ物や飲み物を飲み込むこと",
+        "my": "အစာနှင့် အရည်ကို မျိုချခြင်း",
+        "th": "การกลืน"
+      },
+      {
+        "word": "むせ",
+        "kana": "むせ",
+        "romaji": "muse",
+        "id": "Tersedak disertai batuk",
+        "en": "Coughing or choking during swallowing",
+        "ja": "飲食時などにせき込むこと",
+        "my": "မျိုချစဉ် အစာရေ ဝင်၍ ချောင်းဆိုးခြင်း",
+        "th": "อาการสำลักและไอ"
+      },
+      {
+        "word": "口腔ケア",
+        "kana": "こうくうけあ",
+        "romaji": "kōkū kea",
+        "id": "Perawatan kebersihan mulut",
+        "en": "Oral care",
+        "ja": "口の中を清潔に保つケア",
+        "my": "ခံတွင်းသန့်ရှင်းရေး စောင့်ရှောက်မှု",
+        "th": "การดูแลสุขอนามัยช่องปาก"
+      },
+      {
+        "word": "排泄",
+        "kana": "はいせつ",
+        "romaji": "haisetsu",
+        "id": "Buang air kecil atau besar",
+        "en": "Elimination of urine or stool",
+        "ja": "尿や便を体外に出すこと",
+        "my": "ဆီးနှင့် ဝမ်း စွန့်ထုတ်ခြင်း",
+        "th": "การขับถ่ายปัสสาวะและอุจจาระ"
+      },
+      {
+        "word": "おむつ",
+        "kana": "おむつ",
+        "romaji": "omutsu",
+        "id": "Popok",
+        "en": "Diaper",
+        "ja": "尿や便を受け止める用品",
+        "my": "အနှီး",
+        "th": "ผ้าอ้อม"
+      },
+      {
+        "word": "入浴",
+        "kana": "にゅうよく",
+        "romaji": "nyūyoku",
+        "id": "Mandi",
+        "en": "Bathing",
+        "ja": "風呂に入ること",
+        "my": "ရေချိုးခြင်း",
+        "th": "การอาบน้ำ"
+      },
+      {
+        "word": "清拭",
+        "kana": "せいしき",
+        "romaji": "seishiki",
+        "id": "Membersihkan tubuh dengan lap basah",
+        "en": "Wiping the body clean",
+        "ja": "ぬらした布などで体を拭くこと",
+        "my": "စိုစွတ်သောအဝတ်ဖြင့် ခန္ဓာကိုယ်ကို သုတ်၍ သန့်ရှင်းပေးခြင်း",
+        "th": "การเช็ดทำความสะอาดร่างกาย"
+      },
+      {
+        "word": "着脱",
+        "kana": "ちゃくだつ",
+        "romaji": "chakudatsu",
+        "id": "Mengenakan dan melepas pakaian",
+        "en": "Dressing and undressing",
+        "ja": "衣服を着たり脱いだりすること",
+        "my": "အဝတ်အစား ဝတ်ခြင်းနှင့် ချွတ်ခြင်း",
+        "th": "การสวมและถอดเสื้อผ้า"
+      },
+      {
+        "word": "感染予防",
+        "kana": "かんせんよぼう",
+        "romaji": "kansen yobō",
+        "id": "Pencegahan penularan infeksi",
+        "en": "Infection prevention",
+        "ja": "感染を防ぐこと",
+        "my": "ရောဂါကူးစက်မှု ကာကွယ်ခြင်း",
+        "th": "การป้องกันการติดเชื้อ"
+      }
+    ],
+    "titles": {
+      "id": "Dasar perawatan dan aktivitas sehari-hari",
+      "en": "Care basics and daily activities",
+      "ja": "介護の基本と日常生活",
+      "my": "အခြေခံပြုစုစောင့်ရှောက်မှုနှင့် နေ့စဉ်လုပ်ငန်းများ",
+      "th": "พื้นฐานการดูแลและกิจกรรมประจำวัน"
+    }
+  }
+]

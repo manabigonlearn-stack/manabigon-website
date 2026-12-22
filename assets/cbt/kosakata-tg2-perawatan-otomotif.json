@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Diagnosis dan pemeliharaan kendaraan lanjutan",
+    "cards": [
+      {
+        "word": "故障診断",
+        "kana": "こしょうしんだん",
+        "romaji": "koshō shindan",
+        "id": "diagnosis kerusakan kendaraan",
+        "en": "automotive fault diagnosis",
+        "ja": "不具合の原因を調査し特定すること",
+        "my": "ယာဉ်ချို့ယွင်းမှု အကြောင်းရင်း စစ်ဆေးဖော်ထုတ်ခြင်း",
+        "th": "การวินิจฉัยสาเหตุรถขัดข้อง"
+      },
+      {
+        "word": "診断機",
+        "kana": "しんだんき",
+        "romaji": "shindanki",
+        "id": "alat diagnostik kendaraan",
+        "en": "vehicle diagnostic scanner",
+        "ja": "自動車の電子制御系などの情報を読み取る機器",
+        "my": "ယာဉ်၏ အီလက်ထရွန်းနစ်ထိန်းချုပ်စနစ် အချက်အလက် ဖတ်သည့် ကိရိယာ",
+        "th": "เครื่องสแกนวินิจฉัยรถยนต์"
+      },
+      {
+        "word": "故障コード",
+        "kana": "こしょうこーど",
+        "romaji": "koshō kōdo",
+        "id": "kode gangguan diagnostik",
+        "en": "diagnostic trouble code",
+        "ja": "制御装置などが検出した異常を示すコード",
+        "my": "ထိန်းချုပ်ကိရိယာက တွေ့ရှိသော ချို့ယွင်းမှုကို ဖော်ပြသည့် ကုဒ်",
+        "th": "รหัสข้อขัดข้อง"
+      },
+      {
+        "word": "圧縮圧力",
+        "kana": "あっしゅくあつりょく",
+        "romaji": "asshuku atsuryoku",
+        "id": "tekanan kompresi silinder",
+        "en": "cylinder compression pressure",
+        "ja": "エンジンの圧縮行程で生じる圧力",
+        "my": "အင်ဂျင် ဖိသိပ်မှုအဆင့်တွင် ဖြစ်ပေါ်သော ဖိအား",
+        "th": "แรงดันอัดในกระบอกสูบ"
+      },
+      {
+        "word": "バルブクリアランス",
+        "kana": "ばるぶくりあらんす",
+        "romaji": "barubu kuriaransu",
+        "id": "celah katup",
+        "en": "valve clearance",
+        "ja": "動弁機構で規定される部品間のすきま",
+        "my": "အဆို့ရှင် လှုပ်ရှားစနစ်ရှိ သတ်မှတ်ထားသော အစိတ်အပိုင်းကြား ကွာဟချက်",
+        "th": "ระยะห่างวาล์ว"
+      },
+      {
+        "word": "点火時期",
+        "kana": "てんかじき",
+        "romaji": "tenka jiki",
+        "id": "waktu pengapian",
+        "en": "ignition timing",
+        "ja": "混合気に点火する時点",
+        "my": "လောင်စာနှင့် လေ ရောနှောမှုကို မီးညှိသည့် အချိန်",
+        "th": "จังหวะการจุดระเบิด"
+      },
+      {
+        "word": "燃料噴射",
+        "kana": "ねんりょうふんしゃ",
+        "romaji": "nenryō funsha",
+        "id": "injeksi bahan bakar",
+        "en": "fuel injection",
+        "ja": "燃料を吸気系や燃焼室などへ噴射すること",
+        "my": "လောင်စာကို လေဝင်စနစ် သို့မဟုတ် လောင်ကျွမ်းခန်းသို့ မှုတ်သွင်းခြင်း",
+        "th": "การฉีดเชื้อเพลิง"
+      },
+      {
+        "word": "空燃比",
+        "kana": "くうねんひ",
+        "romaji": "kūnenhi",
+        "id": "rasio udara dan bahan bakar",
+        "en": "air-fuel ratio",
+        "ja": "燃焼に用いる空気と燃料の質量の比",
+        "my": "လောင်ကျွမ်းရန် သုံးသော လေနှင့် လောင်စာ ဒြပ်ထုအချိုး",
+        "th": "อัตราส่วนมวลอากาศต่อเชื้อเพลิง"
+      },
+      {
+        "word": "失火",
+        "kana": "しっか",
+        "romaji": "shikka",
+        "id": "misfire atau kegagalan pembakaran",
+        "en": "engine misfire",
+        "ja": "エンジンの燃焼が正常に起こらないこと",
+        "my": "အင်ဂျင် လောင်ကျွမ်းမှု ပုံမှန်မဖြစ်ခြင်း",
+        "th": "การจุดระเบิดหรือเผาไหม้ผิดปกติ"
+      },
+      {
+        "word": "過給機",
+        "kana": "かきゅうき",
+        "romaji": "kakyūki",
+        "id": "alat pengisian udara tekan",
+        "en": "engine supercharger or turbocharger",
+        "ja": "吸入空気の圧力を高める装置",
+        "my": "အင်ဂျင်သို့ ဝင်သောလေ ဖိအားမြှင့်ကိရိယာ",
+        "th": "อุปกรณ์อัดอากาศเข้าเครื่องยนต์"
+      },
+      {
+        "word": "油圧",
+        "kana": "ゆあつ",
+        "romaji": "yuatsu",
+        "id": "tekanan hidraulis",
+        "en": "hydraulic pressure",
+        "ja": "油などの液体を介して伝わる圧力",
+        "my": "ဆီကဲ့သို့ အရည်မှတစ်ဆင့် ပေးပို့သော ဖိအား",
+        "th": "แรงดันไฮดรอลิก"
+      },
+      {
+        "word": "摩擦係数",
+        "kana": "まさつけいすう",
+        "romaji": "masatsu keisū",
+        "id": "koefisien gesek",
+        "en": "coefficient of friction",
+        "ja": "接触面の摩擦力と垂直荷重の比",
+        "my": "ထိတွေ့မျက်နှာပြင် ပွတ်တိုက်အားနှင့် ထောင့်မှန်ဝန်အား အချိုး",
+        "th": "สัมประสิทธิ์ความเสียดทาน"
+      },
+      {
+        "word": "制動力",
+        "kana": "せいどうりょく",
+        "romaji": "seidōryoku",
+        "id": "gaya pengereman",
+        "en": "braking force",
+        "ja": "車両の動きを減速・停止させる力",
+        "my": "ယာဉ်ကို အရှိန်လျှော့ သို့မဟုတ် ရပ်စေသော အား",
+        "th": "แรงเบรก"
+      },
+      {
+        "word": "ホイールアライメント",
+        "kana": "ほいーるあらいめんと",
+        "romaji": "hoīru araimento",
+        "id": "penyelarasan sudut roda",
+        "en": "wheel alignment",
+        "ja": "車輪の取付け角度などを適切な位置関係にすること",
+        "my": "ဘီးတပ်ဆင်ထောင့်များကို သင့်တော်သည့် အနေအထားသို့ ညှိခြင်း",
+        "th": "การตั้งศูนย์ล้อ"
+      },
+      {
+        "word": "トー",
+        "kana": "とー",
+        "romaji": "tō",
+        "id": "sudut toe roda",
+        "en": "wheel toe",
+        "ja": "上から見た車輪の向きと車両進行方向の関係",
+        "my": "အပေါ်မှကြည့်သော ဘီးဦးတည်ရာနှင့် ယာဉ်သွားရာ ဦးတည်ရာဆက်နွယ်မှု",
+        "th": "มุมโทของล้อเมื่อมองจากด้านบน"
+      },
+      {
+        "word": "キャンバー",
+        "kana": "きゃんばー",
+        "romaji": "kyanbā",
+        "id": "kemiringan camber roda",
+        "en": "wheel camber",
+        "ja": "前方などから見た車輪の垂直方向に対する傾き",
+        "my": "ရှေ့ဘက်မှ ကြည့်သည့် ဘီး၏ ဒေါင်လိုက်အပေါ် စောင်းထောင့်",
+        "th": "มุมแคมเบอร์ของล้อเมื่อมองจากด้านหน้า"
+      },
+      {
+        "word": "輪荷重",
+        "kana": "りんかじゅう",
+        "romaji": "rinkajū",
+        "id": "beban pada masing-masing roda",
+        "en": "wheel load",
+        "ja": "一つの車輪にかかる荷重",
+        "my": "ဘီးတစ်ဘီးအပေါ် သက်ရောက်သော ဝန်အလေးချိန်",
+        "th": "น้ำหนักที่ลงบนล้อแต่ละล้อ"
+      },
+      {
+        "word": "差動装置",
+        "kana": "さどうそうち",
+        "romaji": "sadō sōchi",
+        "id": "diferensial",
+        "en": "differential gear",
+        "ja": "左右などの車輪の回転差を許容して動力を伝える装置",
+        "my": "ဘီးနှစ်ဘက် လည်ပတ်နှုန်းကွာခြားမှုကို ခွင့်ပြု၍ စွမ်းအားပို့ပေးသည့် စနစ်",
+        "th": "ชุดเฟืองท้ายที่ให้ล้อหมุนต่างความเร็ว"
+      },
+      {
+        "word": "電圧降下",
+        "kana": "でんあつこうか",
+        "romaji": "den'atsu kōka",
+        "id": "penurunan tegangan",
+        "en": "voltage drop",
+        "ja": "電流が流れることで回路の一部に生じる電圧の低下",
+        "my": "လျှပ်စီးကြောင်းစီးမှုကြောင့် ဆားကစ်တစ်ပိုင်းတွင် ဗို့အားလျော့ခြင်း",
+        "th": "แรงดันไฟฟ้าตก"
+      },
+      {
+        "word": "絶縁抵抗",
+        "kana": "ぜつえんていこう",
+        "romaji": "zetsuen teikō",
+        "id": "resistansi isolasi",
+        "en": "insulation resistance",
+        "ja": "絶縁部を通る漏れ電流に対する抵抗",
+        "my": "လျှပ်ကာမှ ယိုစီးသော လျှပ်စီးကြောင်းအပေါ် ခုခံမှု",
+        "th": "ความต้านทานฉนวน"
+      },
+      {
+        "word": "分解整備",
+        "kana": "ぶんかいせいび",
+        "romaji": "bunkai seibi",
+        "id": "pemeliharaan dengan pembongkaran",
+        "en": "disassembly maintenance",
+        "ja": "部品を取り外して点検・修理などを行う整備",
+        "my": "အစိတ်အပိုင်းများ ဖြုတ်၍ စစ်ဆေးပြုပြင်ခြင်း",
+        "th": "การบำรุงรักษาโดยถอดชิ้นส่วน"
+      },
+      {
+        "word": "使用限度",
+        "kana": "しようげんど",
+        "romaji": "shiyō gendo",
+        "id": "Batas pemakaian komponen",
+        "en": "Component service limit",
+        "ja": "部品を引き続き使用できるか判定するための限界値",
+        "my": "အစိတ်အပိုင်းကို ဆက်အသုံးပြုနိုင်မှု ဆုံးဖြတ်ရန် အကန့်အသတ်တန်ဖိုး",
+        "th": "ค่าขีดจำกัดการใช้งานของชิ้นส่วน"
+      },
+      {
+        "word": "締付け順序",
+        "kana": "しめつけじゅんじょ",
+        "romaji": "shimetsuke junjo",
+        "id": "urutan pengencangan",
+        "en": "tightening sequence",
+        "ja": "ボルトなどを締める際の定められた順番",
+        "my": "ဘောလ်များကို တင်းကျပ်ရာတွင် သတ်မှတ်ထားသော အစီအစဉ်",
+        "th": "ลำดับการขันยึด"
+      },
+      {
+        "word": "整備記録簿",
+        "kana": "せいびきろくぼ",
+        "romaji": "seibi kirokubo",
+        "id": "buku catatan pemeliharaan",
+        "en": "vehicle maintenance record book",
+        "ja": "点検や整備の内容を記録する帳簿",
+        "my": "စစ်ဆေးပြုပြင်မှု အကြောင်းအရာ မှတ်တမ်းစာအုပ်",
+        "th": "สมุดบันทึกการตรวจและซ่อมบำรุง"
+      },
+      {
+        "word": "完成検査",
+        "kana": "かんせいけんさ",
+        "romaji": "kansei kensa",
+        "id": "inspeksi akhir setelah pengerjaan",
+        "en": "final inspection",
+        "ja": "整備後の車両が所定の条件に適合するか確認する検査",
+        "my": "ပြုပြင်ပြီးယာဉ် သတ်မှတ်ချက်နှင့် ကိုက်ညီမှု နောက်ဆုံးစစ်ဆေးခြင်း",
+        "th": "การตรวจสอบขั้นสุดท้ายหลังซ่อมบำรุง"
+      }
+    ],
+    "titles": {
+      "id": "Diagnosis dan pemeliharaan kendaraan lanjutan",
+      "en": "Advanced vehicle diagnosis and maintenance",
+      "ja": "自動車の故障診断と応用整備",
+      "my": "ယာဉ်ချို့ယွင်းမှု စစ်ဆေးခြင်းနှင့် အဆင့်မြင့်ပြုပြင်ထိန်းသိမ်းရေး",
+      "th": "การวินิจฉัยและซ่อมบำรุงรถยนต์ขั้นสูง"
+    }
+  }
+]

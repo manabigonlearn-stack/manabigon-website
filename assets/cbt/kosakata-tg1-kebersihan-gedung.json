@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Dasar pembersihan gedung dan peralatan",
+    "cards": [
+      {
+        "word": "清掃",
+        "kana": "せいそう",
+        "romaji": "seisō",
+        "id": "Pembersihan",
+        "en": "Cleaning",
+        "ja": "汚れやごみを取り除くこと",
+        "my": "သန့်ရှင်းရေးလုပ်ခြင်း",
+        "th": "การทำความสะอาด"
+      },
+      {
+        "word": "日常清掃",
+        "kana": "にちじょうせいそう",
+        "romaji": "nichijō seisō",
+        "id": "Pembersihan rutin harian",
+        "en": "Daily cleaning",
+        "ja": "普段から行う定期的な清掃",
+        "my": "နေ့စဉ်သန့်ရှင်းရေး",
+        "th": "การทำความสะอาดประจำวัน"
+      },
+      {
+        "word": "定期清掃",
+        "kana": "ていきせいそう",
+        "romaji": "teiki seisō",
+        "id": "Pembersihan berkala",
+        "en": "Periodic cleaning",
+        "ja": "決めた間隔で行う清掃",
+        "my": "သတ်မှတ်ကာလအလိုက် သန့်ရှင်းရေး",
+        "th": "การทำความสะอาดตามกำหนด"
+      },
+      {
+        "word": "床面",
+        "kana": "ゆかめん",
+        "romaji": "yukamen",
+        "id": "Permukaan lantai",
+        "en": "Floor surface",
+        "ja": "床の表面",
+        "my": "ကြမ်းပြင်မျက်နှာပြင်",
+        "th": "พื้นผิวของพื้น"
+      },
+      {
+        "word": "ガラス面",
+        "kana": "がらすめん",
+        "romaji": "garasu men",
+        "id": "Permukaan kaca",
+        "en": "Glass surface",
+        "ja": "ガラスの表面",
+        "my": "မှန်မျက်နှာပြင်",
+        "th": "พื้นผิวกระจก"
+      },
+      {
+        "word": "汚れ",
+        "kana": "よごれ",
+        "romaji": "yogore",
+        "id": "Kotoran atau noda",
+        "en": "Dirt or soil",
+        "ja": "物に付着した不純物など",
+        "my": "အညစ်အကြေး",
+        "th": "สิ่งสกปรกหรือคราบ"
+      },
+      {
+        "word": "ほこり",
+        "kana": "ほこり",
+        "romaji": "hokori",
+        "id": "Debu",
+        "en": "Dust",
+        "ja": "空中や表面にたまる細かな粒子",
+        "my": "ဖုန်မှုန့်",
+        "th": "ฝุ่นละออง"
+      },
+      {
+        "word": "ごみ",
+        "kana": "ごみ",
+        "romaji": "gomi",
+        "id": "Sampah",
+        "en": "Waste",
+        "ja": "不要になった物",
+        "my": "အမှိုက်",
+        "th": "ขยะ"
+      },
+      {
+        "word": "掃除機",
+        "kana": "そうじき",
+        "romaji": "sōjiki",
+        "id": "Penyedot debu",
+        "en": "Vacuum cleaner",
+        "ja": "吸引してごみを取る機械",
+        "my": "ဖုန်စုပ်စက်",
+        "th": "เครื่องดูดฝุ่น"
+      },
+      {
+        "word": "ほうき",
+        "kana": "ほうき",
+        "romaji": "hōki",
+        "id": "Sapu",
+        "en": "Broom",
+        "ja": "ごみを掃き集める道具",
+        "my": "တံမြက်စည်း",
+        "th": "ไม้กวาด"
+      },
+      {
+        "word": "ちり取り",
+        "kana": "ちりとり",
+        "romaji": "chiritori",
+        "id": "Pengki",
+        "en": "Dustpan",
+        "ja": "掃いたごみを受ける道具",
+        "my": "အမှိုက်ကျုံးခွက်",
+        "th": "ที่ตักผง"
+      },
+      {
+        "word": "モップ",
+        "kana": "もっぷ",
+        "romaji": "moppu",
+        "id": "Alat pel lantai",
+        "en": "Mop",
+        "ja": "床を拭くための道具",
+        "my": "ကြမ်းတိုက်တံ",
+        "th": "ไม้ถูพื้น"
+      },
+      {
+        "word": "雑巾",
+        "kana": "ぞうきん",
+        "romaji": "zōkin",
+        "id": "Kain lap pembersih",
+        "en": "Cleaning cloth",
+        "ja": "汚れを拭き取る布",
+        "my": "သန့်ရှင်းရေးသုတ်ပဝါ",
+        "th": "ผ้าขี้ริ้วสำหรับเช็ดทำความสะอาด"
+      },
+      {
+        "word": "バケツ",
+        "kana": "ばけつ",
+        "romaji": "baketsu",
+        "id": "Ember",
+        "en": "Bucket",
+        "ja": "水などを入れる容器",
+        "my": "ရေပုံး",
+        "th": "ถังน้ำ"
+      },
+      {
+        "word": "スクイジー",
+        "kana": "すくいじー",
+        "romaji": "sukuijī",
+        "id": "Alat penarik air pada kaca",
+        "en": "Window squeegee",
+        "ja": "ガラス面などの水を切る道具",
+        "my": "မှန်ပေါ်ရေကို ဆွဲဖယ်သည့် ကိရိယာ",
+        "th": "ที่รีดน้ำกระจก"
+      },
+      {
+        "word": "洗剤",
+        "kana": "せんざい",
+        "romaji": "senzai",
+        "id": "Bahan pembersih",
+        "en": "Detergent",
+        "ja": "汚れを落とすための薬剤",
+        "my": "သန့်ရှင်းရေးဆေးရည်",
+        "th": "สารทำความสะอาด"
+      },
+      {
+        "word": "中性洗剤",
+        "kana": "ちゅうせいせんざい",
+        "romaji": "chūsei senzai",
+        "id": "Deterjen netral",
+        "en": "Neutral detergent",
+        "ja": "液性が中性に近い洗剤",
+        "my": "အက်စစ်နှင့် အယ်လ်ကာလီ အလယ်အလတ် သန့်စင်ဆေး",
+        "th": "สารทำความสะอาดชนิดเป็นกลาง"
+      },
+      {
+        "word": "希釈",
+        "kana": "きしゃく",
+        "romaji": "kishaku",
+        "id": "Pengenceran",
+        "en": "Dilution",
+        "ja": "液体などを薄めること",
+        "my": "အရည်ကို ပျော့အောင် ရောခြင်း",
+        "th": "การเจือจาง"
+      },
+      {
+        "word": "洗浄",
+        "kana": "せんじょう",
+        "romaji": "senjō",
+        "id": "Pencucian permukaan",
+        "en": "Washing surfaces",
+        "ja": "水や洗剤などで汚れを落とすこと",
+        "my": "ရေ သို့မဟုတ် ဆေးဖြင့် ဆေးကြောခြင်း",
+        "th": "การล้างพื้นผิว"
+      },
+      {
+        "word": "拭き取り",
+        "kana": "ふきとり",
+        "romaji": "fukitori",
+        "id": "Mengelap sampai kotoran atau air terangkat",
+        "en": "Wiping off",
+        "ja": "水分や汚れを拭いて除くこと",
+        "my": "ရေနှင့် အညစ်အကြေးကို သုတ်ဖယ်ခြင်း",
+        "th": "การเช็ดเอาคราบหรือน้ำออก"
+      },
+      {
+        "word": "乾拭き",
+        "kana": "からぶき",
+        "romaji": "karabuki",
+        "id": "Mengelap dengan kain kering",
+        "en": "Dry wiping",
+        "ja": "乾いた布などで拭くこと",
+        "my": "အဝတ်ခြောက်ဖြင့် သုတ်ခြင်း",
+        "th": "การเช็ดแห้ง"
+      },
+      {
+        "word": "水拭き",
+        "kana": "みずぶき",
+        "romaji": "mizubuki",
+        "id": "Mengelap dengan kain basah",
+        "en": "Damp wiping",
+        "ja": "水で湿らせた布などで拭くこと",
+        "my": "ရေစိုအဝတ်ဖြင့် သုတ်ခြင်း",
+        "th": "การเช็ดด้วยผ้าชุบน้ำ"
+      },
+      {
+        "word": "便器",
+        "kana": "べんき",
+        "romaji": "benki",
+        "id": "Kloset",
+        "en": "Toilet bowl",
+        "ja": "排泄に用いる衛生器具",
+        "my": "အိမ်သာခွက်",
+        "th": "โถสุขภัณฑ์"
+      },
+      {
+        "word": "作業表示板",
+        "kana": "さぎょうひょうじばん",
+        "romaji": "sagyō hyōjiban",
+        "id": "Papan peringatan pekerjaan pembersihan",
+        "en": "Cleaning-in-progress sign",
+        "ja": "清掃中などの注意を伝える板",
+        "my": "သန့်ရှင်းရေးလုပ်နေကြောင်း သတိပေးဆိုင်းဘုတ်",
+        "th": "ป้ายเตือนกำลังทำความสะอาด"
+      },
+      {
+        "word": "保護手袋",
+        "kana": "ほごてぶくろ",
+        "romaji": "hogo tebukuro",
+        "id": "Sarung tangan pelindung",
+        "en": "Protective gloves",
+        "ja": "手を保護するための手袋",
+        "my": "လက်ကာကွယ်ရေး လက်အိတ်",
+        "th": "ถุงมือป้องกัน"
+      }
+    ],
+    "titles": {
+      "id": "Dasar pembersihan gedung dan peralatan",
+      "en": "Building cleaning and equipment basics",
+      "ja": "ビル清掃と資機材の基本",
+      "my": "အဆောက်အအုံသန့်ရှင်းရေးနှင့် ကိရိယာ အခြေခံ",
+      "th": "พื้นฐานการทำความสะอาดอาคารและอุปกรณ์"
+    }
+  }
+]

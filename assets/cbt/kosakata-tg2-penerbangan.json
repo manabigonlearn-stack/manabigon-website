@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Manajemen operasi darat dan mutu pemeliharaan",
+    "cards": [
+      {
+        "word": "運航管理",
+        "kana": "うんこうかんり",
+        "romaji": "unkō kanri",
+        "id": "pengelolaan operasional penerbangan",
+        "en": "flight operations management",
+        "ja": "航空機の運航を安全かつ適切に行うための管理",
+        "my": "လေယာဉ်ပြေးဆွဲမှု ဘေးကင်းစနစ်ကျစေရန် စီမံခြင်း",
+        "th": "การจัดการการปฏิบัติการบิน"
+      },
+      {
+        "word": "定時性",
+        "kana": "ていじせい",
+        "romaji": "teijisei",
+        "id": "ketepatan jadwal penerbangan",
+        "en": "on-time performance",
+        "ja": "航空機の出発・到着が予定時刻に沿う性質",
+        "my": "လေယာဉ်ထွက်ဆိုက်ချိန် သတ်မှတ်အချိန်နှင့် ကိုက်ညီမှု",
+        "th": "ความตรงต่อเวลาของเที่ยวบิน"
+      },
+      {
+        "word": "折り返し作業",
+        "kana": "おりかえしさぎょう",
+        "romaji": "orikaeshi sagyō",
+        "id": "pekerjaan penyiapan penerbangan berikutnya",
+        "en": "aircraft turnaround operations",
+        "ja": "到着後から次の出発までに行う一連の地上作業",
+        "my": "ဆိုက်ရောက်ပြီး နောက်ထွက်ခွာချိန်အထိ မြေပြင်လုပ်ငန်းများ",
+        "th": "งานภาคพื้นระหว่างเครื่องบินมาถึงและออกเที่ยวถัดไป"
+      },
+      {
+        "word": "地上支援器材",
+        "kana": "ちじょうしえんきざい",
+        "romaji": "chijō shien kizai",
+        "id": "peralatan pendukung darat",
+        "en": "ground support equipment",
+        "ja": "航空機の地上作業に用いる車両や機材",
+        "my": "လေယာဉ်မြေပြင်လုပ်ငန်းအတွက် သုံးသည့် ယာဉ်နှင့် ကိရိယာများ",
+        "th": "อุปกรณ์สนับสนุนอากาศยานภาคพื้น"
+      },
+      {
+        "word": "資格管理",
+        "kana": "しかくかんり",
+        "romaji": "shikaku kanri",
+        "id": "manajemen kualifikasi personel",
+        "en": "personnel qualification management",
+        "ja": "作業に必要な資格や認定の有効性を管理すること",
+        "my": "လုပ်ငန်းအတွက် လိုအပ်သော အရည်အချင်းလက်မှတ် သက်တမ်းမှန်ကန်မှု စီမံခြင်း",
+        "th": "การจัดการคุณสมบัติและการรับรองของบุคลากร"
+      },
+      {
+        "word": "教育訓練",
+        "kana": "きょういくくんれん",
+        "romaji": "kyōiku kunren",
+        "id": "pendidikan dan pelatihan personel",
+        "en": "personnel education and training",
+        "ja": "必要な知識と技能を習得させるための教育や訓練",
+        "my": "လိုအပ်သော အသိပညာနှင့် ကျွမ်းကျင်မှု ရရှိစေရန် သင်ကြားလေ့ကျင့်ခြင်း",
+        "th": "การศึกษาและฝึกอบรมบุคลากร"
+      },
+      {
+        "word": "搭載計画",
+        "kana": "とうさいけいかく",
+        "romaji": "tōsai keikaku",
+        "id": "rencana pemuatan pesawat",
+        "en": "aircraft load plan",
+        "ja": "貨物などの搭載位置や量を定める計画",
+        "my": "လေယာဉ်တွင် ကုန်ပစ္စည်းတင်မည့်နေရာနှင့် ပမာဏ စီစဉ်ခြင်း",
+        "th": "แผนการบรรทุกอากาศยาน"
+      },
+      {
+        "word": "重量重心管理",
+        "kana": "じゅうりょうじゅうしんかんり",
+        "romaji": "jūryō jūshin kanri",
+        "id": "pengelolaan berat dan keseimbangan pesawat",
+        "en": "aircraft weight and balance management",
+        "ja": "航空機の重量と重心位置を適切に管理すること",
+        "my": "လေယာဉ်အလေးချိန်နှင့် ဒြပ်ထုဗဟို အနေအထား စီမံခြင်း",
+        "th": "การจัดการน้ำหนักและจุดศูนย์ถ่วงอากาศยาน"
+      },
+      {
+        "word": "搭載重量",
+        "kana": "とうさいじゅうりょう",
+        "romaji": "tōsai jūryō",
+        "id": "berat muatan pesawat",
+        "en": "loaded weight",
+        "ja": "航空機に搭載する貨物などの重量",
+        "my": "လေယာဉ်ပေါ် တင်ဆောင်သည့် ကုန်ပစ္စည်းအလေးချိန်",
+        "th": "น้ำหนักบรรทุกบนอากาศยาน"
+      },
+      {
+        "word": "危険物",
+        "kana": "きけんぶつ",
+        "romaji": "kikenbutsu",
+        "id": "barang berbahaya",
+        "en": "dangerous goods",
+        "ja": "航空輸送などで危険性があるため特別な取扱いが必要な物",
+        "my": "လေကြောင်းသယ်ယူရာတွင် အန္တရာယ်ရှိ၍ အထူးကိုင်တွယ်ရန် လိုအပ်သော ပစ္စည်း",
+        "th": "สินค้าอันตรายที่ต้องจัดการเป็นพิเศษ"
+      },
+      {
+        "word": "異物損傷",
+        "kana": "いぶつそんしょう",
+        "romaji": "ibutsu sonshō",
+        "id": "kerusakan akibat benda asing",
+        "en": "foreign object damage",
+        "ja": "異物が航空機や機器に与える損傷",
+        "my": "ပြင်ပပစ္စည်းကြောင့် လေယာဉ် သို့မဟုတ် ကိရိယာ ပျက်စီးခြင်း",
+        "th": "ความเสียหายจากสิ่งแปลกปลอม"
+      },
+      {
+        "word": "安全管理システム",
+        "kana": "あんぜんかんりしすてむ",
+        "romaji": "anzen kanri shisutemu",
+        "id": "sistem manajemen keselamatan",
+        "en": "safety management system",
+        "ja": "組織的に安全リスクを管理する仕組み",
+        "my": "ဘေးကင်းရေး အန္တရာယ်များကို စနစ်တကျ စီမံသည့် စနစ်",
+        "th": "ระบบการจัดการความปลอดภัย"
+      },
+      {
+        "word": "ヒューマンエラー",
+        "kana": "ひゅーまんえらー",
+        "romaji": "hyūman erā",
+        "id": "kesalahan manusia",
+        "en": "human error",
+        "ja": "人の判断や操作などに生じる誤り",
+        "my": "လူ၏ ဆုံးဖြတ်မှု သို့မဟုတ် ကိုင်တွယ်မှုတွင် ဖြစ်သော မှားယွင်းမှု",
+        "th": "ความผิดพลาดของมนุษย์"
+      },
+      {
+        "word": "危険要因",
+        "kana": "きけんよういん",
+        "romaji": "kiken yōin",
+        "id": "faktor bahaya",
+        "en": "hazard factor",
+        "ja": "事故や損傷などにつながる可能性がある要素",
+        "my": "မတော်တဆမှု သို့မဟုတ် ပျက်စီးမှု ဖြစ်စေနိုင်သော အချက်",
+        "th": "ปัจจัยที่อาจก่อให้เกิดอันตราย"
+      },
+      {
+        "word": "不具合報告",
+        "kana": "ふぐあいほうこく",
+        "romaji": "fuguai hōkoku",
+        "id": "laporan gangguan atau ketidaksesuaian",
+        "en": "defect reporting",
+        "ja": "発見した不具合の内容を関係者に報告すること",
+        "my": "တွေ့ရှိသော ချို့ယွင်းမှု အကြောင်းအရာကို သက်ဆိုင်သူထံ အစီရင်ခံခြင်း",
+        "th": "การรายงานข้อขัดข้องหรือข้อบกพร่อง"
+      },
+      {
+        "word": "整備計画",
+        "kana": "せいびけいかく",
+        "romaji": "seibi keikaku",
+        "id": "rencana pemeliharaan pesawat",
+        "en": "aircraft maintenance plan",
+        "ja": "整備作業の日程や内容などを定める計画",
+        "my": "လေယာဉ်ပြုပြင်ထိန်းသိမ်းရေး အချိန်နှင့် အကြောင်းအရာ စီစဉ်ခြင်း",
+        "th": "แผนการซ่อมบำรุงอากาศยาน"
+      },
+      {
+        "word": "整備基準",
+        "kana": "せいびきじゅん",
+        "romaji": "seibi kijun",
+        "id": "Standar pemeliharaan",
+        "en": "Maintenance standards",
+        "ja": "整備の品質や作業条件に関する基準",
+        "my": "ပြုပြင်ထိန်းသိမ်းမှု အရည်အသွေးနှင့် လုပ်ဆောင်မှုအခြေအနေ စံသတ်မှတ်ချက်",
+        "th": "มาตรฐานคุณภาพและเงื่อนไขการซ่อมบำรุง"
+      },
+      {
+        "word": "整備作業手順書",
+        "kana": "せいびさぎょうてじゅんしょ",
+        "romaji": "seibi sagyō tejunsho",
+        "id": "dokumen prosedur pemeliharaan",
+        "en": "maintenance procedure document",
+        "ja": "整備作業を行う方法や手順を示す文書",
+        "my": "ပြုပြင်ထိန်းသိမ်းရေး နည်းလမ်းနှင့် အဆင့်များ ဖော်ပြသော စာရွက်စာတမ်း",
+        "th": "เอกสารขั้นตอนการซ่อมบำรุง"
+      },
+      {
+        "word": "耐空性",
+        "kana": "たいくうせい",
+        "romaji": "taikūsei",
+        "id": "kelaikudaraan",
+        "en": "airworthiness",
+        "ja": "航空機が安全に飛行できる状態を備えること",
+        "my": "လေယာဉ် ဘေးကင်းစွာ ပျံသန်းနိုင်သည့် အခြေအနေရှိခြင်း",
+        "th": "ความสมควรเดินอากาศ"
+      },
+      {
+        "word": "機能点検",
+        "kana": "きのうてんけん",
+        "romaji": "kinō tenken",
+        "id": "pemeriksaan fungsi",
+        "en": "functional check",
+        "ja": "装置などが所定の機能を発揮するか確認すること",
+        "my": "ကိရိယာ သတ်မှတ်လုပ်ဆောင်ချက်ကို မှန်ကန်စွာ ပြုလုပ်နိုင်မှု စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบการทำงานตามหน้าที่"
+      },
+      {
+        "word": "交換部品",
+        "kana": "こうかんぶひん",
+        "romaji": "kōkan buhin",
+        "id": "komponen pengganti",
+        "en": "replacement part",
+        "ja": "交換作業に用いる部品",
+        "my": "အစားထိုးပြုပြင်ရာတွင် သုံးသော အစိတ်အပိုင်း",
+        "th": "ชิ้นส่วนอะไหล่ทดแทน"
+      },
+      {
+        "word": "校正",
+        "kana": "こうせい",
+        "romaji": "kōsei",
+        "id": "kalibrasi alat ukur",
+        "en": "instrument calibration",
+        "ja": "測定器の指示値と標準の値の関係を確かめること",
+        "my": "တိုင်းတာကိရိယာ ဖော်ပြတန်ဖိုးနှင့် စံတန်ဖိုးဆက်နွယ်မှု စစ်ဆေးခြင်း",
+        "th": "การสอบเทียบเครื่องมือวัด"
+      },
+      {
+        "word": "整備記録",
+        "kana": "せいびきろく",
+        "romaji": "seibi kiroku",
+        "id": "catatan pemeliharaan pesawat",
+        "en": "aircraft maintenance records",
+        "ja": "実施した整備の内容や確認結果を記録したもの",
+        "my": "လေယာဉ် ပြုပြင်ထိန်းသိမ်းခဲ့မှုနှင့် စစ်ဆေးရလဒ် မှတ်တမ်း",
+        "th": "บันทึกการซ่อมบำรุงอากาศยาน"
+      },
+      {
+        "word": "品質保証",
+        "kana": "ひんしつほしょう",
+        "romaji": "hinshitsu hoshō",
+        "id": "jaminan mutu",
+        "en": "quality assurance",
+        "ja": "要求される品質が満たされるよう体系的に管理すること",
+        "my": "လိုအပ်သော အရည်အသွေး ပြည့်မီစေရန် စနစ်တကျ စီမံခြင်း",
+        "th": "การประกันคุณภาพอย่างเป็นระบบ"
+      },
+      {
+        "word": "引継ぎ確認",
+        "kana": "ひきつぎかくにん",
+        "romaji": "hikitsugi kakunin",
+        "id": "konfirmasi serah terima tugas",
+        "en": "handover verification",
+        "ja": "次の担当者と作業状況や注意事項を確認すること",
+        "my": "နောက်တာဝန်ယူသူနှင့် အလုပ်အခြေအနေ သတိပြုချက်များ အတည်ပြုခြင်း",
+        "th": "การยืนยันสถานะงานและข้อควรระวังขณะส่งมอบงาน"
+      }
+    ],
+    "titles": {
+      "id": "Manajemen operasi darat dan mutu pemeliharaan",
+      "en": "Ground operations and maintenance quality management",
+      "ja": "地上業務と航空機整備の品質管理",
+      "my": "မြေပြင်လုပ်ငန်းနှင့် လေယာဉ်ပြုပြင်ထိန်းသိမ်းမှု အရည်အသွေးစီမံခြင်း",
+      "th": "การจัดการปฏิบัติการภาคพื้นและคุณภาพการซ่อมบำรุง"
+    }
+  }
+]

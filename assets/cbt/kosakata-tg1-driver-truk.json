@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Angkutan barang dan keselamatan",
+    "cards": [
+      {
+        "word": "貨物",
+        "kana": "かもつ",
+        "romaji": "kamotsu",
+        "id": "barang angkutan",
+        "en": "freight",
+        "ja": "運送する荷物",
+        "my": "သယ်ယူပို့ဆောင်သည့် ကုန်ပစ္စည်း",
+        "th": "สินค้าขนส่ง"
+      },
+      {
+        "word": "荷役",
+        "kana": "にやく",
+        "romaji": "niyaku",
+        "id": "kegiatan bongkar muat",
+        "en": "cargo handling",
+        "ja": "貨物を積み降ろしする作業",
+        "my": "ကုန်တင်ချ လုပ်ငန်း",
+        "th": "งานขนถ่ายสินค้า"
+      },
+      {
+        "word": "積込み",
+        "kana": "つみこみ",
+        "romaji": "tsumikomi",
+        "id": "pemuatan barang",
+        "en": "loading cargo",
+        "ja": "荷物を車両に積むこと",
+        "my": "ယာဉ်ပေါ်သို့ ကုန်တင်ခြင်း",
+        "th": "การบรรทุกสินค้า"
+      },
+      {
+        "word": "荷降ろし",
+        "kana": "におろし",
+        "romaji": "nioroshi",
+        "id": "penurunan barang",
+        "en": "unloading cargo",
+        "ja": "車両から荷物を降ろすこと",
+        "my": "ယာဉ်ပေါ်မှ ကုန်ချခြင်း",
+        "th": "การนำสินค้าลงจากรถ"
+      },
+      {
+        "word": "積付け",
+        "kana": "つみつけ",
+        "romaji": "tsumitsuke",
+        "id": "penataan muatan",
+        "en": "cargo stowage",
+        "ja": "荷物を適切に配置して積むこと",
+        "my": "ကုန်ပစ္စည်းကို စနစ်တကျ စီတင်ခြင်း",
+        "th": "การจัดวางสินค้าในรถ"
+      },
+      {
+        "word": "荷崩れ",
+        "kana": "にくずれ",
+        "romaji": "nikuzure",
+        "id": "muatan bergeser atau runtuh",
+        "en": "cargo shifting or collapse",
+        "ja": "積んだ荷物の配置が崩れること",
+        "my": "စီတင်ထားသော ကုန်ပစ္စည်း ရွေ့လျားပြိုကျခြင်း",
+        "th": "สินค้าที่จัดวางเลื่อนหรือพังลงมา"
+      },
+      {
+        "word": "固縛",
+        "kana": "こばく",
+        "romaji": "kobaku",
+        "id": "pengikatan muatan",
+        "en": "cargo lashing",
+        "ja": "荷物を動かないように固定すること",
+        "my": "ကုန်ပစ္စည်းကို မရွေ့အောင် ချည်နှောင်ခြင်း",
+        "th": "การผูกยึดสินค้าไม่ให้เคลื่อน"
+      },
+      {
+        "word": "荷台",
+        "kana": "にだい",
+        "romaji": "nidai",
+        "id": "bak muatan truk",
+        "en": "truck cargo bed",
+        "ja": "車両の荷物を載せる部分",
+        "my": "ယာဉ်၏ ကုန်တင်ခုံ",
+        "th": "กระบะบรรทุกสินค้า"
+      },
+      {
+        "word": "最大積載量",
+        "kana": "さいだいせきさいりょう",
+        "romaji": "saidai sekisairyō",
+        "id": "kapasitas muatan maksimum",
+        "en": "max payload",
+        "ja": "車両に積める荷物の最大重量",
+        "my": "တင်ဆောင်နိုင်သည့် အများဆုံးကုန်အလေးချိန်",
+        "th": "น้ำหนักบรรทุกสูงสุด"
+      },
+      {
+        "word": "過積載",
+        "kana": "かせきさい",
+        "romaji": "kasekisai",
+        "id": "kelebihan muatan",
+        "en": "overloading",
+        "ja": "許容重量を超えて荷物を積むこと",
+        "my": "ခွင့်ပြုအလေးချိန်ထက် ကျော်လွန်တင်ဆောင်ခြင်း",
+        "th": "การบรรทุกเกินพิกัด"
+      },
+      {
+        "word": "偏荷重",
+        "kana": "へんかじゅう",
+        "romaji": "henkajū",
+        "id": "distribusi beban tidak merata",
+        "en": "uneven load distribution",
+        "ja": "荷重が一方に偏ること",
+        "my": "ဝန်အလေးချိန် တစ်ဖက်သို့ စုပုံနေခြင်း",
+        "th": "การกระจายน้ำหนักไม่สมดุล"
+      },
+      {
+        "word": "車両総重量",
+        "kana": "しゃりょうそうじゅうりょう",
+        "romaji": "sharyō sōjūryō",
+        "id": "berat total kendaraan bermuatan",
+        "en": "gross vehicle weight",
+        "ja": "車両と乗員・積載物を合わせた重量",
+        "my": "ယာဉ်၊ လူနှင့် ကုန်ပစ္စည်း စုစုပေါင်းအလေးချိန်",
+        "th": "น้ำหนักรวมของรถ ผู้โดยสาร และสินค้า"
+      },
+      {
+        "word": "点呼",
+        "kana": "てんこ",
+        "romaji": "tenko",
+        "id": "pemeriksaan kesiapan pengemudi",
+        "en": "driver roll call and checks",
+        "ja": "運転者の健康状態などを確認すること",
+        "my": "ယာဉ်မောင်း၏ ကျန်းမာရေးနှင့် အသင့်ဖြစ်မှု စစ်ဆေးခြင်း",
+        "th": "การตรวจความพร้อมของคนขับ"
+      },
+      {
+        "word": "運行管理者",
+        "kana": "うんこうかんりしゃ",
+        "romaji": "unkō kanrisha",
+        "id": "petugas pengelola operasional angkutan",
+        "en": "transport operations manager",
+        "ja": "安全な運行を管理する担当者",
+        "my": "ဘေးကင်းသော ယာဉ်ပြေးဆွဲမှုကို ကြီးကြပ်သူ",
+        "th": "ผู้จัดการควบคุมการเดินรถ"
+      },
+      {
+        "word": "日常点検",
+        "kana": "にちじょうてんけん",
+        "romaji": "nichijō tenken",
+        "id": "pemeriksaan harian kendaraan",
+        "en": "daily vehicle inspection",
+        "ja": "日常的に車両の状態を確認すること",
+        "my": "ယာဉ်အခြေအနေကို နေ့စဉ်စစ်ဆေးခြင်း",
+        "th": "การตรวจสภาพรถประจำวัน"
+      },
+      {
+        "word": "死角",
+        "kana": "しかく",
+        "romaji": "shikaku",
+        "id": "titik buta pandangan",
+        "en": "blind spot",
+        "ja": "運転席から見えない範囲",
+        "my": "ယာဉ်မောင်းထိုင်ခုံမှ မမြင်ရသော နေရာ",
+        "th": "จุดบอดจากที่นั่งคนขับ"
+      },
+      {
+        "word": "内輪差",
+        "kana": "ないりんさ",
+        "romaji": "nairinsa",
+        "id": "selisih lintasan roda depan dan belakang bagian dalam",
+        "en": "inner wheel track difference",
+        "ja": "曲がる際の内側の前輪と後輪の軌跡の差",
+        "my": "ကွေ့ရာတွင် အတွင်းဘက် ရှေ့ဘီးနှင့် နောက်ဘီး လမ်းကြောင်းကွာခြားမှု",
+        "th": "ความต่างของแนวล้อหน้ากับล้อหลังด้านในขณะเลี้ยว"
+      },
+      {
+        "word": "車間距離",
+        "kana": "しゃかんきょり",
+        "romaji": "shakan kyori",
+        "id": "jarak antar kendaraan",
+        "en": "following distance",
+        "ja": "前の車との間隔",
+        "my": "ရှေ့ယာဉ်နှင့် အကွာအဝေး",
+        "th": "ระยะห่างจากรถคันหน้า"
+      },
+      {
+        "word": "制動距離",
+        "kana": "せいどうきょり",
+        "romaji": "seidō kyori",
+        "id": "jarak pengereman",
+        "en": "braking distance",
+        "ja": "ブレーキが効き始めてから停止するまでの距離",
+        "my": "ဘရိတ် စတင်အလုပ်လုပ်ချိန်မှ ရပ်တန့်ချိန်အထိ အကွာအဝေး",
+        "th": "ระยะทางตั้งแต่เบรกเริ่มทำงานจนรถหยุด"
+      },
+      {
+        "word": "急制動",
+        "kana": "きゅうせいどう",
+        "romaji": "kyū seidō",
+        "id": "pengereman mendadak",
+        "en": "sudden braking",
+        "ja": "急に強くブレーキをかけること",
+        "my": "ရုတ်တရက် ပြင်းပြင်းဘရိတ်အုပ်ခြင်း",
+        "th": "การเบรกกะทันหัน"
+      },
+      {
+        "word": "長距離輸送",
+        "kana": "ちょうきょりゆそう",
+        "romaji": "chōkyori yusō",
+        "id": "pengangkutan jarak jauh",
+        "en": "long-distance transport",
+        "ja": "遠い場所まで貨物を運ぶこと",
+        "my": "ဝေးလံသည့်နေရာသို့ ကုန်ပို့ခြင်း",
+        "th": "การขนส่งสินค้าระยะไกล"
+      },
+      {
+        "word": "配送先",
+        "kana": "はいそうさき",
+        "romaji": "haisōsaki",
+        "id": "tujuan pengiriman",
+        "en": "delivery destination",
+        "ja": "荷物を届ける相手または場所",
+        "my": "ကုန်ပစ္စည်း ပို့ရမည့်သူ သို့မဟုတ် နေရာ",
+        "th": "ผู้รับหรือสถานที่จัดส่ง"
+      },
+      {
+        "word": "受領書",
+        "kana": "じゅりょうしょ",
+        "romaji": "juryōsho",
+        "id": "Bukti penerimaan barang",
+        "en": "Proof of receipt",
+        "ja": "荷物を受け取った証明書",
+        "my": "ကုန်လက်ခံရရှိကြောင်း အထောက်အထား",
+        "th": "เอกสารรับสินค้า"
+      },
+      {
+        "word": "運転日報",
+        "kana": "うんてんにっぽう",
+        "romaji": "unten nippō",
+        "id": "laporan harian mengemudi",
+        "en": "daily driving report",
+        "ja": "運転や運行の内容を記録する日報",
+        "my": "နေ့စဉ် ယာဉ်မောင်းနှင်မှု အစီရင်ခံစာ",
+        "th": "รายงานการขับรถประจำวัน"
+      },
+      {
+        "word": "休憩",
+        "kana": "きゅうけい",
+        "romaji": "kyūkei",
+        "id": "istirahat",
+        "en": "rest break",
+        "ja": "仕事の途中で休む時間",
+        "my": "အလုပ်အတွင်း အနားယူချိန်",
+        "th": "เวลาพักระหว่างทำงาน"
+      }
+    ],
+    "titles": {
+      "id": "Angkutan barang dan keselamatan",
+      "en": "Freight transport and safety",
+      "ja": "貨物輸送と安全",
+      "my": "ကုန်စည်ပို့ဆောင်ရေးနှင့် ဘေးကင်းရေး",
+      "th": "การขนส่งสินค้าและความปลอดภัย"
+    }
+  }
+]

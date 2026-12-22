@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Pengawasan dan manajemen proyek konstruksi",
+    "cards": [
+      {
+        "word": "職長",
+        "kana": "しょくちょう",
+        "romaji": "shokuchō",
+        "id": "kepala regu kerja konstruksi",
+        "en": "construction foreperson",
+        "ja": "現場で作業者を指導し作業を管理する役割",
+        "my": "လုပ်ငန်းခွင်တွင် အလုပ်သမားများကို လမ်းညွှန်ကြီးကြပ်သူ",
+        "th": "หัวหน้าคนงานก่อสร้าง"
+      },
+      {
+        "word": "施工計画",
+        "kana": "せこうけいかく",
+        "romaji": "sekō keikaku",
+        "id": "rencana pelaksanaan konstruksi",
+        "en": "construction execution plan",
+        "ja": "工事の方法や手順などを定める計画",
+        "my": "ဆောက်လုပ်ရေးနည်းလမ်းနှင့် အဆင့်များ သတ်မှတ်သော စီမံချက်",
+        "th": "แผนดำเนินงานก่อสร้าง"
+      },
+      {
+        "word": "工程表",
+        "kana": "こうていひょう",
+        "romaji": "kōteihyō",
+        "id": "jadwal tahapan pekerjaan",
+        "en": "construction schedule",
+        "ja": "工事の作業順序と予定期間を示す表",
+        "my": "ဆောက်လုပ်ရေးအဆင့်များ အစီအစဉ်နှင့် သတ်မှတ်ကာလဇယား",
+        "th": "ตารางกำหนดขั้นตอนและเวลางานก่อสร้าง"
+      },
+      {
+        "word": "進捗管理",
+        "kana": "しんちょくかんり",
+        "romaji": "shinchoku kanri",
+        "id": "pengelolaan kemajuan proyek",
+        "en": "progress management",
+        "ja": "計画に対する作業の進み具合を把握し調整すること",
+        "my": "စီမံချက်နှင့် လုပ်ငန်းတိုးတက်မှုကို နှိုင်းယှဉ်၍ စီမံညှိနှိုင်းခြင်း",
+        "th": "การจัดการความคืบหน้าของงาน"
+      },
+      {
+        "word": "人員配置",
+        "kana": "じんいんはいち",
+        "romaji": "jin'in haichi",
+        "id": "penempatan dan pembagian tenaga kerja",
+        "en": "personnel allocation",
+        "ja": "作業内容に合わせて担当者を配置すること",
+        "my": "လုပ်ငန်းအလိုက် အလုပ်သမားများကို ခွဲဝေချထားခြင်း",
+        "th": "การจัดสรรกำลังคนตามงาน"
+      },
+      {
+        "word": "作業手順書",
+        "kana": "さぎょうてじゅんしょ",
+        "romaji": "sagyō tejunsho",
+        "id": "dokumen prosedur kerja",
+        "en": "work procedure document",
+        "ja": "安全で適切な作業方法を順序立てて示す文書",
+        "my": "ဘေးကင်း၍ သင့်တော်သော လုပ်ဆောင်ပုံကို အဆင့်လိုက် ဖော်ပြထားသော စာရွက်စာတမ်း",
+        "th": "เอกสารขั้นตอนการปฏิบัติงาน"
+      },
+      {
+        "word": "施工図",
+        "kana": "せこうず",
+        "romaji": "sekōzu",
+        "id": "gambar pelaksanaan konstruksi",
+        "en": "shop or construction drawing",
+        "ja": "現場で実際に施工するための詳細な図面",
+        "my": "လုပ်ငန်းခွင်တွင် လက်တွေ့ဆောက်လုပ်ရန် အသေးစိတ် ရေးဆွဲထားသော ပုံ",
+        "th": "แบบรายละเอียดสำหรับก่อสร้าง"
+      },
+      {
+        "word": "設計変更",
+        "kana": "せっけいへんこう",
+        "romaji": "sekkei henkō",
+        "id": "perubahan desain",
+        "en": "design change",
+        "ja": "設計内容や仕様を変更すること",
+        "my": "ဒီဇိုင်းအကြောင်းအရာ သို့မဟုတ် သတ်မှတ်ချက်များ ပြောင်းလဲခြင်း",
+        "th": "การเปลี่ยนแปลงแบบก่อสร้าง"
+      },
+      {
+        "word": "出来形",
+        "kana": "できがた",
+        "romaji": "dekigata",
+        "id": "bentuk dan ukuran hasil konstruksi terpasang",
+        "en": "as-built dimensions and shape",
+        "ja": "施工した構造物などの実際の形状や寸法",
+        "my": "ဆောက်လုပ်ပြီးသော ဖွဲ့စည်းပုံ၏ လက်တွေ့ ပုံသဏ္ဍာန်နှင့် အတိုင်းအတာ",
+        "th": "รูปร่างและขนาดของงานที่ก่อสร้างแล้วจริง"
+      },
+      {
+        "word": "出来形管理",
+        "kana": "できがたかんり",
+        "romaji": "dekigata kanri",
+        "id": "pengendalian kesesuaian hasil terpasang",
+        "en": "as-built quality control",
+        "ja": "実際の施工寸法などが設計に適合するか管理すること",
+        "my": "လက်တွေ့ဆောက်လုပ်ထားသည့် အတိုင်းအတာသည် ဒီဇိုင်းနှင့် ကိုက်ညီမှုကို စီမံခြင်း",
+        "th": "การตรวจควบคุมขนาดและรูปทรงงานที่สร้างแล้วเทียบแบบ"
+      },
+      {
+        "word": "品質管理",
+        "kana": "ひんしつかんり",
+        "romaji": "hinshitsu kanri",
+        "id": "pengendalian mutu",
+        "en": "quality control",
+        "ja": "工事の品質が要求水準に達するよう管理すること",
+        "my": "ဆောက်လုပ်ရေး အရည်အသွေး သတ်မှတ်စံနှင့် ကိုက်ညီစေရန် စီမံခြင်း",
+        "th": "การควบคุมคุณภาพงาน"
+      },
+      {
+        "word": "原価管理",
+        "kana": "げんかかんり",
+        "romaji": "genka kanri",
+        "id": "pengendalian biaya pelaksanaan",
+        "en": "cost control",
+        "ja": "工事にかかる費用を把握し管理すること",
+        "my": "ဆောက်လုပ်ရေးတွင် ကုန်ကျစရိတ် စီမံခြင်း",
+        "th": "การควบคุมต้นทุนก่อสร้าง"
+      },
+      {
+        "word": "歩掛り",
+        "kana": "ぶがかり",
+        "romaji": "bugakari",
+        "id": "koefisien kebutuhan sumber daya per satuan pekerjaan",
+        "en": "unit work resource requirement",
+        "ja": "単位作業量に必要な労務や機械などの数量",
+        "my": "လုပ်ငန်းပမာဏတစ်ယူနစ်အတွက် လိုအပ်သော လုပ်အားနှင့် စက်ပမာဏ",
+        "th": "ปริมาณทรัพยากรแรงงานและเครื่องจักรต่อหน่วยงาน"
+      },
+      {
+        "word": "施工要領",
+        "kana": "せこうようりょう",
+        "romaji": "sekō yōryō",
+        "id": "ketentuan metode pelaksanaan",
+        "en": "execution method specification",
+        "ja": "特定の施工方法や注意事項をまとめたもの",
+        "my": "သတ်မှတ်ဆောက်လုပ်နည်းနှင့် သတိပြုရမည့်အချက်များ စုစည်းထားခြင်း",
+        "th": "ข้อกำหนดวิธีดำเนินงานก่อสร้าง"
+      },
+      {
+        "word": "危険予知活動",
+        "kana": "きけんよちかつどう",
+        "romaji": "kiken yochi katsudō",
+        "id": "kegiatan antisipasi bahaya",
+        "en": "hazard prediction activity",
+        "ja": "作業前などに潜在的な危険を考え対策を共有する活動",
+        "my": "အလုပ်မစမီ ဖြစ်နိုင်သော အန္တရာယ်ကို ကြိုတင်စဉ်းစားပြီး ကာကွယ်နည်း မျှဝေခြင်း",
+        "th": "กิจกรรมคาดการณ์อันตรายก่อนทำงาน"
+      },
+      {
+        "word": "リスクアセスメント",
+        "kana": "りすくあせすめんと",
+        "romaji": "risuku asesumento",
+        "id": "penilaian risiko",
+        "en": "risk assessment",
+        "ja": "危険性を特定しリスクの大きさを評価すること",
+        "my": "အန္တရာယ်များကို ဖော်ထုတ်၍ အန္တရာယ်အဆင့် အကဲဖြတ်ခြင်း",
+        "th": "การประเมินความเสี่ยง"
+      },
+      {
+        "word": "作業間調整",
+        "kana": "さぎょうかんちょうせい",
+        "romaji": "sagyōkan chōsei",
+        "id": "koordinasi antarkegiatan konstruksi",
+        "en": "coordination between work activities",
+        "ja": "複数作業が互いに干渉しないよう調整すること",
+        "my": "လုပ်ငန်းအများအပြား အပြန်အလှန် မနှောင့်ယှက်စေရန် ညှိနှိုင်းခြင်း",
+        "th": "การประสานงานไม่ให้งานแต่ละส่วนรบกวนกัน"
+      },
+      {
+        "word": "混在作業",
+        "kana": "こんざいさぎょう",
+        "romaji": "konzai sagyō",
+        "id": "pekerjaan beberapa tim di lokasi yang sama",
+        "en": "overlapping work activities",
+        "ja": "複数の作業者や事業者が同じ場所で行う作業",
+        "my": "လုပ်ငန်းခွင်တစ်နေရာတည်းတွင် အဖွဲ့အစည်း သို့မဟုတ် အလုပ်သမားများစွာ အလုပ်လုပ်ခြင်း",
+        "th": "งานหลายทีมที่ทำในพื้นที่เดียวกัน"
+      },
+      {
+        "word": "立入禁止区域",
+        "kana": "たちいりきんしくいき",
+        "romaji": "tachiiri kinshi kuiki",
+        "id": "area terlarang untuk masuk",
+        "en": "restricted access area",
+        "ja": "危険防止などのため立入りを禁じた範囲",
+        "my": "အန္တရာယ် ကာကွယ်ရန် ဝင်ရောက်ခွင့် ပိတ်ထားသော ဧရိယာ",
+        "th": "เขตห้ามเข้า"
+      },
+      {
+        "word": "作業床",
+        "kana": "さぎょうゆか",
+        "romaji": "sagyō yuka",
+        "id": "lantai atau platform kerja",
+        "en": "working platform",
+        "ja": "作業者が立って作業するための床",
+        "my": "အလုပ်သမား ရပ်၍ အလုပ်လုပ်ရန် ကြမ်းခင်း",
+        "th": "พื้นหรือแท่นปฏิบัติงาน"
+      },
+      {
+        "word": "養生",
+        "kana": "ようじょう",
+        "romaji": "yōjō",
+        "id": "perlindungan sementara hasil pekerjaan",
+        "en": "temporary construction protection",
+        "ja": "完成部分や施工中の材料などを損傷や環境から守る措置",
+        "my": "ပြီးစီးသော အပိုင်းများနှင့် ဆောက်လုပ်နေသော ပစ္စည်းများကို ပျက်စီးမှုမှ ယာယီကာကွယ်ခြင်း",
+        "th": "การปกป้องชิ้นงานหรือวัสดุก่อสร้างชั่วคราว"
+      },
+      {
+        "word": "是正措置",
+        "kana": "ぜせいそち",
+        "romaji": "zesei sochi",
+        "id": "tindakan korektif",
+        "en": "corrective action",
+        "ja": "不適合などの原因を除き再発を防ぐための措置",
+        "my": "စံနှင့် မကိုက်ညီမှု၏ အကြောင်းရင်းကို ဖယ်ရှား၍ ထပ်မဖြစ်အောင် ဆောင်ရွက်ခြင်း",
+        "th": "มาตรการแก้ไขสาเหตุและป้องกันการเกิดซ้ำ"
+      },
+      {
+        "word": "手戻り",
+        "kana": "てもどり",
+        "romaji": "temodori",
+        "id": "pekerjaan ulang akibat kesalahan",
+        "en": "rework",
+        "ja": "不具合などによって完了した作業をやり直すこと",
+        "my": "ချို့ယွင်းမှုကြောင့် ပြီးစီးပြီးသော အလုပ်ကို ပြန်လုပ်ခြင်း",
+        "th": "การย้อนกลับมาแก้งานใหม่"
+      },
+      {
+        "word": "引継ぎ",
+        "kana": "ひきつぎ",
+        "romaji": "hikitsugi",
+        "id": "serah terima tanggung jawab kerja",
+        "en": "work handover",
+        "ja": "次の担当者に業務内容や注意点を伝えること",
+        "my": "နောက်တာဝန်ယူသူကို အလုပ်အကြောင်းနှင့် သတိပြုရမည့်အချက်များ လွှဲပြောင်းပြောကြားခြင်း",
+        "th": "การส่งมอบงานและข้อมูลให้ผู้รับผิดชอบคนถัดไป"
+      },
+      {
+        "word": "施工記録",
+        "kana": "せこうきろく",
+        "romaji": "sekō kiroku",
+        "id": "catatan pelaksanaan konstruksi",
+        "en": "construction records",
+        "ja": "工事の実施内容や確認結果を記録したもの",
+        "my": "ဆောက်လုပ်ရေးဆောင်ရွက်ခဲ့မှုနှင့် စစ်ဆေးရလဒ် မှတ်တမ်း",
+        "th": "บันทึกการดำเนินงานก่อสร้าง"
+      }
+    ],
+    "titles": {
+      "id": "Pengawasan dan manajemen proyek konstruksi",
+      "en": "Construction supervision and site management",
+      "ja": "職長の指導と現場管理",
+      "my": "ဆောက်လုပ်ရေးကြီးကြပ်မှုနှင့် လုပ်ငန်းခွင်စီမံမှု",
+      "th": "การควบคุมและจัดการหน้างานก่อสร้าง"
+    }
+  }
+]

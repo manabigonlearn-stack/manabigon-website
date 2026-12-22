@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Dasar perikanan tangkap dan budidaya",
+    "cards": [
+      {
+        "word": "漁業",
+        "kana": "ぎょぎょう",
+        "romaji": "gyogyō",
+        "id": "Usaha perikanan tangkap",
+        "en": "Capture fishing",
+        "ja": "水産物を採捕する仕事",
+        "my": "ငါးဖမ်းလုပ်ငန်း",
+        "th": "การประมงจับสัตว์น้ำ"
+      },
+      {
+        "word": "養殖業",
+        "kana": "ようしょくぎょう",
+        "romaji": "yōshokugyō",
+        "id": "Usaha budidaya perairan",
+        "en": "Aquaculture",
+        "ja": "水産動植物を育てる仕事",
+        "my": "ရေသတ္တဝါနှင့် ရေပင် မွေးမြူရေး",
+        "th": "การเพาะเลี้ยงสัตว์น้ำและพืชน้ำ"
+      },
+      {
+        "word": "漁船",
+        "kana": "ぎょせん",
+        "romaji": "gyosen",
+        "id": "Kapal penangkap ikan",
+        "en": "Fishing vessel",
+        "ja": "漁をするための船",
+        "my": "ငါးဖမ်းသင်္ဘော",
+        "th": "เรือประมง"
+      },
+      {
+        "word": "漁港",
+        "kana": "ぎょこう",
+        "romaji": "gyokō",
+        "id": "Pelabuhan perikanan",
+        "en": "Fishing port",
+        "ja": "漁船の利用を中心とする港",
+        "my": "ငါးဖမ်းဆိပ်ကမ်း",
+        "th": "ท่าเรือประมง"
+      },
+      {
+        "word": "漁具",
+        "kana": "ぎょぐ",
+        "romaji": "gyogu",
+        "id": "Peralatan penangkapan ikan",
+        "en": "Fishing gear",
+        "ja": "漁に用いる道具",
+        "my": "ငါးဖမ်းကိရိယာ",
+        "th": "เครื่องมือประมง"
+      },
+      {
+        "word": "漁網",
+        "kana": "ぎょもう",
+        "romaji": "gyomō",
+        "id": "Jaring penangkap ikan",
+        "en": "Fishing net",
+        "ja": "魚などをとる網",
+        "my": "ငါးဖမ်းပိုက်",
+        "th": "อวนประมง"
+      },
+      {
+        "word": "浮き",
+        "kana": "うき",
+        "romaji": "uki",
+        "id": "Pelampung peralatan tangkap",
+        "en": "Fishing float",
+        "ja": "網や糸などを浮かせる道具",
+        "my": "ငါးဖမ်းပိုက် သို့မဟုတ် ကြိုးကို မျောစေသည့် ကိရိယာ",
+        "th": "ทุ่นลอยเครื่องมือประมง"
+      },
+      {
+        "word": "釣り針",
+        "kana": "つりばり",
+        "romaji": "tsuribari",
+        "id": "Mata kail",
+        "en": "Fishhook",
+        "ja": "魚を釣るための針",
+        "my": "ငါးမျှားချိတ်",
+        "th": "เบ็ดตกปลา"
+      },
+      {
+        "word": "網目",
+        "kana": "あみめ",
+        "romaji": "amime",
+        "id": "Lubang mata jaring",
+        "en": "Net mesh opening",
+        "ja": "網を構成する目",
+        "my": "ပိုက်ကွန်အပေါက်",
+        "th": "ช่องตาข่ายอวน"
+      },
+      {
+        "word": "漁獲物",
+        "kana": "ぎょかくぶつ",
+        "romaji": "gyokakubutsu",
+        "id": "Hasil tangkapan",
+        "en": "Catch",
+        "ja": "漁でとった水産物",
+        "my": "ဖမ်းဆီးရရှိသော ရေထွက်ကုန်",
+        "th": "สัตว์น้ำที่จับได้"
+      },
+      {
+        "word": "水揚げ",
+        "kana": "みずあげ",
+        "romaji": "mizuage",
+        "id": "Pendaratan hasil tangkap",
+        "en": "Landing the catch",
+        "ja": "漁獲物を陸へ上げること",
+        "my": "ဖမ်းမိသော ငါးများ ကမ်းပေါ်တင်ခြင်း",
+        "th": "การนำสัตว์น้ำขึ้นฝั่ง"
+      },
+      {
+        "word": "鮮度",
+        "kana": "せんど",
+        "romaji": "sendo",
+        "id": "Tingkat kesegaran",
+        "en": "Freshness",
+        "ja": "水産物などの新鮮さ",
+        "my": "လတ်ဆတ်မှုအဆင့်",
+        "th": "ความสด"
+      },
+      {
+        "word": "選別",
+        "kana": "せんべつ",
+        "romaji": "senbetsu",
+        "id": "Pemilahan hasil perikanan",
+        "en": "Sorting seafood",
+        "ja": "種類や大きさなどで分けること",
+        "my": "အမျိုးအစား သို့မဟုတ် အရွယ်အစားအလိုက် ရွေးချယ်ခြင်း",
+        "th": "การคัดแยกสัตว์น้ำ"
+      },
+      {
+        "word": "補修",
+        "kana": "ほしゅう",
+        "romaji": "hoshū",
+        "id": "Perbaikan kerusakan peralatan",
+        "en": "Repairing damaged equipment",
+        "ja": "傷んだ部分を直すこと",
+        "my": "ပျက်စီးနေသော အစိတ်အပိုင်း ပြုပြင်ခြင်း",
+        "th": "การซ่อมแซมอุปกรณ์"
+      },
+      {
+        "word": "生け簀",
+        "kana": "いけす",
+        "romaji": "ikesu",
+        "id": "Keramba atau tempat menampung ikan hidup",
+        "en": "Fish cage or live holding pen",
+        "ja": "魚を生かしたまま飼う囲い",
+        "my": "ငါးအရှင်ထားရှိသည့် လှောင်ကန်",
+        "th": "กระชังหรือบ่อพักปลามีชีวิต"
+      },
+      {
+        "word": "種苗",
+        "kana": "しゅびょう",
+        "romaji": "shubyō",
+        "id": "Benih atau bibit budidaya",
+        "en": "Aquaculture seed stock",
+        "ja": "養殖のために育てる稚魚や種など",
+        "my": "မွေးမြူရန် ငါးသားပေါက်နှင့် မျိုးများ",
+        "th": "พันธุ์สัตว์น้ำหรือกล้าพืชน้ำ"
+      },
+      {
+        "word": "稚魚",
+        "kana": "ちぎょ",
+        "romaji": "chigyo",
+        "id": "Anak ikan",
+        "en": "Juvenile fish",
+        "ja": "成長途中の小さな魚",
+        "my": "ငါးသားပေါက်",
+        "th": "ลูกปลา"
+      },
+      {
+        "word": "給餌",
+        "kana": "きゅうじ",
+        "romaji": "kyūji",
+        "id": "Pemberian pakan",
+        "en": "Feeding cultured aquatic animals",
+        "ja": "養殖魚などにえさを与えること",
+        "my": "မွေးမြူထားသော ငါးများကို အစာကျွေးခြင်း",
+        "th": "การให้อาหารสัตว์น้ำ"
+      },
+      {
+        "word": "無給餌養殖",
+        "kana": "むきゅうじようしょく",
+        "romaji": "mukyūji yōshoku",
+        "id": "Budidaya tanpa pemberian pakan langsung",
+        "en": "Non-fed aquaculture",
+        "ja": "人が直接えさを与えない養殖",
+        "my": "လူက အစာတိုက်ရိုက်မကျွေးသည့် မွေးမြူရေး",
+        "th": "การเพาะเลี้ยงโดยไม่ให้อาหารโดยตรง"
+      },
+      {
+        "word": "水温",
+        "kana": "すいおん",
+        "romaji": "suion",
+        "id": "Suhu air",
+        "en": "Water temperature",
+        "ja": "水の温度",
+        "my": "ရေအပူချိန်",
+        "th": "อุณหภูมิน้ำ"
+      },
+      {
+        "word": "溶存酸素",
+        "kana": "ようぞんさんそ",
+        "romaji": "yōzon sanso",
+        "id": "Oksigen terlarut",
+        "en": "Dissolved oxygen",
+        "ja": "水に溶けている酸素",
+        "my": "ရေတွင် ပျော်ဝင်နေသော အောက်ဆီဂျင်",
+        "th": "ออกซิเจนละลายในน้ำ"
+      },
+      {
+        "word": "赤潮",
+        "kana": "あかしお",
+        "romaji": "akashio",
+        "id": "Fenomena air laut berubah warna akibat ledakan mikroalga",
+        "en": "Red tide",
+        "ja": "プランクトンの増殖などで海水の色が変わる現象",
+        "my": "ရေမျောဇီဝများ များပြားလာ၍ ပင်လယ်ရေအရောင် ပြောင်းလဲသည့် ဖြစ်စဉ်",
+        "th": "ปรากฏการณ์น้ำทะเลเปลี่ยนสีจากแพลงก์ตอนเพิ่มจำนวน"
+      },
+      {
+        "word": "収容密度",
+        "kana": "しゅうようみつど",
+        "romaji": "shūyō mitsudo",
+        "id": "Kepadatan ikan dalam wadah pemeliharaan",
+        "en": "Stocking density",
+        "ja": "一定の空間に収容する生物の密度",
+        "my": "သတ်မှတ်နေရာအတွင်း မွေးမြူသည့် သတ္တဝါ သိပ်သည်းဆ",
+        "th": "ความหนาแน่นสัตว์น้ำในภาชนะเลี้ยง"
+      },
+      {
+        "word": "救命胴衣",
+        "kana": "きゅうめいどうい",
+        "romaji": "kyūmei dōi",
+        "id": "Jaket pelampung keselamatan",
+        "en": "Life jacket",
+        "ja": "水に落ちた際に浮くための救命具",
+        "my": "အသက်ကယ်အင်္ကျီ",
+        "th": "เสื้อชูชีพ"
+      },
+      {
+        "word": "落水",
+        "kana": "らくすい",
+        "romaji": "rakusui",
+        "id": "Jatuh ke air",
+        "en": "Falling into water",
+        "ja": "船などから水に落ちること",
+        "my": "သင်္ဘောစသည်မှ ရေထဲပြုတ်ကျခြင်း",
+        "th": "การตกน้ำ"
+      }
+    ],
+    "titles": {
+      "id": "Dasar perikanan tangkap dan budidaya",
+      "en": "Capture fishing and aquaculture basics",
+      "ja": "漁業・養殖業の基本",
+      "my": "ငါးဖမ်းခြင်းနှင့် ရေသတ္တဝါမွေးမြူရေး အခြေခံ",
+      "th": "พื้นฐานการจับและเพาะเลี้ยงสัตว์น้ำ"
+    }
+  }
+]

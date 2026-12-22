@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Pengelasan, pelapisan dan manajemen perakitan kapal",
+    "cards": [
+      {
+        "word": "ブロック建造",
+        "kana": "ぶろっくけんぞう",
+        "romaji": "burokku kenzō",
+        "id": "konstruksi kapal metode blok",
+        "en": "ship block construction",
+        "ja": "船体を複数のブロックに分けて建造する工法",
+        "my": "သင်္ဘောကိုယ်ထည်ကို အပိုင်းတုံးများ ခွဲ၍ တည်ဆောက်သည့် နည်း",
+        "th": "การต่อเรือแบบบล็อก"
+      },
+      {
+        "word": "組立図",
+        "kana": "くみたてず",
+        "romaji": "kumitatezu",
+        "id": "gambar perakitan",
+        "en": "assembly drawing",
+        "ja": "部材の配置や組立て関係を示す図面",
+        "my": "အစိတ်အပိုင်းနေရာချထားမှုနှင့် တပ်ဆင်ဆက်နွယ်မှု ပုံ",
+        "th": "แบบประกอบชิ้นส่วน"
+      },
+      {
+        "word": "溶接施工要領",
+        "kana": "ようせつせこうようりょう",
+        "romaji": "yōsetsu sekō yōryō",
+        "id": "spesifikasi prosedur pengelasan",
+        "en": "Welding procedure requirements",
+        "ja": "溶接作業の条件や方法を定めた要領",
+        "my": "ဂဟေဆက်ရာ အခြေအနေနှင့် နည်းလမ်း သတ်မှတ်ချက်",
+        "th": "ข้อกำหนดวิธีการเชื่อม"
+      },
+      {
+        "word": "開先",
+        "kana": "かいさき",
+        "romaji": "kaisaki",
+        "id": "kampuh sambungan las",
+        "en": "weld groove",
+        "ja": "溶接する部材の接合部に設ける溝や面",
+        "my": "ဂဟေဆက်မည့် အစိတ်အပိုင်း ဆက်စပ်ရာတွင် ပြုလုပ်ထားသော အဆစ်မြောင်း",
+        "th": "ร่องเตรียมรอยต่อเชื่อม"
+      },
+      {
+        "word": "ルート間隔",
+        "kana": "るーとかんかく",
+        "romaji": "rūto kankaku",
+        "id": "celah akar sambungan las",
+        "en": "weld root gap",
+        "ja": "溶接接合部の根元で部材同士が離れている間隔",
+        "my": "ဂဟေဆက် အဆစ်အမြစ်၌ အစိတ်အပိုင်းနှစ်ခုကြား ကွာဟချက်",
+        "th": "ช่องว่างที่รากรอยเชื่อม"
+      },
+      {
+        "word": "入熱",
+        "kana": "にゅうねつ",
+        "romaji": "nyūnetsu",
+        "id": "masukan panas pengelasan",
+        "en": "welding heat input",
+        "ja": "溶接に伴って材料へ与えられる熱の量",
+        "my": "ဂဟေဆက်ရာ၌ ပစ္စည်းသို့ ဝင်ရောက်သော အပူပမာဏ",
+        "th": "ปริมาณความร้อนที่ป้อนเข้าสู่ชิ้นงานเชื่อม"
+      },
+      {
+        "word": "溶接変形",
+        "kana": "ようせつへんけい",
+        "romaji": "yōsetsu henkei",
+        "id": "deformasi akibat pengelasan",
+        "en": "welding distortion",
+        "ja": "溶接による加熱や冷却で生じる形状変化",
+        "my": "ဂဟေဆက်ရာ အပူပေးမှုနှင့် အအေးခံမှုကြောင့် ပုံသဏ္ဍာန်ပြောင်းလဲခြင်း",
+        "th": "การบิดเบี้ยวจากการเชื่อม"
+      },
+      {
+        "word": "残留応力",
+        "kana": "ざんりゅうおうりょく",
+        "romaji": "zanryū ōryoku",
+        "id": "tegangan sisa",
+        "en": "residual stress",
+        "ja": "外力がなくても材料内部に残っている応力",
+        "my": "ပြင်ပအားမရှိသော်လည်း ပစ္စည်းအတွင်း ကျန်ရှိသော တင်းအား",
+        "th": "ความเค้นตกค้างในวัสดุ"
+      },
+      {
+        "word": "アンダーカット",
+        "kana": "あんだーかっと",
+        "romaji": "andākatto",
+        "id": "takik las pada tepi sambungan",
+        "en": "weld undercut",
+        "ja": "溶接部の端で母材が溝状にえぐれた欠陥",
+        "my": "ဂဟေဆက်အစွန်းတွင် အခြေခံသတ္တု မြောင်းပုံစံ ချိုင့်သွားသော ချို့ယွင်းမှု",
+        "th": "รอยแหว่งขอบแนวเชื่อม"
+      },
+      {
+        "word": "ブローホール",
+        "kana": "ぶろーほーる",
+        "romaji": "burōhōru",
+        "id": "rongga gas pada hasil las",
+        "en": "weld gas pore",
+        "ja": "溶接金属中に生じるガスによる空洞",
+        "my": "ဂဟေသတ္တုအတွင်း ဓာတ်ငွေ့ကြောင့် ဖြစ်သော အပေါက်",
+        "th": "โพรงก๊าซในเนื้อเชื่อม"
+      },
+      {
+        "word": "溶込み不足",
+        "kana": "とけこみぶそく",
+        "romaji": "tokekomibusoku",
+        "id": "penetrasi las kurang",
+        "en": "incomplete weld penetration",
+        "ja": "必要な深さまで溶接金属が溶け込んでいない欠陥",
+        "my": "လိုအပ်သော အနက်အထိ ဂဟေသတ္တု မပျော်ဝင်သော ချို့ယွင်းမှု",
+        "th": "การหลอมลึกของรอยเชื่อมไม่เพียงพอ"
+      },
+      {
+        "word": "非破壊検査",
+        "kana": "ひはかいけんさ",
+        "romaji": "hihakai kensa",
+        "id": "pengujian tanpa merusak",
+        "en": "non-destructive testing",
+        "ja": "対象を壊さずに欠陥などを調べる検査",
+        "my": "ပစ္စည်းကို မဖျက်ဆီးဘဲ ချို့ယွင်းမှု စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบโดยไม่ทำลาย"
+      },
+      {
+        "word": "ひずみ取り",
+        "kana": "ひずみとり",
+        "romaji": "hizumitori",
+        "id": "pelurusan deformasi",
+        "en": "distortion correction",
+        "ja": "加工などで生じた変形を直すこと",
+        "my": "ပြုပြင်မှုကြောင့် ဖြစ်သော ပုံပျက်မှုကို ပြင်ခြင်း",
+        "th": "การแก้ไขการบิดเบี้ยวของชิ้นงาน"
+      },
+      {
+        "word": "仮組立て",
+        "kana": "かりくみたて",
+        "romaji": "kari kumitate",
+        "id": "perakitan sementara untuk verifikasi",
+        "en": "trial assembly",
+        "ja": "最終接合前などに部材を仮に組み合わせること",
+        "my": "နောက်ဆုံးဆက်သွယ်မှုမတိုင်မီ အစိတ်အပိုင်းများ ယာယီတပ်ဆင်ခြင်း",
+        "th": "การประกอบชั่วคราวก่อนประกอบจริง"
+      },
+      {
+        "word": "芯出し",
+        "kana": "しんだし",
+        "romaji": "shindashi",
+        "id": "penyelarasan sumbu",
+        "en": "alignment",
+        "ja": "部品や軸などの中心位置を合わせること",
+        "my": "အစိတ်အပိုင်း သို့မဟုတ် ဝင်ရိုးဗဟိုနေရာ ညှိခြင်း",
+        "th": "การปรับแนวศูนย์กลาง"
+      },
+      {
+        "word": "素地調整",
+        "kana": "そじちょうせい",
+        "romaji": "soji chōsei",
+        "id": "persiapan permukaan sebelum pelapisan",
+        "en": "surface preparation",
+        "ja": "塗装前に表面のさびや汚れなどを除去し整えること",
+        "my": "ဆေးမသုတ်မီ သံချေးနှင့် အညစ်အကြေး ဖယ်ရှားပြင်ဆင်ခြင်း",
+        "th": "การเตรียมพื้นผิวก่อนทาสี"
+      },
+      {
+        "word": "ブラスト処理",
+        "kana": "ぶらすとしょり",
+        "romaji": "burasuto shori",
+        "id": "pembersihan dengan abrasif sembur",
+        "en": "abrasive blast cleaning",
+        "ja": "研掃材を吹き付けて表面を清浄にする処理",
+        "my": "ပွတ်စားပစ္စည်းများ ပက်ဖျန်း၍ မျက်နှာပြင် သန့်စင်ခြင်း",
+        "th": "การพ่นวัสดุขัดเพื่อเตรียมผิว"
+      },
+      {
+        "word": "塗膜厚さ",
+        "kana": "とまくあつさ",
+        "romaji": "tomaku atsusa",
+        "id": "ketebalan lapisan cat",
+        "en": "paint film thickness",
+        "ja": "塗料によって形成された膜の厚さ",
+        "my": "ဆေးသုတ်မှုကြောင့် ဖွဲ့စည်းသော အလွှာအထူ",
+        "th": "ความหนาฟิล์มสี"
+      },
+      {
+        "word": "塗装間隔",
+        "kana": "とそうかんかく",
+        "romaji": "tosō kankaku",
+        "id": "interval antarlapisan cat",
+        "en": "coating application interval",
+        "ja": "前の塗装から次の塗装までの時間",
+        "my": "ပထမဆေးအလွှာမှ နောက်ဆေးသုတ်ချိန်အထိ ကြားကာလ",
+        "th": "ระยะเวลาระหว่างการทาสีแต่ละชั้น"
+      },
+      {
+        "word": "付着力",
+        "kana": "ふちゃくりょく",
+        "romaji": "fuchakuryoku",
+        "id": "kekuatan adhesi lapisan",
+        "en": "adhesion strength",
+        "ja": "塗膜などが下地に付着する強さ",
+        "my": "ဆေးအလွှာသည် အောက်ခံမျက်နှာပြင်ပေါ် ကပ်နေသည့် အား",
+        "th": "แรงยึดเกาะของชั้นเคลือบ"
+      },
+      {
+        "word": "露点",
+        "kana": "ろてん",
+        "romaji": "roten",
+        "id": "titik embun",
+        "en": "dew point",
+        "ja": "空気中の水蒸気が凝結し始める温度",
+        "my": "လေထုရေငွေ့ စတင်ငွေ့ရည်ဖွဲ့သည့် အပူချိန်",
+        "th": "จุดน้ำค้าง"
+      },
+      {
+        "word": "閉所作業",
+        "kana": "へいしょさぎょう",
+        "romaji": "heisho sagyō",
+        "id": "pekerjaan ruang terbatas",
+        "en": "confined-space work",
+        "ja": "出入りや換気が制限される場所での作業",
+        "my": "ဝင်ထွက်မှုနှင့် လေဝင်လေထွက် ကန့်သတ်ထားသော နေရာတွင် အလုပ်လုပ်ခြင်း",
+        "th": "งานในพื้นที่อับอากาศหรือพื้นที่จำกัด"
+      },
+      {
+        "word": "酸素欠乏",
+        "kana": "さんそけつぼう",
+        "romaji": "sanso ketsubō",
+        "id": "kekurangan oksigen",
+        "en": "oxygen deficiency",
+        "ja": "空気中の酸素が不足した状態",
+        "my": "လေထုတွင် အောက်ဆီဂျင် မလုံလောက်သော အခြေအနေ",
+        "th": "ภาวะออกซิเจนไม่เพียงพอ"
+      },
+      {
+        "word": "工程管理",
+        "kana": "こうていかんり",
+        "romaji": "kōtei kanri",
+        "id": "pengelolaan tahapan produksi kapal",
+        "en": "shipbuilding process management",
+        "ja": "建造作業の順序や進行を管理すること",
+        "my": "သင်္ဘောတည်ဆောက်မှု အဆင့်အစီအစဉ်နှင့် တိုးတက်မှု စီမံခြင်း",
+        "th": "การควบคุมขั้นตอนและความคืบหน้าการต่อเรือ"
+      },
+      {
+        "word": "検査記録",
+        "kana": "けんさきろく",
+        "romaji": "kensa kiroku",
+        "id": "rekaman hasil inspeksi",
+        "en": "inspection records",
+        "ja": "検査項目や測定結果などを記録したもの",
+        "my": "စစ်ဆေးမှုအချက်များနှင့် တိုင်းတာရလဒ် မှတ်တမ်း",
+        "th": "บันทึกรายการตรวจสอบและผลการวัด"
+      }
+    ],
+    "titles": {
+      "id": "Pengelasan, pelapisan dan manajemen perakitan kapal",
+      "en": "Welding, coating and ship assembly management",
+      "ja": "溶接・塗装・船体組立ての管理",
+      "my": "ဂဟေဆက်ခြင်း၊ ဆေးသုတ်ခြင်းနှင့် သင်္ဘောကိုယ်ထည်တပ်ဆင် စီမံမှု",
+      "th": "งานเชื่อม เคลือบผิว และควบคุมการประกอบตัวเรือ"
+    }
+  }
+]

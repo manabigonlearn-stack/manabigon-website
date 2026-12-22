@@ -1,0 +1,264 @@
+[
+  {
+    "title": "Dasar budidaya tanaman dan ternak",
+    "cards": [
+      {
+        "word": "耕種農業",
+        "kana": "こうしゅのうぎょう",
+        "romaji": "kōshu nōgyō",
+        "id": "Budidaya tanaman",
+        "en": "Crop farming",
+        "ja": "作物を育てる農業",
+        "my": "သီးနှံစိုက်ပျိုးရေး",
+        "th": "การเกษตรเพาะปลูก"
+      },
+      {
+        "word": "畜産農業",
+        "kana": "ちくさんのうぎょう",
+        "romaji": "chikusan nōgyō",
+        "id": "Peternakan",
+        "en": "Livestock farming",
+        "ja": "家畜を育てる農業",
+        "my": "မွေးမြူရေးလုပ်ငန်း",
+        "th": "การเกษตรปศุสัตว์"
+      },
+      {
+        "word": "畑",
+        "kana": "はたけ",
+        "romaji": "hatake",
+        "id": "Lahan tanaman kering",
+        "en": "Crop field",
+        "ja": "作物を育てる土地",
+        "my": "သီးနှံစိုက်ခင်း",
+        "th": "แปลงเพาะปลูก"
+      },
+      {
+        "word": "水田",
+        "kana": "すいでん",
+        "romaji": "suiden",
+        "id": "Sawah",
+        "en": "Rice paddy",
+        "ja": "稲を栽培する田",
+        "my": "စပါးစိုက်လယ်",
+        "th": "นาข้าว"
+      },
+      {
+        "word": "土壌",
+        "kana": "どじょう",
+        "romaji": "dojō",
+        "id": "Tanah sebagai media tumbuh",
+        "en": "Soil",
+        "ja": "植物が育つ土",
+        "my": "မြေဆီလွှာ",
+        "th": "ดินเพาะปลูก"
+      },
+      {
+        "word": "種子",
+        "kana": "しゅし",
+        "romaji": "shushi",
+        "id": "Benih",
+        "en": "Seed",
+        "ja": "植物を増やすための種",
+        "my": "မျိုးစေ့",
+        "th": "เมล็ดพันธุ์"
+      },
+      {
+        "word": "播種",
+        "kana": "はしゅ",
+        "romaji": "hashu",
+        "id": "Penaburan benih",
+        "en": "Sowing seeds",
+        "ja": "種をまくこと",
+        "my": "မျိုးစေ့ချခြင်း",
+        "th": "การหว่านเมล็ด"
+      },
+      {
+        "word": "苗",
+        "kana": "なえ",
+        "romaji": "nae",
+        "id": "Bibit tanaman",
+        "en": "Seedling",
+        "ja": "植え付け用の若い植物",
+        "my": "ပျိုးပင်",
+        "th": "ต้นกล้า"
+      },
+      {
+        "word": "定植",
+        "kana": "ていしょく",
+        "romaji": "teishoku",
+        "id": "Penanaman bibit di tempat tumbuh tetap",
+        "en": "Transplanting to final growing site",
+        "ja": "苗を栽培場所に植えること",
+        "my": "ပျိုးပင်ကို အပြီးသတ်စိုက်ခင်းတွင် စိုက်ခြင်း",
+        "th": "การย้ายกล้าลงแปลงปลูกถาวร"
+      },
+      {
+        "word": "灌水",
+        "kana": "かんすい",
+        "romaji": "kansui",
+        "id": "Penyiraman tanaman",
+        "en": "Irrigation",
+        "ja": "作物に水を与えること",
+        "my": "သီးနှံကို ရေပေးခြင်း",
+        "th": "การให้น้ำพืช"
+      },
+      {
+        "word": "肥料",
+        "kana": "ひりょう",
+        "romaji": "hiryō",
+        "id": "Pupuk",
+        "en": "Fertilizer",
+        "ja": "植物に養分を与える資材",
+        "my": "မြေဩဇာ",
+        "th": "ปุ๋ย"
+      },
+      {
+        "word": "除草",
+        "kana": "じょそう",
+        "romaji": "josō",
+        "id": "Penyiangan gulma",
+        "en": "Weeding",
+        "ja": "不要な雑草を除くこと",
+        "my": "ပေါင်းပင်များ ဖယ်ရှားခြင်း",
+        "th": "การกำจัดวัชพืช"
+      },
+      {
+        "word": "病害虫",
+        "kana": "びょうがいちゅう",
+        "romaji": "byōgaichū",
+        "id": "Penyakit dan hama tanaman",
+        "en": "Plant diseases and pests",
+        "ja": "作物に害を与える病気や虫",
+        "my": "သီးနှံရောဂါနှင့် ပိုးမွှား",
+        "th": "โรคและแมลงศัตรูพืช"
+      },
+      {
+        "word": "収穫",
+        "kana": "しゅうかく",
+        "romaji": "shūkaku",
+        "id": "Panen",
+        "en": "Harvesting",
+        "ja": "育った作物を取り入れること",
+        "my": "ရိတ်သိမ်းခြင်း",
+        "th": "การเก็บเกี่ยว"
+      },
+      {
+        "word": "選別",
+        "kana": "せんべつ",
+        "romaji": "senbetsu",
+        "id": "Pemilahan hasil panen",
+        "en": "Sorting produce",
+        "ja": "大きさや品質などで分けること",
+        "my": "အရွယ်အစားနှင့် အရည်အသွေးအလိုက် ရွေးခြင်း",
+        "th": "การคัดแยกผลผลิต"
+      },
+      {
+        "word": "家畜",
+        "kana": "かちく",
+        "romaji": "kachiku",
+        "id": "Hewan ternak",
+        "en": "Livestock",
+        "ja": "人が飼育する動物",
+        "my": "မွေးမြူရေးတိရစ္ဆာန်",
+        "th": "สัตว์เลี้ยงเพื่อการเกษตร"
+      },
+      {
+        "word": "飼育",
+        "kana": "しいく",
+        "romaji": "shiiku",
+        "id": "Pemeliharaan ternak",
+        "en": "Animal raising",
+        "ja": "動物を飼って育てること",
+        "my": "တိရစ္ဆာန်မွေးမြူခြင်း",
+        "th": "การเลี้ยงสัตว์"
+      },
+      {
+        "word": "飼料",
+        "kana": "しりょう",
+        "romaji": "shiryō",
+        "id": "Pakan ternak",
+        "en": "Animal feed",
+        "ja": "家畜に与える食べ物",
+        "my": "တိရစ္ဆာန်အစာ",
+        "th": "อาหารสัตว์"
+      },
+      {
+        "word": "給餌",
+        "kana": "きゅうじ",
+        "romaji": "kyūji",
+        "id": "Pemberian pakan",
+        "en": "Feeding livestock",
+        "ja": "家畜にえさを与えること",
+        "my": "တိရစ္ဆာန်ကို အစာကျွေးခြင်း",
+        "th": "การให้อาหารสัตว์"
+      },
+      {
+        "word": "給水",
+        "kana": "きゅうすい",
+        "romaji": "kyūsui",
+        "id": "Penyediaan air minum",
+        "en": "Water supply",
+        "ja": "飲み水などを供給すること",
+        "my": "သောက်ရေပေးခြင်း",
+        "th": "การจัดหาน้ำดื่ม"
+      },
+      {
+        "word": "畜舎",
+        "kana": "ちくしゃ",
+        "romaji": "chikusha",
+        "id": "Kandang ternak",
+        "en": "Livestock housing",
+        "ja": "家畜を飼う建物",
+        "my": "တိရစ္ဆာန်မွေးမြူရုံ",
+        "th": "โรงเรือนเลี้ยงสัตว์"
+      },
+      {
+        "word": "搾乳",
+        "kana": "さくにゅう",
+        "romaji": "sakunyū",
+        "id": "Pemerahan susu",
+        "en": "Milking",
+        "ja": "乳をしぼること",
+        "my": "နို့ညှစ်ခြင်း",
+        "th": "การรีดนม"
+      },
+      {
+        "word": "換気",
+        "kana": "かんき",
+        "romaji": "kanki",
+        "id": "Ventilasi udara",
+        "en": "Ventilation",
+        "ja": "空気を入れ替えること",
+        "my": "လေဝင်လေထွက် ပြုလုပ်ခြင်း",
+        "th": "การระบายอากาศ"
+      },
+      {
+        "word": "敷料",
+        "kana": "しきりょう",
+        "romaji": "shikiryō",
+        "id": "Alas kandang",
+        "en": "Animal bedding",
+        "ja": "家畜の床に敷く材料",
+        "my": "တိရစ္ဆာန်အိပ်ရာခင်းပစ္စည်း",
+        "th": "วัสดุรองพื้นคอกสัตว์"
+      },
+      {
+        "word": "健康観察",
+        "kana": "けんこうかんさつ",
+        "romaji": "kenkō kansatsu",
+        "id": "Pengamatan kesehatan ternak",
+        "en": "Animal health observation",
+        "ja": "家畜の健康状態を見守ること",
+        "my": "တိရစ္ဆာန်ကျန်းမာရေး စောင့်ကြည့်ခြင်း",
+        "th": "การสังเกตสุขภาพสัตว์"
+      }
+    ],
+    "titles": {
+      "id": "Dasar budidaya tanaman dan ternak",
+      "en": "Crop and livestock farming basics",
+      "ja": "耕種農業と畜産農業の基本",
+      "my": "သီးနှံစိုက်ပျိုးရေးနှင့် မွေးမြူရေး အခြေခံ",
+      "th": "พื้นฐานการเพาะปลูกและปศุสัตว์"
+    }
+  }
+]
