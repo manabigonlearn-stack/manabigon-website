@@ -18,14 +18,17 @@ async function one(slug,width,height,expected){frame.style.width=width+'px';fram
   if($('.face').getAttribute('aria-pressed')==='true')$('.face').click();
   // chapter selection resets index so each meaning is compared to exact expected card
   $('select').value='0';$('select').dispatchEvent(new win.Event('change',{bubbles:true}));
-  assert($('.word').textContent===expected[0].cards[0].word,'wrong card');
-  assert($('.count').textContent==='1 / 25','wrong count');
-  $('.face').click();const c=expected[0].cards[0];
-  assert($('.reading').textContent===c.kana && $('.roman').textContent===c.romaji && $('.meaning').textContent===c[lang],'wrong reading/meaning '+lang);
   assert($('.chapter-detail').textContent.includes(expected[0].titles[lang]),'chapter title '+lang);
-  assert(layout(d,$('dialog')),'dialog overflow '+lang+' '+JSON.stringify($('dialog').getBoundingClientRect().toJSON())+' scroll '+$('dialog').scrollWidth+'/'+$('dialog').clientWidth);
-  $('.next').click();assert($('.count').textContent==='2 / 25'&&$('.word').textContent===expected[0].cards[1].word,'next failure');
-  $('.prev').click();assert($('.count').textContent==='1 / 25','previous failure');
+  for(let i=0;i<25;i++){
+   const c=expected[0].cards[i];
+   assert($('.word').textContent===c.word&&$('.count').textContent===(i+1)+' / 25','wrong card '+(i+1));
+   $('.face').click();
+   assert($('.reading').textContent===c.kana && $('.roman').textContent===c.romaji && $('.meaning').textContent===c[lang],'wrong reading/meaning '+lang+' card '+(i+1));
+   assert(layout(d,$('dialog')),'dialog overflow '+lang+' card '+(i+1)+' scroll '+$('dialog').scrollWidth+'/'+$('dialog').clientWidth);
+   $('.next').click();
+  }
+  assert($('.count').textContent==='1 / 25','restart failure');
+  $('.next').click();$('.prev').click();assert($('.count').textContent==='1 / 25','previous failure');
   $('.close').click();assert(!$('dialog').open,'dialog close failed');
  }
 }
