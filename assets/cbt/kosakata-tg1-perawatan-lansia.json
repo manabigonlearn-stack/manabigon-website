@@ -260,5 +260,267 @@
       "my": "အခြေခံပြုစုစောင့်ရှောက်မှုနှင့် နေ့စဉ်လုပ်ငန်းများ",
       "th": "พื้นฐานการดูแลและกิจกรรมประจำวัน"
     }
+  },
+  {
+    "title": "Komunikasi, kondisi kesehatan dan pencatatan perawatan",
+    "cards": [
+      {
+        "word": "認知症",
+        "kana": "にんちしょう",
+        "romaji": "ninchishō",
+        "id": "Demensia",
+        "en": "Dementia",
+        "ja": "認知機能が低下し生活に支障が出る状態",
+        "my": "မှတ်ဉာဏ်နှင့် သိမြင်နိုင်စွမ်း ကျဆင်း၍ နေ့စဉ်ဘဝကို ထိခိုက်သောအခြေအနေ",
+        "th": "ภาวะสมองเสื่อม"
+      },
+      {
+        "word": "記憶",
+        "kana": "きおく",
+        "romaji": "kioku",
+        "id": "Ingatan",
+        "en": "Memory",
+        "ja": "経験や情報を覚えておく働き",
+        "my": "အတွေ့အကြုံနှင့် အချက်အလက်ကို မှတ်မိထားနိုင်စွမ်း",
+        "th": "ความจำ"
+      },
+      {
+        "word": "見当識",
+        "kana": "けんとうしき",
+        "romaji": "kentōshiki",
+        "id": "Orientasi waktu, tempat dan orang",
+        "en": "Orientation to time, place and person",
+        "ja": "時間や場所、人などを正しく認識する働き",
+        "my": "အချိန်၊ နေရာနှင့် လူကို မှန်ကန်စွာ သိမြင်နိုင်စွမ်း",
+        "th": "การรับรู้เวลา สถานที่ และบุคคล"
+      },
+      {
+        "word": "意思表示",
+        "kana": "いしひょうじ",
+        "romaji": "ishi hyōji",
+        "id": "Menyatakan kehendak",
+        "en": "Expressing one's wishes",
+        "ja": "自分の考えや希望を伝えること",
+        "my": "မိမိ၏ဆန္ဒနှင့် အတွေးကို ဖော်ပြခြင်း",
+        "th": "การแสดงเจตนา"
+      },
+      {
+        "word": "傾聴",
+        "kana": "けいちょう",
+        "romaji": "keichō",
+        "id": "Mendengarkan secara saksama",
+        "en": "Attentive listening",
+        "ja": "相手の話を丁寧に聴くこと",
+        "my": "တစ်ဖက်လူ ပြောသမျှကို ဂရုတစိုက် နားထောင်ခြင်း",
+        "th": "การตั้งใจรับฟัง"
+      },
+      {
+        "word": "表情",
+        "kana": "ひょうじょう",
+        "romaji": "hyōjō",
+        "id": "Ekspresi wajah",
+        "en": "Facial expression",
+        "ja": "顔に表れる気持ちなどの様子",
+        "my": "မျက်နှာပေါ်တွင် ပေါ်လွင်သော ခံစားချက်",
+        "th": "สีหน้า"
+      },
+      {
+        "word": "安心",
+        "kana": "あんしん",
+        "romaji": "anshin",
+        "id": "Rasa tenang dan aman",
+        "en": "Peace of mind",
+        "ja": "心配がなく落ち着いた気持ち",
+        "my": "စိတ်ပူပန်မှုမရှိဘဲ စိတ်အေးချမ်းခြင်း",
+        "th": "ความรู้สึกสบายใจและปลอดภัย"
+      },
+      {
+        "word": "不安",
+        "kana": "ふあん",
+        "romaji": "fuan",
+        "id": "Kecemasan",
+        "en": "Anxiety",
+        "ja": "心配で落ち着かない気持ち",
+        "my": "စိုးရိမ်ပူပန်၍ စိတ်မအေးနိုင်ခြင်း",
+        "th": "ความวิตกกังวล"
+      },
+      {
+        "word": "拒否",
+        "kana": "きょひ",
+        "romaji": "kyohi",
+        "id": "Penolakan",
+        "en": "Refusal",
+        "ja": "受け入れない意思を示すこと",
+        "my": "လက်မခံလိုကြောင်း ဖော်ပြခြင်း",
+        "th": "การปฏิเสธ"
+      },
+      {
+        "word": "個別ケア",
+        "kana": "こべつけあ",
+        "romaji": "kobetsu kea",
+        "id": "Perawatan yang disesuaikan dengan individu",
+        "en": "Individualized care",
+        "ja": "一人ひとりの状態や希望に合わせるケア",
+        "my": "လူတစ်ဦးချင်း၏ အခြေအနေနှင့် ဆန္ဒကို လိုက်လျောညီထွေ ပြုစုခြင်း",
+        "th": "การดูแลที่เหมาะกับแต่ละบุคคล"
+      },
+      {
+        "word": "生活歴",
+        "kana": "せいかつれき",
+        "romaji": "seikatsureki",
+        "id": "Riwayat kehidupan",
+        "en": "Life history",
+        "ja": "これまでの暮らしや経験の経過",
+        "my": "ယခင်က နေထိုင်ခဲ့ပုံနှင့် ဘဝအတွေ့အကြုံများ",
+        "th": "ประวัติการดำเนินชีวิต"
+      },
+      {
+        "word": "生活習慣",
+        "kana": "せいかつしゅうかん",
+        "romaji": "seikatsu shūkan",
+        "id": "Kebiasaan hidup sehari-hari",
+        "en": "Daily living habits",
+        "ja": "普段の暮らしで繰り返す行動",
+        "my": "နေ့စဉ်ဘဝတွင် အစဉ်ပြုလုပ်လေ့ရှိသော အမူအကျင့်များ",
+        "th": "พฤติกรรมการใช้ชีวิตประจำวัน"
+      },
+      {
+        "word": "水分補給",
+        "kana": "すいぶんほきゅう",
+        "romaji": "suibun hokyū",
+        "id": "Pemenuhan cairan tubuh",
+        "en": "Hydration",
+        "ja": "体に必要な水分を補うこと",
+        "my": "ခန္ဓာကိုယ်လိုအပ်သော ရေဓာတ်ကို ဖြည့်တင်းခြင်း",
+        "th": "การเติมน้ำให้ร่างกาย"
+      },
+      {
+        "word": "脱水",
+        "kana": "だっすい",
+        "romaji": "dassui",
+        "id": "Dehidrasi",
+        "en": "Dehydration",
+        "ja": "体内の水分が不足した状態",
+        "my": "ခန္ဓာကိုယ်တွင် ရေဓာတ်မလုံလောက်သော အခြေအနေ",
+        "th": "ภาวะขาดน้ำ"
+      },
+      {
+        "word": "食欲",
+        "kana": "しょくよく",
+        "romaji": "shokuyoku",
+        "id": "Nafsu makan",
+        "en": "Appetite",
+        "ja": "食べたいという欲求",
+        "my": "အစာစားလိုစိတ်",
+        "th": "ความอยากอาหาร"
+      },
+      {
+        "word": "便秘",
+        "kana": "べんぴ",
+        "romaji": "benpi",
+        "id": "Sembelit",
+        "en": "Constipation",
+        "ja": "便が出にくい状態",
+        "my": "ဝမ်းသွားရန် ခက်ခဲခြင်း",
+        "th": "อาการท้องผูก"
+      },
+      {
+        "word": "尿意",
+        "kana": "にょうい",
+        "romaji": "nyōi",
+        "id": "Keinginan buang air kecil",
+        "en": "Urge to urinate",
+        "ja": "尿を出したい感覚",
+        "my": "ဆီးသွားလိုသော ခံစားချက်",
+        "th": "ความรู้สึกอยากปัสสาวะ"
+      },
+      {
+        "word": "便意",
+        "kana": "べんい",
+        "romaji": "ben'i",
+        "id": "Keinginan buang air besar",
+        "en": "Urge to defecate",
+        "ja": "便を出したい感覚",
+        "my": "ဝမ်းသွားလိုသော ခံစားချက်",
+        "th": "ความรู้สึกอยากถ่ายอุจจาระ"
+      },
+      {
+        "word": "転倒",
+        "kana": "てんとう",
+        "romaji": "tentō",
+        "id": "Jatuh saat berdiri atau bergerak",
+        "en": "Fall",
+        "ja": "立った状態などから倒れること",
+        "my": "မတ်တပ်ရပ်နေစဉ် စသည်မှ လဲကျခြင်း",
+        "th": "การหกล้ม"
+      },
+      {
+        "word": "ふらつき",
+        "kana": "ふらつき",
+        "romaji": "furatsuki",
+        "id": "Kehilangan keseimbangan atau sempoyongan",
+        "en": "Unsteadiness",
+        "ja": "体のバランスが不安定になる様子",
+        "my": "ကိုယ်ဟန်ချက် မတည်ငြိမ်ခြင်း",
+        "th": "อาการทรงตัวไม่มั่นคง"
+      },
+      {
+        "word": "褥瘡",
+        "kana": "じょくそう",
+        "romaji": "jokusō",
+        "id": "Luka tekan atau dekubitus",
+        "en": "Pressure injury",
+        "ja": "圧迫などが続いて皮膚や組織が傷つく状態",
+        "my": "ကြာရှည် ဖိအားကြောင့် အရေပြားနှင့် တစ်ရှူး ထိခိုက်သောအခြေအနေ",
+        "th": "แผลกดทับ"
+      },
+      {
+        "word": "拘縮",
+        "kana": "こうしゅく",
+        "romaji": "kōshuku",
+        "id": "Kontraktur sendi",
+        "en": "Joint contracture",
+        "ja": "関節の動く範囲が狭くなった状態",
+        "my": "အဆစ် လှုပ်ရှားနိုင်သော အတိုင်းအတာ ကျဉ်းမြောင်းခြင်း",
+        "th": "ภาวะข้อติดยึด"
+      },
+      {
+        "word": "体温",
+        "kana": "たいおん",
+        "romaji": "taion",
+        "id": "Suhu tubuh",
+        "en": "Body temperature",
+        "ja": "体の温度",
+        "my": "ကိုယ်အပူချိန်",
+        "th": "อุณหภูมิร่างกาย"
+      },
+      {
+        "word": "報告",
+        "kana": "ほうこく",
+        "romaji": "hōkoku",
+        "id": "Pelaporan",
+        "en": "Reporting",
+        "ja": "観察したことや結果を関係者に伝えること",
+        "my": "တွေ့ရှိချက်နှင့် ရလဒ်ကို သက်ဆိုင်သူထံ တင်ပြခြင်း",
+        "th": "การรายงานสิ่งที่สังเกตหรือผล"
+      },
+      {
+        "word": "申し送り",
+        "kana": "もうしおくり",
+        "romaji": "mōshiokuri",
+        "id": "Serah terima informasi antarpetugas",
+        "en": "Shift handover",
+        "ja": "交代する職員に必要な情報を伝えること",
+        "my": "တာဝန်လွှဲပြောင်းစဉ် လိုအပ်သောအချက်အလက်ကို ပေးပို့ခြင်း",
+        "th": "การส่งมอบข้อมูลระหว่างกะ"
+      }
+    ],
+    "titles": {
+      "id": "Komunikasi, kondisi kesehatan dan pencatatan perawatan",
+      "en": "Communication, health observation and care reporting",
+      "ja": "コミュニケーション・健康観察・介護記録",
+      "my": "ဆက်သွယ်ပြောဆိုမှု၊ ကျန်းမာရေး စောင့်ကြည့်မှုနှင့် ပြုစုမှု မှတ်တမ်း",
+      "th": "การสื่อสาร การสังเกตสุขภาพ และบันทึกการดูแล"
+    }
   }
 ]

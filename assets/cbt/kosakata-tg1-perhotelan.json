@@ -16,7 +16,7 @@
         "word": "フロント",
         "kana": "ふろんと",
         "romaji": "furonto",
-        "id": "resepsionis hotel",
+        "id": "Meja resepsionis hotel",
         "en": "hotel front desk",
         "ja": "宿泊客を受け付ける窓口",
         "my": "ဟိုတယ်ဧည့်ကြိုကောင်တာ",
@@ -259,6 +259,268 @@
       "ja": "宿泊業務と接客の基本",
       "my": "ဟိုတယ်လုပ်ငန်းနှင့် ဧည့်သည်ဝန်ဆောင်မှု အခြေခံ",
       "th": "พื้นฐานงานโรงแรมและบริการแขก"
+    }
+  },
+  {
+    "title": "Reservasi, layanan tamu dan operasional hotel",
+    "cards": [
+      {
+        "word": "宿泊料金",
+        "kana": "しゅくはくりょうきん",
+        "romaji": "shukuhaku ryōkin",
+        "id": "tarif menginap",
+        "en": "accommodation charge",
+        "ja": "宿泊するために支払う料金",
+        "my": "တည်းခိုရန် ပေးရမည့် အခကြေးငွေ",
+        "th": "ค่าที่พัก"
+      },
+      {
+        "word": "予約変更",
+        "kana": "よやくへんこう",
+        "romaji": "yoyaku henkō",
+        "id": "perubahan reservasi",
+        "en": "reservation change",
+        "ja": "予約した日程や内容を変えること",
+        "my": "ကြိုတင်မှာယူထားသော ရက် သို့မဟုတ် အချက်အလက် ပြောင်းလဲခြင်း",
+        "th": "การเปลี่ยนแปลงการจอง"
+      },
+      {
+        "word": "取消料",
+        "kana": "とりけしりょう",
+        "romaji": "torikeshi ryō",
+        "id": "biaya pembatalan",
+        "en": "cancellation fee",
+        "ja": "予約などを取り消した際にかかる料金",
+        "my": "ကြိုတင်မှာယူမှု ပယ်ဖျက်သည့်အခါ ကောက်ခံသည့်ငွေ",
+        "th": "ค่าธรรมเนียมการยกเลิก"
+      },
+      {
+        "word": "連泊",
+        "kana": "れんぱく",
+        "romaji": "renpaku",
+        "id": "menginap beberapa malam berturut-turut",
+        "en": "consecutive-night stay",
+        "ja": "同じ施設などに続けて何泊かすること",
+        "my": "တည်းခိုရာတစ်ခုတွင် ညဆက်တိုက် တည်းခိုခြင်း",
+        "th": "การเข้าพักหลายคืนติดต่อกัน"
+      },
+      {
+        "word": "素泊まり",
+        "kana": "すどまり",
+        "romaji": "sudomari",
+        "id": "menginap tanpa makan",
+        "en": "room-only stay",
+        "ja": "食事が付かない宿泊",
+        "my": "အစားအစာမပါသော တည်းခိုမှု",
+        "th": "การเข้าพักแบบไม่รวมอาหาร"
+      },
+      {
+        "word": "禁煙室",
+        "kana": "きんえんしつ",
+        "romaji": "kin'enshitsu",
+        "id": "kamar bebas rokok",
+        "en": "non-smoking room",
+        "ja": "喫煙できない客室",
+        "my": "ဆေးလိပ်သောက်ခွင့်မရှိသော အခန်း",
+        "th": "ห้องพักปลอดบุหรี่"
+      },
+      {
+        "word": "部屋割り",
+        "kana": "へやわり",
+        "romaji": "heyawari",
+        "id": "pembagian kamar",
+        "en": "room assignment",
+        "ja": "宿泊客に利用する部屋を割り当てること",
+        "my": "တည်းခိုဧည့်သည်များအတွက် အခန်းသတ်မှတ်ခြင်း",
+        "th": "การจัดสรรห้องพักให้แขก"
+      },
+      {
+        "word": "客室清掃",
+        "kana": "きゃくしつせいそう",
+        "romaji": "kyakushitsu seisō",
+        "id": "pembersihan kamar tamu",
+        "en": "guest room cleaning",
+        "ja": "客室を清潔な状態にする作業",
+        "my": "ဧည့်သည်အခန်း သန့်ရှင်းရေးလုပ်ခြင်း",
+        "th": "การทำความสะอาดห้องพัก"
+      },
+      {
+        "word": "ベッドメイク",
+        "kana": "べっどめいく",
+        "romaji": "beddo meiku",
+        "id": "penataan tempat tidur hotel",
+        "en": "bed making",
+        "ja": "シーツや寝具を整える作業",
+        "my": "အိပ်ရာခင်းနှင့် အိပ်ရာပစ္စည်းများ ပြင်ဆင်ခြင်း",
+        "th": "การจัดเตียง"
+      },
+      {
+        "word": "リネン類",
+        "kana": "りねんるい",
+        "romaji": "rinenrui",
+        "id": "linen hotel seperti seprai dan handuk",
+        "en": "hotel linen items",
+        "ja": "シーツやタオルなどの繊維製品",
+        "my": "အိပ်ရာခင်းနှင့် မျက်နှာသုတ်ပုဝါ စသည့် အထည်ပစ္စည်းများ",
+        "th": "ผ้าที่ใช้ในโรงแรม เช่น ผ้าปูที่นอนและผ้าขนหนู"
+      },
+      {
+        "word": "忘れ物",
+        "kana": "わすれもの",
+        "romaji": "wasuremono",
+        "id": "barang tertinggal",
+        "en": "left-behind belongings",
+        "ja": "客などが置き忘れた品物",
+        "my": "ဧည့်သည် မေ့ကျန်ခဲ့သော ပစ္စည်း",
+        "th": "สิ่งของที่ลืมไว้"
+      },
+      {
+        "word": "貸出品",
+        "kana": "かしだしひん",
+        "romaji": "kashidashihin",
+        "id": "barang yang dipinjamkan",
+        "en": "loan item",
+        "ja": "施設から客に一時的に貸す品",
+        "my": "တည်းခိုရာမှ ဧည့်သည်ကို ခေတ္တငှားပေးသော ပစ္စည်း",
+        "th": "สิ่งของให้แขกยืม"
+      },
+      {
+        "word": "内線電話",
+        "kana": "ないせんでんわ",
+        "romaji": "naisen denwa",
+        "id": "telepon internal",
+        "en": "internal telephone",
+        "ja": "館内の部署や客室を結ぶ電話",
+        "my": "ဟိုတယ်အတွင်း ဌာနနှင့် အခန်းများကို ဆက်သွယ်သည့် ဖုန်း",
+        "th": "โทรศัพท์ภายใน"
+      },
+      {
+        "word": "モーニングコール",
+        "kana": "もーにんぐこーる",
+        "romaji": "mōningu kōru",
+        "id": "layanan telepon bangun pagi",
+        "en": "wake-up call",
+        "ja": "希望の時刻に客を起こす電話サービス",
+        "my": "ဧည့်သည် လိုချင်သည့်အချိန်တွင် နှိုးပေးသည့် ဖုန်းဝန်ဆောင်မှု",
+        "th": "บริการโทรปลุก"
+      },
+      {
+        "word": "精算",
+        "kana": "せいさん",
+        "romaji": "seisan",
+        "id": "penyelesaian tagihan",
+        "en": "bill settlement",
+        "ja": "利用料金などを計算して支払いを済ませること",
+        "my": "အသုံးပြုခ တွက်ချက်ပြီး ပေးချေမှု ပြီးစီးစေခြင်း",
+        "th": "การชำระบัญชีค่าใช้จ่าย"
+      },
+      {
+        "word": "領収書",
+        "kana": "りょうしゅうしょ",
+        "romaji": "ryōshūsho",
+        "id": "kuitansi pembayaran",
+        "en": "payment receipt",
+        "ja": "代金を受け取ったことを証明する書類",
+        "my": "ငွေလက်ခံရရှိကြောင်း သက်သေပြစာရွက်",
+        "th": "ใบเสร็จรับเงิน"
+      },
+      {
+        "word": "両替",
+        "kana": "りょうがえ",
+        "romaji": "ryōgae",
+        "id": "penukaran uang",
+        "en": "money exchange",
+        "ja": "貨幣を別の通貨や金種に交換すること",
+        "my": "ငွေကို အခြားငွေကြေး သို့မဟုတ် တန်ဖိုးအမျိုးအစားဖြင့် လဲလှယ်ခြင်း",
+        "th": "การแลกเงินหรือแลกธนบัตร"
+      },
+      {
+        "word": "観光案内",
+        "kana": "かんこうあんない",
+        "romaji": "kankō annai",
+        "id": "informasi wisata",
+        "en": "tourist information",
+        "ja": "観光地や交通手段などを案内すること",
+        "my": "လည်ပတ်ရာနေရာနှင့် သယ်ယူပို့ဆောင်ရေး လမ်းညွှန်ခြင်း",
+        "th": "การให้ข้อมูลท่องเที่ยว"
+      },
+      {
+        "word": "送迎",
+        "kana": "そうげい",
+        "romaji": "sōgei",
+        "id": "layanan antar jemput",
+        "en": "pick-up and drop-off",
+        "ja": "客などを迎えに行ったり送り届けたりすること",
+        "my": "ဧည့်သည်ကို ကြိုဆိုခေါ်ယူခြင်းနှင့် လိုက်ပို့ခြင်း",
+        "th": "บริการรับส่ง"
+      },
+      {
+        "word": "宴会場",
+        "kana": "えんかいじょう",
+        "romaji": "enkaijō",
+        "id": "ruang perjamuan",
+        "en": "banquet hall",
+        "ja": "宴会などを開くための会場",
+        "my": "ပွဲလမ်းသဘင် ကျင်းပရာ ခန်းမ",
+        "th": "ห้องจัดเลี้ยง"
+      },
+      {
+        "word": "食事会場",
+        "kana": "しょくじかいじょう",
+        "romaji": "shokuji kaijō",
+        "id": "area makan dan minum",
+        "en": "dining area",
+        "ja": "食事や飲み物を提供する会場",
+        "my": "အစားအစာနှင့် သောက်စရာ ပေးသည့်နေရာ",
+        "th": "บริเวณรับประทานอาหารและเครื่องดื่ม"
+      },
+      {
+        "word": "接客用語",
+        "kana": "せっきゃくようご",
+        "romaji": "sekkyaku yōgo",
+        "id": "ungkapan pelayanan tamu",
+        "en": "guest service expressions",
+        "ja": "客と接するときに使う言葉",
+        "my": "ဧည့်သည်ကို ဝန်ဆောင်မှုပေးရာတွင် သုံးသော စကားများ",
+        "th": "ถ้อยคำที่ใช้บริการแขก"
+      },
+      {
+        "word": "引継ぎ",
+        "kana": "ひきつぎ",
+        "romaji": "hikitsugi",
+        "id": "serah terima tugas",
+        "en": "shift handover",
+        "ja": "次の担当者に仕事や情報を伝えること",
+        "my": "နောက်တာဝန်ခံထံ အလုပ်နှင့် အချက်အလက် လွှဲပေးခြင်း",
+        "th": "การส่งมอบงานและข้อมูลให้ผู้รับช่วง"
+      },
+      {
+        "word": "救急対応",
+        "kana": "きゅうきゅうたいおう",
+        "romaji": "kyūkyū taiō",
+        "id": "penanganan keadaan darurat medis",
+        "en": "emergency medical response",
+        "ja": "急病やけがなどに対する対応",
+        "my": "ရုတ်တရက်ဖျားနာခြင်း သို့မဟုတ် ဒဏ်ရာအတွက် တုံ့ပြန်ကူညီမှု",
+        "th": "การรับมือเหตุฉุกเฉินทางการแพทย์"
+      },
+      {
+        "word": "非常口",
+        "kana": "ひじょうぐち",
+        "romaji": "hijōguchi",
+        "id": "pintu keluar darurat",
+        "en": "emergency exit",
+        "ja": "緊急時に避難するための出口",
+        "my": "အရေးပေါ်အချိန် ထွက်ပြေးရန် ထွက်ပေါက်",
+        "th": "ทางออกฉุกเฉิน"
+      }
+    ],
+    "titles": {
+      "id": "Reservasi, layanan tamu dan operasional hotel",
+      "en": "Reservations, guest services and hotel operations",
+      "ja": "予約・接客・宿泊施設の業務",
+      "my": "ကြိုတင်မှာယူမှု၊ ဧည့်သည်ဝန်ဆောင်မှုနှင့် ဟိုတယ်လုပ်ငန်း",
+      "th": "การจอง บริการแขก และงานโรงแรม"
     }
   }
 ]

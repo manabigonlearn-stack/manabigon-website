@@ -97,7 +97,7 @@
         "kana": "できがたかんり",
         "romaji": "dekigata kanri",
         "id": "pengendalian kesesuaian hasil terpasang",
-        "en": "as-built quality control",
+        "en": "As-built dimensional and shape control",
         "ja": "実際の施工寸法などが設計に適合するか管理すること",
         "my": "လက်တွေ့ဆောက်လုပ်ထားသည့် အတိုင်းအတာသည် ဒီဇိုင်းနှင့် ကိုက်ညီမှုကို စီမံခြင်း",
         "th": "การตรวจควบคุมขนาดและรูปทรงงานที่สร้างแล้วเทียบแบบ"
@@ -259,6 +259,268 @@
       "ja": "職長の指導と現場管理",
       "my": "ဆောက်လုပ်ရေးကြီးကြပ်မှုနှင့် လုပ်ငန်းခွင်စီမံမှု",
       "th": "การควบคุมและจัดการหน้างานก่อสร้าง"
+    }
+  },
+  {
+    "title": "Pengawasan regu, keselamatan dan pengendalian proyek",
+    "cards": [
+      {
+        "word": "元請",
+        "kana": "もとうけ",
+        "romaji": "motouke",
+        "id": "kontraktor utama",
+        "en": "prime contractor",
+        "ja": "発注者から直接工事を請け負う事業者",
+        "my": "အလုပ်အပ်နှံသူထံမှ ဆောက်လုပ်ရေးကို တိုက်ရိုက်လက်ခံသော ကန်ထရိုက်တာ",
+        "th": "ผู้รับเหมาหลัก"
+      },
+      {
+        "word": "下請",
+        "kana": "したうけ",
+        "romaji": "shitauke",
+        "id": "subkontraktor",
+        "en": "subcontractor",
+        "ja": "他の請負業者から工事の一部などを請け負う事業者",
+        "my": "အခြားကန်ထရိုက်တာထံမှ လုပ်ငန်းတစ်စိတ်တစ်ပိုင်း လက်ခံဆောင်ရွက်သူ",
+        "th": "ผู้รับเหมาช่วง"
+      },
+      {
+        "word": "施工体制",
+        "kana": "せこうたいせい",
+        "romaji": "sekō taisei",
+        "id": "struktur organisasi pelaksanaan proyek",
+        "en": "construction organization",
+        "ja": "施工に関わる事業者や担当者の役割と関係",
+        "my": "ဆောက်လုပ်ရေးတွင် ပါဝင်သူများ၏ တာဝန်နှင့် ဆက်နွယ်မှု",
+        "th": "โครงสร้างผู้รับผิดชอบงานก่อสร้าง"
+      },
+      {
+        "word": "新規入場者教育",
+        "kana": "しんきにゅうじょうしゃきょういく",
+        "romaji": "shinki nyūjōsha kyōiku",
+        "id": "orientasi keselamatan pekerja baru di lokasi",
+        "en": "site induction training",
+        "ja": "現場に初めて入る作業者への安全などの教育",
+        "my": "လုပ်ငန်းခွင်သို့ ပထမဆုံးဝင်သူအား ဘေးကင်းရေးသင်ကြားခြင်း",
+        "th": "การอบรมความปลอดภัยผู้เข้าพื้นที่ใหม่"
+      },
+      {
+        "word": "朝礼",
+        "kana": "ちょうれい",
+        "romaji": "chōrei",
+        "id": "pengarahan pagi",
+        "en": "morning briefing",
+        "ja": "作業開始前などに連絡事項を共有する朝の集会",
+        "my": "အလုပ်မစမီ အချက်အလက်များ မျှဝေသည့် မနက်ပိုင်းအစည်းအဝေး",
+        "th": "การประชุมชี้แจงช่วงเช้า"
+      },
+      {
+        "word": "指示伝達",
+        "kana": "しじでんたつ",
+        "romaji": "shiji dentatsu",
+        "id": "penyampaian instruksi",
+        "en": "communication of instructions",
+        "ja": "作業上の指示を関係者へ正しく伝えること",
+        "my": "လုပ်ငန်းညွှန်ကြားချက်များကို သက်ဆိုင်သူထံ မှန်ကန်စွာ ပို့ဆောင်ခြင်း",
+        "th": "การสื่อสารคำสั่งงาน"
+      },
+      {
+        "word": "報告連絡相談",
+        "kana": "ほうこくれんらくそうだん",
+        "romaji": "hōkoku renraku sōdan",
+        "id": "pelaporan, komunikasi dan konsultasi",
+        "en": "reporting, communication and consultation",
+        "ja": "必要な情報を報告・共有し判断に迷う時は相談すること",
+        "my": "လိုအပ်သော အချက်အလက်များ တင်ပြမျှဝေ၍ မသေချာလျှင် တိုင်ပင်ခြင်း",
+        "th": "การรายงาน ติดต่อสื่อสาร และปรึกษาหารือ"
+      },
+      {
+        "word": "作業前点検",
+        "kana": "さぎょうまえてんけん",
+        "romaji": "sagyō mae tenken",
+        "id": "pemeriksaan sebelum bekerja",
+        "en": "pre-work inspection",
+        "ja": "作業に着手する前に設備や周囲の安全を確認すること",
+        "my": "အလုပ်မစမီ ကိရိယာနှင့် ပတ်ဝန်းကျင် ဘေးကင်းမှု စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบก่อนเริ่มงาน"
+      },
+      {
+        "word": "不安全行動",
+        "kana": "ふあんぜんこうどう",
+        "romaji": "fuanzen kōdō",
+        "id": "tindakan tidak aman",
+        "en": "unsafe act",
+        "ja": "事故につながるおそれのある行動",
+        "my": "မတော်တဆမှု ဖြစ်စေနိုင်သော အပြုအမူ",
+        "th": "การกระทำที่ไม่ปลอดภัย"
+      },
+      {
+        "word": "不安全状態",
+        "kana": "ふあんぜんじょうたい",
+        "romaji": "fuanzen jōtai",
+        "id": "kondisi tidak aman",
+        "en": "unsafe condition",
+        "ja": "設備や環境などに危険が存在する状態",
+        "my": "စက်ပစ္စည်းနှင့် ပတ်ဝန်းကျင်တွင် အန္တရာယ်ရှိသော အခြေအနေ",
+        "th": "สภาพที่ไม่ปลอดภัย"
+      },
+      {
+        "word": "ヒヤリハット",
+        "kana": "ひやりはっと",
+        "romaji": "hiyari hatto",
+        "id": "kejadian nyaris celaka",
+        "en": "near miss",
+        "ja": "事故には至らなかったが危険を感じた出来事",
+        "my": "မတော်တဆမှု မဖြစ်ခဲ့သော်လည်း အန္တရာယ်နီးပါး ကြုံခဲ့ရမှု",
+        "th": "เหตุการณ์เกือบเกิดอุบัติเหตุ"
+      },
+      {
+        "word": "災害報告",
+        "kana": "さいがいほうこく",
+        "romaji": "saigai hōkoku",
+        "id": "pelaporan kecelakaan kerja",
+        "en": "work accident report",
+        "ja": "労働災害などの発生状況を関係者に報告すること",
+        "my": "လုပ်ငန်းခွင်မတော်တဆမှု ဖြစ်ပွားပုံကို သက်ဆိုင်သူထံ အစီရင်ခံခြင်း",
+        "th": "การรายงานอุบัติเหตุจากการทำงาน"
+      },
+      {
+        "word": "墜落防止",
+        "kana": "ついらくぼうし",
+        "romaji": "tsuiraku bōshi",
+        "id": "pencegahan jatuh dari ketinggian",
+        "en": "fall prevention",
+        "ja": "高所などから人が落ちる危険を防ぐこと",
+        "my": "မြင့်သောနေရာမှ လူပြုတ်ကျမှုကို ကာကွယ်ခြင်း",
+        "th": "การป้องกันการตกจากที่สูง"
+      },
+      {
+        "word": "飛来落下",
+        "kana": "ひらいらっか",
+        "romaji": "hirai rakka",
+        "id": "benda melayang atau jatuh",
+        "en": "flying or falling objects",
+        "ja": "物体が飛んできたり落下したりする現象",
+        "my": "ပစ္စည်းများ လွင့်လာခြင်း သို့မဟုတ် ပြုတ်ကျခြင်း",
+        "th": "วัตถุกระเด็นหรือหล่น"
+      },
+      {
+        "word": "熱中症対策",
+        "kana": "ねっちゅうしょうたいさく",
+        "romaji": "netchūshō taisaku",
+        "id": "pencegahan gangguan akibat panas",
+        "en": "heat illness prevention",
+        "ja": "暑さによる身体への悪影響を防ぐ措置",
+        "my": "အပူကြောင့် ခန္ဓာကိုယ်ထိခိုက်မှု ကာကွယ်ရေးအစီအမံ",
+        "th": "มาตรการป้องกันการเจ็บป่วยจากความร้อน"
+      },
+      {
+        "word": "仮設設備",
+        "kana": "かせつせつび",
+        "romaji": "kasetsu setsubi",
+        "id": "fasilitas sementara proyek",
+        "en": "temporary site facilities",
+        "ja": "工事期間中などに一時的に設ける設備",
+        "my": "ဆောက်လုပ်ရေးကာလအတွင်း ယာယီတပ်ဆင်သော ကိရိယာများ",
+        "th": "สิ่งอำนวยความสะดวกชั่วคราวในไซต์งาน"
+      },
+      {
+        "word": "資材搬入計画",
+        "kana": "しざいはんにゅうけいかく",
+        "romaji": "shizai hannyū keikaku",
+        "id": "rencana pemasukan material",
+        "en": "material delivery plan",
+        "ja": "現場に運び入れる資材の量や時期などを定める計画",
+        "my": "လုပ်ငန်းခွင်သို့ သယ်သွင်းမည့် ပစ္စည်းပမာဏနှင့် အချိန် စီစဉ်ခြင်း",
+        "th": "แผนขนวัสดุเข้าสถานที่ก่อสร้าง"
+      },
+      {
+        "word": "墨出し",
+        "kana": "すみだし",
+        "romaji": "sumidashi",
+        "id": "penandaan posisi konstruksi",
+        "en": "construction layout marking",
+        "ja": "設計に従って現場に基準線や位置を示すこと",
+        "my": "ဒီဇိုင်းအတိုင်း လုပ်ငန်းခွင်တွင် ကိုးကားမျဉ်းနှင့် နေရာ မှတ်သားခြင်း",
+        "th": "การตีเส้นกำหนดตำแหน่งก่อสร้าง"
+      },
+      {
+        "word": "基準高さ",
+        "kana": "きじゅんたかさ",
+        "romaji": "kijun takasa",
+        "id": "elevasi acuan",
+        "en": "reference elevation",
+        "ja": "施工で高さの基準として用いる値",
+        "my": "ဆောက်လုပ်ရာတွင် အမြင့်ကိုးကားအဖြစ် သုံးသော တန်ဖိုး",
+        "th": "ระดับความสูงอ้างอิง"
+      },
+      {
+        "word": "許容差",
+        "kana": "きょようさ",
+        "romaji": "kyoyōsa",
+        "id": "selisih yang diizinkan",
+        "en": "permissible deviation",
+        "ja": "基準値から許される差の範囲",
+        "my": "စံတန်ဖိုးမှ ခွင့်ပြုထားသော ကွာခြားမှုအပိုင်းအခြား",
+        "th": "ค่าความคลาดเคลื่อนที่อนุญาต"
+      },
+      {
+        "word": "施工検査",
+        "kana": "せこうけんさ",
+        "romaji": "sekō kensa",
+        "id": "inspeksi pelaksanaan konstruksi",
+        "en": "construction inspection",
+        "ja": "施工内容や結果が要求条件を満たすか調べること",
+        "my": "ဆောက်လုပ်မှုနှင့် ရလဒ်များ သတ်မှတ်ချက်ပြည့်မီမှု စစ်ဆေးခြင်း",
+        "th": "การตรวจงานก่อสร้างตามข้อกำหนด"
+      },
+      {
+        "word": "不適合",
+        "kana": "ふてきごう",
+        "romaji": "futekigō",
+        "id": "ketidaksesuaian persyaratan",
+        "en": "nonconformity",
+        "ja": "要求された仕様や基準を満たしていないこと",
+        "my": "လိုအပ်သည့် သတ်မှတ်ချက် သို့မဟုတ် စံနှုန်း မပြည့်မီခြင်း",
+        "th": "ความไม่สอดคล้องกับข้อกำหนด"
+      },
+      {
+        "word": "工事写真",
+        "kana": "こうじしゃしん",
+        "romaji": "kōji shashin",
+        "id": "dokumentasi foto proyek",
+        "en": "construction photographs",
+        "ja": "工事の進行や施工状況などを記録した写真",
+        "my": "ဆောက်လုပ်မှုတိုးတက်ပုံနှင့် အခြေအနေကို မှတ်တမ်းတင်သော ဓာတ်ပုံ",
+        "th": "ภาพถ่ายบันทึกการก่อสร้าง"
+      },
+      {
+        "word": "出来高",
+        "kana": "できだか",
+        "romaji": "dekidaka",
+        "id": "volume pekerjaan yang telah dicapai",
+        "en": "completed work quantity",
+        "ja": "ある時点までに完成した工事の数量や相当金額",
+        "my": "သတ်မှတ်ချိန်အထိ ပြီးစီးသည့် အလုပ်ပမာဏ သို့မဟုတ် တန်ဖိုး",
+        "th": "ปริมาณหรือมูลค่างานที่ทำเสร็จแล้ว"
+      },
+      {
+        "word": "改善提案",
+        "kana": "かいぜんていあん",
+        "romaji": "kaizen teian",
+        "id": "usulan perbaikan",
+        "en": "improvement proposal",
+        "ja": "安全や品質などを改善するための提案",
+        "my": "ဘေးကင်းရေးနှင့် အရည်အသွေး တိုးတက်စေရန် အကြံပြုချက်",
+        "th": "ข้อเสนอปรับปรุงงาน"
+      }
+    ],
+    "titles": {
+      "id": "Pengawasan regu, keselamatan dan pengendalian proyek",
+      "en": "Crew supervision, safety and project control",
+      "ja": "職長の指導・安全・施工管理",
+      "my": "အဖွဲ့ကြီးကြပ်မှု၊ ဘေးကင်းရေးနှင့် ဆောက်လုပ်ရေးစီမံခြင်း",
+      "th": "การควบคุมทีม ความปลอดภัย และการจัดการโครงการ"
     }
   }
 ]

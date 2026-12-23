@@ -26,7 +26,7 @@
         "word": "中間処理",
         "kana": "ちゅうかんしょり",
         "romaji": "chūkan shori",
-        "id": "pengolahan limbah antara",
+        "id": "Pengolahan limbah tahap antara",
         "en": "intermediate waste treatment",
         "ja": "再資源化や最終処分の前に行う処理",
         "my": "ပြန်လည်အသုံးချခြင်း သို့မဟုတ် နောက်ဆုံးစွန့်ပစ်ခြင်း မတိုင်မီ ပြုပြင်မှု",
@@ -259,6 +259,268 @@
       "ja": "廃棄物処理の一般語彙",
       "my": "စွန့်ပစ်ပစ္စည်း ပြုပြင်မှု အထွေထွေဝေါဟာရ",
       "th": "คำศัพท์ทั่วไปด้านการจัดการของเสีย"
+    }
+  },
+  {
+    "title": "Kosakata kerja umum: jenis limbah, daur ulang dan keselamatan",
+    "cards": [
+      {
+        "word": "一般廃棄物",
+        "kana": "いっぱんはいきぶつ",
+        "romaji": "ippan haikibutsu",
+        "id": "limbah umum nonindustri menurut klasifikasi Jepang",
+        "en": "municipal or general waste",
+        "ja": "産業廃棄物以外の廃棄物",
+        "my": "စက်မှုစွန့်ပစ်ပစ္စည်းအမျိုးအစား မဟုတ်သော စွန့်ပစ်ပစ္စည်း",
+        "th": "ของเสียทั่วไปที่ไม่จัดเป็นของเสียอุตสาหกรรม"
+      },
+      {
+        "word": "産業廃棄物",
+        "kana": "さんぎょうはいきぶつ",
+        "romaji": "sangyō haikibutsu",
+        "id": "limbah industri menurut klasifikasi Jepang",
+        "en": "industrial waste",
+        "ja": "事業活動に伴い発生する法令上の指定廃棄物",
+        "my": "လုပ်ငန်းများမှ ထွက်ရှိပြီး ဥပဒေအရ သတ်မှတ်ထားသော စွန့်ပစ်ပစ္စည်း",
+        "th": "ของเสียจากกิจการที่กฎหมายจัดเป็นของเสียอุตสาหกรรม"
+      },
+      {
+        "word": "発生抑制",
+        "kana": "はっせいよくせい",
+        "romaji": "hassei yokusei",
+        "id": "pencegahan timbulnya limbah",
+        "en": "waste prevention",
+        "ja": "廃棄物が発生する量を減らすこと",
+        "my": "စွန့်ပစ်ပစ္စည်း ထွက်ရှိမှု ပမာဏ လျှော့ချခြင်း",
+        "th": "การลดการเกิดของเสีย"
+      },
+      {
+        "word": "再使用",
+        "kana": "さいしよう",
+        "romaji": "saishiyō",
+        "id": "penggunaan kembali",
+        "en": "reuse",
+        "ja": "使用済みの製品などをそのまま繰り返し使うこと",
+        "my": "အသုံးပြုပြီး ပစ္စည်းကို ထပ်မံအသုံးပြုခြင်း",
+        "th": "การนำผลิตภัณฑ์กลับมาใช้ซ้ำ"
+      },
+      {
+        "word": "再生利用",
+        "kana": "さいせいりよう",
+        "romaji": "saisei riyō",
+        "id": "daur ulang menjadi bahan",
+        "en": "material recycling",
+        "ja": "使用済みの物などを原材料として利用すること",
+        "my": "အသုံးပြုပြီး ပစ္စည်းများကို ကုန်ကြမ်းအဖြစ် ပြန်သုံးခြင်း",
+        "th": "การนำของใช้แล้วกลับมาเป็นวัตถุดิบ"
+      },
+      {
+        "word": "最終処分",
+        "kana": "さいしゅうしょぶん",
+        "romaji": "saishū shobun",
+        "id": "pembuangan akhir",
+        "en": "final disposal",
+        "ja": "埋立てなどにより廃棄物を最終的に処分すること",
+        "my": "မြေဖို့ခြင်း စသည်ဖြင့် စွန့်ပစ်ပစ္စည်းကို နောက်ဆုံးစွန့်ပစ်ခြင်း",
+        "th": "การกำจัดของเสียขั้นสุดท้าย"
+      },
+      {
+        "word": "埋立て",
+        "kana": "うめたて",
+        "romaji": "umetate",
+        "id": "penimbunan limbah di lahan",
+        "en": "landfill disposal",
+        "ja": "処分場などに廃棄物を埋め立てること",
+        "my": "သတ်မှတ်စွန့်ပစ်နေရာတွင် အမှိုက် မြေဖို့ခြင်း",
+        "th": "การฝังกลบของเสีย"
+      },
+      {
+        "word": "焼却",
+        "kana": "しょうきゃく",
+        "romaji": "shōkyaku",
+        "id": "pembakaran limbah",
+        "en": "incineration",
+        "ja": "廃棄物を燃やして処理すること",
+        "my": "စွန့်ပစ်ပစ္စည်းကို မီးရှို့၍ ကိုင်တွယ်ခြင်း",
+        "th": "การเผากำจัดของเสีย"
+      },
+      {
+        "word": "可燃物",
+        "kana": "かねんぶつ",
+        "romaji": "kanenbutsu",
+        "id": "benda yang dapat terbakar",
+        "en": "combustible material",
+        "ja": "燃える性質を持つ物",
+        "my": "မီးလောင်နိုင်သော ပစ္စည်း",
+        "th": "วัสดุที่ติดไฟได้"
+      },
+      {
+        "word": "不燃物",
+        "kana": "ふねんぶつ",
+        "romaji": "funenbutsu",
+        "id": "benda tidak mudah terbakar",
+        "en": "noncombustible material",
+        "ja": "通常の条件では燃えにくい物",
+        "my": "ပုံမှန်အခြေအနေတွင် မီးလောင်ရန် ခက်ခဲသော ပစ္စည်း",
+        "th": "วัสดุไม่ติดไฟหรือเผาไหม้ยากในสภาวะปกติ"
+      },
+      {
+        "word": "ペットボトル",
+        "kana": "ぺっとぼとる",
+        "romaji": "petto botoru",
+        "id": "botol plastik PET",
+        "en": "PET bottle",
+        "ja": "ポリエチレンテレフタレート製の容器",
+        "my": "PET ပလတ်စတစ်ဖြင့် ပြုလုပ်ထားသော ဘူး",
+        "th": "ขวดพลาสติก PET"
+      },
+      {
+        "word": "アルミ缶",
+        "kana": "あるみかん",
+        "romaji": "arumi kan",
+        "id": "kaleng aluminium",
+        "en": "aluminium can",
+        "ja": "主にアルミニウムでできた缶",
+        "my": "အလူမီနီယမ်ဖြင့် အဓိက ပြုလုပ်ထားသော ဘူးခွံ",
+        "th": "กระป๋องอะลูมิเนียม"
+      },
+      {
+        "word": "スチール缶",
+        "kana": "すちーるかん",
+        "romaji": "suchīru kan",
+        "id": "kaleng baja",
+        "en": "steel can",
+        "ja": "主に鋼でできた缶",
+        "my": "သံမဏိဖြင့် အဓိက ပြုလုပ်ထားသော ဘူးခွံ",
+        "th": "กระป๋องเหล็กกล้า"
+      },
+      {
+        "word": "段ボール",
+        "kana": "だんぼーる",
+        "romaji": "danbōru",
+        "id": "karton bergelombang",
+        "en": "corrugated cardboard",
+        "ja": "波状の紙を板状の紙と組み合わせた材料",
+        "my": "လှိုင်းပုံ စက္ကူနှင့် စက္ကူပြားများ ပေါင်းစပ်ထားသော ထုပ်ပိုးပစ္စည်း",
+        "th": "กระดาษลูกฟูก"
+      },
+      {
+        "word": "廃油",
+        "kana": "はいゆ",
+        "romaji": "haiyu",
+        "id": "minyak bekas",
+        "en": "waste oil",
+        "ja": "使用後などに廃棄される油",
+        "my": "အသုံးပြုပြီး စွန့်ပစ်သော ဆီ",
+        "th": "น้ำมันใช้แล้ว"
+      },
+      {
+        "word": "廃電池",
+        "kana": "はいでんち",
+        "romaji": "haidenchi",
+        "id": "baterai bekas yang dibuang",
+        "en": "discarded batteries",
+        "ja": "使用済みなどで不要となった電池",
+        "my": "အသုံးပြုပြီး မလိုအပ်တော့သော ဘက်ထရီ",
+        "th": "ถ่านไฟฉายและแบตเตอรี่ที่ทิ้งแล้ว"
+      },
+      {
+        "word": "磁力選別",
+        "kana": "じりょくせんべつ",
+        "romaji": "jiryoku senbetsu",
+        "id": "pemisahan magnetik",
+        "en": "magnetic separation",
+        "ja": "磁石などを利用して磁性のある物を分けること",
+        "my": "သံလိုက်အားဖြင့် သံလိုက်စွဲနိုင်သော ပစ္စည်းများကို ခွဲထုတ်ခြင်း",
+        "th": "การคัดแยกด้วยแรงแม่เหล็ก"
+      },
+      {
+        "word": "風力選別",
+        "kana": "ふうりょくせんべつ",
+        "romaji": "fūryoku senbetsu",
+        "id": "pemisahan dengan aliran udara",
+        "en": "air separation",
+        "ja": "空気の流れを利用して物を分けること",
+        "my": "လေစီးဆင်းမှုကို အသုံးပြု၍ ပစ္စည်းများ ခွဲခြားခြင်း",
+        "th": "การคัดแยกด้วยกระแสลม"
+      },
+      {
+        "word": "ふるい分け",
+        "kana": "ふるいわけ",
+        "romaji": "furuiwake",
+        "id": "pengayakan berdasarkan ukuran",
+        "en": "screening by size",
+        "ja": "網などを使い物を大きさによって分けること",
+        "my": "ဆန်ခါ စသည်ဖြင့် ပစ္စည်းများ အရွယ်အစားအလိုက် ခွဲခြားခြင်း",
+        "th": "การร่อนคัดแยกตามขนาด"
+      },
+      {
+        "word": "洗浄",
+        "kana": "せんじょう",
+        "romaji": "senjō",
+        "id": "pencucian material",
+        "en": "material washing",
+        "ja": "水などで材料の汚れを洗い落とすこと",
+        "my": "ရေ စသည်ဖြင့် ပစ္စည်းပေါ်မှ အညစ်အကြေး ဆေးကြောခြင်း",
+        "th": "การล้างวัสดุ"
+      },
+      {
+        "word": "水切り",
+        "kana": "みずきり",
+        "romaji": "mizukiri",
+        "id": "penirisan air",
+        "en": "draining",
+        "ja": "材料に付いた余分な水を取り除くこと",
+        "my": "ပစ္စည်းပေါ်ရှိ ပိုလျှံရေကို ဖယ်ရှားခြင်း",
+        "th": "การสะเด็ดน้ำ"
+      },
+      {
+        "word": "飛散",
+        "kana": "ひさん",
+        "romaji": "hisan",
+        "id": "berhambur atau tersebar",
+        "en": "scattering",
+        "ja": "粉じんや破片などが周囲へ飛び散ること",
+        "my": "အမှုန်နှင့် အပိုင်းအစများ ပတ်ဝန်းကျင်သို့ လွင့်စင်ခြင်း",
+        "th": "การฟุ้งกระจายของฝุ่นหรือเศษวัสดุ"
+      },
+      {
+        "word": "悪臭",
+        "kana": "あくしゅう",
+        "romaji": "akushū",
+        "id": "bau tidak sedap",
+        "en": "offensive odor",
+        "ja": "人が不快に感じるにおい",
+        "my": "မနှစ်မြို့ဖွယ် အနံ့",
+        "th": "กลิ่นเหม็นรบกวน"
+      },
+      {
+        "word": "保護手袋",
+        "kana": "ほごてぶくろ",
+        "romaji": "hogo tebukuro",
+        "id": "sarung tangan pelindung",
+        "en": "protective gloves",
+        "ja": "手を危険や汚れなどから守る手袋",
+        "my": "လက်ကို အန္တရာယ်နှင့် အညစ်အကြေးမှ ကာကွယ်သည့် လက်အိတ်",
+        "th": "ถุงมือป้องกัน"
+      },
+      {
+        "word": "処理記録",
+        "kana": "しょりきろく",
+        "romaji": "shori kiroku",
+        "id": "catatan pengolahan limbah",
+        "en": "waste treatment record",
+        "ja": "処理した物や作業内容などの記録",
+        "my": "ကိုင်တွယ်ပြုပြင်ခဲ့သော ပစ္စည်းနှင့် လုပ်ငန်းမှတ်တမ်း",
+        "th": "บันทึกการจัดการของเสีย"
+      }
+    ],
+    "titles": {
+      "id": "Kosakata kerja umum: jenis limbah, daur ulang dan keselamatan",
+      "en": "General workplace terms: waste types, recycling and safety",
+      "ja": "一般作業用語：廃棄物の種類・循環利用・安全",
+      "my": "ယေဘုယျလုပ်ငန်းသုံး စကားလုံးများ：စွန့်ပစ်ပစ္စည်းအမျိုးအစား၊ ပြန်လည်အသုံးချမှုနှင့် ဘေးကင်းရေး",
+      "th": "คำศัพท์การทำงานทั่วไป: ประเภทของเสีย การรีไซเคิล และความปลอดภัย"
     }
   }
 ]

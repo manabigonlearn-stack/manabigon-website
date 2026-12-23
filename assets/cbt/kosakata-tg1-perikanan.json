@@ -216,7 +216,7 @@
         "word": "赤潮",
         "kana": "あかしお",
         "romaji": "akashio",
-        "id": "Fenomena air laut berubah warna akibat ledakan mikroalga",
+        "id": "Fenomena perubahan warna air akibat peningkatan jumlah plankton tertentu",
         "en": "Red tide",
         "ja": "プランクトンの増殖などで海水の色が変わる現象",
         "my": "ရေမျောဇီဝများ များပြားလာ၍ ပင်လယ်ရေအရောင် ပြောင်းလဲသည့် ဖြစ်စဉ်",
@@ -259,6 +259,268 @@
       "ja": "漁業・養殖業の基本",
       "my": "ငါးဖမ်းခြင်းနှင့် ရေသတ္တဝါမွေးမြူရေး အခြေခံ",
       "th": "พื้นฐานการจับและเพาะเลี้ยงสัตว์น้ำ"
+    }
+  },
+  {
+    "title": "Operasi tangkap dan budidaya pakan atau tanpa pakan",
+    "cards": [
+      {
+        "word": "操業",
+        "kana": "そうぎょう",
+        "romaji": "sōgyō",
+        "id": "Kegiatan operasi penangkapan ikan",
+        "en": "Fishing operations",
+        "ja": "漁を行うこと",
+        "my": "ငါးဖမ်းလုပ်ငန်း ဆောင်ရွက်ခြင်း",
+        "th": "การทำการประมง"
+      },
+      {
+        "word": "出漁",
+        "kana": "しゅつりょう",
+        "romaji": "shutsuryō",
+        "id": "Berangkat untuk menangkap ikan",
+        "en": "Departure for fishing",
+        "ja": "漁をするために船で出ること",
+        "my": "ငါးဖမ်းရန် သင်္ဘောဖြင့် ထွက်ခွာခြင်း",
+        "th": "การออกเรือไปทำประมง"
+      },
+      {
+        "word": "帰港",
+        "kana": "きこう",
+        "romaji": "kikō",
+        "id": "Kembali ke pelabuhan",
+        "en": "Return to port",
+        "ja": "船が港に戻ること",
+        "my": "သင်္ဘော ဆိပ်ကမ်းသို့ ပြန်လာခြင်း",
+        "th": "การกลับเข้าท่าเรือ"
+      },
+      {
+        "word": "漁場",
+        "kana": "ぎょじょう",
+        "romaji": "gyojō",
+        "id": "Daerah penangkapan ikan",
+        "en": "Fishing ground",
+        "ja": "漁を行う水域",
+        "my": "ငါးဖမ်းသည့် ရေပြင်ဧရိယာ",
+        "th": "แหล่งทำการประมง"
+      },
+      {
+        "word": "潮流",
+        "kana": "ちょうりゅう",
+        "romaji": "chōryū",
+        "id": "Arus pasang surut",
+        "en": "Tidal current",
+        "ja": "潮の満ち引きなどによる水の流れ",
+        "my": "ဒီရေတက်ကျမှု စသည်ကြောင့် ဖြစ်သော ရေစီးကြောင်း",
+        "th": "กระแสน้ำขึ้นลง"
+      },
+      {
+        "word": "海況",
+        "kana": "かいきょう",
+        "romaji": "kaikyō",
+        "id": "Kondisi perairan laut",
+        "en": "Sea conditions",
+        "ja": "波や流れなど海の状態",
+        "my": "လှိုင်းနှင့် ရေစီး စသည့် ပင်လယ်အခြေအနေ",
+        "th": "สภาพทะเล"
+      },
+      {
+        "word": "投網",
+        "kana": "とうもう",
+        "romaji": "tōmō",
+        "id": "Pelemparan atau pemasangan jaring tangkap",
+        "en": "Casting a fishing net",
+        "ja": "魚などをとるために網を水中へ投入すること",
+        "my": "ငါးဖမ်းရန် ပိုက်ကွန်ကို ရေထဲ ချခြင်း",
+        "th": "การทอดอวนจับสัตว์น้ำ"
+      },
+      {
+        "word": "揚網",
+        "kana": "ようもう",
+        "romaji": "yōmō",
+        "id": "Pengangkatan jaring tangkap",
+        "en": "Hauling in a net",
+        "ja": "水中の網を引き上げること",
+        "my": "ရေထဲမှ ပိုက်ကွန် ပြန်ဆွဲတင်ခြင်း",
+        "th": "การกู้อวนขึ้นจากน้ำ"
+      },
+      {
+        "word": "ロープ",
+        "kana": "ろーぷ",
+        "romaji": "rōpu",
+        "id": "Tali tambang",
+        "en": "Rope",
+        "ja": "船や漁具などに使う太い綱",
+        "my": "သင်္ဘောနှင့် ငါးဖမ်းကိရိယာတွင် သုံးသော ကြိုး",
+        "th": "เชือก"
+      },
+      {
+        "word": "係留",
+        "kana": "けいりゅう",
+        "romaji": "keiryū",
+        "id": "Penambatan kapal",
+        "en": "Mooring",
+        "ja": "船を岸などにつないでおくこと",
+        "my": "သင်္ဘောကို ကမ်း သို့မဟုတ် ဆိပ်တွင် ချည်ထားခြင်း",
+        "th": "การผูกเรือไว้กับท่า"
+      },
+      {
+        "word": "船倉",
+        "kana": "せんそう",
+        "romaji": "sensō",
+        "id": "Ruang penyimpanan di kapal",
+        "en": "Ship's hold",
+        "ja": "船内で荷物などを保管する区画",
+        "my": "သင်္ဘောအတွင်း ကုန်ပစ္စည်းသိုလှောင်ခန်း",
+        "th": "ระวางเก็บสินค้าภายในเรือ"
+      },
+      {
+        "word": "保冷",
+        "kana": "ほれい",
+        "romaji": "horei",
+        "id": "Menjaga suhu dingin",
+        "en": "Keeping chilled",
+        "ja": "低い温度を保つこと",
+        "my": "အပူချိန်နိမ့်အောင် ထိန်းထားခြင်း",
+        "th": "การรักษาความเย็น"
+      },
+      {
+        "word": "出荷",
+        "kana": "しゅっか",
+        "romaji": "shukka",
+        "id": "Pengiriman hasil perikanan",
+        "en": "Shipment of seafood",
+        "ja": "水産物を販売先などへ送り出すこと",
+        "my": "ရေထွက်ကုန်များကို ရောင်းချရာသို့ ပို့ခြင်း",
+        "th": "การจัดส่งผลผลิตสัตว์น้ำ"
+      },
+      {
+        "word": "養殖場",
+        "kana": "ようしょくじょう",
+        "romaji": "yōshokujō",
+        "id": "Lokasi budidaya perairan",
+        "en": "Aquaculture site",
+        "ja": "水産動植物を育てる場所",
+        "my": "ရေသတ္တဝါနှင့် ရေပင် မွေးမြူရာနေရာ",
+        "th": "สถานที่เพาะเลี้ยงสัตว์น้ำ"
+      },
+      {
+        "word": "稚貝",
+        "kana": "ちがい",
+        "romaji": "chigai",
+        "id": "Benih atau juvenil kerang",
+        "en": "Juvenile shellfish",
+        "ja": "成長途中の小さな貝",
+        "my": "ကြီးထွားဆဲ ခရု၊ ကမာ စသည့် သားပေါက်များ",
+        "th": "ลูกหอยวัยอ่อน"
+      },
+      {
+        "word": "垂下式養殖",
+        "kana": "すいかしきようしょく",
+        "romaji": "suikashiki yōshoku",
+        "id": "Budidaya metode gantung",
+        "en": "Suspended aquaculture",
+        "ja": "ロープなどに養殖物をつるして育てる方法",
+        "my": "ကြိုးစသည်ဖြင့် မွေးမြူမည့်အရာကို ချိတ်ဆွဲ၍ မွေးမြူနည်း",
+        "th": "การเพาะเลี้ยงแบบแขวน"
+      },
+      {
+        "word": "養殖いかだ",
+        "kana": "ようしょくいかだ",
+        "romaji": "yōshoku ikada",
+        "id": "Rakit budidaya",
+        "en": "Aquaculture raft",
+        "ja": "水面に浮かべて養殖に使ういかだ",
+        "my": "ရေမျက်နှာပြင်ပေါ် မွေးမြူရေးအတွက် သုံးသော ဖောင်",
+        "th": "แพเพาะเลี้ยงสัตว์น้ำ"
+      },
+      {
+        "word": "海藻",
+        "kana": "かいそう",
+        "romaji": "kaisō",
+        "id": "Rumput laut",
+        "en": "Seaweed",
+        "ja": "海に生育する藻類",
+        "my": "ပင်လယ်ရေညှိ",
+        "th": "สาหร่ายทะเล"
+      },
+      {
+        "word": "採苗",
+        "kana": "さいびょう",
+        "romaji": "saibyō",
+        "id": "Pengumpulan benih budidaya",
+        "en": "Seed collection",
+        "ja": "養殖に使う種苗を採取すること",
+        "my": "မွေးမြူရန် မျိုးငယ်များကို စုဆောင်းယူခြင်း",
+        "th": "การเก็บพันธุ์สำหรับเพาะเลี้ยง"
+      },
+      {
+        "word": "付着生物",
+        "kana": "ふちゃくせいぶつ",
+        "romaji": "fuchaku seibutsu",
+        "id": "Organisme penempel",
+        "en": "Fouling organisms",
+        "ja": "養殖施設などの表面に付いて育つ生物",
+        "my": "မွေးမြူရေးကိရိယာမျက်နှာပြင်တွင် ကပ်၍ ကြီးထွားသော သက်ရှိ",
+        "th": "สิ่งมีชีวิตเกาะติดอุปกรณ์เพาะเลี้ยง"
+      },
+      {
+        "word": "給餌量",
+        "kana": "きゅうじりょう",
+        "romaji": "kyūjiryō",
+        "id": "Jumlah pakan yang diberikan",
+        "en": "Feeding amount",
+        "ja": "養殖魚などに与えるえさの量",
+        "my": "မွေးမြူထားသော ငါးများကို ကျွေးသော အစာပမာဏ",
+        "th": "ปริมาณอาหารที่ให้สัตว์น้ำ"
+      },
+      {
+        "word": "水質",
+        "kana": "すいしつ",
+        "romaji": "suishitsu",
+        "id": "Kualitas air",
+        "en": "Water quality",
+        "ja": "水の物理的・化学的などの性質",
+        "my": "ရေ၏ ရုပ်ပိုင်းနှင့် ဓာတုဆိုင်ရာ အရည်အသွေး",
+        "th": "คุณภาพน้ำ"
+      },
+      {
+        "word": "塩分",
+        "kana": "えんぶん",
+        "romaji": "enbun",
+        "id": "Kadar garam",
+        "en": "Salinity or salt content",
+        "ja": "水などに含まれる塩類の量",
+        "my": "ရေတွင် ပါဝင်သော ဆားဓာတ်ပမာဏ",
+        "th": "ปริมาณเกลือหรือความเค็ม"
+      },
+      {
+        "word": "へい死",
+        "kana": "へいし",
+        "romaji": "heishi",
+        "id": "Kematian hewan budidaya",
+        "en": "Mortality of cultured animals",
+        "ja": "養殖魚などの生物が死ぬこと",
+        "my": "မွေးမြူထားသော သက်ရှိများ သေဆုံးခြင်း",
+        "th": "การตายของสัตว์น้ำ"
+      },
+      {
+        "word": "収穫",
+        "kana": "しゅうかく",
+        "romaji": "shūkaku",
+        "id": "Panen hasil budidaya",
+        "en": "Aquaculture harvest",
+        "ja": "育てた水産物を取り上げること",
+        "my": "မွေးမြူထားသော ရေထွက်ကုန်ကို ဆွတ်ယူခြင်း",
+        "th": "การเก็บเกี่ยวผลผลิตเพาะเลี้ยง"
+      }
+    ],
+    "titles": {
+      "id": "Operasi tangkap dan budidaya pakan atau tanpa pakan",
+      "en": "Capture operations and fed or non-fed aquaculture",
+      "ja": "漁業の操業と給餌・無給餌養殖",
+      "my": "ငါးဖမ်းလုပ်ငန်းနှင့် အစာကျွေးသည့် သို့မဟုတ် မကျွေးသည့် မွေးမြူရေး",
+      "th": "การทำประมงและการเพาะเลี้ยงแบบให้อาหารหรือไม่ให้อาหาร"
     }
   }
 ]

@@ -260,5 +260,267 @@
       "my": "သစ်တောစိုက်ပျိုးပြုစုခြင်းနှင့် သစ်ထုတ်လုပ်ခြင်း",
       "th": "การปลูกดูแลป่าและการผลิตไม้"
     }
+  },
+  {
+    "title": "Tegakan, pemeliharaan hutan dan alat kerja",
+    "cards": [
+      {
+        "word": "樹種",
+        "kana": "じゅしゅ",
+        "romaji": "jushu",
+        "id": "jenis pohon",
+        "en": "tree species",
+        "ja": "樹木の種類",
+        "my": "သစ်ပင်အမျိုးအစား",
+        "th": "ชนิดพันธุ์ไม้"
+      },
+      {
+        "word": "人工林",
+        "kana": "じんこうりん",
+        "romaji": "jinkōrin",
+        "id": "hutan tanaman",
+        "en": "planted forest",
+        "ja": "主に人が木を植えて造成した森林",
+        "my": "လူတို့ အဓိက စိုက်ပျိုးတည်ထောင်သည့် သစ်တော",
+        "th": "ป่าปลูก"
+      },
+      {
+        "word": "天然林",
+        "kana": "てんねんりん",
+        "romaji": "tennenrin",
+        "id": "hutan yang tumbuh alami",
+        "en": "naturally regenerated forest",
+        "ja": "主に自然の更新によって成立した森林",
+        "my": "သဘာဝအလျောက် ပေါက်ပွားတည်ရှိသော သစ်တော",
+        "th": "ป่าที่ฟื้นตัวตามธรรมชาติ"
+      },
+      {
+        "word": "林齢",
+        "kana": "りんれい",
+        "romaji": "rinrei",
+        "id": "umur tegakan hutan",
+        "en": "stand age",
+        "ja": "森林の主な樹木の年齢",
+        "my": "သစ်တောရှိ အဓိကသစ်ပင်များ၏ အသက်",
+        "th": "อายุหมู่ไม้"
+      },
+      {
+        "word": "林班",
+        "kana": "りんぱん",
+        "romaji": "rinpan",
+        "id": "petak administrasi hutan",
+        "en": "forest compartment",
+        "ja": "森林管理のために区分された区域",
+        "my": "သစ်တောစီမံခန့်ခွဲရန် ခွဲသတ်မှတ်ထားသော ဧရိယာ",
+        "th": "เขตแบ่งแปลงจัดการป่า"
+      },
+      {
+        "word": "苗畑",
+        "kana": "なえはた",
+        "romaji": "naehata",
+        "id": "persemaian bibit pohon",
+        "en": "tree nursery",
+        "ja": "苗木を育てる畑",
+        "my": "သစ်ပင်ပျိုးပင်များ ပျိုးထောင်ရာမြေ",
+        "th": "แปลงเพาะชำกล้าไม้"
+      },
+      {
+        "word": "種子",
+        "kana": "しゅし",
+        "romaji": "shushi",
+        "id": "benih pohon",
+        "en": "tree seed",
+        "ja": "新しい植物の成長のもととなる種",
+        "my": "အပင်သစ် ကြီးထွားလာစေသည့် အစေ့",
+        "th": "เมล็ดพันธุ์ไม้"
+      },
+      {
+        "word": "根系",
+        "kana": "こんけい",
+        "romaji": "konkei",
+        "id": "sistem perakaran",
+        "en": "root system",
+        "ja": "植物の根の全体",
+        "my": "အပင်၏ အမြစ်စနစ်တစ်ခုလုံး",
+        "th": "ระบบราก"
+      },
+      {
+        "word": "活着",
+        "kana": "かっちゃく",
+        "romaji": "katchaku",
+        "id": "keberhasilan bibit berakar",
+        "en": "seedling establishment",
+        "ja": "植えた苗木が根付き成長を続けること",
+        "my": "စိုက်ထားသော ပျိုးပင် အမြစ်တွယ်၍ ဆက်လက်ကြီးထွားခြင်း",
+        "th": "การตั้งตัวและออกรากของกล้าไม้"
+      },
+      {
+        "word": "補植",
+        "kana": "ほしょく",
+        "romaji": "hoshoku",
+        "id": "penyulaman tanaman hutan",
+        "en": "replacement planting",
+        "ja": "枯れた苗木などの代わりに植えること",
+        "my": "သေသွားသော ပျိုးပင်အစား ပြန်လည်စိုက်ပျိုးခြင်း",
+        "th": "การปลูกซ่อมกล้าไม้ที่ตาย"
+      },
+      {
+        "word": "獣害",
+        "kana": "じゅうがい",
+        "romaji": "jūgai",
+        "id": "kerusakan akibat satwa liar",
+        "en": "wildlife damage",
+        "ja": "野生動物などによる森林や苗木の被害",
+        "my": "တောရိုင်းတိရစ္ဆာန်များကြောင့် သစ်တောနှင့် ပျိုးပင် ထိခိုက်မှု",
+        "th": "ความเสียหายจากสัตว์ป่า"
+      },
+      {
+        "word": "防護柵",
+        "kana": "ぼうごさく",
+        "romaji": "bōgosaku",
+        "id": "pagar pelindung tanaman",
+        "en": "protective fence",
+        "ja": "動物の侵入などによる被害を防ぐ柵",
+        "my": "တိရစ္ဆာန်ဝင်ရောက်မှုကြောင့် ထိခိုက်ခြင်းကို ကာကွယ်သည့် ခြံစည်းရိုး",
+        "th": "รั้วป้องกันสัตว์เข้าทำลาย"
+      },
+      {
+        "word": "病虫害",
+        "kana": "びょうちゅうがい",
+        "romaji": "byōchūgai",
+        "id": "kerusakan akibat penyakit dan hama serangga",
+        "en": "disease and insect damage",
+        "ja": "樹木の病気や害虫による被害",
+        "my": "အပင်ရောဂါနှင့် ဖျက်ပိုးများကြောင့် ထိခိုက်မှု",
+        "th": "ความเสียหายจากโรคและแมลง"
+      },
+      {
+        "word": "土壌侵食",
+        "kana": "どじょうしんしょく",
+        "romaji": "dojō shinshoku",
+        "id": "erosi tanah",
+        "en": "soil erosion",
+        "ja": "雨水や風などによって土壌が失われること",
+        "my": "မိုးရေနှင့် လေကြောင့် မြေဆီလွှာ တိုက်စားဆုံးရှုံးခြင်း",
+        "th": "การชะล้างพังทลายของดิน"
+      },
+      {
+        "word": "落葉",
+        "kana": "らくよう",
+        "romaji": "rakuyō",
+        "id": "gugurnya daun",
+        "en": "leaf fall",
+        "ja": "樹木の葉が落ちること",
+        "my": "သစ်ပင်မှ အရွက်ကြွေခြင်း",
+        "th": "การร่วงของใบไม้"
+      },
+      {
+        "word": "樹冠",
+        "kana": "じゅかん",
+        "romaji": "jukan",
+        "id": "tajuk pohon",
+        "en": "tree crown",
+        "ja": "幹の上部で枝や葉が広がる部分",
+        "my": "ပင်စည်အပေါ်ဘက်တွင် ကိုင်းနှင့် အရွက် ပျံ့နှံ့နေသော အပိုင်း",
+        "th": "เรือนยอดต้นไม้"
+      },
+      {
+        "word": "林床",
+        "kana": "りんしょう",
+        "romaji": "rinshō",
+        "id": "lantai hutan",
+        "en": "forest floor",
+        "ja": "森林の地表付近",
+        "my": "သစ်တောရှိ မြေမျက်နှာပြင်အနီး",
+        "th": "พื้นป่า"
+      },
+      {
+        "word": "林道",
+        "kana": "りんどう",
+        "romaji": "rindō",
+        "id": "jalan akses kehutanan",
+        "en": "forest access road",
+        "ja": "森林管理や木材搬出などのための道路",
+        "my": "သစ်တောစီမံခြင်းနှင့် သစ်ထုတ်သယ်ခြင်းအတွက် လမ်း",
+        "th": "ถนนป่าไม้"
+      },
+      {
+        "word": "荷台",
+        "kana": "にだい",
+        "romaji": "nidai",
+        "id": "bak muatan",
+        "en": "cargo bed",
+        "ja": "車両で木材などを載せる部分",
+        "my": "ယာဉ်ပေါ်တွင် သစ်သား စသည် တင်ရာအပိုင်း",
+        "th": "กระบะบรรทุก"
+      },
+      {
+        "word": "グラップル",
+        "kana": "ぐらっぷる",
+        "romaji": "gurappuru",
+        "id": "alat penjepit gelondongan",
+        "en": "log grapple",
+        "ja": "木材などをつかむための機械用器具",
+        "my": "သစ်လုံးများကို ဖမ်းဆုပ်ရန် စက်တွင်သုံးသော ကိရိယာ",
+        "th": "อุปกรณ์คีบจับท่อนไม้"
+      },
+      {
+        "word": "フォワーダ",
+        "kana": "ふぉわーだ",
+        "romaji": "fowāda",
+        "id": "kendaraan pengangkut kayu hutan",
+        "en": "forwarder",
+        "ja": "丸太などを積んで林内から運ぶ林業機械",
+        "my": "သစ်တောအတွင်းမှ သစ်လုံးများ တင်သယ်သည့် စက်ယာဉ်",
+        "th": "รถขนไม้จากพื้นที่ป่า"
+      },
+      {
+        "word": "ハーベスタ",
+        "kana": "はーべすた",
+        "romaji": "hābesuta",
+        "id": "mesin pemanen kayu multifungsi",
+        "en": "forest harvester",
+        "ja": "伐倒や枝払いなど複数の作業を行う林業機械",
+        "my": "သစ်ပင်ခုတ်လှဲခြင်းနှင့် ကိုင်းဖြတ်ခြင်း စသည့် လုပ်ငန်းများစွာ လုပ်သည့် စက်",
+        "th": "เครื่องจักรเก็บเกี่ยวไม้แบบหลายหน้าที่"
+      },
+      {
+        "word": "材積",
+        "kana": "ざいせき",
+        "romaji": "zaiseki",
+        "id": "volume kayu",
+        "en": "timber volume",
+        "ja": "樹木や丸太などの体積",
+        "my": "သစ်ပင် သို့မဟုတ် သစ်လုံး၏ ထုထည်",
+        "th": "ปริมาตรไม้"
+      },
+      {
+        "word": "刃の摩耗",
+        "kana": "はのまもう",
+        "romaji": "ha no mamō",
+        "id": "keausan mata pisau",
+        "en": "blade wear",
+        "ja": "刃が使用などで擦り減ること",
+        "my": "အသုံးပြုမှုကြောင့် ဓားသွား ပွန်းစားခြင်း",
+        "th": "การสึกหรอของใบมีด"
+      },
+      {
+        "word": "保安帽",
+        "kana": "ほあんぼう",
+        "romaji": "hoanbō",
+        "id": "helm keselamatan kerja",
+        "en": "safety helmet",
+        "ja": "落下物などから頭部を守る帽子",
+        "my": "ပြုတ်ကျလာသော ပစ္စည်းများမှ ဦးခေါင်းကို ကာကွယ်သည့် ဦးထုပ်",
+        "th": "หมวกนิรภัย"
+      }
+    ],
+    "titles": {
+      "id": "Tegakan, pemeliharaan hutan dan alat kerja",
+      "en": "Forest stands, tending and work equipment",
+      "ja": "林分・森林の手入れ・作業機械",
+      "my": "သစ်တောအစုအဝေး၊ ထိန်းသိမ်းမှုနှင့် လုပ်ငန်းသုံးစက်",
+      "th": "หมู่ไม้ การดูแลป่า และเครื่องจักรป่าไม้"
+    }
   }
 ]

@@ -260,5 +260,267 @@
       "my": "အစားအစာ ထုတ်လုပ်မှုနှင့် သန့်ရှင်းရေး",
       "th": "การผลิตและสุขอนามัยอาหาร"
     }
+  },
+  {
+    "title": "Higiene pekerja, mikroorganisme dan pengendalian produk",
+    "cards": [
+      {
+        "word": "細菌",
+        "kana": "さいきん",
+        "romaji": "saikin",
+        "id": "Bakteri",
+        "en": "Bacteria",
+        "ja": "微小な単細胞の生物",
+        "my": "ဘက်တီးရီးယား",
+        "th": "แบคทีเรีย"
+      },
+      {
+        "word": "ウイルス",
+        "kana": "ういるす",
+        "romaji": "uirusu",
+        "id": "Virus",
+        "en": "Virus",
+        "ja": "生きた細胞の中で増える微小な感染性因子",
+        "my": "ဗိုင်းရပ်စ်",
+        "th": "ไวรัส"
+      },
+      {
+        "word": "微生物",
+        "kana": "びせいぶつ",
+        "romaji": "biseibutsu",
+        "id": "Mikroorganisme",
+        "en": "Microorganism",
+        "ja": "肉眼では見えにくい小さな生物",
+        "my": "အဏုဇီဝသက်ရှိ",
+        "th": "จุลินทรีย์"
+      },
+      {
+        "word": "増殖",
+        "kana": "ぞうしょく",
+        "romaji": "zōshoku",
+        "id": "Perkembangbiakan mikroorganisme",
+        "en": "Microbial growth",
+        "ja": "微生物などの数が増えること",
+        "my": "အဏုဇီဝပိုးများ ပွားများလာခြင်း",
+        "th": "การเพิ่มจำนวนของจุลินทรีย์"
+      },
+      {
+        "word": "汚染",
+        "kana": "おせん",
+        "romaji": "osen",
+        "id": "Pencemaran atau kontaminasi",
+        "en": "Contamination",
+        "ja": "有害な物質や微生物などが付くこと",
+        "my": "အန္တရာယ်ရှိသော ပစ္စည်း သို့မဟုတ် ပိုးမွှား ကပ်ငြိခြင်း",
+        "th": "การปนเปื้อน"
+      },
+      {
+        "word": "病原菌",
+        "kana": "びょうげんきん",
+        "romaji": "byōgenkin",
+        "id": "Bakteri penyebab penyakit",
+        "en": "Pathogenic bacteria",
+        "ja": "病気の原因となる細菌",
+        "my": "ရောဂါဖြစ်စေသော ဘက်တီးရီးယား",
+        "th": "แบคทีเรียก่อโรค"
+      },
+      {
+        "word": "腐敗",
+        "kana": "ふはい",
+        "romaji": "fuhai",
+        "id": "Pembusukan",
+        "en": "Spoilage by decomposition",
+        "ja": "微生物の働きなどで食品が傷むこと",
+        "my": "အစားအစာ ပုပ်သိုးခြင်း",
+        "th": "การเน่าเสีย"
+      },
+      {
+        "word": "清潔",
+        "kana": "せいけつ",
+        "romaji": "seiketsu",
+        "id": "Bersih secara higienis",
+        "en": "Cleanliness",
+        "ja": "汚れがなく衛生的な状態",
+        "my": "အညစ်အကြေးကင်း၍ သန့်ရှင်းသောအခြေအနေ",
+        "th": "ความสะอาดถูกสุขอนามัย"
+      },
+      {
+        "word": "整理",
+        "kana": "せいり",
+        "romaji": "seiri",
+        "id": "Memilah barang yang diperlukan",
+        "en": "Sorting necessary and unnecessary items",
+        "ja": "必要な物と不要な物を分けること",
+        "my": "လိုအပ်သောပစ္စည်းနှင့် မလိုအပ်သောပစ္စည်း ခွဲခြားခြင်း",
+        "th": "การแยกของจำเป็นและไม่จำเป็น"
+      },
+      {
+        "word": "整頓",
+        "kana": "せいとん",
+        "romaji": "seiton",
+        "id": "Menata barang secara teratur",
+        "en": "Organizing items",
+        "ja": "必要な物を使いやすく配置すること",
+        "my": "လိုအပ်သောပစ္စည်းကို အသုံးပြုရလွယ်အောင် စီထားခြင်း",
+        "th": "การจัดสิ่งของให้หยิบใช้สะดวก"
+      },
+      {
+        "word": "清掃",
+        "kana": "せいそう",
+        "romaji": "seisō",
+        "id": "Pembersihan area kerja",
+        "en": "Workplace cleaning",
+        "ja": "作業場所の汚れを取り除くこと",
+        "my": "လုပ်ငန်းခွင် အညစ်အကြေး ဖယ်ရှားခြင်း",
+        "th": "การทำความสะอาดพื้นที่ทำงาน"
+      },
+      {
+        "word": "作業着",
+        "kana": "さぎょうぎ",
+        "romaji": "sagyōgi",
+        "id": "Pakaian kerja",
+        "en": "Workwear",
+        "ja": "作業時に着る衣服",
+        "my": "အလုပ်လုပ်စဉ် ဝတ်ဆင်သောအဝတ်",
+        "th": "ชุดทำงาน"
+      },
+      {
+        "word": "毛髪",
+        "kana": "もうはつ",
+        "romaji": "mōhatsu",
+        "id": "Rambut kepala",
+        "en": "Head hair",
+        "ja": "頭部の毛",
+        "my": "ဦးခေါင်းဆံပင်",
+        "th": "เส้นผม"
+      },
+      {
+        "word": "粘着ローラー",
+        "kana": "ねんちゃくろーらー",
+        "romaji": "nenchaku rōrā",
+        "id": "Rol perekat pembersih serat",
+        "en": "Adhesive lint roller",
+        "ja": "衣服などのほこりや毛を粘着面で取る道具",
+        "my": "အဝတ်ပေါ်မှ ဖုန်နှင့်ဆံပင်ကို ကပ်ယူဖယ်ရှားသော လိပ်တံ",
+        "th": "ลูกกลิ้งกาวเก็บฝุ่นและเส้นผม"
+      },
+      {
+        "word": "爪",
+        "kana": "つめ",
+        "romaji": "tsume",
+        "id": "Kuku",
+        "en": "Fingernail",
+        "ja": "指の先にある硬い部分",
+        "my": "လက်သည်း",
+        "th": "เล็บมือ"
+      },
+      {
+        "word": "体調",
+        "kana": "たいちょう",
+        "romaji": "taichō",
+        "id": "Kondisi kesehatan tubuh",
+        "en": "Physical condition",
+        "ja": "体の調子",
+        "my": "ကိုယ်ခန္ဓာ ကျန်းမာရေးအခြေအနေ",
+        "th": "สภาพร่างกาย"
+      },
+      {
+        "word": "発熱",
+        "kana": "はつねつ",
+        "romaji": "hatsunetsu",
+        "id": "Demam",
+        "en": "Fever",
+        "ja": "体温が通常より高くなること",
+        "my": "ဖျားနာ၍ ကိုယ်ပူခြင်း",
+        "th": "อาการมีไข้"
+      },
+      {
+        "word": "下痢",
+        "kana": "げり",
+        "romaji": "geri",
+        "id": "Diare",
+        "en": "Diarrhea",
+        "ja": "水分の多い便が出る状態",
+        "my": "ဝမ်းလျှောခြင်း",
+        "th": "อาการท้องเสีย"
+      },
+      {
+        "word": "嘔吐",
+        "kana": "おうと",
+        "romaji": "ōto",
+        "id": "Muntah",
+        "en": "Vomiting",
+        "ja": "胃の内容物を口から吐き出すこと",
+        "my": "အန်ခြင်း",
+        "th": "การอาเจียน"
+      },
+      {
+        "word": "傷口",
+        "kana": "きずぐち",
+        "romaji": "kizuguchi",
+        "id": "Bagian luka terbuka",
+        "en": "Wound opening",
+        "ja": "皮膚が傷ついて開いた部分",
+        "my": "အရေပြားပေါ်ရှိ ပွင့်နေသောဒဏ်ရာ",
+        "th": "ปากแผล"
+      },
+      {
+        "word": "冷蔵",
+        "kana": "れいぞう",
+        "romaji": "reizō",
+        "id": "Penyimpanan dingin tanpa membekukan",
+        "en": "Refrigeration",
+        "ja": "凍らせない低温で保存すること",
+        "my": "အေးခဲမသွားစေဘဲ အအေးဖြင့် သိုလှောင်ခြင်း",
+        "th": "การแช่เย็นโดยไม่ให้แข็งตัว"
+      },
+      {
+        "word": "中心温度",
+        "kana": "ちゅうしんおんど",
+        "romaji": "chūshin ondo",
+        "id": "Suhu bagian tengah makanan",
+        "en": "Core temperature",
+        "ja": "食品の中心部分の温度",
+        "my": "အစားအစာ အလယ်ပိုင်း၏ အပူချိန်",
+        "th": "อุณหภูมิแกนกลางอาหาร"
+      },
+      {
+        "word": "温度計",
+        "kana": "おんどけい",
+        "romaji": "ondokei",
+        "id": "Termometer",
+        "en": "Thermometer",
+        "ja": "温度を測る器具",
+        "my": "အပူချိန်တိုင်းကိရိယာ",
+        "th": "เครื่องวัดอุณหภูมิ"
+      },
+      {
+        "word": "封かん",
+        "kana": "ふうかん",
+        "romaji": "fūkan",
+        "id": "Penutupan kemasan",
+        "en": "Package sealing",
+        "ja": "容器や包装の口を閉じること",
+        "my": "ထုပ်ပိုးပစ္စည်း၏ အဝကို ပိတ်ခြင်း",
+        "th": "การปิดผนึกบรรจุภัณฑ์"
+      },
+      {
+        "word": "ロット番号",
+        "kana": "ろっとばんごう",
+        "romaji": "rotto bangō",
+        "id": "Nomor lot produksi",
+        "en": "Production lot number",
+        "ja": "同じまとまりで製造された製品を識別する番号",
+        "my": "တစ်သုတ်တည်းထုတ်လုပ်ထားသော ကုန်ပစ္စည်းများကို ခွဲခြားသည့် နံပါတ်",
+        "th": "หมายเลขรุ่นการผลิต"
+      }
+    ],
+    "titles": {
+      "id": "Higiene pekerja, mikroorganisme dan pengendalian produk",
+      "en": "Worker hygiene, microorganisms and product control",
+      "ja": "作業者の衛生・微生物・製品管理",
+      "my": "လုပ်သားသန့်ရှင်းရေး၊ အဏုဇီဝပိုးများနှင့် ကုန်ပစ္စည်း ထိန်းချုပ်မှု",
+      "th": "สุขอนามัยผู้ปฏิบัติงาน จุลินทรีย์ และการควบคุมผลิตภัณฑ์"
+    }
   }
 ]

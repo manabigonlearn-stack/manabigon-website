@@ -260,5 +260,267 @@
       "my": "ကုန်စည်ပို့ဆောင်ရေးနှင့် ဘေးကင်းရေး",
       "th": "การขนส่งสินค้าและความปลอดภัย"
     }
+  },
+  {
+    "title": "Dokumen angkutan, peralatan muatan dan kendaraan",
+    "cards": [
+      {
+        "word": "運行",
+        "kana": "うんこう",
+        "romaji": "unkō",
+        "id": "Pengoperasian kendaraan angkutan",
+        "en": "Vehicle operation",
+        "ja": "計画などに従って車両を走らせること",
+        "my": "အစီအစဉ်အတိုင်း ယာဉ်ပြေးဆွဲခြင်း",
+        "th": "การเดินรถ"
+      },
+      {
+        "word": "運行指示書",
+        "kana": "うんこうしじしょ",
+        "romaji": "unkō shijisho",
+        "id": "Dokumen instruksi perjalanan",
+        "en": "Trip instruction sheet",
+        "ja": "運行に関する必要な指示を記した文書",
+        "my": "ယာဉ်ပြေးဆွဲမှု ညွှန်ကြားချက်များ ရေးထားသော စာရွက်",
+        "th": "เอกสารคำสั่งเดินรถ"
+      },
+      {
+        "word": "配送伝票",
+        "kana": "はいそうでんぴょう",
+        "romaji": "haisō denpyō",
+        "id": "Dokumen pengiriman barang",
+        "en": "Delivery slip",
+        "ja": "配送する荷物などの情報を記した伝票",
+        "my": "ပို့ဆောင်မည့် ကုန်ပစ္စည်းအချက်အလက် စာရွက်",
+        "th": "ใบรายการจัดส่งสินค้า"
+      },
+      {
+        "word": "送り状",
+        "kana": "おくりじょう",
+        "romaji": "okurijō",
+        "id": "Resi atau label pengiriman",
+        "en": "Waybill",
+        "ja": "荷物の宛先や送り主などを記した書類",
+        "my": "ကုန်ပစ္စည်းလက်ခံသူနှင့် ပေးပို့သူအချက်အလက်ပါ စာရွက်",
+        "th": "ใบตราส่งสินค้า"
+      },
+      {
+        "word": "受渡し",
+        "kana": "うけわたし",
+        "romaji": "ukewatashi",
+        "id": "Serah terima barang",
+        "en": "Handing over goods",
+        "ja": "荷物を受け取り側に渡すこと",
+        "my": "ကုန်ပစ္စည်းကို လက်ခံသူထံ လွှဲပေးခြင်း",
+        "th": "การส่งมอบสินค้า"
+      },
+      {
+        "word": "検品",
+        "kana": "けんぴん",
+        "romaji": "kenpin",
+        "id": "Pemeriksaan jenis, jumlah dan kondisi barang",
+        "en": "Goods inspection",
+        "ja": "品物の種類や数量・状態などを確かめること",
+        "my": "ကုန်ပစ္စည်းအမျိုးအစား၊ အရေအတွက်နှင့် အခြေအနေ စစ်ဆေးခြင်း",
+        "th": "การตรวจชนิด จำนวน และสภาพสินค้า"
+      },
+      {
+        "word": "梱包",
+        "kana": "こんぽう",
+        "romaji": "konpō",
+        "id": "Pengemasan untuk pengiriman",
+        "en": "Packing",
+        "ja": "荷物を運送に適した状態に包むこと",
+        "my": "သယ်ယူရန် သင့်တော်အောင် ကုန်ပစ္စည်းကို ထုပ်ပိုးခြင်း",
+        "th": "การบรรจุหีบห่อ"
+      },
+      {
+        "word": "パレット",
+        "kana": "ぱれっと",
+        "romaji": "paretto",
+        "id": "Palet muatan",
+        "en": "Pallet",
+        "ja": "荷物をまとめて載せる台",
+        "my": "ကုန်ပစ္စည်းများ စုပေါင်းတင်ရန် အသုံးပြုသော စင်",
+        "th": "พาเลทวางสินค้า"
+      },
+      {
+        "word": "台車",
+        "kana": "だいしゃ",
+        "romaji": "daisha",
+        "id": "Troli pengangkut barang",
+        "en": "Hand trolley",
+        "ja": "車輪の付いた荷物運搬用の台",
+        "my": "ကုန်သယ်ရန် ဘီးတပ်လှည်း",
+        "th": "รถเข็นขนสินค้า"
+      },
+      {
+        "word": "フォークリフト",
+        "kana": "ふぉーくりふと",
+        "romaji": "fōkurifuto",
+        "id": "Forklift",
+        "en": "Forklift",
+        "ja": "フォークで荷物を持ち上げて運ぶ車両",
+        "my": "ခက်ရင်းဖြင့် ကုန်ပစ္စည်းမ၍ သယ်သော ယာဉ်",
+        "th": "รถยกสินค้า"
+      },
+      {
+        "word": "緩衝材",
+        "kana": "かんしょうざい",
+        "romaji": "kanshōzai",
+        "id": "Bahan peredam benturan",
+        "en": "Cushioning material",
+        "ja": "衝撃を和らげて荷物を守る材料",
+        "my": "ထိခိုက်မှု သက်သာစေ၍ ကုန်ပစ္စည်းကို ကာကွယ်သော ပစ္စည်း",
+        "th": "วัสดุกันกระแทก"
+      },
+      {
+        "word": "ラッシングベルト",
+        "kana": "らっしんぐべると",
+        "romaji": "rasshingu beruto",
+        "id": "Sabuk pengikat muatan",
+        "en": "Cargo lashing belt",
+        "ja": "荷物を固定するために使うベルト",
+        "my": "ကုန်ပစ္စည်းကို မရွေ့အောင် ချည်သည့် ခါးပတ်",
+        "th": "สายรัดยึดสินค้า"
+      },
+      {
+        "word": "輪止め",
+        "kana": "わどめ",
+        "romaji": "wadome",
+        "id": "Ganjal roda",
+        "en": "Wheel chock",
+        "ja": "車輪が動かないようにする器具",
+        "my": "ဘီး မရွေ့အောင် တားထားသော ကိရိယာ",
+        "th": "ลิ่มหนุนล้อ"
+      },
+      {
+        "word": "後退",
+        "kana": "こうたい",
+        "romaji": "kōtai",
+        "id": "Mundur",
+        "en": "Reversing",
+        "ja": "車両を後ろへ動かすこと",
+        "my": "ယာဉ်ကို နောက်သို့ ရွှေ့ခြင်း",
+        "th": "การถอยรถ"
+      },
+      {
+        "word": "誘導員",
+        "kana": "ゆうどういん",
+        "romaji": "yūdōin",
+        "id": "Petugas pemberi arahan",
+        "en": "Vehicle guide",
+        "ja": "車両の移動などを誘導する人",
+        "my": "ယာဉ်ရွှေ့လျားမှုကို လမ်းညွှန်ပေးသူ",
+        "th": "ผู้ให้สัญญาณนำทางรถ"
+      },
+      {
+        "word": "方向指示器",
+        "kana": "ほうこうしじき",
+        "romaji": "hōkō shijiki",
+        "id": "Lampu sein",
+        "en": "Turn signal",
+        "ja": "曲がる方向などを知らせる装置",
+        "my": "ကွေ့မည့်ဘက်ကို အချက်ပြသည့် ကိရိယာ",
+        "th": "ไฟเลี้ยว"
+      },
+      {
+        "word": "制動灯",
+        "kana": "せいどうとう",
+        "romaji": "seidōtō",
+        "id": "Lampu rem",
+        "en": "Brake light",
+        "ja": "ブレーキをかけたことを後方に知らせる灯火",
+        "my": "ဘရိတ်အုပ်ထားကြောင်း နောက်ယာဉ်ကို ပြသသည့် မီး",
+        "th": "ไฟเบรก"
+      },
+      {
+        "word": "空気圧",
+        "kana": "くうきあつ",
+        "romaji": "kūkiatsu",
+        "id": "Tekanan udara dalam ban",
+        "en": "Tyre pressure",
+        "ja": "タイヤ内部の空気の圧力",
+        "my": "တာယာအတွင်း လေဖိအား",
+        "th": "แรงดันลมยาง"
+      },
+      {
+        "word": "溝の深さ",
+        "kana": "みぞのふかさ",
+        "romaji": "mizo no fukasa",
+        "id": "Kedalaman alur tapak ban",
+        "en": "Tyre tread depth",
+        "ja": "タイヤ表面の溝の深さ",
+        "my": "တာယာမျက်နှာပြင် အမြောင်းအနက်",
+        "th": "ความลึกร่องดอกยาง"
+      },
+      {
+        "word": "燃料",
+        "kana": "ねんりょう",
+        "romaji": "nenryō",
+        "id": "Bahan bakar",
+        "en": "Fuel",
+        "ja": "エンジンなどを動かすためのエネルギー源となる物質",
+        "my": "အင်ဂျင်မောင်းနှင်ရန် သုံးသော လောင်စာ",
+        "th": "เชื้อเพลิง"
+      },
+      {
+        "word": "給油",
+        "kana": "きゅうゆ",
+        "romaji": "kyūyu",
+        "id": "Pengisian bahan bakar",
+        "en": "Refuelling",
+        "ja": "車両に燃料を補給すること",
+        "my": "ယာဉ်ထဲသို့ လောင်စာ ထပ်ဖြည့်ခြင်း",
+        "th": "การเติมเชื้อเพลิง"
+      },
+      {
+        "word": "アルコール検知器",
+        "kana": "あるこーるけんちき",
+        "romaji": "arukōru kenchiki",
+        "id": "Alat pendeteksi alkohol",
+        "en": "Alcohol detector",
+        "ja": "呼気などのアルコールを検知する器具",
+        "my": "အသက်ရှူထုတ်လေတွင် အရက်ဓာတ် ရှိမရှိ သိရှိသည့် ကိရိယာ",
+        "th": "เครื่องตรวจวัดแอลกอฮอล์"
+      },
+      {
+        "word": "疲労",
+        "kana": "ひろう",
+        "romaji": "hirō",
+        "id": "Kelelahan",
+        "en": "Fatigue",
+        "ja": "活動などによって体や心の力が低下した状態",
+        "my": "အလုပ်လုပ်ခြင်း စသည်ကြောင့် ကိုယ်စိတ် ပင်ပန်းနွမ်းနယ်ခြင်း",
+        "th": "ความเหนื่อยล้า"
+      },
+      {
+        "word": "停車",
+        "kana": "ていしゃ",
+        "romaji": "teisha",
+        "id": "Menghentikan kendaraan",
+        "en": "Stopping a vehicle",
+        "ja": "車両を止めること",
+        "my": "ယာဉ်ကို ရပ်ခြင်း",
+        "th": "การหยุดรถ"
+      },
+      {
+        "word": "運転記録計",
+        "kana": "うんてんきろくけい",
+        "romaji": "unten kirokukei",
+        "id": "Alat pencatat perjalanan kendaraan (takograf)",
+        "en": "Tachograph",
+        "ja": "走行速度や時間などを記録する機器",
+        "my": "မောင်းနှင်နှုန်းနှင့် အချိန် စသည်ကို မှတ်တမ်းတင်သည့် ကိရိယာ",
+        "th": "เครื่องบันทึกความเร็วและเวลาเดินรถ"
+      }
+    ],
+    "titles": {
+      "id": "Dokumen angkutan, peralatan muatan dan kendaraan",
+      "en": "Transport paperwork, cargo equipment and vehicle checks",
+      "ja": "運送書類・荷役用具・車両確認",
+      "my": "ကုန်သယ်ယူပို့ဆောင်ရေး စာရွက်စာတမ်း၊ ကုန်တင်ကိရိယာနှင့် ယာဉ်စစ်ဆေးမှု",
+      "th": "เอกสารขนส่ง อุปกรณ์บรรทุก และการตรวจรถ"
+    }
   }
 ]

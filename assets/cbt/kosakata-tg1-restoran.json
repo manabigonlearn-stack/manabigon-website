@@ -260,5 +260,267 @@
       "my": "ဖောက်သည်ဝန်ဆောင်မှု၊ ချက်ပြုတ်ခြင်းနှင့် သန့်ရှင်းရေး",
       "th": "การบริการ การปรุงอาหาร และสุขอนามัย"
     }
+  },
+  {
+    "title": "Pesanan, teknik memasak dan higiene pangan",
+    "cards": [
+      {
+        "word": "献立",
+        "kana": "こんだて",
+        "romaji": "kondate",
+        "id": "Susunan menu makanan",
+        "en": "Menu plan",
+        "ja": "提供する料理の組み合わせ",
+        "my": "တည်ခင်းမည့် ဟင်းလျာများ စီစဉ်ထားမှု",
+        "th": "รายการอาหารที่จัดไว้"
+      },
+      {
+        "word": "品切れ",
+        "kana": "しなぎれ",
+        "romaji": "shinagire",
+        "id": "Menu atau barang habis",
+        "en": "Out of stock",
+        "ja": "提供できる商品などがなくなること",
+        "my": "ရောင်းချနိုင်သည့် ပစ္စည်း ကုန်သွားခြင်း",
+        "th": "สินค้าหรือเมนูหมด"
+      },
+      {
+        "word": "おすすめ",
+        "kana": "おすすめ",
+        "romaji": "osusume",
+        "id": "Rekomendasi menu",
+        "en": "Recommendation",
+        "ja": "相手に選ぶことを勧めるもの",
+        "my": "ရွေးချယ်ရန် အကြံပြုသည့် ဟင်းလျာ",
+        "th": "เมนูแนะนำ"
+      },
+      {
+        "word": "追加注文",
+        "kana": "ついかちゅうもん",
+        "romaji": "tsuika chūmon",
+        "id": "Pesanan tambahan",
+        "en": "Additional order",
+        "ja": "先の注文に加えて頼むこと",
+        "my": "ယခင်မှာယူမှုအပြင် ထပ်မံမှာယူခြင်း",
+        "th": "การสั่งเพิ่ม"
+      },
+      {
+        "word": "注文確認",
+        "kana": "ちゅうもんかくにん",
+        "romaji": "chūmon kakunin",
+        "id": "Konfirmasi pesanan",
+        "en": "Order confirmation",
+        "ja": "注文内容が正しいか確かめること",
+        "my": "မှာယူထားသော အကြောင်းအရာ မှန်မမှန် စစ်ဆေးခြင်း",
+        "th": "การยืนยันรายการสั่งอาหาร"
+      },
+      {
+        "word": "伝票",
+        "kana": "でんぴょう",
+        "romaji": "denpyō",
+        "id": "Bon pesanan atau transaksi",
+        "en": "Order or transaction slip",
+        "ja": "注文や取引の内容を記した票",
+        "my": "မှာယူမှု သို့မဟုတ် ငွေပေးချေမှု မှတ်တမ်းစာရွက်",
+        "th": "ใบรายการสั่งอาหารหรือใบรายการขาย"
+      },
+      {
+        "word": "取り分け",
+        "kana": "とりわけ",
+        "romaji": "toriwake",
+        "id": "Membagi hidangan ke porsi terpisah",
+        "en": "Portioning for diners",
+        "ja": "大皿などの料理を分けて盛ること",
+        "my": "ပန်းကန်ကြီးမှ ဟင်းလျာကို ခွဲ၍ ထည့်ပေးခြင်း",
+        "th": "การแบ่งอาหารใส่จานย่อย"
+      },
+      {
+        "word": "取り皿",
+        "kana": "とりざら",
+        "romaji": "torizara",
+        "id": "Piring kecil untuk berbagi hidangan",
+        "en": "Small sharing plate",
+        "ja": "料理を取り分けるための皿",
+        "my": "ဟင်းလျာခွဲထည့်ရန် ပန်းကန်ငယ်",
+        "th": "จานแบ่งอาหาร"
+      },
+      {
+        "word": "箸",
+        "kana": "はし",
+        "romaji": "hashi",
+        "id": "Sumpit",
+        "en": "Chopsticks",
+        "ja": "食べ物をつまむための二本の棒",
+        "my": "အစာစားရန် တူတစ်စုံ",
+        "th": "ตะเกียบ"
+      },
+      {
+        "word": "トレー",
+        "kana": "とれー",
+        "romaji": "torē",
+        "id": "Baki saji",
+        "en": "Serving tray",
+        "ja": "料理や食器などを載せて運ぶ盆",
+        "my": "ဟင်းလျာနှင့် ပန်းကန်များ တင်၍ သယ်ရန် ဗန်း",
+        "th": "ถาดเสิร์ฟ"
+      },
+      {
+        "word": "包丁",
+        "kana": "ほうちょう",
+        "romaji": "hōchō",
+        "id": "Pisau dapur",
+        "en": "Kitchen knife",
+        "ja": "食材を切る調理用の刃物",
+        "my": "အစားအစာ ဖြတ်တောက်ရာတွင် သုံးသော မီးဖိုချောင်သုံး ဓား",
+        "th": "มีดทำครัว"
+      },
+      {
+        "word": "まな板",
+        "kana": "まないた",
+        "romaji": "manaita",
+        "id": "Talenan",
+        "en": "Cutting board",
+        "ja": "食材を切るときに使う板",
+        "my": "အစားအစာ ဖြတ်တောက်ရန် စဉ်းတီတုံး",
+        "th": "เขียง"
+      },
+      {
+        "word": "計量カップ",
+        "kana": "けいりょうかっぷ",
+        "romaji": "keiryō kappu",
+        "id": "Gelas takar",
+        "en": "Measuring cup",
+        "ja": "材料の体積を測る容器",
+        "my": "ပါဝင်ပစ္စည်း၏ ထုထည် တိုင်းရန် ခွက်",
+        "th": "ถ้วยตวง"
+      },
+      {
+        "word": "煮る",
+        "kana": "にる",
+        "romaji": "niru",
+        "id": "Memasak dalam cairan",
+        "en": "Simmer or boil",
+        "ja": "食材を水や煮汁などの中で加熱すること",
+        "my": "အစားအစာကို ရေ သို့မဟုတ် အရည်ထဲ အပူပေးချက်ခြင်း",
+        "th": "การต้มหรือเคี่ยว"
+      },
+      {
+        "word": "焼く",
+        "kana": "やく",
+        "romaji": "yaku",
+        "id": "Memanggang atau memasak dengan panas kering",
+        "en": "Grill or bake",
+        "ja": "直接の熱やオーブンなどで加熱すること",
+        "my": "အပူတိုက်ရိုက် သို့မဟုတ် မီးဖိုဖြင့် ဖုတ်ကင်ခြင်း",
+        "th": "การย่างหรืออบ"
+      },
+      {
+        "word": "蒸す",
+        "kana": "むす",
+        "romaji": "musu",
+        "id": "Mengukus",
+        "en": "Steam cooking",
+        "ja": "水蒸気で食材を加熱すること",
+        "my": "ရေနွေးငွေ့ဖြင့် အစားအစာ ချက်ခြင်း",
+        "th": "การนึ่ง"
+      },
+      {
+        "word": "揚げる",
+        "kana": "あげる",
+        "romaji": "ageru",
+        "id": "Menggoreng dalam minyak panas",
+        "en": "Deep-fry",
+        "ja": "熱した油の中で食材を加熱すること",
+        "my": "ဆီပူထဲတွင် အစားအစာ ကြော်ခြင်း",
+        "th": "การทอดในน้ำมันร้อน"
+      },
+      {
+        "word": "炒める",
+        "kana": "いためる",
+        "romaji": "itameru",
+        "id": "Menumis",
+        "en": "Stir-fry",
+        "ja": "少量の油などを使い食材を動かしながら加熱すること",
+        "my": "ဆီအနည်းငယ်သုံး၍ အစားအစာ မွှေကြော်ခြင်း",
+        "th": "การผัด"
+      },
+      {
+        "word": "調味料",
+        "kana": "ちょうみりょう",
+        "romaji": "chōmiryō",
+        "id": "Bumbu penyedap",
+        "en": "Seasoning",
+        "ja": "料理の味を整えるための材料",
+        "my": "ဟင်းလျာအရသာ ညှိရန် သုံးသော ဟင်းခတ်ပစ္စည်း",
+        "th": "เครื่องปรุงรส"
+      },
+      {
+        "word": "アレルゲン",
+        "kana": "あれるげん",
+        "romaji": "arerugen",
+        "id": "Alergen",
+        "en": "Allergen",
+        "ja": "アレルギー反応を引き起こす物質",
+        "my": "ဓာတ်မတည့်မှု ဖြစ်စေသော ပစ္စည်း",
+        "th": "สารก่อภูมิแพ้"
+      },
+      {
+        "word": "温度計",
+        "kana": "おんどけい",
+        "romaji": "ondokei",
+        "id": "Termometer",
+        "en": "Thermometer",
+        "ja": "温度を測定する器具",
+        "my": "အပူချိန်တိုင်းကိရိယာ",
+        "th": "เครื่องวัดอุณหภูมิ"
+      },
+      {
+        "word": "中心温度",
+        "kana": "ちゅうしんおんど",
+        "romaji": "chūshin ondo",
+        "id": "Suhu inti makanan",
+        "en": "Food core temperature",
+        "ja": "食品の中心部分の温度",
+        "my": "အစားအစာ အလယ်ပိုင်း၏ အပူချိန်",
+        "th": "อุณหภูมิแกนกลางอาหาร"
+      },
+      {
+        "word": "賞味期限",
+        "kana": "しょうみきげん",
+        "romaji": "shōmi kigen",
+        "id": "Batas mutu terbaik (kemasan belum dibuka, penyimpanan sesuai label)",
+        "en": "Best-before date (unopened and stored as directed)",
+        "ja": "未開封で表示どおりに保存したとき品質を十分保てる期限",
+        "my": "အထုပ်မဖွင့်ဘဲ သတ်မှတ်အတိုင်း သိုလှောင်ထားလျှင် အရည်အသွေးကောင်း ထိန်းနိုင်သည့် နောက်ဆုံးရက်",
+        "th": "วันที่คงคุณภาพได้ดีเมื่อยังไม่เปิดและเก็บตามฉลาก"
+      },
+      {
+        "word": "消費期限",
+        "kana": "しょうひきげん",
+        "romaji": "shōhi kigen",
+        "id": "Batas aman konsumsi (kemasan belum dibuka, penyimpanan sesuai label)",
+        "en": "Use-by date (unopened and stored as directed)",
+        "ja": "未開封で表示どおりに保存したとき安全に食べられる期限",
+        "my": "အထုပ်မဖွင့်ဘဲ သတ်မှတ်အတိုင်း သိုလှောင်ထားလျှင် ဘေးကင်းစွာ စားနိုင်သည့် နောက်ဆုံးရက်",
+        "th": "วันที่บริโภคได้อย่างปลอดภัยเมื่อยังไม่เปิดและเก็บตามฉลาก"
+      },
+      {
+        "word": "食器洗浄機",
+        "kana": "しょっきせんじょうき",
+        "romaji": "shokki senjōki",
+        "id": "Mesin pencuci peralatan makan",
+        "en": "Dishwasher",
+        "ja": "食器を洗浄する機械",
+        "my": "ပန်းကန်ခွက်ယောက် ဆေးကြောသည့်စက်",
+        "th": "เครื่องล้างจาน"
+      }
+    ],
+    "titles": {
+      "id": "Pesanan, teknik memasak dan higiene pangan",
+      "en": "Orders, cooking methods and food hygiene",
+      "ja": "注文・調理方法・食品衛生",
+      "my": "မှာယူမှု၊ ချက်ပြုတ်နည်းနှင့် အစားအစာသန့်ရှင်းရေး",
+      "th": "การรับรายการอาหาร วิธีปรุง และสุขอนามัยอาหาร"
+    }
   }
 ]
