@@ -522,5 +522,267 @@
       "my": "ငါးဖမ်းလုပ်ငန်းနှင့် အစာကျွေးသည့် သို့မဟုတ် မကျွေးသည့် မွေးမြူရေး",
       "th": "การทำประมงและการเพาะเลี้ยงแบบให้อาหารหรือไม่ให้อาหาร"
     }
+  },
+  {
+    "title": "Alat tangkap, kapal dan pertumbuhan budidaya",
+    "cards": [
+      {
+        "word": "定置網",
+        "kana": "ていちあみ",
+        "romaji": "teichiami",
+        "id": "Jaring tetap di lokasi penangkapan",
+        "en": "Set net",
+        "ja": "一定の場所に設置する漁網",
+        "my": "သတ်မှတ်နေရာတွင် တပ်ဆင်ထားသော ငါးဖမ်းပိုက်",
+        "th": "อวนประจำที่"
+      },
+      {
+        "word": "底びき網",
+        "kana": "そこびきあみ",
+        "romaji": "sokobikiami",
+        "id": "Jaring pukat tarik dasar",
+        "en": "Bottom trawl net",
+        "ja": "海底付近を引いて漁獲する網",
+        "my": "ပင်လယ်ကြမ်းပြင်အနီးတွင် ဆွဲယူ၍ ငါးဖမ်းသောပိုက်",
+        "th": "อวนลากหน้าดิน"
+      },
+      {
+        "word": "刺し網",
+        "kana": "さしあみ",
+        "romaji": "sashiami",
+        "id": "Jaring insang",
+        "en": "Gillnet",
+        "ja": "魚が網目にかかる仕組みの漁網",
+        "my": "ငါးများ ပိုက်ကွက်တွင် ငြိမိစေသော ငါးဖမ်းပိုက်",
+        "th": "อวนติดตา"
+      },
+      {
+        "word": "まき網",
+        "kana": "まきあみ",
+        "romaji": "makiami",
+        "id": "Jaring lingkar",
+        "en": "Surrounding net",
+        "ja": "魚群を取り囲んで漁獲する網",
+        "my": "ငါးအုပ်ကို ဝိုင်းပတ်ဖမ်းသောပိုက်",
+        "th": "อวนล้อมจับ"
+      },
+      {
+        "word": "延縄",
+        "kana": "はえなわ",
+        "romaji": "haenawa",
+        "id": "Rawai atau tali pancing panjang",
+        "en": "Longline",
+        "ja": "長い幹縄に複数の釣り針を付ける漁具",
+        "my": "ပင်မကြိုးရှည်တွင် ငါးမျှားချိတ်များ တပ်ထားသော ငါးဖမ်းကိရိယာ",
+        "th": "เบ็ดราว"
+      },
+      {
+        "word": "魚群",
+        "kana": "ぎょぐん",
+        "romaji": "gyogun",
+        "id": "Kawanan ikan",
+        "en": "School of fish",
+        "ja": "集まって泳ぐ魚の群れ",
+        "my": "အုပ်စုလိုက် ကူးခတ်သော ငါးအုပ်",
+        "th": "ฝูงปลา"
+      },
+      {
+        "word": "魚群探知機",
+        "kana": "ぎょぐんたんちき",
+        "romaji": "gyogun tanchiki",
+        "id": "Alat pendeteksi kawanan ikan",
+        "en": "Fish finder",
+        "ja": "水中の魚群などを探知する機器",
+        "my": "ရေအောက် ငါးအုပ်ကို ရှာဖွေသည့် စက်",
+        "th": "เครื่องหาฝูงปลา"
+      },
+      {
+        "word": "甲板",
+        "kana": "かんぱん",
+        "romaji": "kanpan",
+        "id": "Geladak kapal",
+        "en": "Deck of a vessel",
+        "ja": "船体の上部などにある床状の部分",
+        "my": "သင်္ဘော၏ ကြမ်းပြင်ပုံစံ ကုန်းပတ်",
+        "th": "ดาดฟ้าเรือ"
+      },
+      {
+        "word": "船首",
+        "kana": "せんしゅ",
+        "romaji": "senshu",
+        "id": "Haluan kapal",
+        "en": "Bow of a vessel",
+        "ja": "船の前端部分",
+        "my": "သင်္ဘော၏ ရှေ့ဦးပိုင်း",
+        "th": "หัวเรือ"
+      },
+      {
+        "word": "船尾",
+        "kana": "せんび",
+        "romaji": "senbi",
+        "id": "Buritan kapal",
+        "en": "Stern of a vessel",
+        "ja": "船の後端部分",
+        "my": "သင်္ဘော၏ နောက်မြီးပိုင်း",
+        "th": "ท้ายเรือ"
+      },
+      {
+        "word": "横揺れ",
+        "kana": "よこゆれ",
+        "romaji": "yokoyure",
+        "id": "Gerakan oleng kapal ke kiri dan kanan",
+        "en": "Vessel rolling",
+        "ja": "船が左右に傾きながら揺れること",
+        "my": "သင်္ဘော ဘယ်ညာ စောင်း၍ လှုပ်ခါခြင်း",
+        "th": "การโคลงของเรือไปทางซ้ายและขวา"
+      },
+      {
+        "word": "波高",
+        "kana": "はこう",
+        "romaji": "hakō",
+        "id": "Tinggi gelombang",
+        "en": "Wave height",
+        "ja": "波の谷から山までの高さ",
+        "my": "လှိုင်းချိုင့်မှ လှိုင်းထိပ်အထိ အမြင့်",
+        "th": "ความสูงคลื่นจากท้องคลื่นถึงยอดคลื่น"
+      },
+      {
+        "word": "魚箱",
+        "kana": "うおばこ",
+        "romaji": "uobako",
+        "id": "Peti penyimpanan ikan",
+        "en": "Fish box",
+        "ja": "魚を入れて運ぶための箱",
+        "my": "ငါးထည့်၍ သယ်ယူရန် အသုံးပြုသော သေတ္တာ",
+        "th": "ลังใส่ปลา"
+      },
+      {
+        "word": "操舵",
+        "kana": "そうだ",
+        "romaji": "sōda",
+        "id": "Pengendalian arah kapal",
+        "en": "Steering a vessel",
+        "ja": "船の進む方向を操作すること",
+        "my": "သင်္ဘော သွားမည့်ဦးတည်ချက်ကို ထိန်းချုပ်ခြင်း",
+        "th": "การควบคุมทิศทางเดินเรือ"
+      },
+      {
+        "word": "親魚",
+        "kana": "しんぎょ",
+        "romaji": "shingyo",
+        "id": "Ikan induk untuk pembenihan",
+        "en": "Broodstock fish",
+        "ja": "種苗を生産するための親となる魚",
+        "my": "မျိုးငါးထုတ်လုပ်ရန် အသုံးပြုသော မိဘငါး",
+        "th": "พ่อแม่พันธุ์ปลา"
+      },
+      {
+        "word": "ふ化",
+        "kana": "ふか",
+        "romaji": "fuka",
+        "id": "Penetasan telur",
+        "en": "Hatching",
+        "ja": "卵から幼生や稚魚などが出ること",
+        "my": "ဥမှ သားလောင်း သို့မဟုတ် ငါးသားပေါက် ထွက်လာခြင်း",
+        "th": "การฟักออกจากไข่"
+      },
+      {
+        "word": "仔魚",
+        "kana": "しぎょ",
+        "romaji": "shigyo",
+        "id": "Larva ikan",
+        "en": "Fish larva",
+        "ja": "ふ化後の発育初期の魚",
+        "my": "ဥမှပေါက်ပြီး အစောပိုင်းအဆင့်ရှိ ငါးသားလောင်း",
+        "th": "ลูกปลาระยะตัวอ่อนหลังฟัก"
+      },
+      {
+        "word": "育成",
+        "kana": "いくせい",
+        "romaji": "ikusei",
+        "id": "Pemeliharaan hingga tumbuh",
+        "en": "Grow-out or rearing",
+        "ja": "魚介類などを成長させること",
+        "my": "ငါးနှင့် ရေသတ္တဝါများ ကြီးထွားလာစေရန် မွေးမြူခြင်း",
+        "th": "การเลี้ยงให้สัตว์น้ำเจริญเติบโต"
+      },
+      {
+        "word": "間引き",
+        "kana": "まびき",
+        "romaji": "mabiki",
+        "id": "Penjarangan jumlah hewan budidaya",
+        "en": "Thinning aquaculture stock",
+        "ja": "育成中の個体数を減らして密度を調整すること",
+        "my": "မွေးမြူနေသော အကောင်ရေကို လျှော့၍ သိပ်သည်းမှုညှိခြင်း",
+        "th": "การลดจำนวนสัตว์น้ำเพื่อปรับความหนาแน่น"
+      },
+      {
+        "word": "成長率",
+        "kana": "せいちょうりつ",
+        "romaji": "seichōritsu",
+        "id": "Laju pertumbuhan",
+        "en": "Growth rate",
+        "ja": "一定期間にどの程度成長したかを表す割合",
+        "my": "သတ်မှတ်ကာလအတွင်း ကြီးထွားမှုနှုန်း",
+        "th": "อัตราการเจริญเติบโต"
+      },
+      {
+        "word": "目詰まり",
+        "kana": "めづまり",
+        "romaji": "mezumari",
+        "id": "Penyumbatan mata jaring atau saringan",
+        "en": "Mesh clogging",
+        "ja": "網やフィルターの穴が詰まること",
+        "my": "ပိုက်ကွက် သို့မဟုတ် စစ်ကိရိယာ အပေါက်များ ပိတ်ဆို့ခြင်း",
+        "th": "การอุดตันของตาข่ายหรือตัวกรอง"
+      },
+      {
+        "word": "底質",
+        "kana": "ていしつ",
+        "romaji": "teishitsu",
+        "id": "Sifat sedimen dasar perairan",
+        "en": "Bottom sediment characteristics",
+        "ja": "水域の底の泥や砂などの性質",
+        "my": "ရေပြင်အောက်ခြေ နုန်းမြေနှင့် သဲတို့၏ ဂုဏ်သတ္တိ",
+        "th": "ลักษณะตะกอนพื้นท้องน้ำ"
+      },
+      {
+        "word": "ろ過",
+        "kana": "ろか",
+        "romaji": "roka",
+        "id": "Penyaringan air",
+        "en": "Filtration",
+        "ja": "水などから不純物を取り除くためにこすこと",
+        "my": "ရေမှ အညစ်အကြေးများကို စစ်ထုတ်ခြင်း",
+        "th": "การกรองน้ำเพื่อแยกสิ่งเจือปน"
+      },
+      {
+        "word": "酸欠",
+        "kana": "さんけつ",
+        "romaji": "sanketsu",
+        "id": "Kekurangan oksigen",
+        "en": "Oxygen deficiency",
+        "ja": "必要な酸素が不足している状態",
+        "my": "လိုအပ်သော အောက်ဆီဂျင် မလုံလောက်သည့် အခြေအနေ",
+        "th": "ภาวะขาดออกซิเจน"
+      },
+      {
+        "word": "貝毒",
+        "kana": "かいどく",
+        "romaji": "kaidoku",
+        "id": "Toksin yang terkumpul pada kerang",
+        "en": "Shellfish toxins",
+        "ja": "貝類に蓄積する毒性物質",
+        "my": "ခရု ကမာစသည့် အခွံပါရေသတ္တဝါတွင် စုဝေးသော အဆိပ်ဓာတ်",
+        "th": "สารพิษที่สะสมในหอย"
+      }
+    ],
+    "titles": {
+      "id": "Alat tangkap, kapal dan pertumbuhan budidaya",
+      "en": "Fishing gear, vessels and aquaculture growth",
+      "ja": "漁具・船舶・養殖の生育",
+      "my": "ငါးဖမ်းကိရိယာ၊ သင်္ဘောနှင့် မွေးမြူသတ္တဝါကြီးထွားမှု",
+      "th": "เครื่องมือประมง เรือ และการเติบโตของสัตว์น้ำ"
+    }
   }
 ]

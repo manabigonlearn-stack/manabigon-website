@@ -522,5 +522,267 @@
       "my": "အဖွဲ့ကြီးကြပ်မှု၊ ဘေးကင်းရေးနှင့် ဆောက်လုပ်ရေးစီမံခြင်း",
       "th": "การควบคุมทีม ความปลอดภัย และการจัดการโครงการ"
     }
+  },
+  {
+    "title": "Pengawasan pekerja, biaya, mutu dan keselamatan proyek",
+    "cards": [
+      {
+        "word": "作業指揮",
+        "kana": "さぎょうしき",
+        "romaji": "sagyō shiki",
+        "id": "Pengarahan pelaksanaan pekerjaan",
+        "en": "Work direction",
+        "ja": "作業者に指示して作業を進めること",
+        "my": "လုပ်သားများကို ညွှန်ကြား၍ အလုပ်ဆောင်ရွက်စေခြင်း",
+        "th": "การอำนวยการและสั่งการงาน"
+      },
+      {
+        "word": "現場代理人",
+        "kana": "げんばだいりにん",
+        "romaji": "genba dairinin",
+        "id": "Wakil kontraktor di lokasi proyek",
+        "en": "Contractor's site representative",
+        "ja": "請負者に代わり現場の業務を担当する人",
+        "my": "ကန်ထရိုက်တာကိုယ်စား လုပ်ငန်းခွင်တာဝန်ကို ဆောင်ရွက်သူ",
+        "th": "ผู้แทนผู้รับเหมา ณ สถานที่ก่อสร้าง"
+      },
+      {
+        "word": "安全衛生責任者",
+        "kana": "あんぜんえいせいせきにんしゃ",
+        "romaji": "anzen eisei sekininsha",
+        "id": "Penanggung jawab keselamatan dan kesehatan kerja",
+        "en": "Safety and health supervisor",
+        "ja": "安全衛生に関する連絡や責任を担う人",
+        "my": "လုပ်ငန်းဘေးကင်းရေးနှင့် ကျန်းမာရေးဆိုင်ရာ ဆက်သွယ်မှု တာဝန်ယူသူ",
+        "th": "ผู้รับผิดชอบด้านความปลอดภัยและอาชีวอนามัย"
+      },
+      {
+        "word": "作業主任者",
+        "kana": "さぎょうしゅにんしゃ",
+        "romaji": "sagyō shuninsha",
+        "id": "Pengawas pekerjaan tertentu",
+        "en": "Designated work supervisor",
+        "ja": "特定の作業で作業者を指揮し安全などを管理する者",
+        "my": "သတ်မှတ်လုပ်ငန်းတွင် လုပ်သားများကို ညွှန်ကြား၍ ဘေးကင်းရေး စီမံသူ",
+        "th": "หัวหน้าควบคุมงานเฉพาะประเภทและความปลอดภัย"
+      },
+      {
+        "word": "指導方法",
+        "kana": "しどうほうほう",
+        "romaji": "shidō hōhō",
+        "id": "Metode membimbing pekerja",
+        "en": "Worker instruction method",
+        "ja": "作業者に知識や技能を教える方法",
+        "my": "လုပ်သားများအား အသိပညာနှင့် ကျွမ်းကျင်မှု သင်ပေးသည့် နည်းလမ်း",
+        "th": "วิธีการสอนและแนะนำผู้ปฏิบัติงาน"
+      },
+      {
+        "word": "力量確認",
+        "kana": "りきりょうかくにん",
+        "romaji": "rikiryō kakunin",
+        "id": "Penilaian kemampuan pekerja",
+        "en": "Competency verification",
+        "ja": "作業者が必要な知識や技能を持つか確認すること",
+        "my": "လိုအပ်သော အသိပညာနှင့် ကျွမ်းကျင်မှုရှိမရှိ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบความรู้และทักษะที่จำเป็นของผู้ปฏิบัติงาน"
+      },
+      {
+        "word": "作業負荷",
+        "kana": "さぎょうふか",
+        "romaji": "sagyō fuka",
+        "id": "Beban kerja",
+        "en": "Workload",
+        "ja": "作業によって人や設備にかかる負担",
+        "my": "အလုပ်ကြောင့် လူ သို့မဟုတ် စက်ပစ္စည်းပေါ် သက်ရောက်သော ဝန်",
+        "th": "ภาระที่เกิดจากงานต่อคนหรืออุปกรณ์"
+      },
+      {
+        "word": "作業効率",
+        "kana": "さぎょうこうりつ",
+        "romaji": "sagyō kōritsu",
+        "id": "Efisiensi kerja",
+        "en": "Work efficiency",
+        "ja": "投入した時間や資源に対する作業成果の程度",
+        "my": "အသုံးပြုသည့် အချိန်နှင့် အရင်းအမြစ်အပေါ် အလုပ်ရလဒ်အဆင့်",
+        "th": "ประสิทธิภาพผลลัพธ์งานเทียบกับเวลาและทรัพยากร"
+      },
+      {
+        "word": "工程遅延",
+        "kana": "こうていちえん",
+        "romaji": "kōtei chien",
+        "id": "Keterlambatan tahapan pekerjaan",
+        "en": "Schedule delay",
+        "ja": "工程が予定より遅れること",
+        "my": "လုပ်ငန်းအဆင့်သည် အစီအစဉ်ထက် နောက်ကျခြင်း",
+        "th": "ความล่าช้าของขั้นตอนงาน"
+      },
+      {
+        "word": "工期",
+        "kana": "こうき",
+        "romaji": "kōki",
+        "id": "Jangka waktu pelaksanaan konstruksi",
+        "en": "Construction period",
+        "ja": "工事の開始から完成までの期間",
+        "my": "ဆောက်လုပ်ရေး စတင်ချိန်မှ ပြီးစီးချိန်အထိ ကာလ",
+        "th": "ระยะเวลาตั้งแต่เริ่มจนงานก่อสร้างเสร็จ"
+      },
+      {
+        "word": "作業実績",
+        "kana": "さぎょうじっせき",
+        "romaji": "sagyō jisseki",
+        "id": "Realisasi hasil pekerjaan",
+        "en": "Actual work performance",
+        "ja": "実際に行った作業の成果や実績",
+        "my": "အမှန်တကယ် ဆောင်ရွက်ခဲ့သော အလုပ်ရလဒ်",
+        "th": "ผลงานหรือผลการดำเนินงานจริง"
+      },
+      {
+        "word": "工事数量",
+        "kana": "こうじすうりょう",
+        "romaji": "kōji sūryō",
+        "id": "Kuantitas pekerjaan konstruksi",
+        "en": "Construction work quantity",
+        "ja": "工事の対象や作業量を数量で表したもの",
+        "my": "ဆောက်လုပ်ရေး၏ လုပ်ငန်းပမာဏကို ကိန်းဂဏန်းဖြင့် ဖော်ပြခြင်း",
+        "th": "ปริมาณงานก่อสร้างที่แสดงเป็นตัวเลข"
+      },
+      {
+        "word": "材料費",
+        "kana": "ざいりょうひ",
+        "romaji": "zairyōhi",
+        "id": "Biaya material",
+        "en": "Material cost",
+        "ja": "工事で使う材料にかかる費用",
+        "my": "ဆောက်လုပ်ရေးတွင် သုံးသော ကုန်ကြမ်းကုန်ကျစရိတ်",
+        "th": "ต้นทุนวัสดุของงานก่อสร้าง"
+      },
+      {
+        "word": "労務費",
+        "kana": "ろうむひ",
+        "romaji": "rōmuhi",
+        "id": "Biaya tenaga kerja",
+        "en": "Labor cost",
+        "ja": "作業者の労働にかかる費用",
+        "my": "လုပ်သား၏ လုပ်အားအတွက် ကုန်ကျစရိတ်",
+        "th": "ต้นทุนแรงงาน"
+      },
+      {
+        "word": "機械経費",
+        "kana": "きかいけいひ",
+        "romaji": "kikai keihi",
+        "id": "Biaya penggunaan mesin",
+        "en": "Machinery expenses",
+        "ja": "工事に使う機械にかかる経費",
+        "my": "ဆောက်လုပ်ရေး သုံးစက်ပစ္စည်းအတွက် ကုန်ကျစရိတ်",
+        "th": "ค่าใช้จ่ายเครื่องจักรที่ใช้ในงานก่อสร้าง"
+      },
+      {
+        "word": "検査基準",
+        "kana": "けんさきじゅん",
+        "romaji": "kensa kijun",
+        "id": "Kriteria inspeksi",
+        "en": "Inspection criteria",
+        "ja": "検査で適否を判断するための基準",
+        "my": "စစ်ဆေးရာတွင် သင့်မသင့် ဆုံးဖြတ်သည့် စံနှုန်း",
+        "th": "เกณฑ์ตัดสินผลการตรวจสอบ"
+      },
+      {
+        "word": "品質記録",
+        "kana": "ひんしつきろく",
+        "romaji": "hinshitsu kiroku",
+        "id": "Rekaman pengendalian mutu",
+        "en": "Quality records",
+        "ja": "品質に関する検査結果などの記録",
+        "my": "အရည်အသွေးဆိုင်ရာ စစ်ဆေးမှုရလဒ် မှတ်တမ်းများ",
+        "th": "บันทึกผลการตรวจและข้อมูลคุณภาพ"
+      },
+      {
+        "word": "施工誤差",
+        "kana": "せこうごさ",
+        "romaji": "sekō gosa",
+        "id": "Deviasi pelaksanaan konstruksi",
+        "en": "Construction deviation",
+        "ja": "実際に施工した寸法や位置などと設計値との差",
+        "my": "အမှန်တကယ် ဆောက်လုပ်ထားသော အရွယ်အစား သို့မဟုတ် နေရာနှင့် ဒီဇိုင်းတန်ဖိုးကွာခြားချက်",
+        "th": "ความคลาดเคลื่อนระหว่างค่าจริงกับค่าตามแบบ"
+      },
+      {
+        "word": "材料受入検査",
+        "kana": "ざいりょううけいれけんさ",
+        "romaji": "zairyō ukeire kensa",
+        "id": "Inspeksi penerimaan material",
+        "en": "Incoming material inspection",
+        "ja": "搬入された材料が要求条件に適合するか確かめる検査",
+        "my": "ရောက်ရှိလာသော ကုန်ကြမ်းသည် လိုအပ်ချက်နှင့် ကိုက်ညီမညီ စစ်ဆေးခြင်း",
+        "th": "การตรวจรับวัสดุให้ตรงตามข้อกำหนด"
+      },
+      {
+        "word": "完成検査",
+        "kana": "かんせいけんさ",
+        "romaji": "kansei kensa",
+        "id": "Inspeksi penyelesaian proyek",
+        "en": "Completion inspection",
+        "ja": "完成した工事が要求を満たすか確認する検査",
+        "my": "ပြီးစီးသော ဆောက်လုပ်ရေးသည် လိုအပ်ချက်များနှင့် ကိုက်ညီမညီ စစ်ဆေးခြင်း",
+        "th": "การตรวจงานก่อสร้างเมื่อเสร็จสมบูรณ์"
+      },
+      {
+        "word": "安全巡視",
+        "kana": "あんぜんじゅんし",
+        "romaji": "anzen junshi",
+        "id": "Inspeksi keliling keselamatan",
+        "en": "Safety patrol",
+        "ja": "現場を巡回して安全上の問題などを確認すること",
+        "my": "လုပ်ငန်းခွင်လှည့်လည်၍ ဘေးကင်းရေးပြဿနာများ စစ်ဆေးခြင်း",
+        "th": "การเดินตรวจความปลอดภัยรอบพื้นที่งาน"
+      },
+      {
+        "word": "作業中止",
+        "kana": "さぎょうちゅうし",
+        "romaji": "sagyō chūshi",
+        "id": "Penghentian pekerjaan",
+        "en": "Work suspension",
+        "ja": "実施している作業を取りやめること",
+        "my": "ဆောင်ရွက်နေသော အလုပ်ကို ရပ်ဆိုင်းခြင်း",
+        "th": "การหยุดงานที่กำลังดำเนินอยู่"
+      },
+      {
+        "word": "緊急連絡網",
+        "kana": "きんきゅうれんらくもう",
+        "romaji": "kinkyū renrakumō",
+        "id": "Jaringan kontak darurat",
+        "en": "Emergency contact network",
+        "ja": "緊急時に関係者へ連絡するための仕組み",
+        "my": "အရေးပေါ်အခါ သက်ဆိုင်သူများထံ ဆက်သွယ်နိုင်ရန် စနစ်",
+        "th": "เครือข่ายติดต่อในกรณีฉุกเฉิน"
+      },
+      {
+        "word": "再発防止",
+        "kana": "さいはつぼうし",
+        "romaji": "saihatsu bōshi",
+        "id": "Pencegahan masalah berulang",
+        "en": "Recurrence prevention",
+        "ja": "同じ事故や不具合が再び起きないようにすること",
+        "my": "တူညီသော မတော်တဆမှု သို့မဟုတ် ပြဿနာ ထပ်မဖြစ်စေရန် ကာကွယ်ခြင်း",
+        "th": "การป้องกันอุบัติเหตุหรือข้อบกพร่องเดิมเกิดซ้ำ"
+      },
+      {
+        "word": "振り返り",
+        "kana": "ふりかえり",
+        "romaji": "furikaeri",
+        "id": "Evaluasi setelah pelaksanaan kerja",
+        "en": "Post-work review",
+        "ja": "実施した作業を見直し次に生かすこと",
+        "my": "လုပ်ဆောင်ခဲ့သော အလုပ်ကို ပြန်လည်သုံးသပ်၍ နောက်အလုပ်တွင် အသုံးချခြင်း",
+        "th": "การทบทวนงานที่ทำเพื่อนำบทเรียนไปใช้ครั้งต่อไป"
+      }
+    ],
+    "titles": {
+      "id": "Pengawasan pekerja, biaya, mutu dan keselamatan proyek",
+      "en": "Worker supervision, cost, quality and site safety",
+      "ja": "作業指揮・原価・品質・安全管理",
+      "my": "လုပ်သားကြီးကြပ်မှု၊ ကုန်ကျစရိတ်၊ အရည်အသွေးနှင့် ဘေးကင်းရေး",
+      "th": "การกำกับงาน ต้นทุน คุณภาพ และความปลอดภัย"
+    }
   }
 ]

@@ -522,5 +522,267 @@
       "my": "ငါးဖမ်းနှင့် အစာကျွေး/မကျွေး မွေးမြူရေး (သီးခြားကဏ္ဍနှစ်ခု)",
       "th": "ประมงจับและเพาะเลี้ยงแบบให้อาหาร/ไม่ให้อาหาร (สองสาขาแยกกัน)"
     }
+  },
+  {
+    "title": "Pengelolaan tangkapan, produktivitas budidaya dan mutu",
+    "cards": [
+      {
+        "word": "資源評価",
+        "kana": "しげんひょうか",
+        "romaji": "shigen hyōka",
+        "id": "Penilaian kondisi stok sumber daya perikanan",
+        "en": "Fishery stock assessment",
+        "ja": "水産資源の量や状態を推定して評価すること",
+        "my": "ရေသတ္တဝါအရင်းအမြစ် ပမာဏနှင့် အခြေအနေကို ခန့်မှန်းအကဲဖြတ်ခြင်း",
+        "th": "การประเมินปริมาณและสภาพทรัพยากรประมง"
+      },
+      {
+        "word": "単位努力量当たり漁獲量",
+        "kana": "たんいどりょくりょうあたりぎょかくりょう",
+        "romaji": "tan'i doryokuryō atari gyokakuryō",
+        "id": "Hasil tangkapan per satuan upaya (CPUE)",
+        "en": "Catch per unit effort (CPUE)",
+        "ja": "漁獲量を一定の漁獲努力量で割った指標",
+        "my": "ငါးဖမ်းရရှိပမာဏကို ဖမ်းဆီးအားထုတ်မှု ယူနစ်ဖြင့် စားထားသည့် ညွှန်းကိန်း",
+        "th": "ปริมาณสัตว์น้ำที่จับได้ต่อหน่วยความพยายามทำประมง"
+      },
+      {
+        "word": "漁獲規制",
+        "kana": "ぎょかくきせい",
+        "romaji": "gyokaku kisei",
+        "id": "Pembatasan kegiatan penangkapan ikan",
+        "en": "Catch restrictions",
+        "ja": "漁獲の方法や量などに設けられる制限",
+        "my": "ငါးဖမ်းနည်း သို့မဟုတ် ပမာဏအပေါ် ချမှတ်ထားသော ကန့်သတ်ချက်များ",
+        "th": "ข้อจำกัดเกี่ยวกับวิธีหรือปริมาณการจับสัตว์น้ำ"
+      },
+      {
+        "word": "漁期",
+        "kana": "ぎょき",
+        "romaji": "gyoki",
+        "id": "Musim penangkapan ikan",
+        "en": "Fishing season",
+        "ja": "特定の漁を行う時期",
+        "my": "သတ်မှတ်ထားသော ငါးဖမ်းလုပ်ငန်း ဆောင်ရွက်သည့် ရာသီ",
+        "th": "ฤดูทำประมงสำหรับสัตว์น้ำหรือวิธีจับชนิดหนึ่ง"
+      },
+      {
+        "word": "天候判断",
+        "kana": "てんこうはんだん",
+        "romaji": "tenkō handan",
+        "id": "Penilaian kondisi cuaca",
+        "en": "Weather assessment",
+        "ja": "作業に関わる天候を確認して判断すること",
+        "my": "လုပ်ငန်းနှင့် ဆိုင်သော ရာသီဥတုကို စစ်ဆေး သုံးသပ်ခြင်း",
+        "th": "การประเมินสภาพอากาศที่เกี่ยวข้องกับงาน"
+      },
+      {
+        "word": "波高",
+        "kana": "はこう",
+        "romaji": "hakō",
+        "id": "Tinggi gelombang",
+        "en": "Wave height",
+        "ja": "波の谷から山までの高さ",
+        "my": "လှိုင်းချိုင့်မှ လှိုင်းထိပ်အထိ အမြင့်",
+        "th": "ความสูงคลื่นจากท้องคลื่นถึงยอดคลื่น"
+      },
+      {
+        "word": "燃料消費量",
+        "kana": "ねんりょうしょうひりょう",
+        "romaji": "nenryō shōhiryō",
+        "id": "Jumlah konsumsi bahan bakar",
+        "en": "Fuel consumption",
+        "ja": "漁船などが消費した燃料の量",
+        "my": "ငါးဖမ်းသင်္ဘောစသည် သုံးစွဲခဲ့သော လောင်စာပမာဏ",
+        "th": "ปริมาณเชื้อเพลิงที่เรือประมงใช้"
+      },
+      {
+        "word": "航海日誌",
+        "kana": "こうかいにっし",
+        "romaji": "kōkai nisshi",
+        "id": "Jurnal pelayaran kapal",
+        "en": "Voyage log",
+        "ja": "船の航海や運航状況などの記録",
+        "my": "သင်္ဘောခရီးစဉ်နှင့် ပြေးဆွဲမှုအခြေအနေ မှတ်တမ်း",
+        "th": "บันทึกการเดินเรือและสถานะการเดินทาง"
+      },
+      {
+        "word": "氷蔵",
+        "kana": "ひょうぞう",
+        "romaji": "hyōzō",
+        "id": "Penyimpanan hasil perikanan dengan es",
+        "en": "Ice storage",
+        "ja": "魚介類を氷で冷やして保存すること",
+        "my": "ငါးနှင့် ရေသတ္တဝါများကို ရေခဲဖြင့် အေးအောင်သိုလှောင်ခြင်း",
+        "th": "การเก็บรักษาสัตว์น้ำโดยใช้น้ำแข็ง"
+      },
+      {
+        "word": "品温",
+        "kana": "ひんおん",
+        "romaji": "hin'on",
+        "id": "Suhu produk hasil perikanan",
+        "en": "Seafood product temperature",
+        "ja": "水産物そのものの温度",
+        "my": "ရေထွက်ကုန်ပစ္စည်း ကိုယ်တိုင်၏ အပူချိန်",
+        "th": "อุณหภูมิของตัวผลิตภัณฑ์สัตว์น้ำ"
+      },
+      {
+        "word": "出荷規格",
+        "kana": "しゅっかきかく",
+        "romaji": "shukka kikaku",
+        "id": "Standar ukuran atau kelas barang untuk pengiriman",
+        "en": "Shipment specification",
+        "ja": "出荷する水産物の大きさや等級などの基準",
+        "my": "ပို့ရောင်းမည့် ရေထွက်ကုန် အရွယ်အစားနှင့် အဆင့် သတ်မှတ်ချက်များ",
+        "th": "เกณฑ์ขนาดหรือชั้นคุณภาพของสัตว์น้ำที่จะส่งจำหน่าย"
+      },
+      {
+        "word": "収容尾数",
+        "kana": "しゅうようびすう",
+        "romaji": "shūyō bisū",
+        "id": "Jumlah ekor ikan yang dipelihara dalam wadah",
+        "en": "Stocked fish count",
+        "ja": "いけすなどに収容している魚の尾数",
+        "my": "ငါးမွေးကန်တွင်း ထည့်မွေးနေသော ငါးအရေအတွက်",
+        "th": "จำนวนตัวปลาที่เลี้ยงอยู่ในกระชังหรือบ่อ"
+      },
+      {
+        "word": "平均魚体重",
+        "kana": "へいきんぎょたいじゅう",
+        "romaji": "heikin gyotaijū",
+        "id": "Rata-rata bobot individu ikan",
+        "en": "Mean individual fish weight",
+        "ja": "魚一尾当たりの平均体重",
+        "my": "ငါးတစ်ကောင်လျှင် ပျမ်းမျှကိုယ်အလေးချိန်",
+        "th": "น้ำหนักเฉลี่ยต่อตัวปลา"
+      },
+      {
+        "word": "現存量",
+        "kana": "げんそんりょう",
+        "romaji": "gensonryō",
+        "id": "Biomassa ikan yang masih dipelihara",
+        "en": "Standing biomass",
+        "ja": "養殖施設内に現にいる生物の総重量など",
+        "my": "ရေမွေးမြူရေးအတွင်း လက်ရှိရှိသော သတ္တဝါစုစုပေါင်း အလေးချိန်",
+        "th": "มวลชีวภาพรวมที่มีอยู่ในระบบเพาะเลี้ยง"
+      },
+      {
+        "word": "給餌率",
+        "kana": "きゅうじりつ",
+        "romaji": "kyūjiritsu",
+        "id": "Persentase pakan terhadap biomassa budidaya",
+        "en": "Feeding rate relative to biomass",
+        "ja": "飼育魚の重量に対する一定期間の給餌量の割合",
+        "my": "မွေးမြူငါးအလေးချိန်နှင့် သတ်မှတ်ကာလအစာပေးပမာဏ အချိုး",
+        "th": "สัดส่วนของอาหารที่ให้ในช่วงเวลาหนึ่งต่อน้ำหนักปลาที่เลี้ยง"
+      },
+      {
+        "word": "水温変動",
+        "kana": "すいおんへんどう",
+        "romaji": "suion hendō",
+        "id": "Perubahan suhu air",
+        "en": "Water temperature fluctuation",
+        "ja": "時間によって水温が変わること",
+        "my": "အချိန်အလိုက် ရေအပူချိန် ပြောင်းလဲခြင်း",
+        "th": "ความผันผวนของอุณหภูมิน้ำ"
+      },
+      {
+        "word": "塩分濃度",
+        "kana": "えんぶんのうど",
+        "romaji": "enbun nōdo",
+        "id": "Konsentrasi garam dalam air",
+        "en": "Salinity",
+        "ja": "水に含まれる塩類の程度",
+        "my": "ရေတွင် ပါဝင်သော ဆားဓာတ် အဆင့်",
+        "th": "ระดับความเค็มของน้ำ"
+      },
+      {
+        "word": "底質調査",
+        "kana": "ていしつちょうさ",
+        "romaji": "teishitsu chōsa",
+        "id": "Survei sedimen dasar perairan",
+        "en": "Bottom sediment survey",
+        "ja": "水底の泥や砂などの状態を調べること",
+        "my": "ရေအောက်ခြေရှိ နုန်းမြေနှင့် သဲတို့၏ အခြေအနေ ဆန်းစစ်ခြင်း",
+        "th": "การสำรวจสภาพตะกอนพื้นท้องน้ำ"
+      },
+      {
+        "word": "溶存酸素計",
+        "kana": "ようぞんさんそけい",
+        "romaji": "yōzon sansokei",
+        "id": "Alat pengukur oksigen terlarut",
+        "en": "Dissolved oxygen meter",
+        "ja": "水に溶けた酸素の濃度を測る機器",
+        "my": "ရေထဲပျော်ဝင်နေသော အောက်ဆီဂျင်ပြင်းအားကို တိုင်းသည့်စက်",
+        "th": "เครื่องวัดออกซิเจนละลายน้ำ"
+      },
+      {
+        "word": "ろ過装置",
+        "kana": "ろかそうち",
+        "romaji": "roka sōchi",
+        "id": "Perangkat penyaringan air",
+        "en": "Filtration system",
+        "ja": "養殖水などに含まれる不純物を取り除く装置",
+        "my": "မွေးမြူရေအတွင်း အညစ်အကြေးစစ်ထုတ်သည့် စက်",
+        "th": "อุปกรณ์กรองสิ่งเจือปนในน้ำเพาะเลี้ยง"
+      },
+      {
+        "word": "種苗生産",
+        "kana": "しゅびょうせいさん",
+        "romaji": "shubyō seisan",
+        "id": "Produksi benih budidaya",
+        "en": "Seed production for aquaculture",
+        "ja": "養殖に用いる稚魚や稚貝などを生産すること",
+        "my": "ရေမွေးမြူရေးအတွက် ငါးသားပေါက်နှင့် အခွံပါသားပေါက်များ ထုတ်လုပ်ခြင်း",
+        "th": "การผลิตลูกพันธุ์ปลาและหอยสำหรับเพาะเลี้ยง"
+      },
+      {
+        "word": "天然採苗",
+        "kana": "てんねんさいびょう",
+        "romaji": "tennen saibyō",
+        "id": "Pengambilan benih dari perairan alami",
+        "en": "Natural seed collection",
+        "ja": "自然の水域から養殖用の種苗を集めること",
+        "my": "သဘာဝရေပြင်မှ မွေးမြူရေးမျိုးသားပေါက်များ စုဆောင်းခြင်း",
+        "th": "การรวบรวมลูกพันธุ์จากแหล่งน้ำธรรมชาติ"
+      },
+      {
+        "word": "養殖履歴",
+        "kana": "ようしょくりれき",
+        "romaji": "yōshoku rireki",
+        "id": "Riwayat pemeliharaan budidaya",
+        "en": "Aquaculture production history",
+        "ja": "養殖の経過や管理内容を記録した履歴",
+        "my": "မွေးမြူရေးလုပ်ငန်း တိုးတက်မှုနှင့် စီမံမှုအကြောင်း မှတ်တမ်း",
+        "th": "บันทึกประวัติการเพาะเลี้ยงและการจัดการ"
+      },
+      {
+        "word": "衛生管理",
+        "kana": "えいせいかんり",
+        "romaji": "eisei kanri",
+        "id": "Pengelolaan higiene produksi perikanan",
+        "en": "Fishery hygiene management",
+        "ja": "水産物や作業環境を衛生的に管理すること",
+        "my": "ရေထွက်ကုန်နှင့် လုပ်ငန်းပတ်ဝန်းကျင်ကို သန့်ရှင်းရေးစီမံခြင်း",
+        "th": "การจัดการสุขอนามัยผลิตภัณฑ์สัตว์น้ำและพื้นที่ทำงาน"
+      },
+      {
+        "word": "作業分担",
+        "kana": "さぎょうぶんたん",
+        "romaji": "sagyō buntan",
+        "id": "Pembagian tugas antar pekerja",
+        "en": "Division of work",
+        "ja": "作業の役割を複数の人で分担すること",
+        "my": "အလုပ်တာဝန်များကို လူအများအကြား ခွဲဝေခြင်း",
+        "th": "การแบ่งหน้าที่งานระหว่างผู้ปฏิบัติงาน"
+      }
+    ],
+    "titles": {
+      "id": "Pengelolaan tangkapan, produktivitas budidaya dan mutu",
+      "en": "Catch management, aquaculture productivity and quality",
+      "ja": "漁獲管理・養殖生産性・品質",
+      "my": "ငါးဖမ်းမှုစီမံခြင်း၊ မွေးမြူရေးထုတ်လုပ်နိုင်မှုနှင့် အရည်အသွေး",
+      "th": "การจัดการผลจับ ผลิตภาพการเพาะเลี้ยง และคุณภาพ"
+    }
   }
 ]

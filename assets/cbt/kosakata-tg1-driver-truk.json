@@ -522,5 +522,267 @@
       "my": "ကုန်သယ်ယူပို့ဆောင်ရေး စာရွက်စာတမ်း၊ ကုန်တင်ကိရိယာနှင့် ယာဉ်စစ်ဆေးမှု",
       "th": "เอกสารขนส่ง อุปกรณ์บรรทุก และการตรวจรถ"
     }
+  },
+  {
+    "title": "Jenis kendaraan, pengiriman dan keselamatan berkendara",
+    "cards": [
+      {
+        "word": "箱車",
+        "kana": "はこしゃ",
+        "romaji": "hakosha",
+        "id": "Truk dengan bak tertutup berbentuk kotak",
+        "en": "Box truck",
+        "ja": "箱型の荷室を備えたトラック",
+        "my": "သေတ္တာပုံ ကုန်ခန်းပါသော ထရပ်ကား",
+        "th": "รถบรรทุกตู้ทึบ"
+      },
+      {
+        "word": "平ボディ",
+        "kana": "ひらボディ",
+        "romaji": "hira bodi",
+        "id": "Truk bak datar terbuka",
+        "en": "Flatbed truck",
+        "ja": "屋根のない平らな荷台のトラック",
+        "my": "အမိုးမပါဘဲ ပြားသော ကုန်တင်ခုံရှိ ထရပ်ကား",
+        "th": "รถบรรทุกพื้นเรียบไม่มีหลังคา"
+      },
+      {
+        "word": "冷蔵車",
+        "kana": "れいぞうしゃ",
+        "romaji": "reizōsha",
+        "id": "Kendaraan angkutan berpendingin",
+        "en": "Refrigerated vehicle",
+        "ja": "荷室を冷やして貨物を運ぶ車",
+        "my": "ကုန်ခန်းကို အအေးပေး၍ သယ်ယူသောယာဉ်",
+        "th": "รถขนส่งห้องเย็น"
+      },
+      {
+        "word": "集荷",
+        "kana": "しゅうか",
+        "romaji": "shūka",
+        "id": "Pengambilan dan pengumpulan barang kiriman",
+        "en": "Freight collection",
+        "ja": "荷主などから輸送する荷物を集めること",
+        "my": "ပို့ဆောင်မည့် ကုန်ပစ္စည်းများကို ပိုင်ရှင်ထံမှ စုဆောင်းယူခြင်း",
+        "th": "การรวบรวมสินค้าจากผู้ส่งเพื่อขนส่ง"
+      },
+      {
+        "word": "納品",
+        "kana": "のうひん",
+        "romaji": "nōhin",
+        "id": "Penyerahan barang pesanan",
+        "en": "Delivery of ordered goods",
+        "ja": "注文された品物を届けること",
+        "my": "မှာယူထားသော ပစ္စည်းကို ပေးပို့ခြင်း",
+        "th": "การส่งมอบสินค้าที่สั่ง"
+      },
+      {
+        "word": "荷主",
+        "kana": "にぬし",
+        "romaji": "ninushi",
+        "id": "Pihak pemilik atau pengirim muatan",
+        "en": "Shipper or cargo owner",
+        "ja": "貨物の輸送を依頼する人や企業",
+        "my": "ကုန်ပစ္စည်း ပို့ဆောင်ရန် အပ်နှံသည့် လူ သို့မဟုတ် လုပ်ငန်း",
+        "th": "ผู้ว่าจ้างขนส่งสินค้าหรือเจ้าของสินค้า"
+      },
+      {
+        "word": "荷待ち",
+        "kana": "にまち",
+        "romaji": "nimachi",
+        "id": "Waktu menunggu bongkar atau muat",
+        "en": "Waiting for loading or unloading",
+        "ja": "荷役が始まるまで待つこと",
+        "my": "ကုန်တင်ချမှု စတင်ချိန်အထိ စောင့်ဆိုင်းခြင်း",
+        "th": "การรอเริ่มขนถ่ายสินค้า"
+      },
+      {
+        "word": "荷物の破損",
+        "kana": "にもつのはそん",
+        "romaji": "nimotsu no hason",
+        "id": "Kerusakan barang kiriman",
+        "en": "Cargo damage",
+        "ja": "運ぶ荷物が壊れたり傷ついたりすること",
+        "my": "သယ်ယူသော ကုန်ပစ္စည်း ကျိုးပဲ့ပျက်စီးခြင်း",
+        "th": "ความเสียหายของสินค้าที่ขนส่ง"
+      },
+      {
+        "word": "荷室",
+        "kana": "にしつ",
+        "romaji": "nishitsu",
+        "id": "Ruang muatan",
+        "en": "Cargo compartment",
+        "ja": "貨物を入れる車両の区画",
+        "my": "ကုန်ပစ္စည်း ထည့်ထားသော ယာဉ်၏အခန်း",
+        "th": "ห้องเก็บสินค้าของรถ"
+      },
+      {
+        "word": "運転席",
+        "kana": "うんてんせき",
+        "romaji": "untenseki",
+        "id": "Tempat duduk pengemudi",
+        "en": "Driver’s seat",
+        "ja": "車両を運転する人の席",
+        "my": "ယာဉ်မောင်းသူ၏ ထိုင်ခုံ",
+        "th": "ที่นั่งคนขับ"
+      },
+      {
+        "word": "車高",
+        "kana": "しゃこう",
+        "romaji": "shakō",
+        "id": "Tinggi kendaraan",
+        "en": "Vehicle height",
+        "ja": "車両の地面から上端までの高さ",
+        "my": "မြေပြင်မှ ယာဉ်ထိပ်အထိ အမြင့်",
+        "th": "ความสูงรถ"
+      },
+      {
+        "word": "車幅",
+        "kana": "しゃはば",
+        "romaji": "shahaba",
+        "id": "Lebar kendaraan",
+        "en": "Vehicle width",
+        "ja": "車両の左右方向の幅",
+        "my": "ယာဉ်၏ ဘယ်ညာ အကျယ်",
+        "th": "ความกว้างรถ"
+      },
+      {
+        "word": "路肩",
+        "kana": "ろかた",
+        "romaji": "rokata",
+        "id": "Bahu jalan",
+        "en": "Road shoulder",
+        "ja": "車道の外側に設けられた部分",
+        "my": "ယာဉ်သွားလမ်း၏ ဘေးအပိုင်း",
+        "th": "ไหล่ทาง"
+      },
+      {
+        "word": "徐行",
+        "kana": "じょこう",
+        "romaji": "jokō",
+        "id": "Melaju sangat pelan agar dapat segera berhenti",
+        "en": "Driving at a speed permitting immediate stopping",
+        "ja": "すぐに停止できるような速度で進むこと",
+        "my": "ချက်ချင်းရပ်နိုင်သည့် နှုန်းဖြင့် ဖြည်းဖြည်းမောင်းခြင်း",
+        "th": "ขับช้าในความเร็วที่หยุดได้ทันที"
+      },
+      {
+        "word": "一時停止",
+        "kana": "いちじていし",
+        "romaji": "ichiji teishi",
+        "id": "Berhenti sepenuhnya sesaat",
+        "en": "Full temporary stop",
+        "ja": "車両を一時的に完全に止めること",
+        "my": "ယာဉ်ကို ခေတ္တအပြည့်အဝ ရပ်တန့်ခြင်း",
+        "th": "การหยุดรถให้สนิทชั่วคราว"
+      },
+      {
+        "word": "左折",
+        "kana": "させつ",
+        "romaji": "sasetsu",
+        "id": "Belok kiri",
+        "en": "Left turn",
+        "ja": "左の方向へ曲がること",
+        "my": "ဘယ်ဘက်သို့ ကွေ့ခြင်း",
+        "th": "การเลี้ยวซ้าย"
+      },
+      {
+        "word": "右折",
+        "kana": "うせつ",
+        "romaji": "usetsu",
+        "id": "Belok kanan",
+        "en": "Right turn",
+        "ja": "右の方向へ曲がること",
+        "my": "ညာဘက်သို့ ကွေ့ခြင်း",
+        "th": "การเลี้ยวขวา"
+      },
+      {
+        "word": "追越し",
+        "kana": "おいこし",
+        "romaji": "oikoshi",
+        "id": "Mendahului kendaraan dengan mengubah lintasan",
+        "en": "Overtaking",
+        "ja": "進路を変えて前の車の前方へ出ること",
+        "my": "ရှေ့ယာဉ်ကို လမ်းကြောင်းပြောင်း၍ ကျော်တက်ခြင်း",
+        "th": "การเปลี่ยนแนวทางเพื่อแซงรถคันหน้า"
+      },
+      {
+        "word": "横風",
+        "kana": "よこかぜ",
+        "romaji": "yokokaze",
+        "id": "Angin samping",
+        "en": "Crosswind",
+        "ja": "車の横方向から吹く風",
+        "my": "ယာဉ်ဘေးဘက်မှ တိုက်ခတ်သောလေ",
+        "th": "ลมด้านข้าง"
+      },
+      {
+        "word": "路面凍結",
+        "kana": "ろめんとうけつ",
+        "romaji": "romen tōketsu",
+        "id": "Pembekuan permukaan jalan",
+        "en": "Road surface icing",
+        "ja": "道路の表面に水分が凍りつくこと",
+        "my": "လမ်းမျက်နှာပြင်တွင် ရေခဲကပ်ခြင်း",
+        "th": "การเกิดน้ำแข็งบนผิวถนน"
+      },
+      {
+        "word": "駐車ブレーキ",
+        "kana": "ちゅうしゃブレーキ",
+        "romaji": "chūsha burēki",
+        "id": "Rem parkir",
+        "en": "Parking brake",
+        "ja": "停車した車両を動かないよう保つ装置",
+        "my": "ရပ်ထားသောယာဉ် မရွေ့စေရန် ထိန်းသည့်ဘရိတ်",
+        "th": "เบรกจอดรถ"
+      },
+      {
+        "word": "冷却水",
+        "kana": "れいきゃくすい",
+        "romaji": "reikyakusui",
+        "id": "Cairan pendingin mesin",
+        "en": "Engine coolant",
+        "ja": "エンジンの熱を逃がすための液体",
+        "my": "အင်ဂျင်အပူကို လျှော့ချရန် အသုံးပြုသော အရည်",
+        "th": "น้ำหล่อเย็นเครื่องยนต์"
+      },
+      {
+        "word": "警告灯",
+        "kana": "けいこくとう",
+        "romaji": "keikokutō",
+        "id": "Lampu peringatan kendaraan",
+        "en": "Vehicle warning light",
+        "ja": "異常などを運転者に知らせるランプ",
+        "my": "ယာဉ်မောင်းအား ပုံမမှန်မှု သတိပေးသောမီး",
+        "th": "ไฟเตือนความผิดปกติของรถ"
+      },
+      {
+        "word": "故障",
+        "kana": "こしょう",
+        "romaji": "koshō",
+        "id": "Kerusakan kendaraan",
+        "en": "Breakdown",
+        "ja": "車や機械が正常に働かなくなること",
+        "my": "ယာဉ် သို့မဟုတ် စက် ပုံမှန်မလုပ်ဆောင်နိုင်တော့ခြင်း",
+        "th": "การขัดข้องของรถหรือเครื่องจักร"
+      },
+      {
+        "word": "道路標識",
+        "kana": "どうろひょうしき",
+        "romaji": "dōro hyōshiki",
+        "id": "Rambu lalu lintas",
+        "en": "Road sign",
+        "ja": "交通の規制や案内などを示す標識",
+        "my": "ယာဉ်စည်းကမ်းနှင့် လမ်းညွှန်ချက်ကို ပြသသည့် ဆိုင်းဘုတ်",
+        "th": "ป้ายจราจร"
+      }
+    ],
+    "titles": {
+      "id": "Jenis kendaraan, pengiriman dan keselamatan berkendara",
+      "en": "Vehicle types, freight delivery and driving safety",
+      "ja": "車種・貨物輸送・運転安全",
+      "my": "ယာဉ်အမျိုးအစား၊ ကုန်စည်ပို့ဆောင်ရေးနှင့် မောင်းနှင်မှုဘေးကင်းရေး",
+      "th": "ประเภทรถ การส่งสินค้า และความปลอดภัยในการขับขี่"
+    }
   }
 ]

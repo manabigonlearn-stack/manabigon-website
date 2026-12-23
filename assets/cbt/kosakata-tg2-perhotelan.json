@@ -522,5 +522,267 @@
       "my": "ဟိုတယ်လုပ်ငန်း၊ ကုန်ကျစရိတ်စီမံမှု၊ ဝန်ဆောင်မှုနှင့် ဝန်ထမ်းကြီးကြပ်မှု",
       "th": "การดำเนินงานโรงแรม ควบคุมต้นทุน บริการ และการดูแลพนักงาน"
     }
+  },
+  {
+    "title": "Penjualan kamar, pelayanan, biaya dan pengawasan staf",
+    "cards": [
+      {
+        "word": "接客責任者",
+        "kana": "せっきゃくせきにんしゃ",
+        "romaji": "sekkyaku sekininsha",
+        "id": "Penanggung jawab pelayanan tamu",
+        "en": "Guest service supervisor",
+        "ja": "接客業務の遂行に責任を持つ人",
+        "my": "ဧည့်သည်ဝန်ဆောင်မှု လုပ်ငန်းကို တာဝန်ယူသူ",
+        "th": "ผู้รับผิดชอบงานบริการลูกค้า"
+      },
+      {
+        "word": "業務手順書",
+        "kana": "ぎょうむてじゅんしょ",
+        "romaji": "gyōmu tejunsho",
+        "id": "Dokumen prosedur operasional hotel",
+        "en": "Operating procedure manual",
+        "ja": "業務の手順を文書で定めたもの",
+        "my": "လုပ်ငန်းဆောင်ရွက်မှု အဆင့်များကို သတ်မှတ်ထားသော စာရွက်စာတမ်း",
+        "th": "เอกสารกำหนดขั้นตอนปฏิบัติงาน"
+      },
+      {
+        "word": "接客基準",
+        "kana": "せっきゃくきじゅん",
+        "romaji": "sekkyaku kijun",
+        "id": "Standar pelayanan tamu",
+        "en": "Guest service standard",
+        "ja": "接客で求められるサービスの基準",
+        "my": "ဧည့်သည်ဝန်ဆောင်မှုအတွက် လိုအပ်သော စံသတ်မှတ်ချက်",
+        "th": "มาตรฐานการบริการลูกค้า"
+      },
+      {
+        "word": "事前決済",
+        "kana": "じぜんけっさい",
+        "romaji": "jizen kessai",
+        "id": "Pembayaran sebelum menggunakan layanan",
+        "en": "Advance payment",
+        "ja": "サービスを利用する前に代金を支払うこと",
+        "my": "ဝန်ဆောင်မှု အသုံးမပြုမီ ငွေပေးချေခြင်း",
+        "th": "การชำระเงินก่อนใช้บริการ"
+      },
+      {
+        "word": "予約台帳",
+        "kana": "よやくだいちょう",
+        "romaji": "yoyaku daichō",
+        "id": "Register reservasi hotel",
+        "en": "Reservation register",
+        "ja": "予約の内容を記録した台帳",
+        "my": "ကြိုတင်မှာယူမှု အချက်အလက် မှတ်တမ်းစာအုပ်",
+        "th": "ทะเบียนบันทึกรายละเอียดการจอง"
+      },
+      {
+        "word": "販売停止",
+        "kana": "はんばいていし",
+        "romaji": "hanbai teishi",
+        "id": "Penghentian sementara penjualan kamar",
+        "en": "Room sales stop",
+        "ja": "一定期間客室の販売を停止すること",
+        "my": "သတ်မှတ်ကာလအတွင်း တည်းခိုခန်းရောင်းချမှု ရပ်ဆိုင်းခြင်း",
+        "th": "การระงับขายห้องพักในช่วงเวลาที่กำหนด"
+      },
+      {
+        "word": "販売可能客室数",
+        "kana": "はんばいかのうきゃくしつすう",
+        "romaji": "hanbai kanō kyakushitsusū",
+        "id": "Jumlah kamar tersedia untuk dijual",
+        "en": "Available room inventory count",
+        "ja": "販売できる状態にある客室の数",
+        "my": "ရောင်းချတည်းခိုနိုင်သော အခန်းအရေအတွက်",
+        "th": "จำนวนห้องพักที่พร้อมขาย"
+      },
+      {
+        "word": "RevPAR",
+        "kana": "レブパー",
+        "romaji": "rebupā",
+        "id": "Pendapatan kamar per kamar yang tersedia dijual",
+        "en": "Revenue per available room",
+        "ja": "客室売上を販売可能客室数で割った指標",
+        "my": "တည်းခိုခန်းရောင်းရငွေကို ရောင်းချနိုင်သော အခန်းအရေအတွက်ဖြင့် စားထားသည့် ညွှန်းကိန်း",
+        "th": "รายได้จากห้องพักหารด้วยจำนวนห้องพักที่พร้อมขาย"
+      },
+      {
+        "word": "閑散期",
+        "kana": "かんさんき",
+        "romaji": "kansanki",
+        "id": "Musim sepi tamu",
+        "en": "Low season",
+        "ja": "宿泊需要が比較的少ない時期",
+        "my": "တည်းခိုလိုအပ်ချက် နည်းပါးသော ကာလ",
+        "th": "ช่วงที่ความต้องการเข้าพักค่อนข้างต่ำ"
+      },
+      {
+        "word": "繁忙期",
+        "kana": "はんぼうき",
+        "romaji": "hanbōki",
+        "id": "Musim ramai tamu",
+        "en": "Peak season",
+        "ja": "宿泊需要が多く業務が忙しい時期",
+        "my": "တည်းခိုလိုအပ်ချက်များ၍ အလုပ်များသော ကာလ",
+        "th": "ช่วงที่ความต้องการเข้าพักสูงและงานหนาแน่น"
+      },
+      {
+        "word": "顧客層",
+        "kana": "こきゃくそう",
+        "romaji": "kokyakusō",
+        "id": "Segmen pelanggan",
+        "en": "Customer segment",
+        "ja": "特徴や利用目的などが共通する顧客の集団",
+        "my": "တူညီသော လက္ခဏာ သို့မဟုတ် အသုံးပြုရည်ရွယ်ချက်ရှိသည့် ဖောက်သည်အုပ်စု",
+        "th": "กลุ่มลูกค้าที่มีลักษณะหรือวัตถุประสงค์ร่วมกัน"
+      },
+      {
+        "word": "リピーター",
+        "kana": "リピーター",
+        "romaji": "ripītā",
+        "id": "Tamu yang kembali menggunakan layanan",
+        "en": "Returning guest",
+        "ja": "以前利用した施設を再び利用する客",
+        "my": "ယခင် အသုံးပြုခဲ့သော တည်းခိုရာသို့ ပြန်လာသော ဧည့်သည်",
+        "th": "ลูกค้าที่กลับมาใช้บริการอีกครั้ง"
+      },
+      {
+        "word": "口コミ",
+        "kana": "くちコミ",
+        "romaji": "kuchikomi",
+        "id": "Ulasan atau rekomendasi dari pelanggan",
+        "en": "Word of mouth or customer review",
+        "ja": "利用者などから伝わる評判や感想",
+        "my": "ဝန်ဆောင်မှု အသုံးပြုသူများထံမှ ပြောပြသော သုံးသပ်ချက်",
+        "th": "ความคิดเห็นหรือคำบอกต่อจากผู้ใช้บริการ"
+      },
+      {
+        "word": "広報計画",
+        "kana": "こうほうけいかく",
+        "romaji": "kōhō keikaku",
+        "id": "Rencana hubungan masyarakat dan publikasi",
+        "en": "Public relations plan",
+        "ja": "施設の情報発信などを計画すること",
+        "my": "အဆောက်အအုံ ဝန်ဆောင်မှုအကြောင်း အသိပေးထုတ်ပြန်မှု စီစဉ်ခြင်း",
+        "th": "แผนการประชาสัมพันธ์ข้อมูลของที่พัก"
+      },
+      {
+        "word": "宴会見積書",
+        "kana": "えんかいみつもりしょ",
+        "romaji": "enkai mitsumorisho",
+        "id": "Dokumen estimasi biaya jamuan",
+        "en": "Banquet quotation",
+        "ja": "宴会の予定費用を記載した書類",
+        "my": "ဧည့်ခံပွဲအတွက် ခန့်မှန်းကုန်ကျစရိတ် ရေးထားသောစာရွက်",
+        "th": "ใบเสนอราคาค่าใช้จ่ายจัดงานเลี้ยง"
+      },
+      {
+        "word": "会場設営",
+        "kana": "かいじょうせつえい",
+        "romaji": "kaijō setsuei",
+        "id": "Penyiapan tata letak tempat acara",
+        "en": "Venue setup",
+        "ja": "宴会などのために会場を準備すること",
+        "my": "ဧည့်ခံပွဲစသည့်အတွက် နေရာကို ပြင်ဆင်ခြင်း",
+        "th": "การจัดเตรียมสถานที่จัดงาน"
+      },
+      {
+        "word": "提供時間",
+        "kana": "ていきょうじかん",
+        "romaji": "teikyō jikan",
+        "id": "Waktu penyediaan layanan atau hidangan",
+        "en": "Service provision time",
+        "ja": "飲食物やサービスを提供する時間",
+        "my": "အစားအစာ သို့မဟုတ် ဝန်ဆောင်မှု ပေးသည့် အချိန်",
+        "th": "เวลาที่ให้บริการหรือเสิร์ฟอาหาร"
+      },
+      {
+        "word": "食事制限",
+        "kana": "しょくじせいげん",
+        "romaji": "shokuji seigen",
+        "id": "Pembatasan makanan tamu",
+        "en": "Dietary restrictions",
+        "ja": "健康や宗教などにより食事の内容が制限されること",
+        "my": "ကျန်းမာရေးနှင့် ဘာသာရေးကြောင့် စားသောက်နိုင်သည့် အစားအစာ ကန့်သတ်မှု",
+        "th": "ข้อจำกัดด้านอาหารจากสุขภาพหรือศาสนา"
+      },
+      {
+        "word": "衛生点検",
+        "kana": "えいせいてんけん",
+        "romaji": "eisei tenken",
+        "id": "Pemeriksaan higiene layanan",
+        "en": "Hygiene inspection",
+        "ja": "施設やサービスの衛生状態を確認すること",
+        "my": "တည်းခိုရာနှင့် ဝန်ဆောင်မှု၏ သန့်ရှင်းရေးအခြေအနေ စစ်ဆေးခြင်း",
+        "th": "การตรวจสภาพสุขอนามัยของสถานที่หรือบริการ"
+      },
+      {
+        "word": "異常報告",
+        "kana": "いじょうほうこく",
+        "romaji": "ijō hōkoku",
+        "id": "Pelaporan kejadian tidak normal",
+        "en": "Abnormality reporting",
+        "ja": "業務上の異常を責任者などに知らせること",
+        "my": "လုပ်ငန်းဆိုင်ရာ ပုံမမှန်မှုကို တာဝန်ရှိသူထံ အသိပေးခြင်း",
+        "th": "การรายงานความผิดปกติแก่ผู้รับผิดชอบ"
+      },
+      {
+        "word": "設備故障",
+        "kana": "せつびこしょう",
+        "romaji": "setsubi koshō",
+        "id": "Kerusakan fasilitas atau peralatan hotel",
+        "en": "Facility malfunction",
+        "ja": "施設の設備が正常に作動しなくなること",
+        "my": "တည်းခိုရာရှိ စက်ပစ္စည်း ပုံမှန်မလည်ပတ်နိုင်တော့ခြင်း",
+        "th": "อุปกรณ์หรือสิ่งอำนวยความสะดวกขัดข้อง"
+      },
+      {
+        "word": "発生費用",
+        "kana": "はっせいひよう",
+        "romaji": "hassei hiyō",
+        "id": "Biaya yang timbul dalam operasional",
+        "en": "Incurred operating expenses",
+        "ja": "業務の実施によって発生した費用",
+        "my": "လုပ်ငန်းဆောင်ရွက်မှုကြောင့် ဖြစ်ပေါ်သော ကုန်ကျစရိတ်",
+        "th": "ค่าใช้จ่ายที่เกิดขึ้นจากการดำเนินงาน"
+      },
+      {
+        "word": "予算管理",
+        "kana": "よさんかんり",
+        "romaji": "yosan kanri",
+        "id": "Pengelolaan anggaran",
+        "en": "Budget management",
+        "ja": "予定した予算と実際の支出などを管理すること",
+        "my": "သတ်မှတ်ဘတ်ဂျက်နှင့် အမှန်တကယ်သုံးစွဲမှုကို စီမံခြင်း",
+        "th": "การจัดการงบประมาณและค่าใช้จ่ายจริง"
+      },
+      {
+        "word": "人員配置",
+        "kana": "じんいんはいち",
+        "romaji": "jin'in haichi",
+        "id": "Penempatan tenaga kerja",
+        "en": "Staff deployment",
+        "ja": "必要な部署や時間帯に人員を配置すること",
+        "my": "လိုအပ်သော ဌာနနှင့် အချိန်တွင် ဝန်ထမ်းများ ချထားခြင်း",
+        "th": "การจัดพนักงานให้เหมาะกับแผนกและช่วงเวลา"
+      },
+      {
+        "word": "指導記録",
+        "kana": "しどうきろく",
+        "romaji": "shidō kiroku",
+        "id": "Catatan pembinaan karyawan",
+        "en": "Staff coaching record",
+        "ja": "従業員への指導内容などを記録したもの",
+        "my": "ဝန်ထမ်းများအား သင်ကြားပေးမှု အကြောင်းအရာ မှတ်တမ်း",
+        "th": "บันทึกการแนะนำและอบรมพนักงาน"
+      }
+    ],
+    "titles": {
+      "id": "Penjualan kamar, pelayanan, biaya dan pengawasan staf",
+      "en": "Room sales, guest service, costs and staff supervision",
+      "ja": "客室販売・接客・費用・従業員指導",
+      "my": "တည်းခိုခန်းရောင်းချမှု၊ ဧည့်သည်ဝန်ဆောင်မှု၊ ကုန်ကျစရိတ်နှင့် ဝန်ထမ်းကြီးကြပ်မှု",
+      "th": "การขายห้องพัก การบริการ ต้นทุน และการกำกับพนักงาน"
+    }
   }
 ]

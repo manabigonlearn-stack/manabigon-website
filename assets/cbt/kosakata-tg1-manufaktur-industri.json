@@ -522,5 +522,267 @@
       "my": "ပစ္စည်း၊ လက်သုံးကိရိယာနှင့် အခြေခံစစ်ဆေးမှု",
       "th": "วัสดุ เครื่องมือ และการตรวจสอบพื้นฐาน"
     }
+  },
+  {
+    "title": "Material, pemesinan, komponen dan pemeriksaan",
+    "cards": [
+      {
+        "word": "工作物",
+        "kana": "こうさくぶつ",
+        "romaji": "kōsakubutsu",
+        "id": "Benda kerja yang sedang atau akan dikerjakan",
+        "en": "Workpiece",
+        "ja": "機械加工などの対象になる品物",
+        "my": "စက်ဖြင့် ပြုပြင်မည့် အလုပ်ပစ္စည်း",
+        "th": "ชิ้นงานที่นำไปผ่านกระบวนการผลิต"
+      },
+      {
+        "word": "板材",
+        "kana": "いたざい",
+        "romaji": "itazai",
+        "id": "Material berbentuk lembaran atau pelat",
+        "en": "Sheet or plate stock",
+        "ja": "板状の材料",
+        "my": "ပြားပုံစံ ကုန်ကြမ်း",
+        "th": "วัสดุแผ่น"
+      },
+      {
+        "word": "丸棒",
+        "kana": "まるぼう",
+        "romaji": "marubō",
+        "id": "Batang berpenampang bulat",
+        "en": "Round bar",
+        "ja": "断面が円形の棒材",
+        "my": "အဝိုင်းပုံ ဖြတ်ပိုင်းရှိသည့် တုတ်ချောင်းကုန်ကြမ်း",
+        "th": "วัสดุแท่งหน้าตัดกลม"
+      },
+      {
+        "word": "鋳造",
+        "kana": "ちゅうぞう",
+        "romaji": "chūzō",
+        "id": "Pengecoran logam dalam cetakan",
+        "en": "Metal casting",
+        "ja": "溶かした金属を型に入れて固める加工",
+        "my": "သတ္တုအရည်ကို ပုံစံခွက်ထဲထည့်၍ ခဲစေသော ပုံသွင်းလုပ်ငန်း",
+        "th": "การหล่อโลหะในแม่พิมพ์"
+      },
+      {
+        "word": "鍛造",
+        "kana": "たんぞう",
+        "romaji": "tanzō",
+        "id": "Penempaan logam",
+        "en": "Forging",
+        "ja": "金属に力を加えて形を作る加工",
+        "my": "သတ္တုကို အားဖြင့် ဖိနှိပ်ပုံဖော်ခြင်း",
+        "th": "การตีขึ้นรูปโลหะ"
+      },
+      {
+        "word": "熱処理",
+        "kana": "ねつしょり",
+        "romaji": "netsu shori",
+        "id": "Perlakuan panas material",
+        "en": "Heat treatment",
+        "ja": "加熱や冷却により材料の性質を変える処理",
+        "my": "အပူပေးခြင်း အအေးခံခြင်းဖြင့် ပစ္စည်းဂုဏ်သတ္တိ ပြောင်းလဲခြင်း",
+        "th": "การอบชุบด้วยความร้อนเพื่อเปลี่ยนสมบัติวัสดุ"
+      },
+      {
+        "word": "研削",
+        "kana": "けんさく",
+        "romaji": "kensaku",
+        "id": "Penggerindaan presisi",
+        "en": "Grinding",
+        "ja": "砥石などで材料を削る加工",
+        "my": "ကြိတ်ဘီးဖြင့် ပစ္စည်းမျက်နှာပြင်ကို တိကျစွာစားခြင်း",
+        "th": "การเจียระไนวัสดุด้วยหินเจียร"
+      },
+      {
+        "word": "砥石",
+        "kana": "といし",
+        "romaji": "toishi",
+        "id": "Batu atau roda gerinda",
+        "en": "Grinding stone or wheel",
+        "ja": "材料を研いだり削ったりする工具",
+        "my": "ပစ္စည်းကို ကြိတ်ရန် သို့မဟုတ် သွေးရန်သုံးသော ကျောက်",
+        "th": "หินเจียรหรือหินลับ"
+      },
+      {
+        "word": "切りくず",
+        "kana": "きりくず",
+        "romaji": "kirikuzu",
+        "id": "Serpihan hasil pemotongan atau pemesinan",
+        "en": "Machining chips",
+        "ja": "切削などで出る材料のくず",
+        "my": "ဖြတ်တောက်စက်လုပ်ငန်းမှ ထွက်သော ပစ္စည်းအမှုန်အပိုင်းအစ",
+        "th": "เศษวัสดุจากการตัดหรือกลึง"
+      },
+      {
+        "word": "治具",
+        "kana": "じぐ",
+        "romaji": "jigu",
+        "id": "Jig atau alat bantu penempatan dan pengerjaan benda kerja",
+        "en": "Jig or work-holding fixture",
+        "ja": "加工や組立てで位置決めなどに使う補助具",
+        "my": "စက်ပြုပြင်မှုနှင့် တပ်ဆင်မှုတွင် နေရာသတ်မှတ်ရန်သုံးသည့် အထောက်အကူကိရိယာ",
+        "th": "จิ๊กหรืออุปกรณ์ช่วยจับและกำหนดตำแหน่งชิ้นงาน"
+      },
+      {
+        "word": "チャック",
+        "kana": "チャック",
+        "romaji": "chakku",
+        "id": "Pencekam benda kerja atau alat potong pada mesin",
+        "en": "Machine chuck",
+        "ja": "工作機械で工作物や工具をつかむ装置",
+        "my": "စက်တွင် အလုပ်ပစ္စည်း သို့မဟုတ် ကိရိယာကို ဖမ်းထားသည့် အစိတ်အပိုင်း",
+        "th": "หัวจับชิ้นงานหรือเครื่องมือตัด"
+      },
+      {
+        "word": "軸",
+        "kana": "じく",
+        "romaji": "jiku",
+        "id": "Poros mesin",
+        "en": "Shaft",
+        "ja": "回転や動力伝達などに使う細長い機械部品",
+        "my": "လည်ပတ်မှု သို့မဟုတ် စွမ်းအားပို့လွှတ်မှုအတွက် သုံးသည့် ရှပ်တံ",
+        "th": "เพลาสำหรับการหมุนหรือส่งกำลัง"
+      },
+      {
+        "word": "軸受",
+        "kana": "じくうけ",
+        "romaji": "jikuuke",
+        "id": "Bantalan poros",
+        "en": "Bearing",
+        "ja": "回転する軸などを支える部品",
+        "my": "လည်ပတ်သော ရှပ်တံကို ထောက်ပံ့သည့် အစိတ်အပိုင်း",
+        "th": "ตลับลูกปืนหรือแบริ่งรองรับเพลา"
+      },
+      {
+        "word": "歯車",
+        "kana": "はぐるま",
+        "romaji": "haguruma",
+        "id": "Roda gigi",
+        "en": "Gear",
+        "ja": "歯がかみ合って動力などを伝える車",
+        "my": "သွားများချင်း ချိတ်ဆက်၍ စွမ်းအားပို့သော ဂီယာဘီး",
+        "th": "เฟืองส่งกำลัง"
+      },
+      {
+        "word": "潤滑油",
+        "kana": "じゅんかつゆ",
+        "romaji": "junkatsuyu",
+        "id": "Minyak pelumas",
+        "en": "Lubricating oil",
+        "ja": "摩擦を減らすために使う油",
+        "my": "ပွတ်တိုက်မှု လျှော့ချရန်သုံးသော ချောဆီ",
+        "th": "น้ำมันหล่อลื่น"
+      },
+      {
+        "word": "表面粗さ",
+        "kana": "ひょうめんあらさ",
+        "romaji": "hyōmen arasa",
+        "id": "Kekasaran permukaan",
+        "en": "Surface roughness",
+        "ja": "表面の細かな凹凸の程度",
+        "my": "မျက်နှာပြင် အဖုအထစ်သေးများ၏ အဆင့်",
+        "th": "ความหยาบผิว"
+      },
+      {
+        "word": "直角",
+        "kana": "ちょっかく",
+        "romaji": "chokkaku",
+        "id": "Sudut siku-siku",
+        "en": "Right angle",
+        "ja": "90度の角度",
+        "my": "၉၀ ဒီဂရီရှိ ထောင့်မှန်",
+        "th": "มุมฉาก 90 องศา"
+      },
+      {
+        "word": "平行",
+        "kana": "へいこう",
+        "romaji": "heikō",
+        "id": "Sejajar",
+        "en": "Parallel",
+        "ja": "二つの直線などが同じ方向で交わらない状態",
+        "my": "မျဉ်းများက တူညီသောဦးတည်ချက်ရှိပြီး မဆုံသည့် အနေအထား",
+        "th": "สภาพที่เส้นสองเส้นขนานกัน"
+      },
+      {
+        "word": "通り止まりゲージ",
+        "kana": "とおりとまりゲージ",
+        "romaji": "tōri tomari gēji",
+        "id": "Alat ukur batas go/no-go",
+        "en": "Go/no-go limit gauge",
+        "ja": "通り側と止まり側で寸法が限界内か確かめるゲージ",
+        "my": "အဝင်နှင့် အဝင်မရ ဘက်နှစ်ဘက်ဖြင့် အရွယ်အစားကန့်သတ်ချက် စစ်သည့် ဂေ့ချ်",
+        "th": "เกจผ่านและไม่ผ่านสำหรับตรวจขนาดตามขีดจำกัด"
+      },
+      {
+        "word": "外観検査",
+        "kana": "がいかんけんさ",
+        "romaji": "gaikan kensa",
+        "id": "Inspeksi tampilan luar produk",
+        "en": "Visual appearance inspection",
+        "ja": "製品の傷や外観の異常などを調べる検査",
+        "my": "ထုတ်ကုန်၏ အပြင်ပန်း ခြစ်ရာနှင့် ပုံမမှန်မှုများကို စစ်ဆေးခြင်း",
+        "th": "การตรวจลักษณะภายนอกของผลิตภัณฑ์"
+      },
+      {
+        "word": "導線",
+        "kana": "どうせん",
+        "romaji": "dōsen",
+        "id": "Kawat penghantar listrik",
+        "en": "Conducting wire",
+        "ja": "電気を通すための線",
+        "my": "လျှပ်စစ်စီးဆင်းရန် အသုံးပြုသော ဝါယာကြိုး",
+        "th": "ลวดตัวนำไฟฟ้า"
+      },
+      {
+        "word": "圧着",
+        "kana": "あっちゃく",
+        "romaji": "atchaku",
+        "id": "Penyambungan dengan tekanan (crimping)",
+        "en": "Crimping",
+        "ja": "端子などを圧力で固定して接続すること",
+        "my": "တာမီနယ်ကဲ့သို့ အစိတ်အပိုင်းကို ဖိအားပေး၍ ဆက်သွယ်ခြင်း",
+        "th": "การย้ำขั้วต่อด้วยแรงกด"
+      },
+      {
+        "word": "ねじ山",
+        "kana": "ねじやま",
+        "romaji": "nejiyama",
+        "id": "Puncak ulir sekrup",
+        "en": "Screw thread ridge",
+        "ja": "ねじのらせん状に盛り上がった部分",
+        "my": "ဝက်အူ၏ လိမ်ပတ်မြင့်နေသော ရစ်သွား",
+        "th": "สันเกลียวของสกรู"
+      },
+      {
+        "word": "摩耗",
+        "kana": "まもう",
+        "romaji": "mamō",
+        "id": "Keausan akibat gesekan",
+        "en": "Wear",
+        "ja": "摩擦などによって材料が徐々に減ること",
+        "my": "ပွတ်တိုက်မှုကြောင့် ပစ္စည်း တဖြည်းဖြည်းစားသွားခြင်း",
+        "th": "การสึกหรอจากการเสียดสี"
+      },
+      {
+        "word": "異音",
+        "kana": "いおん",
+        "romaji": "ion",
+        "id": "Bunyi mesin yang tidak normal",
+        "en": "Abnormal machine noise",
+        "ja": "通常とは異なる機械などの音",
+        "my": "စက်မှ ပုံမှန်မဟုတ်သော အသံ",
+        "th": "เสียงผิดปกติของเครื่องจักร"
+      }
+    ],
+    "titles": {
+      "id": "Material, pemesinan, komponen dan pemeriksaan",
+      "en": "Materials, machining, components and inspection",
+      "ja": "材料・機械加工・部品・検査",
+      "my": "ကုန်ကြမ်း၊ စက်ဖြင့်ပြုပြင်မှု၊ အစိတ်အပိုင်းနှင့် စစ်ဆေးခြင်း",
+      "th": "วัสดุ การขึ้นรูปด้วยเครื่องจักร ชิ้นส่วน และการตรวจสอบ"
+    }
   }
 ]

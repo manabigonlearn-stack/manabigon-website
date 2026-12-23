@@ -522,5 +522,267 @@
       "my": "တက္ကစီပြေးဆွဲမှု၊ ငွေပေးချေမှုနှင့် ခရီးသည်ကူညီမှု",
       "th": "การเดินรถแท็กซี่ การชำระเงิน และการช่วยเหลือผู้โดยสาร"
     }
+  },
+  {
+    "title": "Penjemputan, rute, tarif dan pelayanan aman",
+    "cards": [
+      {
+        "word": "乗車地",
+        "kana": "じょうしゃち",
+        "romaji": "jōshachi",
+        "id": "Lokasi penumpang naik",
+        "en": "Pickup location",
+        "ja": "客がタクシーに乗る場所",
+        "my": "ခရီးသည် တက္ကစီပေါ် တက်သည့် နေရာ",
+        "th": "จุดรับผู้โดยสาร"
+      },
+      {
+        "word": "降車地",
+        "kana": "こうしゃち",
+        "romaji": "kōshachi",
+        "id": "Lokasi penumpang turun",
+        "en": "Drop-off location",
+        "ja": "客がタクシーから降りる場所",
+        "my": "ခရီးသည် တက္ကစီမှ ဆင်းသည့် နေရာ",
+        "th": "จุดส่งผู้โดยสาร"
+      },
+      {
+        "word": "相乗り",
+        "kana": "あいのり",
+        "romaji": "ainori",
+        "id": "Penggunaan satu kendaraan oleh penumpang bersama",
+        "en": "Shared ride",
+        "ja": "複数の利用者が同じ車に乗ること",
+        "my": "ခရီးသည်များ ယာဉ်တစ်စီးတည်း အတူစီးခြင်း",
+        "th": "การโดยสารรถร่วมกัน"
+      },
+      {
+        "word": "流し営業",
+        "kana": "ながしえいぎょう",
+        "romaji": "nagashi eigyō",
+        "id": "Taksi berkeliling mencari penumpang",
+        "en": "Street-hail cruising",
+        "ja": "空車で道路を走りながら客を探す営業",
+        "my": "ကားလွတ်ဖြင့် လမ်းပေါ်မောင်းရင်း ခရီးသည်ရှာသည့် ဝန်ဆောင်မှု",
+        "th": "การวิ่งรถแท็กซี่เปล่าหาผู้โดยสารตามถนน"
+      },
+      {
+        "word": "付け待ち",
+        "kana": "つけまち",
+        "romaji": "tsukemachi",
+        "id": "Menunggu penumpang di lokasi tertentu",
+        "en": "Waiting at a taxi stand or designated location",
+        "ja": "決められた場所などで客を待つ営業",
+        "my": "သတ်မှတ်နေရာတွင် ခရီးသည်ကို စောင့်သောလုပ်ငန်း",
+        "th": "การจอดรอผู้โดยสาร ณ จุดที่กำหนด"
+      },
+      {
+        "word": "行先確認",
+        "kana": "いきさきかくにん",
+        "romaji": "ikisaki kakunin",
+        "id": "Konfirmasi tempat tujuan",
+        "en": "Destination confirmation",
+        "ja": "客が向かう場所を確かめること",
+        "my": "ခရီးသည် သွားရမည့်နေရာကို အတည်ပြုခြင်း",
+        "th": "การยืนยันจุดหมายของผู้โดยสาร"
+      },
+      {
+        "word": "経由",
+        "kana": "けいゆ",
+        "romaji": "keiyu",
+        "id": "Melalui suatu lokasi dalam perjalanan",
+        "en": "Via an intermediate location",
+        "ja": "途中で別の地点を通ること",
+        "my": "ခရီးစဉ်အတွင်း အခြားနေရာတစ်ခုကို ဖြတ်သန်းခြင်း",
+        "th": "การเดินทางผ่านจุดระหว่างทาง"
+      },
+      {
+        "word": "最短経路",
+        "kana": "さいたんけいろ",
+        "romaji": "saitan keiro",
+        "id": "Rute dengan jarak terpendek",
+        "en": "Shortest route by distance",
+        "ja": "距離が最も短い経路",
+        "my": "အကွာအဝေး အတိုဆုံး လမ်းကြောင်း",
+        "th": "เส้นทางที่มีระยะทางสั้นที่สุด"
+      },
+      {
+        "word": "所要時間",
+        "kana": "しょようじかん",
+        "romaji": "shoyō jikan",
+        "id": "Waktu yang diperlukan untuk perjalanan",
+        "en": "Travel time",
+        "ja": "目的地まで移動するために必要な時間",
+        "my": "ရည်မှန်းနေရာသို့ သွားရန် လိုအပ်သည့် အချိန်",
+        "th": "ระยะเวลาที่ใช้เดินทาง"
+      },
+      {
+        "word": "到着予定",
+        "kana": "とうちゃくよてい",
+        "romaji": "tōchaku yotei",
+        "id": "Perkiraan atau rencana kedatangan",
+        "en": "Expected arrival",
+        "ja": "到着する見込みや予定",
+        "my": "ဆိုက်ရောက်မည့် ခန့်မှန်းချက် သို့မဟုတ် အစီအစဉ်",
+        "th": "กำหนดเวลาหรือการคาดการณ์ว่าจะมาถึง"
+      },
+      {
+        "word": "距離制運賃",
+        "kana": "きょりせいうんちん",
+        "romaji": "kyorisei unchin",
+        "id": "Tarif berdasarkan jarak tempuh",
+        "en": "Distance-based fare",
+        "ja": "走行距離をもとに計算する運賃",
+        "my": "မောင်းနှင်သည့် အကွာအဝေးအပေါ် အခြေခံတွက်သော ယာဉ်စီးခ",
+        "th": "ค่าโดยสารที่คำนวณตามระยะทาง"
+      },
+      {
+        "word": "時間制運賃",
+        "kana": "じかんせいうんちん",
+        "romaji": "jikansei unchin",
+        "id": "Tarif berdasarkan lama penggunaan yang disepakati",
+        "en": "Time-based hire fare",
+        "ja": "利用時間を基準に定める運賃",
+        "my": "အသုံးပြုသည့် အချိန်ကာလကို အခြေခံသတ်မှတ်သော ယာဉ်စီးခ",
+        "th": "ค่าโดยสารที่กำหนดตามเวลาใช้บริการ"
+      },
+      {
+        "word": "定額運賃",
+        "kana": "ていがくうんちん",
+        "romaji": "teigaku unchin",
+        "id": "Tarif tetap",
+        "en": "Flat fare",
+        "ja": "あらかじめ一定の額に定められた運賃",
+        "my": "ကြိုတင်သတ်မှတ်ထားသော ပုံသေယာဉ်စီးခ",
+        "th": "ค่าโดยสารอัตราคงที่"
+      },
+      {
+        "word": "高速道路料金",
+        "kana": "こうそくどうろりょうきん",
+        "romaji": "kōsoku dōro ryōkin",
+        "id": "Biaya penggunaan jalan tol",
+        "en": "Expressway toll",
+        "ja": "高速道路を利用するときの料金",
+        "my": "အမြန်လမ်း အသုံးပြုသောအခါ ပေးရသည့် အခကြေးငွေ",
+        "th": "ค่าผ่านทางด่วน"
+      },
+      {
+        "word": "立替金",
+        "kana": "たてかえきん",
+        "romaji": "tatekaekin",
+        "id": "Uang yang dibayarkan sementara atas nama pihak lain",
+        "en": "Advanced expense paid on behalf of another",
+        "ja": "他の人が負担する費用を一時的に支払った金額",
+        "my": "အခြားသူပေးရမည့် စရိတ်ကို ယာယီကြိုတင်ပေးထားသောငွေ",
+        "th": "เงินที่สำรองจ่ายแทนผู้อื่น"
+      },
+      {
+        "word": "未払い",
+        "kana": "みはらい",
+        "romaji": "miharai",
+        "id": "Tagihan belum dibayar",
+        "en": "Unpaid fare",
+        "ja": "払うべき料金がまだ支払われていないこと",
+        "my": "ပေးရမည့် ယာဉ်စီးခကို မပေးချေရသေးခြင်း",
+        "th": "ค่าโดยสารที่ยังไม่ได้ชำระ"
+      },
+      {
+        "word": "補助犬",
+        "kana": "ほじょけん",
+        "romaji": "hojoken",
+        "id": "Anjing pendamping penyandang disabilitas",
+        "en": "Assistance dog",
+        "ja": "障害のある人を助けるために訓練された犬",
+        "my": "မသန်စွမ်းသူကို ကူညီရန် လေ့ကျင့်ထားသော ခွေး",
+        "th": "สุนัขช่วยเหลือผู้พิการ"
+      },
+      {
+        "word": "車いす",
+        "kana": "くるまいす",
+        "romaji": "kurumaisu",
+        "id": "Kursi roda",
+        "en": "Wheelchair",
+        "ja": "移動を助ける車輪のついたいす",
+        "my": "ရွေ့လျားမှုအတွက် ဘီးတပ်ကုလားထိုင်",
+        "th": "รถเข็นวีลแชร์"
+      },
+      {
+        "word": "車内温度",
+        "kana": "しゃないおんど",
+        "romaji": "shanai ondo",
+        "id": "Suhu di dalam kendaraan",
+        "en": "Interior vehicle temperature",
+        "ja": "車内の空気の温度",
+        "my": "ယာဉ်အတွင်း လေထုအပူချိန်",
+        "th": "อุณหภูมิภายในรถ"
+      },
+      {
+        "word": "急病",
+        "kana": "きゅうびょう",
+        "romaji": "kyūbyō",
+        "id": "Sakit mendadak",
+        "en": "Sudden illness",
+        "ja": "突然に病気になること",
+        "my": "ရုတ်တရက် နာမကျန်းဖြစ်ခြင်း",
+        "th": "การเจ็บป่วยกะทันหัน"
+      },
+      {
+        "word": "急停車",
+        "kana": "きゅうていしゃ",
+        "romaji": "kyūteisha",
+        "id": "Berhenti secara mendadak",
+        "en": "Sudden stop",
+        "ja": "車両が急に停止すること",
+        "my": "ယာဉ် ရုတ်တရက် ရပ်တန့်ခြင်း",
+        "th": "การหยุดรถกะทันหัน"
+      },
+      {
+        "word": "防犯",
+        "kana": "ぼうはん",
+        "romaji": "bōhan",
+        "id": "Pencegahan tindak kejahatan",
+        "en": "Crime prevention",
+        "ja": "犯罪の発生を防ぐこと",
+        "my": "ရာဇဝတ်မှု ဖြစ်ပွားခြင်းကို ကာကွယ်ခြင်း",
+        "th": "การป้องกันอาชญากรรม"
+      },
+      {
+        "word": "ドライブレコーダー",
+        "kana": "ドライブレコーダー",
+        "romaji": "doraibu rekōdā",
+        "id": "Kamera perekam perjalanan (dashcam)",
+        "en": "Dashcam",
+        "ja": "走行中の映像などを記録する機器",
+        "my": "မောင်းနှင်နေစဉ် ဗီဒီယို စသည်ကို မှတ်တမ်းတင်သည့် စက်",
+        "th": "กล้องบันทึกการขับขี่"
+      },
+      {
+        "word": "事故報告",
+        "kana": "じこほうこく",
+        "romaji": "jiko hōkoku",
+        "id": "Pelaporan kecelakaan",
+        "en": "Accident reporting",
+        "ja": "事故の発生や状況を知らせること",
+        "my": "မတော်တဆမှု ဖြစ်ပွားခြင်းနှင့် အခြေအနေကို သတင်းပို့ခြင်း",
+        "th": "การรายงานเหตุและสภาพอุบัติเหตุ"
+      },
+      {
+        "word": "運転交代",
+        "kana": "うんてんこうたい",
+        "romaji": "unten kōtai",
+        "id": "Pergantian pengemudi",
+        "en": "Driver changeover",
+        "ja": "運転する人が交代すること",
+        "my": "ယာဉ်မောင်းသူ အလှည့်ပြောင်းခြင်း",
+        "th": "การเปลี่ยนคนขับรถ"
+      }
+    ],
+    "titles": {
+      "id": "Penjemputan, rute, tarif dan pelayanan aman",
+      "en": "Pickup, routes, fares and safe service",
+      "ja": "乗客の送迎・経路・運賃・安全な接客",
+      "my": "ခရီးသည် ကြိုပို့ခြင်း၊ လမ်းကြောင်း၊ ယာဉ်စီးခနှင့် ဘေးကင်းသောဝန်ဆောင်မှု",
+      "th": "การรับส่งผู้โดยสาร เส้นทาง ค่าโดยสาร และบริการที่ปลอดภัย"
+    }
   }
 ]

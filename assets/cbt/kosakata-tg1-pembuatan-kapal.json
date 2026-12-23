@@ -522,5 +522,267 @@
       "my": "သင်္ဘောတည်ဆောက်ပုံ၊ ဂဟေဆက်၊ စက်နှင့် လျှပ်စစ်လုပ်ငန်း",
       "th": "โครงสร้างเรือ งานเชื่อม เครื่องจักร และไฟฟ้า"
     }
+  },
+  {
+    "title": "Struktur kapal, perlengkapan, pelapisan dan sistem",
+    "cards": [
+      {
+        "word": "船底",
+        "kana": "せんてい",
+        "romaji": "sentei",
+        "id": "Bagian bawah badan kapal",
+        "en": "Ship bottom",
+        "ja": "船体の底の部分",
+        "my": "သင်္ဘောကိုယ်ထည်၏ အောက်ခြေပိုင်း",
+        "th": "ส่วนท้องเรือ"
+      },
+      {
+        "word": "船側",
+        "kana": "せんそく",
+        "romaji": "sensoku",
+        "id": "Sisi badan kapal",
+        "en": "Ship side",
+        "ja": "船体の左右の側面",
+        "my": "သင်္ဘောကိုယ်ထည်၏ ဘယ်ညာ မျက်နှာပြင်",
+        "th": "ด้านข้างตัวเรือ"
+      },
+      {
+        "word": "上部構造",
+        "kana": "じょうぶこうぞう",
+        "romaji": "jōbu kōzō",
+        "id": "Bangunan atas kapal",
+        "en": "Ship superstructure",
+        "ja": "上甲板より上に設けられる構造物",
+        "my": "အပေါ်ကုန်းပတ်ထက် အမြင့်တွင် တည်ဆောက်ထားသော အဆောက်အပိုင်း",
+        "th": "โครงสร้างส่วนบนของเรือเหนือดาดฟ้า"
+      },
+      {
+        "word": "船橋",
+        "kana": "せんきょう",
+        "romaji": "senkyō",
+        "id": "Anjungan kapal",
+        "en": "Ship bridge",
+        "ja": "船の操船などを行う場所",
+        "my": "သင်္ဘောမောင်းနှင်ထိန်းချုပ်သည့် နေရာ",
+        "th": "สะพานเดินเรือ"
+      },
+      {
+        "word": "機関室",
+        "kana": "きかんしつ",
+        "romaji": "kikanshitsu",
+        "id": "Ruang mesin kapal",
+        "en": "Engine room",
+        "ja": "主機などを備える船内の区画",
+        "my": "အဓိကအင်ဂျင် စသည် ထားရှိသော သင်္ဘောအတွင်းခန်း",
+        "th": "ห้องเครื่องเรือ"
+      },
+      {
+        "word": "船渠",
+        "kana": "せんきょ",
+        "romaji": "senkyo",
+        "id": "Dok kapal",
+        "en": "Ship dock",
+        "ja": "船の建造や修理などに使う施設",
+        "my": "သင်္ဘောတည်ဆောက် ပြုပြင်ရာတွင် အသုံးပြုသော အဆောက်အအုံ",
+        "th": "อู่ต่อหรือซ่อมเรือ"
+      },
+      {
+        "word": "進水",
+        "kana": "しんすい",
+        "romaji": "shinsui",
+        "id": "Peluncuran kapal ke air",
+        "en": "Launching a vessel",
+        "ja": "建造した船を水に浮かべること",
+        "my": "တည်ဆောက်ပြီးသော သင်္ဘောကို ရေပေါ်ချခြင်း",
+        "th": "การปล่อยเรือลงน้ำ"
+      },
+      {
+        "word": "艤装",
+        "kana": "ぎそう",
+        "romaji": "gisō",
+        "id": "Pemasangan perlengkapan kapal",
+        "en": "Ship outfitting",
+        "ja": "船に機器や設備などを取り付けること",
+        "my": "သင်္ဘောတွင် စက်ပစ္စည်းနှင့် အဆောက်အကူပစ္စည်းများ တပ်ဆင်ခြင်း",
+        "th": "การติดตั้งอุปกรณ์และระบบต่าง ๆ บนเรือ"
+      },
+      {
+        "word": "補強材",
+        "kana": "ほきょうざい",
+        "romaji": "hokyōzai",
+        "id": "Material penguat struktur",
+        "en": "Structural reinforcement member",
+        "ja": "構造物の強度を増すための部材",
+        "my": "ဖွဲ့စည်းပုံ၏ ခိုင်ခံ့မှု တိုးစေရန် အစိတ်အပိုင်း",
+        "th": "วัสดุหรือชิ้นส่วนเสริมความแข็งแรง"
+      },
+      {
+        "word": "板厚",
+        "kana": "いたあつ",
+        "romaji": "itaatsu",
+        "id": "Ketebalan pelat",
+        "en": "Plate thickness",
+        "ja": "板状の材料の厚さ",
+        "my": "ပြားပုံစံ ပစ္စည်း၏ အထူ",
+        "th": "ความหนาของแผ่นวัสดุ"
+      },
+      {
+        "word": "溶接継手",
+        "kana": "ようせつつぎて",
+        "romaji": "yōsetsu tsugite",
+        "id": "Sambungan las",
+        "en": "Welded joint",
+        "ja": "溶接によって部材をつないだ部分",
+        "my": "ဂဟေဆော်၍ ဆက်ထားသော အစိတ်အပိုင်း",
+        "th": "รอยต่อที่เชื่อมด้วยการเชื่อมโลหะ"
+      },
+      {
+        "word": "母材",
+        "kana": "ぼざい",
+        "romaji": "bozai",
+        "id": "Logam dasar yang dilas",
+        "en": "Base metal for welding",
+        "ja": "溶接されるもとの材料",
+        "my": "ဂဟေဆော်မည့် အခြေခံသတ္တု",
+        "th": "โลหะพื้นฐานที่นำมาเชื่อม"
+      },
+      {
+        "word": "スラグ",
+        "kana": "スラグ",
+        "romaji": "suragu",
+        "id": "Terak hasil proses pengelasan",
+        "en": "Welding slag",
+        "ja": "溶接時などに生じる非金属の残留物",
+        "my": "ဂဟေဆော်ပြီး ကျန်သော သတ္တုမဟုတ်သည့် အကြွင်းအကျန်",
+        "th": "ตะกรันจากกระบวนการเชื่อม"
+      },
+      {
+        "word": "アーク",
+        "kana": "アーク",
+        "romaji": "āku",
+        "id": "Busur listrik",
+        "en": "Electric arc",
+        "ja": "電極間などに生じる放電現象",
+        "my": "လျှပ်ကူးတံများကြား ဖြစ်ပေါ်သော လျှပ်စစ်ထုတ်လွှတ်မှု",
+        "th": "อาร์กไฟฟ้าระหว่างขั้วไฟฟ้า"
+      },
+      {
+        "word": "表面処理",
+        "kana": "ひょうめんしょり",
+        "romaji": "hyōmen shori",
+        "id": "Perlakuan pada permukaan material",
+        "en": "Surface treatment",
+        "ja": "材料の表面に性質を変える処理を施すこと",
+        "my": "ပစ္စည်းမျက်နှာပြင်၏ ဂုဏ်သတ္တိ ပြောင်းလဲစေသော ပြုပြင်မှု",
+        "th": "การปรับสภาพพื้นผิววัสดุ"
+      },
+      {
+        "word": "塗膜",
+        "kana": "とまく",
+        "romaji": "tomaku",
+        "id": "Lapisan film cat",
+        "en": "Paint coating film",
+        "ja": "塗料が乾いてできる膜",
+        "my": "ဆေးခြောက်ပြီး ဖြစ်ပေါ်သော အလွှာ",
+        "th": "ฟิล์มสีที่เกิดหลังสีแห้ง"
+      },
+      {
+        "word": "下塗り",
+        "kana": "したぬり",
+        "romaji": "shitanuri",
+        "id": "Pengecatan lapisan dasar",
+        "en": "Undercoating or priming",
+        "ja": "塗装の初期に行う下地の塗り",
+        "my": "နောက်ဆုံးဆေးမသုတ်မီ အောက်ခံဆေး သုတ်ခြင်း",
+        "th": "การทาสีรองพื้น"
+      },
+      {
+        "word": "上塗り",
+        "kana": "うわぬり",
+        "romaji": "uwanuri",
+        "id": "Pengecatan lapisan akhir",
+        "en": "Top coating",
+        "ja": "塗装の仕上げとして上から塗ること",
+        "my": "အချောသတ်အဖြစ် အပေါ်မှ ဆေးသုတ်ခြင်း",
+        "th": "การทาสีทับหน้าขั้นสุดท้าย"
+      },
+      {
+        "word": "配管支持金具",
+        "kana": "はいかんしじかなぐ",
+        "romaji": "haikan shiji kanagu",
+        "id": "Perangkat logam penyangga pipa",
+        "en": "Pipe support fitting",
+        "ja": "管を所定の位置に支える金具",
+        "my": "ပိုက်ကို သတ်မှတ်နေရာတွင် ထိန်းထားသော သတ္တုကိရိယာ",
+        "th": "อุปกรณ์โลหะรองรับท่อ"
+      },
+      {
+        "word": "ガスケット",
+        "kana": "ガスケット",
+        "romaji": "gasuketto",
+        "id": "Gasket atau paking sambungan",
+        "en": "Gasket",
+        "ja": "接合部のすき間を密封する部品",
+        "my": "ဆက်ကြောင်းအကြား ပိတ်ဆို့ရန် သုံးသည့် အစိတ်အပိုင်း",
+        "th": "ปะเก็นสำหรับปิดผนึกรอยต่อ"
+      },
+      {
+        "word": "熱交換器",
+        "kana": "ねつこうかんき",
+        "romaji": "netsu kōkanki",
+        "id": "Penukar panas",
+        "en": "Heat exchanger",
+        "ja": "流体などの間で熱を移す機器",
+        "my": "အရည် သို့မဟုတ် ဓာတ်ငွေ့များအကြား အပူလွှဲပြောင်းသော ကိရိယာ",
+        "th": "เครื่องแลกเปลี่ยนความร้อนระหว่างของไหล"
+      },
+      {
+        "word": "発電機",
+        "kana": "はつでんき",
+        "romaji": "hatsudenki",
+        "id": "Generator listrik",
+        "en": "Electrical generator",
+        "ja": "機械的なエネルギーを電気に変える機械",
+        "my": "စက်မှုစွမ်းအင်ကို လျှပ်စစ်စွမ်းအင်အဖြစ် ပြောင်းလဲသော စက်",
+        "th": "เครื่องกำเนิดไฟฟ้าจากพลังงานกล"
+      },
+      {
+        "word": "配電盤",
+        "kana": "はいでんばん",
+        "romaji": "haidenban",
+        "id": "Panel distribusi kelistrikan",
+        "en": "Electrical distribution board",
+        "ja": "電力を各回路に分配する盤",
+        "my": "လျှပ်စစ်အားကို ဆားကစ်အမျိုးမျိုးသို့ ဖြန့်ဝေသည့် ဘုတ်",
+        "th": "แผงจ่ายไฟไปยังวงจรต่าง ๆ"
+      },
+      {
+        "word": "気密",
+        "kana": "きみつ",
+        "romaji": "kimitsu",
+        "id": "Kedap udara atau gas",
+        "en": "Gas-tightness",
+        "ja": "空気や気体が漏れない性質",
+        "my": "လေ သို့မဟုတ် ဓာတ်ငွေ့ မယိုစိမ့်နိုင်သော ဂုဏ်သတ္တိ",
+        "th": "คุณสมบัติป้องกันการรั่วของอากาศหรือก๊าซ"
+      },
+      {
+        "word": "水密",
+        "kana": "すいみつ",
+        "romaji": "suimitsu",
+        "id": "Kedap air",
+        "en": "Watertightness",
+        "ja": "水が漏れたり入り込んだりしない性質",
+        "my": "ရေ မယိုစိမ့် မဝင်ရောက်နိုင်သော ဂုဏ်သတ္တိ",
+        "th": "คุณสมบัติป้องกันน้ำรั่วซึมหรือไหลเข้า"
+      }
+    ],
+    "titles": {
+      "id": "Struktur kapal, perlengkapan, pelapisan dan sistem",
+      "en": "Ship structure, outfitting, coatings and systems",
+      "ja": "船体構造・艤装・塗装・設備",
+      "my": "သင်္ဘောဖွဲ့စည်းပုံ၊ စက်ပစ္စည်းတပ်ဆင်မှု၊ ဆေးသုတ်မှုနှင့် စနစ်များ",
+      "th": "โครงสร้างเรือ การติดตั้งอุปกรณ์ การเคลือบสี และระบบต่าง ๆ"
+    }
   }
 ]

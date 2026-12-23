@@ -522,5 +522,267 @@
       "my": "တိရစ္ဆာန်ထုတ်လုပ်နိုင်စွမ်း၊ မျိုးပွားမှု၊ သန့်ရှင်းရေးနှင့် လုပ်ငန်းစီမံမှု",
       "th": "ผลิตภาพสัตว์ การสืบพันธุ์ สุขอนามัย และการจัดการงาน"
     }
+  },
+  {
+    "title": "Nutrisi, produktivitas, biosekuriti dan pengawasan kerja",
+    "cards": [
+      {
+        "word": "飼料分析",
+        "kana": "しりょうぶんせき",
+        "romaji": "shiryō bunseki",
+        "id": "Analisis kandungan pakan",
+        "en": "Feed composition analysis",
+        "ja": "飼料に含まれる成分などを調べること",
+        "my": "တိရစ္ဆာန်အစာတွင် ပါဝင်သော ဓာတ်များကို ဆန်းစစ်ခြင်း",
+        "th": "การวิเคราะห์องค์ประกอบอาหารสัตว์"
+      },
+      {
+        "word": "乾物率",
+        "kana": "かんぶつりつ",
+        "romaji": "kanbutsuritsu",
+        "id": "Persentase bahan kering",
+        "en": "Dry matter percentage",
+        "ja": "飼料の全重量に占める水分以外の重量の割合",
+        "my": "တိရစ္ဆာန်အစာ စုစုပေါင်းအလေးချိန်တွင် ရေမပါသော ပမာဏအချိုး",
+        "th": "สัดส่วนของน้ำหนักอาหารสัตว์ที่ไม่ใช่น้ำ"
+      },
+      {
+        "word": "粗たんぱく質",
+        "kana": "そたんぱくしつ",
+        "romaji": "so tanpakushitsu",
+        "id": "Protein kasar dalam pakan",
+        "en": "Crude protein",
+        "ja": "窒素量などを基に推定する飼料中のたんぱく質成分",
+        "my": "နိုက်ထရိုဂျင်ပမာဏကို အခြေခံခန့်မှန်းသော အစာထဲရှိ ပရိုတင်းဓာတ်",
+        "th": "โปรตีนหยาบในอาหารสัตว์ที่ประมาณจากปริมาณไนโตรเจน"
+      },
+      {
+        "word": "可消化養分総量",
+        "kana": "かしょうかようぶんそうりょう",
+        "romaji": "kashōka yōbun sōryō",
+        "id": "Total nutrien tercerna (TDN)",
+        "en": "Total digestible nutrients (TDN)",
+        "ja": "飼料の消化可能な養分から算出するエネルギー価の指標",
+        "my": "အစာတွင် ချေဖျက်စုပ်ယူနိုင်သော အာဟာရဓာတ်များမှ တွက်ချက်သည့် စွမ်းအင်ညွှန်းကိန်း",
+        "th": "ค่าพลังงานอาหารที่คำนวณจากโภชนะที่ย่อยได้ทั้งหมด"
+      },
+      {
+        "word": "混合飼料",
+        "kana": "こんごうしりょう",
+        "romaji": "kongō shiryō",
+        "id": "Pakan campuran",
+        "en": "Mixed feed",
+        "ja": "複数の飼料原料を混ぜたもの",
+        "my": "တိရစ္ဆာန်အစာကုန်ကြမ်း အများအပြား ရောစပ်ထားသောအစာ",
+        "th": "อาหารสัตว์ที่ผสมวัตถุดิบหลายชนิด"
+      },
+      {
+        "word": "飼料保管",
+        "kana": "しりょうほかん",
+        "romaji": "shiryō hokan",
+        "id": "Penyimpanan pakan",
+        "en": "Feed storage",
+        "ja": "飼料を適切な状態で保管すること",
+        "my": "တိရစ္ဆာန်အစာကို သင့်လျော်သော အခြေအနေတွင် သိုလှောင်ခြင်း",
+        "th": "การเก็บอาหารสัตว์ในสภาพที่เหมาะสม"
+      },
+      {
+        "word": "飲水量",
+        "kana": "いんすいりょう",
+        "romaji": "insuiryō",
+        "id": "Jumlah air yang diminum ternak",
+        "en": "Water intake",
+        "ja": "家畜が飲んだ水の量",
+        "my": "တိရစ္ဆာန် သောက်သုံးသော ရေပမာဏ",
+        "th": "ปริมาณน้ำที่สัตว์ดื่ม"
+      },
+      {
+        "word": "反すう時間",
+        "kana": "はんすうじかん",
+        "romaji": "hansū jikan",
+        "id": "Durasi memamah biak",
+        "en": "Rumination time",
+        "ja": "家畜が反すうしている時間",
+        "my": "တိရစ္ဆာန် အစာပြန်မြုံ့နေသည့် အချိန်",
+        "th": "ระยะเวลาที่สัตว์เคี้ยวเอื้อง"
+      },
+      {
+        "word": "育成牛",
+        "kana": "いくせいぎゅう",
+        "romaji": "ikuseigyū",
+        "id": "Sapi dalam fase pembesaran",
+        "en": "Growing cattle",
+        "ja": "成牛になるまで育成している牛",
+        "my": "အရွယ်ရောက်နွား ဖြစ်လာသည်အထိ မွေးမြူနေသော နွား",
+        "th": "โคที่อยู่ในระยะเลี้ยงให้เจริญเติบโต"
+      },
+      {
+        "word": "種雄牛",
+        "kana": "しゅゆうぎゅう",
+        "romaji": "shuyūgyū",
+        "id": "Sapi jantan pejantan pembiakan",
+        "en": "Breeding bull",
+        "ja": "繁殖に用いる雄の牛",
+        "my": "မျိုးပွားရန် အသုံးပြုသော နွားထီး",
+        "th": "พ่อพันธุ์โค"
+      },
+      {
+        "word": "繁殖母牛",
+        "kana": "はんしょくぼぎゅう",
+        "romaji": "hanshoku bogyū",
+        "id": "Sapi betina induk pembiakan",
+        "en": "Breeding cow",
+        "ja": "繁殖に用いる雌の牛",
+        "my": "မျိုးပွားရန် အသုံးပြုသော နွားမ",
+        "th": "แม่พันธุ์โค"
+      },
+      {
+        "word": "妊娠期間",
+        "kana": "にんしんきかん",
+        "romaji": "ninshin kikan",
+        "id": "Masa kebuntingan",
+        "en": "Gestation period",
+        "ja": "受胎から分娩までの期間",
+        "my": "သန္ဓေတည်ချိန်မှ မွေးဖွားချိန်အထိ ကာလ",
+        "th": "ระยะเวลาตั้งท้อง"
+      },
+      {
+        "word": "分娩予定日",
+        "kana": "ぶんべんよていび",
+        "romaji": "bunben yoteibi",
+        "id": "Perkiraan tanggal kelahiran ternak",
+        "en": "Expected calving or birth date",
+        "ja": "家畜が出産すると見込まれる日",
+        "my": "တိရစ္ဆာန် မွေးဖွားမည့် ခန့်မှန်းရက်",
+        "th": "วันที่คาดว่าสัตว์จะคลอด"
+      },
+      {
+        "word": "離乳体重",
+        "kana": "りにゅうたいじゅう",
+        "romaji": "rinyū taijū",
+        "id": "Bobot ternak saat penyapihan",
+        "en": "Weaning weight",
+        "ja": "離乳時の家畜の体重",
+        "my": "နို့ဖြတ်ချိန်ရှိ တိရစ္ဆာန်၏ ကိုယ်အလေးချိန်",
+        "th": "น้ำหนักตัวสัตว์เมื่อหย่านม"
+      },
+      {
+        "word": "出荷体重",
+        "kana": "しゅっかたいじゅう",
+        "romaji": "shukka taijū",
+        "id": "Bobot ternak saat pengiriman",
+        "en": "Market or shipment weight",
+        "ja": "家畜を出荷するときの体重",
+        "my": "ပို့ရောင်းချိန်တွင် တိရစ္ဆာန်၏ ကိုယ်အလေးချိန်",
+        "th": "น้ำหนักตัวสัตว์เมื่อส่งออกจำหน่าย"
+      },
+      {
+        "word": "乳脂肪率",
+        "kana": "にゅうしぼうりつ",
+        "romaji": "nyūshibōritsu",
+        "id": "Persentase lemak susu",
+        "en": "Milk fat percentage",
+        "ja": "乳の中に含まれる脂肪の割合",
+        "my": "နို့တွင် ပါဝင်သော အဆီဓာတ် အချိုး",
+        "th": "ร้อยละไขมันน้ำนม"
+      },
+      {
+        "word": "乳たんぱく質率",
+        "kana": "にゅうたんぱくしつりつ",
+        "romaji": "nyūtanpakushitsuritsu",
+        "id": "Persentase protein susu",
+        "en": "Milk protein percentage",
+        "ja": "乳の中に含まれるたんぱく質の割合",
+        "my": "နို့တွင် ပါဝင်သော ပရိုတင်းဓာတ် အချိုး",
+        "th": "ร้อยละโปรตีนในน้ำนม"
+      },
+      {
+        "word": "乳温",
+        "kana": "にゅうおん",
+        "romaji": "nyūon",
+        "id": "Suhu susu",
+        "en": "Milk temperature",
+        "ja": "搾乳した乳などの温度",
+        "my": "ညှစ်ယူထားသော နို့၏ အပူချိန်",
+        "th": "อุณหภูมิน้ำนม"
+      },
+      {
+        "word": "ふ化率",
+        "kana": "ふかりつ",
+        "romaji": "fukaritsu",
+        "id": "Tingkat keberhasilan penetasan",
+        "en": "Hatchability",
+        "ja": "対象となる卵のうちふ化した卵の割合",
+        "my": "သတ်မှတ်ဥများအနက် ပေါက်ဖွားသော ဥ၏ အချိုး",
+        "th": "สัดส่วนไข่ที่ฟักออกเป็นตัวจากกลุ่มไข่ที่พิจารณา"
+      },
+      {
+        "word": "鶏卵品質",
+        "kana": "けいらんひんしつ",
+        "romaji": "keiran hinshitsu",
+        "id": "Kualitas telur ayam",
+        "en": "Chicken egg quality",
+        "ja": "鶏卵の外観や内部などの品質",
+        "my": "ကြက်ဥ၏ အပြင်ပန်းနှင့် အတွင်းပိုင်း အရည်အသွေး",
+        "th": "คุณภาพภายนอกและภายในของไข่ไก่"
+      },
+      {
+        "word": "衛生管理区域",
+        "kana": "えいせいかんりくいき",
+        "romaji": "eisei kanri kuiki",
+        "id": "Zona pengelolaan biosekuriti peternakan",
+        "en": "Farm hygiene management zone",
+        "ja": "飼養衛生管理を行うために区分した農場の区域",
+        "my": "မွေးမြူရေးသန့်ရှင်းရေး စီမံရန် သတ်မှတ်ထားသော မွေးမြူရေးခြံဇုန်",
+        "th": "เขตฟาร์มที่กำหนดสำหรับการจัดการสุขอนามัยการเลี้ยงสัตว์"
+      },
+      {
+        "word": "入退場記録",
+        "kana": "にゅうたいじょうきろく",
+        "romaji": "nyūtaijō kiroku",
+        "id": "Catatan keluar-masuk orang atau kendaraan",
+        "en": "Entry and exit log",
+        "ja": "農場などに出入りした人や車両の記録",
+        "my": "မွေးမြူရေးခြံ ဝင်ထွက်သူနှင့် ယာဉ်များ၏ မှတ်တမ်း",
+        "th": "บันทึกการเข้าออกฟาร์มของคนหรือรถ"
+      },
+      {
+        "word": "異常報告",
+        "kana": "いじょうほうこく",
+        "romaji": "ijō hōkoku",
+        "id": "Pelaporan kondisi tidak normal",
+        "en": "Abnormality reporting",
+        "ja": "家畜や設備の異常を責任者などに知らせること",
+        "my": "တိရစ္ဆာန် သို့မဟုတ် စက်ပစ္စည်း၏ ပုံမမှန်မှုကို တာဝန်ရှိသူထံ အကြောင်းကြားခြင်း",
+        "th": "การรายงานความผิดปกติของสัตว์หรืออุปกรณ์ต่อผู้รับผิดชอบ"
+      },
+      {
+        "word": "作業計画",
+        "kana": "さぎょうけいかく",
+        "romaji": "sagyō keikaku",
+        "id": "Rencana pekerjaan peternakan",
+        "en": "Work plan",
+        "ja": "実施する作業の内容や時期などを定めた計画",
+        "my": "လုပ်ဆောင်မည့် အလုပ်အကြောင်းအရာနှင့် အချိန်ကို သတ်မှတ်သော အစီအစဉ်",
+        "th": "แผนกำหนดงานและระยะเวลาดำเนินการ"
+      },
+      {
+        "word": "作業者教育",
+        "kana": "さぎょうしゃきょういく",
+        "romaji": "sagyōsha kyōiku",
+        "id": "Pelatihan pekerja peternakan",
+        "en": "Worker training",
+        "ja": "作業者に必要な知識や技能を教えること",
+        "my": "လုပ်သားများအား လိုအပ်သော အသိပညာနှင့် ကျွမ်းကျင်မှု သင်ကြားပေးခြင်း",
+        "th": "การอบรมความรู้และทักษะที่จำเป็นแก่ผู้ปฏิบัติงาน"
+      }
+    ],
+    "titles": {
+      "id": "Nutrisi, produktivitas, biosekuriti dan pengawasan kerja",
+      "en": "Nutrition, productivity, biosecurity and work supervision",
+      "ja": "栄養・生産性・飼養衛生・作業管理",
+      "my": "အာဟာရ၊ ထုတ်လုပ်နိုင်မှု၊ မွေးမြူရေးသန့်ရှင်းရေးနှင့် လုပ်ငန်းစီမံမှု",
+      "th": "โภชนาการ ผลิตภาพ ชีวอนามัย และการกำกับงาน"
+    }
   }
 ]

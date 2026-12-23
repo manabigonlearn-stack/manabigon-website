@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TG responsive QA (temporary)</title><style>body{font:14px system-ui;margin:1rem}iframe{display:block;max-width:none;border:1px solid #777}pre{white-space:pre-wrap}button{padding:10px}</style><h1>MANABIGON TG responsive test</h1><p>Temporary preview-only automated test. No production or account writes.</p><button id="start">Run all 90 viewport checks</button><pre id="log">Ready</pre><iframe id="view" title="Viewport under test" src="about:blank"></iframe><script>
+const slugs=["tg1-perawatan-lansia", "tg1-pengolahan-makanan", "tg1-pertanian-peternakan", "tg1-manufaktur-industri", "tg1-konstruksi", "tg1-restoran", "tg1-perikanan", "tg1-kebersihan-gedung", "tg1-driver-truk", "tg1-driver-bus", "tg1-driver-taksi", "tg1-industri-perkayuan", "tg1-perhotelan", "tg1-penerbangan", "tg1-pembuatan-kapal", "tg1-perawatan-otomotif", "tg1-kereta-api", "tg1-kehutanan", "tg1-daur-ulang", "tg1-linen", "tg1-logistik", "tg2-peternakan", "tg2-manufaktur-produk-industri", "tg2-konstruksi", "tg2-perikanan", "tg2-kebersihan-gedung", "tg2-pembuatan-kapal", "tg2-perawatan-otomotif", "tg2-perhotelan", "tg2-penerbangan"],sizes=[[320,700],[768,1024],[1366,768]],langs=['id','en','ja','my','th'];
+const frame=document.querySelector('#view'),log=document.querySelector('#log');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function wait(fn,label){for(let i=0;i<200;i++){if(fn())return;await sleep(75)}throw new Error(label)}
+function assert(v,msg){if(!v)throw new Error(msg)}
+function horizontal(d){return d.documentElement.scrollWidth-d.documentElement.clientWidth}
+function layout(d,dialog){const r=dialog.getBoundingClientRect(),w=d.documentElement.clientWidth,h=d.documentElement.clientHeight;return r.left>=-1&&r.right<=w+2&&r.top>=-1&&r.bottom<=h+2&&dialog.scrollWidth<=dialog.clientWidth+2}
+async function one(slug,width,height,expected){frame.style.width=width+'px';frame.style.height=height+'px';await new Promise((resolve,reject)=>{let timer=setTimeout(()=>reject(new Error('navigation timeout')),20000);frame.onload=()=>{clearTimeout(timer);resolve()};frame.src='/'+slug+'.html'});
+ const d=frame.contentDocument,win=frame.contentWindow;
+ await wait(()=>d.querySelector('[data-tg-vocab] [data-vocab-open]')&&!d.querySelector('[data-tg-vocab] [data-vocab-open]').hidden&&d.querySelector('.mb-language select'),'missing flashcard/language selector');
+ const section=d.querySelector('[data-tg-vocab]'),trigger=section.querySelector('[data-vocab-open]'),root=section.querySelector('[data-vocab-host]').shadowRoot,$=s=>root.querySelector(s),selector=d.querySelector('.mb-language select');
+ assert(section.dataset.tgVocab===slug,'wrong page'); assert(horizontal(d)<=2,'page overflow '+horizontal(d));
+ for(const lang of langs){
+  selector.value=lang;selector.dispatchEvent(new win.Event('change',{bubbles:true}));await wait(()=>d.documentElement.lang===lang,'language '+lang);
+  assert(horizontal(d)<=2,'page overflow '+lang+': '+horizontal(d));
+  trigger.click();await wait(()=>!$('.study').hidden,'deck load');assert($('dialog').open,'modal not open');
+  if($('.face').getAttribute('aria-pressed')==='true')$('.face').click();
+  // chapter selection resets index so each meaning is compared to exact expected card
+  assert($('select').options.length===3,'chapter count');
+  for(let chapter=0;chapter<3;chapter++){
+  $('select').value=String(chapter);$('select').dispatchEvent(new win.Event('change',{bubbles:true}));
+  assert($('.chapter-detail').textContent.includes(expected[chapter].titles[lang]),'chapter title '+lang);
+  for(let i=0;i<25;i++){
+   const c=expected[chapter].cards[i];
+   assert($('.word').textContent===c.word&&$('.count').textContent===(i+1)+' / 25','wrong card '+(i+1));
+   assert($('.meaning').textContent===''&&$('.reading').textContent===''&&$('.roman').textContent==='','front reveals text');
+   $('.face').click();
+   assert($('.reading').textContent===c.kana && $('.roman').textContent===c.romaji && $('.meaning').textContent===c[lang],'wrong reading/meaning '+lang+' card '+(i+1));
+   assert(layout(d,$('dialog')),'dialog overflow '+lang+' card '+(i+1)+' scroll '+$('dialog').scrollWidth+'/'+$('dialog').clientWidth);
+   $('.next').click();
+  }
+  assert($('.count').textContent==='1 / 25','restart failure');
+  $('.next').click();$('.prev').click();assert($('.count').textContent==='1 / 25','previous failure');
+  }
+  $('.close').click();assert(!$('dialog').open,'dialog close failed');
+ }
+ selector.value='id';selector.dispatchEvent(new win.Event('change',{bubbles:true}));await wait(()=>d.documentElement.lang==='id','reset ID');
+ trigger.click();await wait(()=>!$('.study').hidden,'deck load again');
+ $('select').value='2';$('select').dispatchEvent(new win.Event('change',{bubbles:true}));
+ for(let i=0;i<10;i++)$('.next').click();
+ $('.face').click();
+ for(const lng of ['my','th','id']){
+  selector.value=lng;selector.dispatchEvent(new win.Event('change',{bubbles:true}));await wait(()=>d.documentElement.lang===lng,'midchapter language');
+  assert($('select').value==='2'&&$('.count').textContent==='11 / 25'&&$('.face').getAttribute('aria-pressed')==='true'&&$('.meaning').textContent===expected[2].cards[10][lng]&&$('.word').textContent===expected[2].cards[10].word,'midchapter state lost '+lng);
+  assert(layout(d,$('dialog')),'midchapter overflow');
+ }
+ for(const ch of [0,1]){
+ $('select').value=String(ch);$('select').dispatchEvent(new win.Event('change',{bubbles:true}));
+ assert($('.count').textContent==='1 / 25'&&$('.meaning').textContent===''&&$('.word').textContent===expected[ch].cards[0].word,'Bab '+(ch+1)+' reset');
+ }
+ $('.close').click();
+}
+document.querySelector('#start').onclick=async()=>{document.querySelector('#start').disabled=true;let passed=0,failures=[];
+ for(const slug of slugs){let data;try{data=await (await fetch('/assets/cbt/kosakata-'+slug+'.json')).json()}catch(e){failures.push(slug+': fetch '+e);continue}
+ for(const [w,h] of sizes){log.textContent='Running '+slug+' '+w+'x'+h+' · passed '+passed+' · failures '+failures.length+'\n'+failures.join('\n');try{await one(slug,w,h,data);passed++}catch(e){failures.push(slug+' '+w+'x'+h+': '+e.message)}}
+ }
+ log.textContent='DONE · '+passed+'/90 passed · '+failures.length+' failures\n'+failures.join('\n');
+};
+</script></html>

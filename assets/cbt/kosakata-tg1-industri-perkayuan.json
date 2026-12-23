@@ -522,5 +522,267 @@
       "my": "သစ်အမျိုးအစား၊ သစ်သားပြုပြင်မှုနှင့် ဘေးကင်းရေး",
       "th": "ชนิดไม้ การแปรรูป และความปลอดภัย"
     }
+  },
+  {
+    "title": "Sifat kayu, cacat, pemrosesan dan mutu",
+    "cards": [
+      {
+        "word": "木裏",
+        "kana": "きうら",
+        "romaji": "kiura",
+        "id": "Sisi papan yang lebih dekat ke pusat batang",
+        "en": "Pith-facing board surface",
+        "ja": "板材の樹心に近い側の面",
+        "my": "သစ်ပြား၏ ပင်စည်အလယ်ဗဟိုနှင့် ပိုနီးသောဘက်",
+        "th": "ด้านไม้แผ่นที่อยู่ใกล้ใจกลางลำต้น"
+      },
+      {
+        "word": "樹心",
+        "kana": "じゅしん",
+        "romaji": "jushin",
+        "id": "Empulur atau pusat batang pohon",
+        "en": "Central pith of a tree stem",
+        "ja": "樹幹の中心にある部分",
+        "my": "သစ်ပင်စည်၏ အလယ်ဗဟိုပိုင်း",
+        "th": "ส่วนแกนกลางลำต้น"
+      },
+      {
+        "word": "樹脂",
+        "kana": "じゅし",
+        "romaji": "jushi",
+        "id": "Resin alami kayu",
+        "en": "Natural wood resin",
+        "ja": "樹木から分泌される粘り気のある物質",
+        "my": "သစ်ပင်မှ ထွက်သော စေးကပ်သည့် အရာ",
+        "th": "ยางเรซินที่ต้นไม้หลั่งออกมา"
+      },
+      {
+        "word": "繊維方向",
+        "kana": "せんいほうこう",
+        "romaji": "sen'i hōkō",
+        "id": "Arah serat kayu",
+        "en": "Wood fiber direction",
+        "ja": "木材の繊維が伸びている方向",
+        "my": "သစ်သားမျှင်များ ရှည်လျားသွားသည့် ဦးတည်ချက်",
+        "th": "ทิศทางเส้นใยไม้"
+      },
+      {
+        "word": "節穴",
+        "kana": "ふしあな",
+        "romaji": "fushiana",
+        "id": "Lubang bekas mata kayu",
+        "en": "Knot hole",
+        "ja": "節が抜けるなどしてできた穴",
+        "my": "သစ်ဆစ်ကျွတ်ထွက်၍ ဖြစ်ပေါ်သော အပေါက်",
+        "th": "รูที่เกิดจากตาไม้หลุดออก"
+      },
+      {
+        "word": "ねじれ",
+        "kana": "ねじれ",
+        "romaji": "nejire",
+        "id": "Puntiran atau pelintiran kayu",
+        "en": "Twist in lumber",
+        "ja": "木材が長さ方向にねじれた変形",
+        "my": "သစ်သားအလျားလိုက် လိမ်ကွေးနေသော ပုံပျက်မှု",
+        "th": "การบิดเป็นเกลียวของไม้"
+      },
+      {
+        "word": "欠け",
+        "kana": "かけ",
+        "romaji": "kake",
+        "id": "Bagian tepi kayu yang gompal",
+        "en": "Chipped edge",
+        "ja": "木材の一部が欠けてなくなった状態",
+        "my": "သစ်သားအစွန်းအပိုင်း ပဲ့ကျသွားသော အခြေအနေ",
+        "th": "สภาพขอบไม้บิ่นหรือหลุดออก"
+      },
+      {
+        "word": "木材保管",
+        "kana": "もくざいほかん",
+        "romaji": "mokuzai hokan",
+        "id": "Penyimpanan kayu",
+        "en": "Timber storage",
+        "ja": "加工前後の木材を保管すること",
+        "my": "မပြုပြင်မီနှင့် ပြုပြင်ပြီး သစ်သားကို သိုလှောင်ခြင်း",
+        "th": "การเก็บรักษาไม้ก่อนหรือหลังแปรรูป"
+      },
+      {
+        "word": "虫害",
+        "kana": "ちゅうがい",
+        "romaji": "chūgai",
+        "id": "Kerusakan akibat serangga",
+        "en": "Insect damage",
+        "ja": "虫によって木材が傷むこと",
+        "my": "ပိုးမွှားကြောင့် သစ်သားပျက်စီးခြင်း",
+        "th": "ความเสียหายของไม้จากแมลง"
+      },
+      {
+        "word": "青変",
+        "kana": "せいへん",
+        "romaji": "seihen",
+        "id": "Perubahan warna kayu menjadi kebiruan akibat jamur",
+        "en": "Blue stain in wood",
+        "ja": "菌によって木材が青っぽく変色すること",
+        "my": "မှိုကြောင့် သစ်သား အပြာရင့်ရောင် ပြောင်းခြင်း",
+        "th": "การเปลี่ยนสีไม้เป็นสีน้ำเงินคล้ำจากเชื้อรา"
+      },
+      {
+        "word": "乾燥機",
+        "kana": "かんそうき",
+        "romaji": "kansōki",
+        "id": "Mesin pengering kayu",
+        "en": "Wood drying machine",
+        "ja": "木材を乾燥させる装置",
+        "my": "သစ်သားခြောက်သွေ့စေသော စက်",
+        "th": "เครื่องอบไม้"
+      },
+      {
+        "word": "水分計",
+        "kana": "すいぶんけい",
+        "romaji": "suibunkei",
+        "id": "Alat ukur kadar air",
+        "en": "Moisture meter",
+        "ja": "木材などの水分量を測る器具",
+        "my": "သစ်သား၏ အစိုဓာတ်ကို တိုင်းတာသည့် ကိရိယာ",
+        "th": "เครื่องวัดความชื้น"
+      },
+      {
+        "word": "乾燥むら",
+        "kana": "かんそうむら",
+        "romaji": "kansō mura",
+        "id": "Ketidakmerataan hasil pengeringan",
+        "en": "Uneven drying",
+        "ja": "材の部分ごとに乾燥の程度が違うこと",
+        "my": "သစ်သား အပိုင်းအလိုက် ခြောက်သွေ့မှု မညီညာခြင်း",
+        "th": "การแห้งของไม้ไม่สม่ำเสมอ"
+      },
+      {
+        "word": "寸法精度",
+        "kana": "すんぽうせいど",
+        "romaji": "sunpō seido",
+        "id": "Ketepatan dimensi kayu",
+        "en": "Dimensional accuracy",
+        "ja": "加工した材の寸法が目標値に近い程度",
+        "my": "ပြုပြင်ထားသော သစ်သားအရွယ်အစား သတ်မှတ်တန်ဖိုးနှင့် နီးစပ်မှု",
+        "th": "ความแม่นยำของขนาดไม้ที่แปรรูป"
+      },
+      {
+        "word": "定規",
+        "kana": "じょうぎ",
+        "romaji": "jōgi",
+        "id": "Penggaris atau alat pemandu kerja",
+        "en": "Ruler or guide",
+        "ja": "長さを測ったり直線を出したりする道具",
+        "my": "အရှည်တိုင်းရန် သို့မဟုတ် မျဉ်းဖြောင့်ထုတ်ရန် ကိရိယာ",
+        "th": "ไม้บรรทัดหรืออุปกรณ์กำหนดแนว"
+      },
+      {
+        "word": "鋸目",
+        "kana": "のこめ",
+        "romaji": "nokome",
+        "id": "Bekas gergaji pada permukaan kayu",
+        "en": "Saw marks",
+        "ja": "のこぎりで切った面に残る跡",
+        "my": "လွှဖြင့် ဖြတ်ပြီးနောက် မျက်နှာပြင်ပေါ် ကျန်သော အရာ",
+        "th": "รอยเลื่อยบนผิวไม้"
+      },
+      {
+        "word": "刃先",
+        "kana": "はさき",
+        "romaji": "hasaki",
+        "id": "Ujung tajam alat pemotong",
+        "en": "Cutting edge",
+        "ja": "刃物の切る部分の先端",
+        "my": "ဖြတ်တောက်ကိရိယာ၏ ထက်သောအစွန်း",
+        "th": "คมตัดของใบมีด"
+      },
+      {
+        "word": "送り速度",
+        "kana": "おくりそくど",
+        "romaji": "okuri sokudo",
+        "id": "Laju pengumpanan bahan pada mesin",
+        "en": "Material feed speed",
+        "ja": "材料が加工機を通る速さ",
+        "my": "ကုန်ကြမ်းကို စက်ထဲသို့ ပို့သည့် အမြန်နှုန်း",
+        "th": "ความเร็วป้อนวัสดุเข้าเครื่องจักร"
+      },
+      {
+        "word": "切りしろ",
+        "kana": "きりしろ",
+        "romaji": "kirishiro",
+        "id": "Bagian material yang disisakan untuk pemotongan",
+        "en": "Cutting allowance",
+        "ja": "切断のために余分に見込む部分",
+        "my": "ဖြတ်တောက်ရန် အပိုထားသော အပိုင်း",
+        "th": "ส่วนเผื่อสำหรับการตัด"
+      },
+      {
+        "word": "面取り",
+        "kana": "めんとり",
+        "romaji": "mentori",
+        "id": "Pembentukan tepi serong",
+        "en": "Chamfering",
+        "ja": "角を削って斜めの面を作る加工",
+        "my": "အစွန်းထောင့်ကို စား၍ စောင်းမျက်နှာပြင် ပြုလုပ်ခြင်း",
+        "th": "การลบมุมให้เป็นผิวเอียง"
+      },
+      {
+        "word": "接着面",
+        "kana": "せっちゃくめん",
+        "romaji": "setchakumen",
+        "id": "Permukaan yang direkatkan",
+        "en": "Bonding surface",
+        "ja": "接着剤などで貼り合わせる面",
+        "my": "ကော်ဖြင့် ကပ်ဆက်မည့် မျက်နှာပြင်",
+        "th": "พื้นผิวที่นำมาติดกาวประสานกัน"
+      },
+      {
+        "word": "圧締",
+        "kana": "あってい",
+        "romaji": "attei",
+        "id": "Pengepresan bahan yang direkatkan",
+        "en": "Bonding press operation",
+        "ja": "接着する材などを圧力で押さえること",
+        "my": "ကပ်ဆက်မည့် ပစ္စည်းများကို ဖိအားဖြင့် ဖိထားခြင်း",
+        "th": "การอัดชิ้นวัสดุที่นำมาติดประสาน"
+      },
+      {
+        "word": "積層",
+        "kana": "せきそう",
+        "romaji": "sekisō",
+        "id": "Penumpukan material berlapis",
+        "en": "Lamination or layering",
+        "ja": "材料を層状に重ねること",
+        "my": "ပစ္စည်းများကို အလွှာလိုက် ထပ်တင်ခြင်း",
+        "th": "การซ้อนวัสดุเป็นชั้น"
+      },
+      {
+        "word": "歩留まり",
+        "kana": "ぶどまり",
+        "romaji": "budomari",
+        "id": "Proporsi kayu hasil yang dapat dimanfaatkan",
+        "en": "Material recovery yield",
+        "ja": "投入材に対して有効に得られた材の割合",
+        "my": "ထည့်သွင်းသော ကုန်ကြမ်းအပေါ် အသုံးဝင်သော ထုတ်ကုန်ရရှိနှုန်း",
+        "th": "สัดส่วนไม้ที่ใช้ประโยชน์ได้เทียบกับไม้ที่ป้อน"
+      },
+      {
+        "word": "防じんマスク",
+        "kana": "ぼうじんマスク",
+        "romaji": "bōjin masuku",
+        "id": "Masker pelindung terhadap debu",
+        "en": "Dust-protection mask",
+        "ja": "粉じんの吸入を防ぐための保護具",
+        "my": "ဖုန်မှုန့် ရှူသွင်းမှုကို ကာကွယ်သည့် မျက်နှာဖုံး",
+        "th": "หน้ากากป้องกันฝุ่น"
+      }
+    ],
+    "titles": {
+      "id": "Sifat kayu, cacat, pemrosesan dan mutu",
+      "en": "Wood properties, defects, processing and quality",
+      "ja": "木材の性質・欠点・加工・品質",
+      "my": "သစ်သားဂုဏ်သတ္တိ၊ ချို့ယွင်းချက်၊ ပြုပြင်ထုတ်လုပ်မှုနှင့် အရည်အသွေး",
+      "th": "สมบัติไม้ ตำหนิ การแปรรูป และคุณภาพ"
+    }
   }
 ]

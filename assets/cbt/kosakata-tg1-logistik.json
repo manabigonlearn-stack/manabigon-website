@@ -522,5 +522,267 @@
       "my": "သိုလှောင်မှု၊ ကုန်ကိုင်တွယ်မှု၊ ထုပ်ပိုးအမှတ်အသားနှင့် သိုလှောင်ရုံဘေးကင်းရေး",
       "th": "การจัดเก็บ ขนถ่าย สัญลักษณ์หีบห่อ และความปลอดภัยในคลัง"
     }
+  },
+  {
+    "title": "Kosakata umum: dokumen, pengendalian stok dan pengiriman",
+    "cards": [
+      {
+        "word": "入荷予定",
+        "kana": "にゅうかよてい",
+        "romaji": "nyūka yotei",
+        "id": "Jadwal kedatangan barang",
+        "en": "Expected inbound delivery",
+        "ja": "荷物が到着する予定",
+        "my": "ကုန်ပစ္စည်း ရောက်ရှိမည့် အစီအစဉ်",
+        "th": "กำหนดการสินค้าขาเข้า"
+      },
+      {
+        "word": "出荷指示",
+        "kana": "しゅっかしじ",
+        "romaji": "shukka shiji",
+        "id": "Instruksi pengiriman barang",
+        "en": "Shipping instruction",
+        "ja": "商品を出荷するよう指示すること",
+        "my": "ကုန်ပစ္စည်း ပို့ရန် ညွှန်ကြားခြင်း",
+        "th": "คำสั่งจัดส่งสินค้า"
+      },
+      {
+        "word": "注文番号",
+        "kana": "ちゅうもんばんごう",
+        "romaji": "chūmon bangō",
+        "id": "Nomor pesanan",
+        "en": "Order number",
+        "ja": "注文を識別する番号",
+        "my": "အမှာစာကို ခွဲခြားသည့် နံပါတ်",
+        "th": "หมายเลขคำสั่งซื้อ"
+      },
+      {
+        "word": "品番",
+        "kana": "ひんばん",
+        "romaji": "hinban",
+        "id": "Kode jenis barang",
+        "en": "Item number",
+        "ja": "商品の種類を識別する番号など",
+        "my": "ကုန်ပစ္စည်းအမျိုးအစားကို ခွဲခြားသည့် နံပါတ်",
+        "th": "รหัสระบุชนิดสินค้า"
+      },
+      {
+        "word": "ロット番号",
+        "kana": "ロットばんごう",
+        "romaji": "rotto bangō",
+        "id": "Nomor lot produksi atau barang",
+        "en": "Lot number",
+        "ja": "同じまとまりの製品を識別する番号",
+        "my": "တူညီသော အသုတ်ထုတ်ကုန်ကို ခွဲခြားသည့် နံပါတ်",
+        "th": "หมายเลขล็อตสินค้า"
+      },
+      {
+        "word": "送り状",
+        "kana": "おくりじょう",
+        "romaji": "okurijō",
+        "id": "Dokumen pengiriman berisi informasi pengirim dan penerima",
+        "en": "Waybill",
+        "ja": "荷物の差出人や宛先などを記載する輸送書類",
+        "my": "ပို့သူနှင့် လက်ခံသူလိပ်စာ စသည်ပါသော ပို့ဆောင်ရေးစာရွက်စာတမ်း",
+        "th": "ใบตราส่งระบุข้อมูลผู้ส่งและผู้รับ"
+      },
+      {
+        "word": "納品書",
+        "kana": "のうひんしょ",
+        "romaji": "nōhinsho",
+        "id": "Dokumen rincian barang yang diserahkan",
+        "en": "Delivery note",
+        "ja": "納品した商品や数量などを記載する書類",
+        "my": "ပေးပို့သည့် ကုန်ပစ္စည်းနှင့် အရေအတွက် မှတ်သားထားသော စာရွက်",
+        "th": "ใบส่งมอบสินค้าระบุรายการและจำนวน"
+      },
+      {
+        "word": "返品",
+        "kana": "へんぴん",
+        "romaji": "henpin",
+        "id": "Pengembalian barang",
+        "en": "Goods return",
+        "ja": "購入者などから商品が返されること",
+        "my": "ဝယ်ယူသူထံမှ ကုန်ပစ္စည်း ပြန်ပို့ခြင်း",
+        "th": "การคืนสินค้า"
+      },
+      {
+        "word": "在庫差異",
+        "kana": "ざいこさい",
+        "romaji": "zaiko sai",
+        "id": "Selisih antara stok tercatat dan stok aktual",
+        "en": "Inventory discrepancy",
+        "ja": "記録上の在庫と実際の在庫の違い",
+        "my": "မှတ်တမ်းရှိ သိုလှောင်ပစ္စည်းနှင့် အမှန်တကယ်ပမာဏ ကွာခြားမှု",
+        "th": "ความคลาดเคลื่อนระหว่างสต๊อกในระบบกับสต๊อกจริง"
+      },
+      {
+        "word": "過剰在庫",
+        "kana": "かじょうざいこ",
+        "romaji": "kajō zaiko",
+        "id": "Stok berlebih",
+        "en": "Excess inventory",
+        "ja": "必要量を超えて保管している在庫",
+        "my": "လိုအပ်သည့် ပမာဏထက် ကျော်လွန်သော သိုလှောင်ကုန်",
+        "th": "สินค้าคงคลังส่วนเกิน"
+      },
+      {
+        "word": "補充",
+        "kana": "ほじゅう",
+        "romaji": "hojū",
+        "id": "Pengisian kembali stok lokasi pengambilan",
+        "en": "Replenishment",
+        "ja": "減った在庫などを補うこと",
+        "my": "လျော့နည်းသွားသော သိုလှောင်ကုန်ကို ဖြည့်တင်းခြင်း",
+        "th": "การเติมสินค้าคงคลัง"
+      },
+      {
+        "word": "数量不足",
+        "kana": "すうりょうぶそく",
+        "romaji": "sūryō busoku",
+        "id": "Kekurangan jumlah barang",
+        "en": "Quantity shortage",
+        "ja": "予定された個数に対して不足している数",
+        "my": "သတ်မှတ်အရေအတွက်နှင့် နှိုင်းယှဉ်၍ လိုနေသော အရေအတွက်",
+        "th": "จำนวนสินค้าที่ขาดจากจำนวนที่กำหนด"
+      },
+      {
+        "word": "数量超過",
+        "kana": "すうりょうちょうか",
+        "romaji": "sūryō chōka",
+        "id": "Jumlah barang yang berlebih",
+        "en": "Excess quantity",
+        "ja": "予定された個数を超える数",
+        "my": "သတ်မှတ်အရေအတွက်ထက် ပိုသော အရေအတွက်",
+        "th": "จำนวนสินค้าที่เกินจากที่กำหนด"
+      },
+      {
+        "word": "棚札",
+        "kana": "たなふだ",
+        "romaji": "tanafuda",
+        "id": "Label pada rak",
+        "en": "Shelf label",
+        "ja": "棚の品目や場所を示す札",
+        "my": "စင်ပေါ်ရှိ ပစ္စည်း သို့မဟုတ် နေရာ ဖော်ပြသည့် အမှတ်အသား",
+        "th": "ป้ายแสดงรายการสินค้าหรือตำแหน่งบนชั้น"
+      },
+      {
+        "word": "ハンディ端末",
+        "kana": "ハンディたんまつ",
+        "romaji": "handi tanmatsu",
+        "id": "Terminal genggam pemindaian barang",
+        "en": "Handheld terminal",
+        "ja": "手で持って情報の入力や読取りをする端末",
+        "my": "လက်ကိုင်၍ အချက်အလက် ထည့်သွင်း သို့မဟုတ် ဖတ်ရှုသည့် ကိရိယာ",
+        "th": "เครื่องอ่านและป้อนข้อมูลแบบพกพา"
+      },
+      {
+        "word": "読み取り",
+        "kana": "よみとり",
+        "romaji": "yomitori",
+        "id": "Pembacaan data kode",
+        "en": "Data scanning",
+        "ja": "バーコードなどの情報を読み取ること",
+        "my": "ဘားကုဒ်စသည့် အချက်အလက်ကို ဖတ်ယူခြင်း",
+        "th": "การอ่านข้อมูลบาร์โค้ด"
+      },
+      {
+        "word": "計量器",
+        "kana": "けいりょうき",
+        "romaji": "keiryōki",
+        "id": "Alat penimbang barang",
+        "en": "Weighing device",
+        "ja": "荷物などの重量を量る器具",
+        "my": "ကုန်ပစ္စည်း အလေးချိန်တိုင်းသည့် ကိရိယာ",
+        "th": "เครื่องชั่งน้ำหนักสินค้า"
+      },
+      {
+        "word": "外装",
+        "kana": "がいそう",
+        "romaji": "gaisō",
+        "id": "Kemasan luar barang",
+        "en": "Outer packaging",
+        "ja": "商品の外側を覆う包装",
+        "my": "ကုန်ပစ္စည်း အပြင်ဘက်ကို ဖုံးအုပ်သော ထုပ်ပိုးမှု",
+        "th": "บรรจุภัณฑ์ชั้นนอก"
+      },
+      {
+        "word": "封かん",
+        "kana": "ふうかん",
+        "romaji": "fūkan",
+        "id": "Penutupan dan penyegelan kemasan",
+        "en": "Package sealing",
+        "ja": "箱などの開口部を閉じて封をすること",
+        "my": "သေတ္တာစသည့် ထုပ်ပိုးပစ္စည်း၏ အဖွင့်ကို အလုံပိတ်ခြင်း",
+        "th": "การปิดผนึกกล่องหรือบรรจุภัณฑ์"
+      },
+      {
+        "word": "結束バンド",
+        "kana": "けっそくバンド",
+        "romaji": "kessoku bando",
+        "id": "Pita pengikat barang",
+        "en": "Binding strap",
+        "ja": "複数の物などをまとめて固定する帯",
+        "my": "ပစ္စည်းများကို စည်း၍ ခိုင်မြဲစေသော ကြိုးပြား",
+        "th": "สายรัดสำหรับมัดสิ่งของเข้าด้วยกัน"
+      },
+      {
+        "word": "荷捌き場",
+        "kana": "にさばきば",
+        "romaji": "nisabakiba",
+        "id": "Area penanganan dan pengaturan barang",
+        "en": "Cargo handling area",
+        "ja": "荷物の積卸しや仕分けなどを行う場所",
+        "my": "ကုန်ပစ္စည်း တင်ချခြင်းနှင့် ခွဲခြားခြင်း လုပ်ဆောင်ရာနေရာ",
+        "th": "พื้นที่ขนถ่ายและจัดแยกสินค้า"
+      },
+      {
+        "word": "搬入口",
+        "kana": "はんにゅうぐち",
+        "romaji": "hannyūguchi",
+        "id": "Pintu pemasukan barang",
+        "en": "Goods receiving entrance",
+        "ja": "貨物を施設内に入れるための出入口",
+        "my": "ကုန်ပစ္စည်းများ အဆောက်အအုံထဲ သွင်းရန် ဝင်ပေါက်",
+        "th": "ประตูรับสินค้าขาเข้า"
+      },
+      {
+        "word": "荷受け",
+        "kana": "にうけ",
+        "romaji": "niuke",
+        "id": "Penerimaan fisik barang kiriman",
+        "en": "Physical goods receiving",
+        "ja": "輸送されて来た荷物を受け取ること",
+        "my": "သယ်ယူရောက်လာသော ကုန်ပစ္စည်းကို လက်ခံခြင်း",
+        "th": "การรับสินค้าที่ขนส่งมาถึง"
+      },
+      {
+        "word": "冷凍倉庫",
+        "kana": "れいとうそうこ",
+        "romaji": "reitō sōko",
+        "id": "Gudang pembeku",
+        "en": "Frozen storage warehouse",
+        "ja": "貨物を凍結した状態で保管する倉庫",
+        "my": "ကုန်ပစ္စည်းများကို အေးခဲထားသည့် သိုလှောင်ရုံ",
+        "th": "คลังสินค้าสำหรับเก็บของแช่แข็ง"
+      },
+      {
+        "word": "温度記録",
+        "kana": "おんどきろく",
+        "romaji": "ondo kiroku",
+        "id": "Catatan suhu penyimpanan",
+        "en": "Storage temperature record",
+        "ja": "保管場所などの温度を記録したもの",
+        "my": "သိုလှောင်ရာနေရာ၏ အပူချိန်ကို မှတ်တမ်းတင်ထားခြင်း",
+        "th": "บันทึกอุณหภูมิพื้นที่จัดเก็บ"
+      }
+    ],
+    "titles": {
+      "id": "Kosakata umum: dokumen, pengendalian stok dan pengiriman",
+      "en": "General vocabulary: documents, inventory control and shipping",
+      "ja": "一般用語：伝票・在庫管理・出荷",
+      "my": "ယေဘုယျဝေါဟာရ၊ စာရွက်စာတမ်း၊ သိုလှောင်ကုန်ထိန်းချုပ်မှုနှင့် ပို့ဆောင်ခြင်း",
+      "th": "คำศัพท์ทั่วไป: เอกสาร การควบคุมสินค้าคงคลัง และการจัดส่ง"
+    }
   }
 ]

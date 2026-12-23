@@ -522,5 +522,267 @@
       "my": "လုပ်ငန်းခွင်ကြီးကြပ်မှု၊ အလုပ်ပမာဏ၊ ကြမ်းခင်းပစ္စည်းနှင့် သန့်ရှင်းရေးအရည်အသွေး",
       "th": "การควบคุมงาน ปริมาณงาน วัสดุ และคุณภาพการทำความสะอาด"
     }
+  },
+  {
+    "title": "Kontrak, biaya, bahan pembersih dan evaluasi mutu",
+    "cards": [
+      {
+        "word": "清掃契約",
+        "kana": "せいそうけいやく",
+        "romaji": "seisō keiyaku",
+        "id": "Kontrak layanan pembersihan",
+        "en": "Cleaning service contract",
+        "ja": "清掃業務の内容などを定める契約",
+        "my": "သန့်ရှင်းရေးလုပ်ငန်းအကြောင်းအရာများ သတ်မှတ်သော စာချုပ်",
+        "th": "สัญญาที่กำหนดรายละเอียดบริการทำความสะอาด"
+      },
+      {
+        "word": "作業責任者",
+        "kana": "さぎょうせきにんしゃ",
+        "romaji": "sagyō sekininsha",
+        "id": "Penanggung jawab pekerjaan",
+        "en": "Person responsible for work",
+        "ja": "作業の遂行に責任を持つ人",
+        "my": "အလုပ်ဆောင်ရွက်မှုကို တာဝန်ယူသောသူ",
+        "th": "ผู้รับผิดชอบการปฏิบัติงาน"
+      },
+      {
+        "word": "作業時間帯",
+        "kana": "さぎょうじかんたい",
+        "romaji": "sagyō jikantai",
+        "id": "Rentang waktu pelaksanaan pekerjaan",
+        "en": "Work time window",
+        "ja": "作業を実施する時間帯",
+        "my": "အလုပ်ဆောင်ရွက်မည့် အချိန်အပိုင်းအခြား",
+        "th": "ช่วงเวลาที่กำหนดให้ทำงาน"
+      },
+      {
+        "word": "作業実績",
+        "kana": "さぎょうじっせき",
+        "romaji": "sagyō jisseki",
+        "id": "Realisasi hasil pekerjaan",
+        "en": "Actual work performance",
+        "ja": "実際に行った作業の内容や成果",
+        "my": "အမှန်တကယ် ဆောင်ရွက်ထားသော အလုပ်နှင့် ရလဒ်",
+        "th": "ผลการทำงานที่เกิดขึ้นจริง"
+      },
+      {
+        "word": "作業動線",
+        "kana": "さぎょうどうせん",
+        "romaji": "sagyō dōsen",
+        "id": "Jalur pergerakan petugas saat bekerja",
+        "en": "Worker movement flow",
+        "ja": "作業者が移動する経路",
+        "my": "လုပ်သားများ အလုပ်လုပ်စဉ် သွားလာသည့် လမ်းကြောင်း",
+        "th": "เส้นทางการเคลื่อนที่ของผู้ปฏิบัติงาน"
+      },
+      {
+        "word": "時間配分",
+        "kana": "じかんはいぶん",
+        "romaji": "jikan haibun",
+        "id": "Alokasi waktu antar tugas",
+        "en": "Time allocation",
+        "ja": "各作業に時間を割り当てること",
+        "my": "အလုပ်တစ်ခုချင်းအတွက် အချိန်ခွဲဝေခြင်း",
+        "th": "การจัดสรรเวลาให้แต่ละงาน"
+      },
+      {
+        "word": "労務費",
+        "kana": "ろうむひ",
+        "romaji": "rōmuhi",
+        "id": "Biaya tenaga kerja",
+        "en": "Labor cost",
+        "ja": "作業者の労働にかかる費用",
+        "my": "လုပ်သား၏ လုပ်အားအတွက် ကုန်ကျစရိတ်",
+        "th": "ค่าใช้จ่ายแรงงาน"
+      },
+      {
+        "word": "材料費",
+        "kana": "ざいりょうひ",
+        "romaji": "zairyōhi",
+        "id": "Biaya bahan pembersihan",
+        "en": "Material cost",
+        "ja": "洗剤や資材などにかかる費用",
+        "my": "သန့်ရှင်းရေးဆေးနှင့် ပစ္စည်းအတွက် ကုန်ကျစရိတ်",
+        "th": "ต้นทุนวัสดุและน้ำยาทำความสะอาด"
+      },
+      {
+        "word": "在庫管理",
+        "kana": "ざいこかんり",
+        "romaji": "zaiko kanri",
+        "id": "Pengelolaan stok perlengkapan",
+        "en": "Inventory management",
+        "ja": "保管している資材などの数量を管理すること",
+        "my": "သိုလှောင်ထားသော ပစ္စည်းအရေအတွက်ကို စီမံခြင်း",
+        "th": "การจัดการปริมาณวัสดุคงคลัง"
+      },
+      {
+        "word": "使用期限",
+        "kana": "しようきげん",
+        "romaji": "shiyō kigen",
+        "id": "Batas masa penggunaan produk",
+        "en": "Use-by date for a product",
+        "ja": "製品を使用できる期限として定められた日など",
+        "my": "ပစ္စည်းအသုံးပြုနိုင်သည့် သတ်မှတ်သက်တမ်း",
+        "th": "ระยะเวลาหรือวันที่กำหนดให้ใช้ผลิตภัณฑ์ได้"
+      },
+      {
+        "word": "洗剤表示",
+        "kana": "せんざいひょうじ",
+        "romaji": "senzai hyōji",
+        "id": "Informasi pada label bahan pembersih",
+        "en": "Detergent label information",
+        "ja": "洗剤の用途や注意事項などを示す表示",
+        "my": "သန့်စင်ဆေး၏ အသုံးပြုရည်ရွယ်ချက်နှင့် သတိပြုချက် ဖော်ပြသော အညွှန်း",
+        "th": "ฉลากแสดงวิธีใช้และข้อควรระวังของน้ำยาทำความสะอาด"
+      },
+      {
+        "word": "界面活性剤",
+        "kana": "かいめんかっせいざい",
+        "romaji": "kaimen kasseizai",
+        "id": "Surfaktan",
+        "en": "Surfactant",
+        "ja": "液体などの界面の性質を変える成分",
+        "my": "အရည်များ၏ ထိစပ်မျက်နှာပြင် ဂုဏ်သတ္တိကို ပြောင်းလဲသော ဓာတ်",
+        "th": "สารที่เปลี่ยนสมบัติบริเวณรอยต่อของของเหลว"
+      },
+      {
+        "word": "中性洗剤",
+        "kana": "ちゅうせいせんざい",
+        "romaji": "chūsei senzai",
+        "id": "Deterjen netral",
+        "en": "Neutral detergent",
+        "ja": "液性が中性の洗剤",
+        "my": "အလယ်အလတ် အက်စစ်အယ်လ်ကာလီဓာတ်ရှိ သန့်စင်ဆေး",
+        "th": "น้ำยาทำความสะอาดที่มีสภาพเป็นกลาง"
+      },
+      {
+        "word": "酸性洗剤",
+        "kana": "さんせいせんざい",
+        "romaji": "sansei senzai",
+        "id": "Deterjen bersifat asam",
+        "en": "Acidic cleaner",
+        "ja": "液性が酸性の洗剤",
+        "my": "အက်စစ်သဘောရှိသော သန့်စင်ဆေး",
+        "th": "น้ำยาทำความสะอาดที่มีสภาพเป็นกรด"
+      },
+      {
+        "word": "アルカリ性洗剤",
+        "kana": "アルカリせいせんざい",
+        "romaji": "arukari sei senzai",
+        "id": "Deterjen bersifat alkali",
+        "en": "Alkaline cleaner",
+        "ja": "液性がアルカリ性の洗剤",
+        "my": "အယ်လ်ကာလီသဘောရှိသော သန့်စင်ဆေး",
+        "th": "น้ำยาทำความสะอาดที่มีสภาพเป็นด่าง"
+      },
+      {
+        "word": "尿石",
+        "kana": "にょうせき",
+        "romaji": "nyōseki",
+        "id": "Endapan mineral dari urine",
+        "en": "Urine scale",
+        "ja": "尿に含まれる成分などが固まってできた付着物",
+        "my": "ဆီးတွင် ပါဝင်သော ဓာတ်များ ခဲ၍ ကပ်နေသည့် အနည်",
+        "th": "คราบตะกอนแร่ที่เกิดจากปัสสาวะ"
+      },
+      {
+        "word": "水あか",
+        "kana": "みずあか",
+        "romaji": "mizuaka",
+        "id": "Kerak atau noda akibat air",
+        "en": "Water deposits",
+        "ja": "水に含まれる成分などが表面に残った汚れ",
+        "my": "ရေတွင်ပါသော ဓာတ်များ မျက်နှာပြင်ပေါ် ကျန်သောအနည်",
+        "th": "คราบที่เกิดจากสารในน้ำตกค้างบนพื้นผิว"
+      },
+      {
+        "word": "油汚れ",
+        "kana": "あぶらよごれ",
+        "romaji": "abura yogore",
+        "id": "Kotoran berminyak",
+        "en": "Greasy soil",
+        "ja": "油分が付着してできた汚れ",
+        "my": "ဆီဓာတ် ကပ်၍ ဖြစ်သော အညစ်အကြေး",
+        "th": "คราบสกปรกจากไขมันหรือน้ำมัน"
+      },
+      {
+        "word": "変色",
+        "kana": "へんしょく",
+        "romaji": "henshoku",
+        "id": "Perubahan warna permukaan",
+        "en": "Surface discoloration",
+        "ja": "床や壁などの色が変わること",
+        "my": "ကြမ်းပြင်နှင့် နံရံတို့၏ အရောင်ပြောင်းလဲခြင်း",
+        "th": "การเปลี่ยนสีของพื้นหรือผนัง"
+      },
+      {
+        "word": "光沢度",
+        "kana": "こうたくど",
+        "romaji": "kōtakudo",
+        "id": "Tingkat kilap permukaan",
+        "en": "Surface gloss",
+        "ja": "表面の光沢の程度",
+        "my": "မျက်နှာပြင်၏ တောက်ပမှုအဆင့်",
+        "th": "ระดับความเงาของพื้นผิว"
+      },
+      {
+        "word": "検査基準",
+        "kana": "けんさきじゅん",
+        "romaji": "kensa kijun",
+        "id": "Kriteria pemeriksaan kualitas",
+        "en": "Inspection criteria",
+        "ja": "清掃の状態が要求に適合するか判断する基準",
+        "my": "သန့်ရှင်းရေးရလဒ် လိုအပ်ချက်နှင့် ကိုက်ညီမညီ ဆုံးဖြတ်သည့် စံနှုန်း",
+        "th": "เกณฑ์ตรวจว่าคุณภาพงานทำความสะอาดตรงข้อกำหนดหรือไม่"
+      },
+      {
+        "word": "不適合箇所",
+        "kana": "ふてきごうかしょ",
+        "romaji": "futekigō kasho",
+        "id": "Lokasi yang tidak memenuhi standar",
+        "en": "Nonconforming area",
+        "ja": "要求された清掃状態に達していない箇所",
+        "my": "သတ်မှတ်သန့်ရှင်းရေးအဆင့် မရောက်သေးသော နေရာ",
+        "th": "บริเวณที่คุณภาพความสะอาดไม่ตรงตามข้อกำหนด"
+      },
+      {
+        "word": "改善計画",
+        "kana": "かいぜんけいかく",
+        "romaji": "kaizen keikaku",
+        "id": "Rencana perbaikan kualitas pekerjaan",
+        "en": "Improvement plan",
+        "ja": "作業や品質を改善するための計画",
+        "my": "အလုပ်နှင့် အရည်အသွေး တိုးတက်စေရန် အစီအစဉ်",
+        "th": "แผนปรับปรุงงานหรือคุณภาพ"
+      },
+      {
+        "word": "顧客満足度",
+        "kana": "こきゃくまんぞくど",
+        "romaji": "kokyaku manzokudo",
+        "id": "Tingkat kepuasan pelanggan",
+        "en": "Customer satisfaction level",
+        "ja": "顧客がサービスに満足した程度",
+        "my": "ဝန်ဆောင်မှုအပေါ် ဖောက်သည်ကျေနပ်မှု အဆင့်",
+        "th": "ระดับความพึงพอใจของลูกค้า"
+      },
+      {
+        "word": "労働災害",
+        "kana": "ろうどうさいがい",
+        "romaji": "rōdō saigai",
+        "id": "Kecelakaan atau penyakit akibat kerja",
+        "en": "Occupational injury or illness",
+        "ja": "仕事が原因となって起こるけがや病気など",
+        "my": "အလုပ်ကြောင့် ဖြစ်ပေါ်သော ဒဏ်ရာနှင့် ရောဂါများ",
+        "th": "การบาดเจ็บหรือเจ็บป่วยอันเนื่องจากการทำงาน"
+      }
+    ],
+    "titles": {
+      "id": "Kontrak, biaya, bahan pembersih dan evaluasi mutu",
+      "en": "Contracts, costs, cleaning agents and quality evaluation",
+      "ja": "契約・費用・洗剤・品質評価",
+      "my": "စာချုပ်၊ ကုန်ကျစရိတ်၊ သန့်စင်ဆေးနှင့် အရည်အသွေးအကဲဖြတ်မှု",
+      "th": "สัญญา ต้นทุน น้ำยาทำความสะอาด และการประเมินคุณภาพ"
+    }
   }
 ]

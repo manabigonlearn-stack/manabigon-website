@@ -522,5 +522,267 @@
       "my": "မှာယူမှု၊ ချက်ပြုတ်နည်းနှင့် အစားအစာသန့်ရှင်းရေး",
       "th": "การรับรายการอาหาร วิธีปรุง และสุขอนามัยอาหาร"
     }
+  },
+  {
+    "title": "Pelayanan pelanggan, bahan makanan dan higiene",
+    "cards": [
+      {
+        "word": "空席",
+        "kana": "くうせき",
+        "romaji": "kūseki",
+        "id": "Tempat duduk kosong",
+        "en": "Vacant seat",
+        "ja": "客が座っていない利用可能な席",
+        "my": "ဧည့်သည်မထိုင်သေးသော နေရာလွတ်",
+        "th": "ที่นั่งว่าง"
+      },
+      {
+        "word": "相席",
+        "kana": "あいせき",
+        "romaji": "aiseki",
+        "id": "Berbagi meja dengan pelanggan lain",
+        "en": "Shared seating",
+        "ja": "別の客と同じテーブルを使うこと",
+        "my": "အခြားဧည့်သည်နှင့် စားပွဲတစ်ခုတည်း အတူထိုင်ခြင်း",
+        "th": "การนั่งร่วมโต๊ะกับลูกค้าคนอื่น"
+      },
+      {
+        "word": "禁煙席",
+        "kana": "きんえんせき",
+        "romaji": "kin'enseki",
+        "id": "Tempat duduk bebas rokok",
+        "en": "Non-smoking seat",
+        "ja": "たばこを吸うことができない席",
+        "my": "ဆေးလိပ်မသောက်ရသော ထိုင်ခုံနေရာ",
+        "th": "ที่นั่งปลอดบุหรี่"
+      },
+      {
+        "word": "お冷",
+        "kana": "おひや",
+        "romaji": "ohiya",
+        "id": "Air minum dingin yang disajikan di restoran",
+        "en": "Cold drinking water served in a restaurant",
+        "ja": "飲食店で客に出す冷たい飲み水",
+        "my": "စားသောက်ဆိုင်တွင် ဧည့်သည်အား ပေးသည့် သောက်ရေအေး",
+        "th": "น้ำดื่มเย็นที่เสิร์ฟในร้านอาหาร"
+      },
+      {
+        "word": "食券",
+        "kana": "しょっけん",
+        "romaji": "shokken",
+        "id": "Tiket pembelian makanan",
+        "en": "Meal ticket",
+        "ja": "食事の注文や購入に使う券",
+        "my": "အစားအစာမှာယူရန် သို့မဟုတ် ဝယ်ယူရန်သုံးသည့် လက်မှတ်",
+        "th": "คูปองหรือตั๋วอาหาร"
+      },
+      {
+        "word": "持ち帰り",
+        "kana": "もちかえり",
+        "romaji": "mochikaeri",
+        "id": "Pesanan dibawa pulang",
+        "en": "Takeaway",
+        "ja": "料理などを店外へ持って帰ること",
+        "my": "အစားအစာကို ဆိုင်ပြင်ပသို့ ယူသွားခြင်း",
+        "th": "การสั่งอาหารกลับบ้าน"
+      },
+      {
+        "word": "おかわり",
+        "kana": "おかわり",
+        "romaji": "okawari",
+        "id": "Tambahan porsi atau isi ulang",
+        "en": "Another serving or refill",
+        "ja": "同じ食べ物や飲み物をもう一度もらうこと",
+        "my": "အစားအစာ သို့မဟုတ် သောက်စရာကို ထပ်ယူခြင်း",
+        "th": "การขออาหารหรือเครื่องดื่มเพิ่ม"
+      },
+      {
+        "word": "別会計",
+        "kana": "べつかいけい",
+        "romaji": "betsu kaikei",
+        "id": "Pembayaran terpisah",
+        "en": "Separate checks",
+        "ja": "客がそれぞれ別に支払うこと",
+        "my": "ဧည့်သည်တစ်ဦးချင်းစီ သီးခြားပေးချေခြင်း",
+        "th": "การแยกชำระเงินของลูกค้าแต่ละคน"
+      },
+      {
+        "word": "釣銭",
+        "kana": "つりせん",
+        "romaji": "tsurisen",
+        "id": "Uang kembalian",
+        "en": "Change from a payment",
+        "ja": "支払額から代金を引いて返すお金",
+        "my": "ပေးချေငွေထဲမှ ကျသင့်ငွေကိုနုတ်၍ ပြန်အမ်းသောငွေ",
+        "th": "เงินทอน"
+      },
+      {
+        "word": "返金",
+        "kana": "へんきん",
+        "romaji": "henkin",
+        "id": "Pengembalian pembayaran",
+        "en": "Refund",
+        "ja": "受け取った代金を客に返すこと",
+        "my": "ရရှိထားသော ငွေကို ဧည့်သည်အား ပြန်ပေးခြင်း",
+        "th": "การคืนเงินให้ลูกค้า"
+      },
+      {
+        "word": "客席",
+        "kana": "きゃくせき",
+        "romaji": "kyakuseki",
+        "id": "Area tempat duduk pelanggan",
+        "en": "Customer seating area",
+        "ja": "客が飲食するための席",
+        "my": "ဧည့်သည်များ စားသောက်ရန် ထိုင်သည့်နေရာ",
+        "th": "พื้นที่นั่งของลูกค้า"
+      },
+      {
+        "word": "調理台",
+        "kana": "ちょうりだい",
+        "romaji": "chōridai",
+        "id": "Meja kerja persiapan dan memasak",
+        "en": "Food preparation worktop",
+        "ja": "食材の準備や調理を行う台",
+        "my": "အစားအစာ ပြင်ဆင်ချက်ပြုတ်ရာ စားပွဲ",
+        "th": "โต๊ะเตรียมและปรุงอาหาร"
+      },
+      {
+        "word": "食材",
+        "kana": "しょくざい",
+        "romaji": "shokuzai",
+        "id": "Bahan makanan",
+        "en": "Food ingredients",
+        "ja": "料理に使う食品や材料",
+        "my": "ချက်ပြုတ်ရာတွင် အသုံးပြုသော စားသောက်ကုန်များ",
+        "th": "วัตถุดิบอาหาร"
+      },
+      {
+        "word": "生もの",
+        "kana": "なまもの",
+        "romaji": "namamono",
+        "id": "Makanan mentah atau segar yang mudah rusak",
+        "en": "Raw or highly perishable food",
+        "ja": "生で扱う魚介類など傷みやすい食品",
+        "my": "အစိမ်းအတိုင်း ကိုင်တွယ်သည့် ပျက်လွယ်သော အစားအစာ",
+        "th": "อาหารดิบหรืออาหารสดที่เสียง่าย"
+      },
+      {
+        "word": "解凍",
+        "kana": "かいとう",
+        "romaji": "kaitō",
+        "id": "Pencairan bahan makanan beku",
+        "en": "Thawing frozen food",
+        "ja": "凍った食品を凍っていない状態に戻すこと",
+        "my": "အေးခဲနေသော အစားအစာကို မအေးခဲတော့သည့် အခြေအနေသို့ ပြန်ဖြစ်စေခြင်း",
+        "th": "การละลายอาหารแช่แข็ง"
+      },
+      {
+        "word": "冷凍庫",
+        "kana": "れいとうこ",
+        "romaji": "reitōko",
+        "id": "Lemari pembeku",
+        "en": "Freezer",
+        "ja": "食品を凍結した状態で保存する機器",
+        "my": "အစားအစာကို အေးခဲထားရန် သုံးသည့် ရေခဲသေတ္တာ",
+        "th": "ตู้แช่แข็ง"
+      },
+      {
+        "word": "計量スプーン",
+        "kana": "けいりょうスプーン",
+        "romaji": "keiryō supūn",
+        "id": "Sendok takar",
+        "en": "Measuring spoon",
+        "ja": "調味料などの容量を量るスプーン",
+        "my": "ဟင်းခတ်ပစ္စည်း ပမာဏတိုင်းရန် သုံးသည့် ဇွန်း",
+        "th": "ช้อนตวง"
+      },
+      {
+        "word": "ふきん",
+        "kana": "ふきん",
+        "romaji": "fukin",
+        "id": "Kain lap dapur atau peralatan makan",
+        "en": "Kitchen cloth",
+        "ja": "台や食器などを拭く布",
+        "my": "စားပွဲ သို့မဟုတ် ပန်းကန်များကို သုတ်ရန်သုံးသော အဝတ်",
+        "th": "ผ้าเช็ดครัวหรือภาชนะ"
+      },
+      {
+        "word": "異物",
+        "kana": "いぶつ",
+        "romaji": "ibutsu",
+        "id": "Benda asing dalam makanan",
+        "en": "Foreign matter in food",
+        "ja": "食品に入ってはいけない物",
+        "my": "အစားအစာထဲ မပါဝင်သင့်သော အရာဝတ္ထု",
+        "th": "สิ่งแปลกปลอมในอาหาร"
+      },
+      {
+        "word": "細菌",
+        "kana": "さいきん",
+        "romaji": "saikin",
+        "id": "Bakteri",
+        "en": "Bacteria",
+        "ja": "目に見えない小さな単細胞の生物",
+        "my": "မျက်စိဖြင့်မမြင်နိုင်သော ဆဲလ်တစ်လုံးပါ သက်ရှိငယ်များ",
+        "th": "แบคทีเรีย สิ่งมีชีวิตเซลล์เดียวขนาดเล็ก"
+      },
+      {
+        "word": "身だしなみ",
+        "kana": "みだしなみ",
+        "romaji": "midashinami",
+        "id": "Penampilan diri yang bersih dan rapi",
+        "en": "Personal grooming",
+        "ja": "清潔な服装や髪型などの身なり",
+        "my": "သန့်ရှင်းသပ်ရပ်သော အဝတ်အစားနှင့် ဆံပင်ပုံစံ စသည့် အသွင်အပြင်",
+        "th": "การแต่งกายและดูแลรูปลักษณ์ให้สะอาดเรียบร้อย"
+      },
+      {
+        "word": "食品表示",
+        "kana": "しょくひんひょうじ",
+        "romaji": "shokuhin hyōji",
+        "id": "Informasi pada label pangan",
+        "en": "Food labeling",
+        "ja": "食品の名称・原材料などを示す表示",
+        "my": "အစားအစာအမည်၊ ပါဝင်ပစ္စည်းများ စသည်ကို ဖော်ပြသော အညွှန်း",
+        "th": "ฉลากแสดงข้อมูลอาหาร เช่น ชื่อและส่วนประกอบ"
+      },
+      {
+        "word": "廃棄",
+        "kana": "はいき",
+        "romaji": "haiki",
+        "id": "Pembuangan bahan atau makanan",
+        "en": "Disposal",
+        "ja": "不要な食品や物を捨てること",
+        "my": "မလိုအပ်သော အစားအစာ သို့မဟုတ် ပစ္စည်းကို စွန့်ပစ်ခြင်း",
+        "th": "การทิ้งอาหารหรือสิ่งของที่ไม่ต้องการ"
+      },
+      {
+        "word": "在庫",
+        "kana": "ざいこ",
+        "romaji": "zaiko",
+        "id": "Stok bahan atau barang",
+        "en": "Inventory stock",
+        "ja": "店などに保管している食品や物品",
+        "my": "ဆိုင်တွင် သိုလှောင်ထားသော အစားအစာနှင့် ပစ္စည်းများ",
+        "th": "สินค้าหรือวัตถุดิบคงคลัง"
+      },
+      {
+        "word": "洗剤",
+        "kana": "せんざい",
+        "romaji": "senzai",
+        "id": "Deterjen atau bahan pencuci",
+        "en": "Detergent",
+        "ja": "汚れを落とすための洗浄剤",
+        "my": "အညစ်အကြေးဖယ်ရှားရန် သုံးသော သန့်စင်ဆေး",
+        "th": "สารทำความสะอาดสำหรับขจัดสิ่งสกปรก"
+      }
+    ],
+    "titles": {
+      "id": "Pelayanan pelanggan, bahan makanan dan higiene",
+      "en": "Customer service, food ingredients and hygiene",
+      "ja": "接客・食材・衛生管理",
+      "my": "ဖောက်သည်ဝန်ဆောင်မှု၊ အစားအစာကုန်ကြမ်းနှင့် သန့်ရှင်းရေး",
+      "th": "การบริการลูกค้า วัตถุดิบอาหาร และสุขอนามัย"
+    }
   }
 ]

@@ -522,5 +522,267 @@
       "my": "လုပ်သားသန့်ရှင်းရေး၊ အဏုဇီဝပိုးများနှင့် ကုန်ပစ္စည်း ထိန်းချုပ်မှု",
       "th": "สุขอนามัยผู้ปฏิบัติงาน จุลินทรีย์ และการควบคุมผลิตภัณฑ์"
     }
+  },
+  {
+    "title": "Alur produksi, pengemasan, pemeriksaan mutu dan keamanan pangan",
+    "cards": [
+      {
+        "word": "入荷",
+        "kana": "にゅうか",
+        "romaji": "nyūka",
+        "id": "kedatangan bahan atau barang",
+        "en": "incoming delivery",
+        "ja": "材料や商品が入ってくること",
+        "my": "ကုန်ကြမ်း သို့မဟုတ် ကုန်ပစ္စည်းများ ရောက်ရှိလာခြင်း",
+        "th": "การรับวัตถุดิบหรือสินค้าเข้ามา"
+      },
+      {
+        "word": "検品",
+        "kana": "けんぴん",
+        "romaji": "kenpin",
+        "id": "pemeriksaan kondisi dan jumlah barang",
+        "en": "goods inspection",
+        "ja": "納入品の数量や状態などを確認すること",
+        "my": "ရောက်ရှိသော ကုန်ပစ္စည်း အရေအတွက်နှင့် အခြေအနေ စစ်ဆေးခြင်း",
+        "th": "การตรวจจำนวนและสภาพสินค้า"
+      },
+      {
+        "word": "先入れ先出し",
+        "kana": "さきいれさきだし",
+        "romaji": "sakiire sakidashi",
+        "id": "masuk pertama keluar pertama (FIFO)",
+        "en": "first in, first out (FIFO)",
+        "ja": "先に入ったものから先に使用・出庫すること",
+        "my": "အရင်ဝင်သော ပစ္စည်းကို အရင်သုံးခြင်း သို့မဟုတ် ထုတ်ခြင်း",
+        "th": "การใช้หรือนำของที่เข้าก่อนออกก่อน"
+      },
+      {
+        "word": "原料庫",
+        "kana": "げんりょうこ",
+        "romaji": "genryōko",
+        "id": "gudang bahan baku",
+        "en": "raw material storage room",
+        "ja": "原料を保管する場所",
+        "my": "ကုန်ကြမ်း သိမ်းဆည်းရာနေရာ",
+        "th": "ห้องเก็บวัตถุดิบ"
+      },
+      {
+        "word": "製造工程",
+        "kana": "せいぞうこうてい",
+        "romaji": "seizō kōtei",
+        "id": "tahapan proses produksi",
+        "en": "manufacturing process",
+        "ja": "製品を作るための一連の工程",
+        "my": "ကုန်ချောထုတ်လုပ်ရန် လုပ်ငန်းအဆင့်ဆင့်",
+        "th": "ขั้นตอนกระบวนการผลิต"
+      },
+      {
+        "word": "製造ライン",
+        "kana": "せいぞうらいん",
+        "romaji": "seizō rain",
+        "id": "lini produksi",
+        "en": "production line",
+        "ja": "連続する製造作業を行う設備や作業の流れ",
+        "my": "ဆက်တိုက် ထုတ်လုပ်ရေး ဆောင်ရွက်သော စက်ကိရိယာနှင့် လုပ်ငန်းစဉ်",
+        "th": "สายการผลิต"
+      },
+      {
+        "word": "仕掛品",
+        "kana": "しかかりひん",
+        "romaji": "shikakarihin",
+        "id": "produk dalam proses",
+        "en": "work in progress",
+        "ja": "製造途中でまだ完成していないもの",
+        "my": "ထုတ်လုပ်ဆဲ မပြီးသေးသော ပစ္စည်း",
+        "th": "ชิ้นงานระหว่างกระบวนการผลิต"
+      },
+      {
+        "word": "完成品",
+        "kana": "かんせいひん",
+        "romaji": "kanseihin",
+        "id": "produk jadi",
+        "en": "finished product",
+        "ja": "すべての製造工程が完了した製品",
+        "my": "ထုတ်လုပ်ရေးအဆင့်အားလုံး ပြီးစီးသော ကုန်ချော",
+        "th": "ผลิตภัณฑ์สำเร็จรูป"
+      },
+      {
+        "word": "選別",
+        "kana": "せんべつ",
+        "romaji": "senbetsu",
+        "id": "penyortiran",
+        "en": "sorting",
+        "ja": "品質や種類などの基準で分けること",
+        "my": "အရည်အသွေး သို့မဟုတ် အမျိုးအစားအလိုက် ခွဲခြားခြင်း",
+        "th": "การคัดแยกตามเกณฑ์"
+      },
+      {
+        "word": "切断",
+        "kana": "せつだん",
+        "romaji": "setsudan",
+        "id": "pemotongan",
+        "en": "cutting",
+        "ja": "材料を切って分けること",
+        "my": "ပစ္စည်းကို ဖြတ်တောက်၍ ခွဲခြင်း",
+        "th": "การตัดวัสดุ"
+      },
+      {
+        "word": "成形",
+        "kana": "せいけい",
+        "romaji": "seikei",
+        "id": "pembentukan produk",
+        "en": "forming",
+        "ja": "材料を所定の形に整えること",
+        "my": "ကုန်ကြမ်းကို သတ်မှတ်ပုံသဏ္ဌာန် ဖြစ်အောင် ပြုလုပ်ခြင်း",
+        "th": "การขึ้นรูปผลิตภัณฑ์"
+      },
+      {
+        "word": "充填",
+        "kana": "じゅうてん",
+        "romaji": "jūten",
+        "id": "pengisian ke wadah",
+        "en": "filling",
+        "ja": "内容物を容器などに入れること",
+        "my": "ပါဝင်ပစ္စည်းများကို ဘူး စသည့် ထည့်စရာထဲ ဖြည့်ခြင်း",
+        "th": "การบรรจุลงภาชนะ"
+      },
+      {
+        "word": "密封",
+        "kana": "みっぷう",
+        "romaji": "mippū",
+        "id": "penutupan rapat",
+        "en": "airtight sealing",
+        "ja": "外部と通じないようにしっかり閉じること",
+        "my": "အပြင်နှင့် အဆက်အသွယ်မရှိအောင် တင်းကျပ်စွာ ပိတ်ခြင်း",
+        "th": "การปิดผนึกอย่างมิดชิด"
+      },
+      {
+        "word": "内容量",
+        "kana": "ないようりょう",
+        "romaji": "naiyōryō",
+        "id": "jumlah bersih isi produk",
+        "en": "net content",
+        "ja": "容器や包装を除いた中身の量",
+        "my": "ဘူးနှင့် ထုပ်ပိုးမှု မပါဝင်သော အတွင်းပါဝင်ပမာဏ",
+        "th": "ปริมาณสุทธิของผลิตภัณฑ์"
+      },
+      {
+        "word": "表示ラベル",
+        "kana": "ひょうじらべる",
+        "romaji": "hyōji raberu",
+        "id": "label informasi produk",
+        "en": "product information label",
+        "ja": "製品名や原材料などの情報を示すラベル",
+        "my": "ကုန်ပစ္စည်းအမည်နှင့် ကုန်ကြမ်းစသည့် အချက်အလက် ဖော်ပြသည့် တံဆိပ်",
+        "th": "ฉลากแสดงข้อมูลผลิตภัณฑ์"
+      },
+      {
+        "word": "アレルゲン",
+        "kana": "あれるげん",
+        "romaji": "arerugen",
+        "id": "zat pemicu alergi",
+        "en": "allergen",
+        "ja": "アレルギー反応の原因となる物質",
+        "my": "ဓာတ်မတည့်မှု ဖြစ်စေသော ပစ္စည်း",
+        "th": "สารก่อภูมิแพ้"
+      },
+      {
+        "word": "金属検出機",
+        "kana": "きんぞくけんしゅつき",
+        "romaji": "kinzoku kenshutsuki",
+        "id": "detektor logam",
+        "en": "metal detector",
+        "ja": "食品などに混入した金属を検出する機器",
+        "my": "အစားအစာတွင် ရောဝင်သော သတ္တုကို ရှာဖွေသည့် ကိရိယာ",
+        "th": "เครื่องตรวจจับโลหะปนเปื้อน"
+      },
+      {
+        "word": "不良品",
+        "kana": "ふりょうひん",
+        "romaji": "furyōhin",
+        "id": "produk cacat atau tidak sesuai",
+        "en": "nonconforming product",
+        "ja": "基準を満たさない製品",
+        "my": "စံသတ်မှတ်ချက် မပြည့်မီသော ကုန်ပစ္စည်း",
+        "th": "ผลิตภัณฑ์ที่ไม่เป็นไปตามเกณฑ์"
+      },
+      {
+        "word": "検査結果",
+        "kana": "けんさけっか",
+        "romaji": "kensa kekka",
+        "id": "hasil pemeriksaan",
+        "en": "inspection result",
+        "ja": "検査で得られた結果",
+        "my": "စစ်ဆေးမှုမှ ရရှိသော ရလဒ်",
+        "th": "ผลการตรวจสอบ"
+      },
+      {
+        "word": "器具",
+        "kana": "きぐ",
+        "romaji": "kigu",
+        "id": "perkakas atau peralatan kerja",
+        "en": "utensils and equipment",
+        "ja": "作業に使用する道具",
+        "my": "လုပ်ငန်းတွင် အသုံးပြုသော ကိရိယာများ",
+        "th": "อุปกรณ์ที่ใช้ปฏิบัติงาน"
+      },
+      {
+        "word": "作業区域",
+        "kana": "さぎょうくいき",
+        "romaji": "sagyō kuiki",
+        "id": "area kerja",
+        "en": "work area",
+        "ja": "特定の作業を行う範囲",
+        "my": "သတ်မှတ်လုပ်ငန်း ဆောင်ရွက်သည့် ဧရိယာ",
+        "th": "พื้นที่ปฏิบัติงาน"
+      },
+      {
+        "word": "区分け",
+        "kana": "くわけ",
+        "romaji": "kuwake",
+        "id": "pemisahan atau pengelompokan",
+        "en": "segregation or classification",
+        "ja": "用途や状態などによって分けること",
+        "my": "အသုံးပြုမှု သို့မဟုတ် အခြေအနေအလိုက် ခွဲခြားခြင်း",
+        "th": "การแบ่งแยกตามประเภทหรือสภาพ"
+      },
+      {
+        "word": "廃棄",
+        "kana": "はいき",
+        "romaji": "haiki",
+        "id": "pembuangan",
+        "en": "disposal",
+        "ja": "不要になった物を処分すること",
+        "my": "မလိုအပ်တော့သော ပစ္စည်းကို စွန့်ပစ်ခြင်း",
+        "th": "การกำจัดสิ่งที่ไม่ต้องการ"
+      },
+      {
+        "word": "始業前点検",
+        "kana": "しぎょうまえてんけん",
+        "romaji": "shigyōmae tenken",
+        "id": "pemeriksaan sebelum mulai kerja",
+        "en": "pre-work inspection",
+        "ja": "仕事を始める前に設備や器具の状態を確認すること",
+        "my": "အလုပ်မစမီ စက်ကိရိယာ အခြေအနေ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบก่อนเริ่มงาน"
+      },
+      {
+        "word": "異常報告",
+        "kana": "いじょうほうこく",
+        "romaji": "ijō hōkoku",
+        "id": "pelaporan kondisi tidak normal",
+        "en": "abnormality reporting",
+        "ja": "通常と異なる状態を関係者に伝えること",
+        "my": "ပုံမှန်မဟုတ်သော အခြေအနေကို သက်ဆိုင်သူအား အစီရင်ခံခြင်း",
+        "th": "การรายงานความผิดปกติ"
+      }
+    ],
+    "titles": {
+      "id": "Alur produksi, pengemasan, pemeriksaan mutu dan keamanan pangan",
+      "en": "Production flow, packaging, quality checks and food safety",
+      "ja": "製造工程・包装・品質検査・食品安全",
+      "my": "ထုတ်လုပ်မှုလုပ်ငန်းစဉ်၊ ထုပ်ပိုးခြင်း၊ အရည်အသွေးစစ်ဆေးမှုနှင့် အစားအစာဘေးကင်းရေး",
+      "th": "กระบวนการผลิต การบรรจุ การตรวจคุณภาพ และความปลอดภัยอาหาร"
+    }
   }
 ]

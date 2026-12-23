@@ -522,5 +522,267 @@
       "my": "လေဆိပ်မြေပြင်လုပ်ငန်းနှင့် လေယာဉ်ပြုပြင်ထိန်းသိမ်းရေး (သီးခြားကဏ္ဍနှစ်ခု)",
       "th": "งานภาคพื้นและงานซ่อมบำรุงอากาศยาน (สองสาขาแยกกัน)"
     }
+  },
+  {
+    "title": "Penanganan darat dan pengawasan pemeliharaan pesawat sipil",
+    "cards": [
+      {
+        "word": "座席指定",
+        "kana": "ざせきしてい",
+        "romaji": "zaseki shitei",
+        "id": "Penetapan tempat duduk penumpang",
+        "en": "Seat assignment",
+        "ja": "旅客が利用する座席を定めること",
+        "my": "ခရီးသည် အသုံးပြုမည့် ထိုင်ခုံ သတ်မှတ်ခြင်း",
+        "th": "การกำหนดที่นั่งให้ผู้โดยสาร"
+      },
+      {
+        "word": "搭乗手続",
+        "kana": "とうじょうてつづき",
+        "romaji": "tōjō tetsuzuki",
+        "id": "Proses check-in penumpang",
+        "en": "Passenger check-in",
+        "ja": "搭乗する旅客の受付手続",
+        "my": "လေယာဉ်စီးမည့် ခရီးသည်ကို လက်ခံစာရင်းသွင်းခြင်း",
+        "th": "การเช็กอินผู้โดยสารเพื่อขึ้นเครื่อง"
+      },
+      {
+        "word": "援助を必要とする旅客",
+        "kana": "えんじょをひつようとするりょかく",
+        "romaji": "enjo o hitsuyō to suru ryokaku",
+        "id": "Penumpang yang memerlukan bantuan khusus",
+        "en": "Passenger requiring special assistance",
+        "ja": "移動などに特別な援助が必要な旅客",
+        "my": "ရွေ့လျားမှုစသည်အတွက် အထူးကူညီမှုလိုအပ်သော ခရီးသည်",
+        "th": "ผู้โดยสารที่ต้องการความช่วยเหลือพิเศษ"
+      },
+      {
+        "word": "旅客情報",
+        "kana": "りょかくじょうほう",
+        "romaji": "ryokaku jōhō",
+        "id": "Informasi penumpang",
+        "en": "Passenger information",
+        "ja": "航空便を利用する旅客に関する情報",
+        "my": "လေယာဉ်စီးခရီးသည်နှင့် ဆိုင်သော အချက်အလက်",
+        "th": "ข้อมูลเกี่ยวกับผู้โดยสารเที่ยวบิน"
+      },
+      {
+        "word": "手荷物搬送",
+        "kana": "てにもつはんそう",
+        "romaji": "tenimotsu hansō",
+        "id": "Pengangkutan bagasi",
+        "en": "Baggage transport",
+        "ja": "旅客の手荷物を所定の場所へ運ぶこと",
+        "my": "ခရီးသည်၏ အိတ်များကို သတ်မှတ်နေရာသို့ သယ်ယူခြင်း",
+        "th": "การขนสัมภาระผู้โดยสารไปยังตำแหน่งที่กำหนด"
+      },
+      {
+        "word": "航空貨物用コンテナ",
+        "kana": "こうくうかもつようコンテナ",
+        "romaji": "kōkū kamotsuyō kontena",
+        "id": "Kontainer kargo udara",
+        "en": "Aircraft load container",
+        "ja": "航空機に積み込む貨物などを収める容器",
+        "my": "လေယာဉ်ပေါ် တင်မည့် ကုန်ပစ္စည်းများ ထည့်သောဘူး",
+        "th": "ภาชนะบรรจุสินค้าสำหรับบรรทุกบนเครื่องบิน"
+      },
+      {
+        "word": "引渡し確認",
+        "kana": "ひきわたしかくにん",
+        "romaji": "hikiwatashi kakunin",
+        "id": "Verifikasi serah terima barang",
+        "en": "Delivery handover verification",
+        "ja": "貨物や機内食などの引渡しが行われたことを確認すること",
+        "my": "ကုန်ပစ္စည်း သို့မဟုတ် လေယာဉ်အစားအစာ လွှဲပေးပြီးကြောင်း စစ်ဆေးခြင်း",
+        "th": "การยืนยันการส่งมอบสินค้าหรืออาหารบนเครื่อง"
+      },
+      {
+        "word": "機内食カート",
+        "kana": "きないしょくカート",
+        "romaji": "kinaishoku kāto",
+        "id": "Troli makanan pesawat",
+        "en": "Airline meal cart",
+        "ja": "機内食などを運ぶためのカート",
+        "my": "လေယာဉ်အစားအစာ သယ်ရန် ဘီးတပ်လှည်း",
+        "th": "รถเข็นอาหารบนเครื่องบิน"
+      },
+      {
+        "word": "食品衛生",
+        "kana": "しょくひんえいせい",
+        "romaji": "shokuhin eisei",
+        "id": "Higiene pangan dalam layanan penerbangan",
+        "en": "Food hygiene",
+        "ja": "食品の安全と衛生を管理すること",
+        "my": "အစားအစာ ဘေးကင်းရေးနှင့် သန့်ရှင်းရေး စီမံခြင်း",
+        "th": "การจัดการความปลอดภัยและสุขอนามัยของอาหาร"
+      },
+      {
+        "word": "温度記録",
+        "kana": "おんどきろく",
+        "romaji": "ondo kiroku",
+        "id": "Catatan suhu penyimpanan makanan",
+        "en": "Food storage temperature record",
+        "ja": "機内食などの保管温度を記録したもの",
+        "my": "လေယာဉ်အစားအစာ သိုလှောင်အပူချိန်ကို မှတ်တမ်းတင်ထားခြင်း",
+        "th": "บันทึกอุณหภูมิการเก็บรักษาอาหารบนเครื่อง"
+      },
+      {
+        "word": "給油車",
+        "kana": "きゅうゆしゃ",
+        "romaji": "kyūyusha",
+        "id": "Kendaraan layanan pengisian bahan bakar pesawat",
+        "en": "Aircraft refueling vehicle",
+        "ja": "航空燃料の給油に用いる車両",
+        "my": "လေယာဉ်လောင်စာဖြည့်ရန် အသုံးပြုသော ယာဉ်",
+        "th": "รถบริการเติมเชื้อเพลิงอากาศยาน"
+      },
+      {
+        "word": "燃料品質",
+        "kana": "ねんりょうひんしつ",
+        "romaji": "nenryō hinshitsu",
+        "id": "Mutu bahan bakar penerbangan",
+        "en": "Aviation fuel quality",
+        "ja": "航空燃料が要求される品質を満たす程度",
+        "my": "လေယာဉ်လောင်စာ၏ သတ်မှတ်အရည်အသွေး ကိုက်ညီမှုအဆင့်",
+        "th": "ระดับคุณภาพของเชื้อเพลิงตามข้อกำหนด"
+      },
+      {
+        "word": "地上作業計画",
+        "kana": "ちじょうさぎょうけいかく",
+        "romaji": "chijō sagyō keikaku",
+        "id": "Rencana pekerjaan operasional darat",
+        "en": "Ground operations work plan",
+        "ja": "地上で行う作業の内容や日程などを定めた計画",
+        "my": "မြေပြင်လုပ်ငန်း အကြောင်းအရာနှင့် အချိန်ဇယား သတ်မှတ်ထားသော အစီအစဉ်",
+        "th": "แผนกำหนดรายการและระยะเวลาปฏิบัติงานภาคพื้น"
+      },
+      {
+        "word": "作業間調整",
+        "kana": "さぎょうかんちょうせい",
+        "romaji": "sagyōkan chōsei",
+        "id": "Koordinasi antarkegiatan di bandara",
+        "en": "Coordination between work activities",
+        "ja": "複数の業務が円滑に行われるよう調整すること",
+        "my": "လုပ်ငန်းမျိုးစုံ ချောမွေ့စွာ ဆောင်ရွက်နိုင်ရန် ညှိနှိုင်းခြင်း",
+        "th": "การประสานงานหลายกิจกรรมให้ดำเนินไปอย่างราบรื่น"
+      },
+      {
+        "word": "整備士",
+        "kana": "せいびし",
+        "romaji": "seibishi",
+        "id": "Teknisi pemeliharaan pesawat sipil",
+        "en": "Civil aircraft maintenance technician",
+        "ja": "航空機の整備を担当する技術者",
+        "my": "အရပ်ဘက်လေယာဉ် ပြုပြင်ထိန်းသိမ်းရေး တာဝန်ယူသူ",
+        "th": "ช่างเทคนิคซ่อมบำรุงอากาศยานพลเรือน"
+      },
+      {
+        "word": "整備施設",
+        "kana": "せいびしせつ",
+        "romaji": "seibi shisetsu",
+        "id": "Fasilitas pemeliharaan pesawat",
+        "en": "Aircraft maintenance facility",
+        "ja": "航空機の整備を行うための施設",
+        "my": "လေယာဉ် ပြုပြင်ထိန်းသိမ်းရန် အသုံးပြုသော အဆောက်အအုံ",
+        "th": "สถานที่สำหรับซ่อมบำรุงอากาศยาน"
+      },
+      {
+        "word": "部品番号",
+        "kana": "ぶひんばんごう",
+        "romaji": "buhin bangō",
+        "id": "Nomor jenis komponen",
+        "en": "Part number",
+        "ja": "部品の種類を識別する番号",
+        "my": "အစိတ်အပိုင်းအမျိုးအစား ခွဲခြားသည့် နံပါတ်",
+        "th": "หมายเลขระบุชนิดชิ้นส่วน"
+      },
+      {
+        "word": "製造番号",
+        "kana": "せいぞうばんごう",
+        "romaji": "seizō bangō",
+        "id": "Nomor seri pembuatan",
+        "en": "Serial number",
+        "ja": "製造時に各機器などを個別に識別する番号",
+        "my": "ထုတ်လုပ်ချိန်တွင် စက်ပစ္စည်း တစ်ခုချင်းကို ခွဲခြားသည့် နံပါတ်",
+        "th": "หมายเลขประจำชิ้นที่ใช้ระบุอุปกรณ์แต่ละชิ้น"
+      },
+      {
+        "word": "予備品",
+        "kana": "よびひん",
+        "romaji": "yobihin",
+        "id": "Suku cadang atau barang cadangan",
+        "en": "Spare item",
+        "ja": "必要なときに使用できるよう保管する品物",
+        "my": "လိုအပ်ချိန် အသုံးပြုနိုင်ရန် သိမ်းထားသော ပစ္စည်း",
+        "th": "สิ่งของสำรองที่เก็บไว้ใช้เมื่อจำเป็น"
+      },
+      {
+        "word": "部品保管",
+        "kana": "ぶひんほかん",
+        "romaji": "buhin hokan",
+        "id": "Penyimpanan komponen pesawat",
+        "en": "Aircraft parts storage",
+        "ja": "航空機部品を適切な状態で保管すること",
+        "my": "လေယာဉ်အစိတ်အပိုင်းကို သင့်လျော်သော အခြေအနေတွင် သိမ်းဆည်းခြင်း",
+        "th": "การเก็บรักษาชิ้นส่วนอากาศยานในสภาพเหมาะสม"
+      },
+      {
+        "word": "受入検査",
+        "kana": "うけいれけんさ",
+        "romaji": "ukeire kensa",
+        "id": "Inspeksi penerimaan komponen",
+        "en": "Incoming parts inspection",
+        "ja": "受け入れる部品が要求条件に適合しているか確認する検査",
+        "my": "လက်ခံမည့် အစိတ်အပိုင်းသည် လိုအပ်ချက်နှင့် ကိုက်ညီမညီ စစ်ဆေးခြင်း",
+        "th": "การตรวจรับชิ้นส่วนให้ตรงตามข้อกำหนด"
+      },
+      {
+        "word": "測定誤差",
+        "kana": "そくていごさ",
+        "romaji": "sokutei gosa",
+        "id": "Galat pengukuran",
+        "en": "Measurement error",
+        "ja": "測定で得た値と真の値との差",
+        "my": "တိုင်းတာရရှိသော တန်ဖိုးနှင့် စစ်မှန်သော တန်ဖိုး ကွာခြားချက်",
+        "th": "ผลต่างระหว่างค่าที่วัดได้กับค่าจริง"
+      },
+      {
+        "word": "作業許可",
+        "kana": "さぎょうきょか",
+        "romaji": "sagyō kyoka",
+        "id": "Izin melaksanakan pekerjaan",
+        "en": "Work authorization",
+        "ja": "所定の作業を行うために必要な許可",
+        "my": "သတ်မှတ်လုပ်ငန်းကို ဆောင်ရွက်ရန် လိုအပ်သော ခွင့်ပြုချက်",
+        "th": "การอนุญาตให้ดำเนินงานตามที่กำหนด"
+      },
+      {
+        "word": "検査記録",
+        "kana": "けんさきろく",
+        "romaji": "kensa kiroku",
+        "id": "Catatan hasil inspeksi",
+        "en": "Inspection records",
+        "ja": "検査した内容や結果を記録したもの",
+        "my": "စစ်ဆေးခဲ့သော အကြောင်းအရာနှင့် ရလဒ် မှတ်တမ်း",
+        "th": "บันทึกรายละเอียดและผลการตรวจสอบ"
+      },
+      {
+        "word": "是正措置",
+        "kana": "ぜせいそち",
+        "romaji": "zesei sochi",
+        "id": "Tindakan korektif terhadap ketidaksesuaian",
+        "en": "Corrective action",
+        "ja": "問題の原因を取り除くために行う措置",
+        "my": "ပြဿနာ၏ အကြောင်းရင်း ဖယ်ရှားရန် ဆောင်ရွက်သည့် အစီအမံ",
+        "th": "มาตรการขจัดสาเหตุของปัญหาหรือข้อไม่สอดคล้อง"
+      }
+    ],
+    "titles": {
+      "id": "Penanganan darat dan pengawasan pemeliharaan pesawat sipil",
+      "en": "Ground handling and civil aircraft maintenance supervision",
+      "ja": "空港グランドハンドリング・民間航空機整備管理",
+      "my": "လေဆိပ်မြေပြင်ဝန်ဆောင်မှုနှင့် အရပ်ဘက်လေယာဉ် ပြုပြင်ထိန်းသိမ်းရေးစီမံမှု",
+      "th": "งานภาคพื้นสนามบินและการกำกับซ่อมบำรุงอากาศยานพลเรือน"
+    }
   }
 ]

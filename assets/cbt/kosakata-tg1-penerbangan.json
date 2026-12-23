@@ -522,5 +522,267 @@
       "my": "မြေပြင်ဝန်ဆောင်မှုနှင့် လေယာဉ်ပြုပြင်ထိန်းသိမ်းမှု (သီးခြားကဏ္ဍနှစ်ခု)",
       "th": "งานบริการภาคพื้นและซ่อมบำรุงอากาศยาน (สองสาขาแยกกัน)"
     }
+  },
+  {
+    "title": "Layanan penumpang, operasi darat dan pemeliharaan pesawat",
+    "cards": [
+      {
+        "word": "旅客",
+        "kana": "りょかく",
+        "romaji": "ryokaku",
+        "id": "Penumpang penerbangan",
+        "en": "Air passenger",
+        "ja": "航空機などを利用する客",
+        "my": "လေယာဉ်စီး ခရီးသည်",
+        "th": "ผู้โดยสารเครื่องบิน"
+      },
+      {
+        "word": "搭乗券",
+        "kana": "とうじょうけん",
+        "romaji": "tōjōken",
+        "id": "Kartu naik pesawat",
+        "en": "Boarding pass",
+        "ja": "航空機に搭乗するための券",
+        "my": "လေယာဉ်ပေါ် တက်ရန် လက်မှတ်",
+        "th": "บัตรขึ้นเครื่อง"
+      },
+      {
+        "word": "出発便",
+        "kana": "しゅっぱつびん",
+        "romaji": "shuppatsubin",
+        "id": "Penerbangan keberangkatan",
+        "en": "Departing flight",
+        "ja": "空港から出発する便",
+        "my": "လေဆိပ်မှ ထွက်ခွာမည့် လေယာဉ်ခရီးစဉ်",
+        "th": "เที่ยวบินขาออก"
+      },
+      {
+        "word": "到着便",
+        "kana": "とうちゃくびん",
+        "romaji": "tōchakubin",
+        "id": "Penerbangan kedatangan",
+        "en": "Arriving flight",
+        "ja": "空港に到着する便",
+        "my": "လေဆိပ်သို့ ဆိုက်ရောက်မည့် လေယာဉ်ခရီးစဉ်",
+        "th": "เที่ยวบินขาเข้า"
+      },
+      {
+        "word": "搭乗手続",
+        "kana": "とうじょうてつづき",
+        "romaji": "tōjō tetsuzuki",
+        "id": "Prosedur check-in penerbangan",
+        "en": "Flight check-in",
+        "ja": "搭乗する旅客の受付手続",
+        "my": "လေယာဉ်စီးမည့် ခရီးသည်ကို လက်ခံစာရင်းသွင်းခြင်း",
+        "th": "การเช็กอินสำหรับขึ้นเครื่อง"
+      },
+      {
+        "word": "機内持込み手荷物",
+        "kana": "きないもちこみてにもつ",
+        "romaji": "kinai mochikomi tenimotsu",
+        "id": "Bagasi kabin",
+        "en": "Carry-on baggage",
+        "ja": "旅客が機内に持ち込む手荷物",
+        "my": "ခရီးသည် လေယာဉ်ခန်းအတွင်း ယူဆောင်သည့် အိတ်",
+        "th": "สัมภาระที่นำขึ้นห้องโดยสาร"
+      },
+      {
+        "word": "乗継ぎ",
+        "kana": "のりつぎ",
+        "romaji": "noritsugi",
+        "id": "Penerbangan lanjutan atau transit",
+        "en": "Flight connection",
+        "ja": "別の航空便に乗り換えること",
+        "my": "အခြားလေယာဉ်ခရီးစဉ်သို့ ပြောင်းစီးခြင်း",
+        "th": "การต่อเที่ยวบิน"
+      },
+      {
+        "word": "案内表示",
+        "kana": "あんないひょうじ",
+        "romaji": "annai hyōji",
+        "id": "Tanda petunjuk informasi",
+        "en": "Information signage",
+        "ja": "旅客に行先や必要な情報を示す表示",
+        "my": "ခရီးသည်အား သွားရာလမ်းနှင့် လိုအပ်သော သတင်းပြသည့် ဆိုင်းဘုတ်",
+        "th": "ป้ายแสดงข้อมูลและเส้นทาง"
+      },
+      {
+        "word": "車いす",
+        "kana": "くるまいす",
+        "romaji": "kurumaisu",
+        "id": "Kursi roda",
+        "en": "Wheelchair",
+        "ja": "移動のために使う車輪付きのいす",
+        "my": "ရွေ့လျားမှုအတွက် ဘီးတပ်ကုလားထိုင်",
+        "th": "รถเข็นวีลแชร์"
+      },
+      {
+        "word": "機内食",
+        "kana": "きないしょく",
+        "romaji": "kinaishoku",
+        "id": "Makanan yang disajikan di pesawat",
+        "en": "In-flight meal",
+        "ja": "航空機内で提供される食事",
+        "my": "လေယာဉ်တွင်း ကျွေးမွေးသည့် အစားအစာ",
+        "th": "อาหารบนเครื่องบิน"
+      },
+      {
+        "word": "機内食カート",
+        "kana": "きないしょくカート",
+        "romaji": "kinaishoku kāto",
+        "id": "Troli makanan pesawat",
+        "en": "Airline meal cart",
+        "ja": "機内食などの運搬用カート",
+        "my": "လေယာဉ်အစားအစာ သယ်ဆောင်ရန် ဘီးတပ်လှည်း",
+        "th": "รถเข็นขนอาหารบนเครื่องบิน"
+      },
+      {
+        "word": "保冷",
+        "kana": "ほれい",
+        "romaji": "horei",
+        "id": "Pemeliharaan suhu dingin",
+        "en": "Keeping items chilled",
+        "ja": "食品などを冷たい状態に保つこと",
+        "my": "အစားအစာတို့ကို အေးမြသော အခြေအနေတွင် ထိန်းထားခြင်း",
+        "th": "การรักษาสินค้าหรืออาหารให้เย็น"
+      },
+      {
+        "word": "航空燃料",
+        "kana": "こうくうねんりょう",
+        "romaji": "kōkū nenryō",
+        "id": "Bahan bakar penerbangan",
+        "en": "Aviation fuel",
+        "ja": "航空機に用いる燃料",
+        "my": "လေယာဉ်တွင် အသုံးပြုသော လောင်စာ",
+        "th": "เชื้อเพลิงอากาศยาน"
+      },
+      {
+        "word": "給油車",
+        "kana": "きゅうゆしゃ",
+        "romaji": "kyūyusha",
+        "id": "Kendaraan pengisian bahan bakar",
+        "en": "Refueling vehicle",
+        "ja": "航空機などへの給油に使う車両",
+        "my": "လေယာဉ်များသို့ လောင်စာဖြည့်ရန် သုံးသည့် ယာဉ်",
+        "th": "รถเติมเชื้อเพลิงอากาศยาน"
+      },
+      {
+        "word": "燃料漏れ",
+        "kana": "ねんりょうもれ",
+        "romaji": "nenryō more",
+        "id": "Kebocoran bahan bakar",
+        "en": "Fuel leakage",
+        "ja": "燃料が容器や配管などから漏れること",
+        "my": "လောင်စာသည် ဘူး သို့မဟုတ် ပိုက်မှ ယိုစိမ့်ခြင်း",
+        "th": "การรั่วไหลของเชื้อเพลิง"
+      },
+      {
+        "word": "立入制限区域",
+        "kana": "たちいりせいげんくいき",
+        "romaji": "tachiiri seigen kuiki",
+        "id": "Area dengan pembatasan akses",
+        "en": "Restricted access area",
+        "ja": "入ることが制限されている区域",
+        "my": "ဝင်ရောက်ခွင့် ကန့်သတ်ထားသော နယ်မြေ",
+        "th": "เขตพื้นที่จำกัดการเข้าถึง"
+      },
+      {
+        "word": "格納庫",
+        "kana": "かくのうこ",
+        "romaji": "kakunōko",
+        "id": "Hanggar pesawat",
+        "en": "Aircraft hangar",
+        "ja": "航空機を収容する建物",
+        "my": "လေယာဉ်များထားရှိရာ အဆောက်အအုံ",
+        "th": "โรงเก็บอากาศยาน"
+      },
+      {
+        "word": "尾翼",
+        "kana": "びよく",
+        "romaji": "biyoku",
+        "id": "Bagian sayap ekor pesawat",
+        "en": "Aircraft tail surfaces",
+        "ja": "航空機の尾部にある翼",
+        "my": "လေယာဉ်၏ အမြီးပိုင်းရှိ တောင်ပံ",
+        "th": "แพนหางอากาศยาน"
+      },
+      {
+        "word": "客室",
+        "kana": "きゃくしつ",
+        "romaji": "kyakushitsu",
+        "id": "Kabin penumpang pesawat",
+        "en": "Passenger cabin",
+        "ja": "旅客が乗る航空機内の区画",
+        "my": "ခရီးသည်ထိုင်စီးသည့် လေယာဉ်အတွင်းခန်း",
+        "th": "ห้องโดยสารอากาศยาน"
+      },
+      {
+        "word": "計器",
+        "kana": "けいき",
+        "romaji": "keiki",
+        "id": "Instrumen indikator atau pengukuran",
+        "en": "Instrument or gauge",
+        "ja": "量や状態を測定し表示する装置",
+        "my": "ပမာဏ သို့မဟုတ် အခြေအနေကို တိုင်းတာပြသည့် ကိရိယာ",
+        "th": "มาตรวัดหรือเครื่องมือแสดงค่า"
+      },
+      {
+        "word": "点検口",
+        "kana": "てんけんこう",
+        "romaji": "tenkenkō",
+        "id": "Bukaan akses inspeksi",
+        "en": "Inspection access opening",
+        "ja": "内部を点検するために設けられた開口部",
+        "my": "အတွင်းပိုင်းစစ်ဆေးရန် ပြုလုပ်ထားသော အဖွင့်နေရာ",
+        "th": "ช่องเปิดสำหรับตรวจสอบภายใน"
+      },
+      {
+        "word": "亀裂",
+        "kana": "きれつ",
+        "romaji": "kiretsu",
+        "id": "Retakan pada material",
+        "en": "Material crack",
+        "ja": "材料に生じた割れ目",
+        "my": "ပစ္စည်းတွင် ဖြစ်ပေါ်သော အက်ကြောင်း",
+        "th": "รอยแตกร้าวของวัสดุ"
+      },
+      {
+        "word": "摩耗",
+        "kana": "まもう",
+        "romaji": "mamō",
+        "id": "Keausan",
+        "en": "Wear",
+        "ja": "摩擦などで材料がすり減ること",
+        "my": "ပွတ်တိုက်မှုကြောင့် ပစ္စည်း စားသွားခြင်း",
+        "th": "การสึกหรอ"
+      },
+      {
+        "word": "部品番号",
+        "kana": "ぶひんばんごう",
+        "romaji": "buhin bangō",
+        "id": "Nomor identifikasi komponen",
+        "en": "Part number",
+        "ja": "部品の種類を識別するための番号",
+        "my": "အစိတ်အပိုင်းအမျိုးအစား ခွဲခြားရန် နံပါတ်",
+        "th": "หมายเลขระบุชิ้นส่วน"
+      },
+      {
+        "word": "整備士",
+        "kana": "せいびし",
+        "romaji": "seibishi",
+        "id": "Teknisi pemeliharaan pesawat",
+        "en": "Aircraft maintenance technician",
+        "ja": "航空機の整備を担当する技術者",
+        "my": "လေယာဉ် ပြုပြင်ထိန်းသိမ်းရေး တာဝန်ယူသော နည်းပညာရှင်",
+        "th": "ช่างเทคนิคซ่อมบำรุงอากาศยาน"
+      }
+    ],
+    "titles": {
+      "id": "Layanan penumpang, operasi darat dan pemeliharaan pesawat",
+      "en": "Passenger services, ground handling and aircraft maintenance",
+      "ja": "旅客サービス・地上支援・航空機整備",
+      "my": "ခရီးသည်ဝန်ဆောင်မှု၊ မြေပြင်အထောက်အပံ့နှင့် လေယာဉ်ပြုပြင်ထိန်းသိမ်းမှု",
+      "th": "บริการผู้โดยสาร งานภาคพื้น และการซ่อมบำรุงอากาศยาน"
+    }
   }
 ]

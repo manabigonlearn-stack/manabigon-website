@@ -522,5 +522,267 @@
       "my": "ဆက်သွယ်ပြောဆိုမှု၊ ကျန်းမာရေး စောင့်ကြည့်မှုနှင့် ပြုစုမှု မှတ်တမ်း",
       "th": "การสื่อสาร การสังเกตสุขภาพ และบันทึกการดูแล"
     }
+  },
+  {
+    "title": "Alat bantu, postur, makan dan kebutuhan pribadi",
+    "cards": [
+      {
+        "word": "身体介護",
+        "kana": "しんたいかいご",
+        "romaji": "shintai kaigo",
+        "id": "perawatan fisik langsung",
+        "en": "personal care",
+        "ja": "食事や排泄など身体に直接関わる介護",
+        "my": "စားသောက်မှုနှင့် စွန့်ထုတ်မှု စသည့် ကိုယ်ခန္ဓာကို တိုက်ရိုက်စောင့်ရှောက်မှု",
+        "th": "การดูแลร่างกายโดยตรง"
+      },
+      {
+        "word": "生活支援",
+        "kana": "せいかつしえん",
+        "romaji": "seikatsu shien",
+        "id": "dukungan kehidupan sehari-hari",
+        "en": "daily living support",
+        "ja": "日常生活を営むために必要な援助",
+        "my": "နေ့စဉ်ဘဝ နေထိုင်ရန် လိုအပ်သော အကူအညီ",
+        "th": "การสนับสนุนการดำเนินชีวิตประจำวัน"
+      },
+      {
+        "word": "福祉用具",
+        "kana": "ふくしようぐ",
+        "romaji": "fukushi yōgu",
+        "id": "alat bantu kesejahteraan atau disabilitas",
+        "en": "assistive care equipment",
+        "ja": "生活や介護を助けるための用具",
+        "my": "နေထိုင်မှုနှင့် စောင့်ရှောက်မှုအတွက် အထောက်အကူပြုကိရိယာ",
+        "th": "อุปกรณ์ช่วยเหลือในการดำเนินชีวิตและการดูแล"
+      },
+      {
+        "word": "歩行器",
+        "kana": "ほこうき",
+        "romaji": "hokōki",
+        "id": "alat bantu jalan",
+        "en": "walking frame",
+        "ja": "歩行を支えるための器具",
+        "my": "လမ်းလျှောက်ရာတွင် ထောက်ကူပေးသော ကိရိယာ",
+        "th": "อุปกรณ์ช่วยเดิน"
+      },
+      {
+        "word": "杖",
+        "kana": "つえ",
+        "romaji": "tsue",
+        "id": "tongkat bantu jalan",
+        "en": "walking cane",
+        "ja": "歩行時などに体を支える棒",
+        "my": "လမ်းလျှောက်စဉ် ခန္ဓာကိုယ် ထောက်ပံ့ရန် တုတ်",
+        "th": "ไม้เท้าช่วยเดิน"
+      },
+      {
+        "word": "手すり",
+        "kana": "てすり",
+        "romaji": "tesuri",
+        "id": "pegangan tangan",
+        "en": "handrail",
+        "ja": "移動や立ち上がりなどを支えるために握る設備",
+        "my": "ရွေ့လျားမှုနှင့် ထရာတွင် ကိုင်၍ ထောက်ကူသော လက်ရန်း",
+        "th": "ราวจับเพื่อพยุงตัว"
+      },
+      {
+        "word": "段差",
+        "kana": "だんさ",
+        "romaji": "dansa",
+        "id": "perbedaan ketinggian lantai",
+        "en": "difference in floor level",
+        "ja": "床や地面などの高さの違い",
+        "my": "ကြမ်းပြင် သို့မဟုတ် မြေပြင် အမြင့်ကွာခြားမှု",
+        "th": "ความต่างระดับของพื้น"
+      },
+      {
+        "word": "立ち上がり",
+        "kana": "たちあがり",
+        "romaji": "tachiagari",
+        "id": "gerakan berdiri",
+        "en": "standing up",
+        "ja": "座った状態などから立つ動作",
+        "my": "ထိုင်နေရာမှ မတ်တပ်ရပ်သည့် လှုပ်ရှားမှု",
+        "th": "การลุกขึ้นยืน"
+      },
+      {
+        "word": "端座位",
+        "kana": "たんざい",
+        "romaji": "tanzai",
+        "id": "posisi duduk di tepi tempat tidur",
+        "en": "edge-of-bed sitting",
+        "ja": "ベッドなどの端に腰掛けた姿勢",
+        "my": "အိပ်ရာအစွန်းတွင် ထိုင်ထားသော ကိုယ်ဟန်အနေအထား",
+        "th": "ท่านั่งห้อยขาที่ขอบเตียง"
+      },
+      {
+        "word": "姿勢",
+        "kana": "しせい",
+        "romaji": "shisei",
+        "id": "postur tubuh",
+        "en": "body posture",
+        "ja": "身体の位置や構え",
+        "my": "ခန္ဓာကိုယ် အနေအထား",
+        "th": "ท่าทางของร่างกาย"
+      },
+      {
+        "word": "可動域",
+        "kana": "かどういき",
+        "romaji": "kadōiki",
+        "id": "rentang gerak sendi",
+        "en": "range of motion",
+        "ja": "関節などを動かせる範囲",
+        "my": "အဆစ် စသည်ဖြင့် လှုပ်ရှားနိုင်သော အတိုင်းအတာ",
+        "th": "ช่วงการเคลื่อนไหวของข้อต่อ"
+      },
+      {
+        "word": "麻痺",
+        "kana": "まひ",
+        "romaji": "mahi",
+        "id": "kelumpuhan",
+        "en": "paralysis",
+        "ja": "神経などの障害で運動や感覚の機能が失われたり弱まったりする状態",
+        "my": "အာရုံကြောချို့ယွင်းမှုကြောင့် လှုပ်ရှားမှု သို့မဟုတ် အာရုံခံမှု အားနည်းဆုံးရှုံးခြင်း",
+        "th": "ภาวะสูญเสียหรือบกพร่องด้านการเคลื่อนไหวหรือความรู้สึก"
+      },
+      {
+        "word": "片麻痺",
+        "kana": "かたまひ",
+        "romaji": "katamahi",
+        "id": "kelumpuhan satu sisi tubuh",
+        "en": "hemiplegia",
+        "ja": "身体の片側に麻痺がある状態",
+        "my": "ကိုယ်ခန္ဓာ တစ်ဖက်ခြမ်းတွင် လှုပ်ရှားမှု သို့မဟုတ် အာရုံခံမှု ချို့ယွင်းခြင်း",
+        "th": "ภาวะอัมพาตครึ่งซีก"
+      },
+      {
+        "word": "利き手",
+        "kana": "ききて",
+        "romaji": "kikite",
+        "id": "tangan dominan",
+        "en": "dominant hand",
+        "ja": "普段最も使いやすくよく使う手",
+        "my": "ပုံမှန် အလွယ်တကူ အများဆုံးသုံးသည့် လက်",
+        "th": "มือข้างถนัด"
+      },
+      {
+        "word": "食形態",
+        "kana": "しょくけいたい",
+        "romaji": "shoku keitai",
+        "id": "bentuk atau tekstur makanan",
+        "en": "food texture and form",
+        "ja": "食べる人の状態に応じた食事の形や硬さなど",
+        "my": "စားသုံးသူ အခြေအနေအလိုက် အစားအစာ ပုံစံနှင့် အမာအပျော့",
+        "th": "รูปแบบและเนื้อสัมผัสอาหารตามสภาพผู้รับประทาน"
+      },
+      {
+        "word": "刻み食",
+        "kana": "きざみしょく",
+        "romaji": "kizamishoku",
+        "id": "makanan yang dicincang",
+        "en": "chopped food",
+        "ja": "小さく刻んだ食事",
+        "my": "သေးသေးလှီးဖြတ်ထားသော အစားအစာ",
+        "th": "อาหารสับเป็นชิ้นเล็ก"
+      },
+      {
+        "word": "とろみ",
+        "kana": "とろみ",
+        "romaji": "toromi",
+        "id": "kekentalan cairan atau makanan",
+        "en": "thickened consistency",
+        "ja": "液体などに粘りがあり流れにくい状態",
+        "my": "အရည် စသည်ဖြင့် ပျစ်၍ စီးဆင်းရခက်သော အခြေအနေ",
+        "th": "ความข้นหนืดของของเหลวหรืออาหาร"
+      },
+      {
+        "word": "誤嚥",
+        "kana": "ごえん",
+        "romaji": "goen",
+        "id": "aspirasi, masuknya zat ke saluran napas",
+        "en": "aspiration",
+        "ja": "飲食物や唾液などが気道に入ること",
+        "my": "အစားအစာ အရည် သို့မဟုတ် တံတွေး အသက်ရှူလမ်းကြောင်းထဲ ဝင်ခြင်း",
+        "th": "ภาวะสำลักที่สิ่งต่าง ๆ เข้าสู่ทางเดินหายใจ"
+      },
+      {
+        "word": "義歯",
+        "kana": "ぎし",
+        "romaji": "gishi",
+        "id": "gigi palsu",
+        "en": "denture",
+        "ja": "失った歯を補う人工の歯",
+        "my": "ဆုံးရှုံးသွားသော သွားကို အစားထိုးသည့် သွားတု",
+        "th": "ฟันเทียม"
+      },
+      {
+        "word": "排便",
+        "kana": "はいべん",
+        "romaji": "haiben",
+        "id": "buang air besar",
+        "en": "bowel movement",
+        "ja": "便を体外へ出すこと",
+        "my": "မစင်ကို ခန္ဓာကိုယ်အပြင်သို့ ထုတ်ခြင်း",
+        "th": "การถ่ายอุจจาระ"
+      },
+      {
+        "word": "排尿",
+        "kana": "はいにょう",
+        "romaji": "hainyō",
+        "id": "buang air kecil",
+        "en": "urination",
+        "ja": "尿を体外へ出すこと",
+        "my": "ဆီးကို ခန္ဓာကိုယ်အပြင်သို့ ထုတ်ခြင်း",
+        "th": "การปัสสาวะ"
+      },
+      {
+        "word": "更衣",
+        "kana": "こうい",
+        "romaji": "kōi",
+        "id": "mengganti pakaian",
+        "en": "changing clothes",
+        "ja": "衣服を着替えること",
+        "my": "အဝတ်အစား လဲလှယ်ခြင်း",
+        "th": "การเปลี่ยนเสื้อผ้า"
+      },
+      {
+        "word": "皮膚観察",
+        "kana": "ひふかんさつ",
+        "romaji": "hifu kansatsu",
+        "id": "pengamatan kondisi kulit",
+        "en": "skin observation",
+        "ja": "皮膚の色や変化などを確認すること",
+        "my": "အရေပြား အရောင်နှင့် ပြောင်းလဲမှုများ စောင့်ကြည့်ခြင်း",
+        "th": "การสังเกตสภาพผิวหนัง"
+      },
+      {
+        "word": "羞恥心",
+        "kana": "しゅうちしん",
+        "romaji": "shūchishin",
+        "id": "rasa malu terkait privasi",
+        "en": "sense of embarrassment",
+        "ja": "恥ずかしいと感じる気持ち",
+        "my": "ရှက်ရွံ့သည်ဟု ခံစားရသော စိတ်",
+        "th": "ความรู้สึกอับอายหรือเขินอาย"
+      },
+      {
+        "word": "自己決定",
+        "kana": "じこけってい",
+        "romaji": "jiko kettei",
+        "id": "pengambilan keputusan sendiri",
+        "en": "self-determination",
+        "ja": "本人が自分の意思で選び決めること",
+        "my": "ကိုယ်တိုင် မိမိဆန္ဒဖြင့် ရွေးချယ် ဆုံးဖြတ်ခြင်း",
+        "th": "การตัดสินใจด้วยตนเอง"
+      }
+    ],
+    "titles": {
+      "id": "Alat bantu, postur, makan dan kebutuhan pribadi",
+      "en": "Assistive equipment, posture, meals and personal needs",
+      "ja": "福祉用具・姿勢・食事・身の回りの介護",
+      "my": "အထောက်အကူပြုပစ္စည်း၊ ကိုယ်ဟန်အနေအထား၊ အစားအစာနှင့် ကိုယ်ရေးကိစ္စ စောင့်ရှောက်မှု",
+      "th": "อุปกรณ์ช่วยเหลือ ท่าทาง การรับประทานอาหาร และการดูแลส่วนบุคคล"
+    }
   }
 ]
