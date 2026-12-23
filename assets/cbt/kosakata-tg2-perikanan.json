@@ -96,7 +96,7 @@
         "word": "鮮度管理",
         "kana": "せんどかんり",
         "romaji": "sendo kanri",
-        "id": "pengendalian kesegaran ikan",
+        "id": "Pengendalian kesegaran hasil perikanan",
         "en": "freshness management",
         "ja": "漁獲後の水産物の鮮度を保つ管理",
         "my": "ဖမ်းယူပြီးသော ရေထွက်ပစ္စည်း လတ်ဆတ်မှု ထိန်းသိမ်းခြင်း",
@@ -139,7 +139,7 @@
         "id": "pengelolaan benih budidaya",
         "en": "aquaculture seed management",
         "ja": "養殖に用いる稚魚などの健康や数量を管理すること",
-        "my": "မွေးမြူရန် ငါးသားပေါက်များ၏ ကျန်းမာရေးနှင့် အရေအတွက် စီမံခြင်း",
+        "my": "မွေးမြူရန် ငါးသားပေါက်၊ ခရုမျိုးစေ့ စသည့် ရေသတ္တဝါမျိုးစေ့များ၏ ကျန်းမာရေးနှင့် အရေအတွက် စီမံခြင်း",
         "th": "การจัดการลูกพันธุ์สัตว์น้ำ"
       },
       {
@@ -186,7 +186,7 @@
         "word": "赤潮監視",
         "kana": "あかしおかんし",
         "romaji": "akashio kanshi",
-        "id": "Pemantauan fenomena pasang merah",
+        "id": "Pemantauan fenomena air laut berubah warna akibat peningkatan plankton (red tide)",
         "en": "Red tide monitoring",
         "ja": "海水の変色やプランクトンの増殖などを継続して監視すること",
         "my": "ပင်လယ်ရေ အရောင်ပြောင်းမှုနှင့် ပလန်တွန်တိုးပွားမှုကို ဆက်တိုက် စောင့်ကြည့်ခြင်း",
@@ -259,6 +259,268 @@
       "ja": "漁労・養殖の管理",
       "my": "ငါးဖမ်းခြင်းနှင့် ရေသတ္တဝါမွေးမြူရေး စီမံမှု",
       "th": "การจัดการประมงและเพาะเลี้ยงสัตว์น้ำ"
+    }
+  },
+  {
+    "title": "Perikanan tangkap dan budidaya (pakan/tanpa pakan) — dua jalur",
+    "cards": [
+      {
+        "word": "資源量",
+        "kana": "しげんりょう",
+        "romaji": "shigenryō",
+        "id": "jumlah stok sumber daya perikanan",
+        "en": "fishery stock biomass or abundance",
+        "ja": "ある海域などに存在する水産資源の量",
+        "my": "သတ်မှတ်ရေပြင်တွင် ရှိသော ရေထွက်သယံဇာတပမာဏ",
+        "th": "ปริมาณทรัพยากรสัตว์น้ำ"
+      },
+      {
+        "word": "漁獲可能量",
+        "kana": "ぎょかくかのうりょう",
+        "romaji": "gyokaku kanōryō",
+        "id": "jumlah tangkapan yang diperbolehkan",
+        "en": "total allowable catch",
+        "ja": "資源管理上定められる漁獲量の上限",
+        "my": "သယံဇာတစီမံရန် သတ်မှတ်ထားသော ဖမ်းယူနိုင်သည့် အများဆုံးပမာဏ",
+        "th": "ปริมาณจับสัตว์น้ำที่อนุญาตสูงสุด"
+      },
+      {
+        "word": "禁漁期間",
+        "kana": "きんりょうきかん",
+        "romaji": "kinryō kikan",
+        "id": "periode larangan menangkap",
+        "en": "closed fishing season",
+        "ja": "漁獲が禁止されている期間",
+        "my": "ငါးဖမ်းယူခြင်း တားမြစ်ထားသော ကာလ",
+        "th": "ช่วงเวลาปิดฤดูทำประมง"
+      },
+      {
+        "word": "漁業権",
+        "kana": "ぎょぎょうけん",
+        "romaji": "gyogyōken",
+        "id": "hak pemanfaatan perikanan",
+        "en": "fishery right",
+        "ja": "一定の水域で定められた漁業を営む権利",
+        "my": "သတ်မှတ်ရေပြင်တွင် သတ်မှတ်ငါးဖမ်းလုပ်ငန်း ဆောင်ရွက်ခွင့်",
+        "th": "สิทธิทำการประมงในเขตที่กำหนด"
+      },
+      {
+        "word": "水揚げ量",
+        "kana": "みずあげりょう",
+        "romaji": "mizuageryō",
+        "id": "jumlah hasil tangkapan yang didaratkan",
+        "en": "landed catch quantity",
+        "ja": "港などで船から陸へ揚げた水産物の量",
+        "my": "ဆိပ်ကမ်းတွင် သင်္ဘောမှ ကမ်းပေါ်ချထားသော ရေထွက်ပစ္စည်းပမာဏ",
+        "th": "ปริมาณสัตว์น้ำที่นำขึ้นฝั่ง"
+      },
+      {
+        "word": "網目",
+        "kana": "あみめ",
+        "romaji": "amime",
+        "id": "mata jaring",
+        "en": "net mesh",
+        "ja": "網の糸の間にできる開口部",
+        "my": "ပိုက်ကွန်ကြိုးများကြား အပေါက်များ",
+        "th": "ช่องตาข่ายประมง"
+      },
+      {
+        "word": "揚網",
+        "kana": "ようもう",
+        "romaji": "yōmō",
+        "id": "pengangkatan jaring tangkap",
+        "en": "net hauling",
+        "ja": "海中の漁網を船などに引き上げること",
+        "my": "ရေအောက်ရှိ ပိုက်ကွန်ကို သင်္ဘောပေါ် ဆွဲတင်ခြင်း",
+        "th": "การกู้อวนขึ้นจากน้ำ"
+      },
+      {
+        "word": "漁獲物選別",
+        "kana": "ぎょかくぶつせんべつ",
+        "romaji": "gyokakubutsu senbetsu",
+        "id": "pemilahan hasil tangkapan",
+        "en": "catch sorting",
+        "ja": "捕獲した水産物を魚種や大きさなどで分けること",
+        "my": "ဖမ်းရသော ရေထွက်ပစ္စည်းကို အမျိုးအစားနှင့် အရွယ်အစားအလိုက် ခွဲခြားခြင်း",
+        "th": "การคัดแยกสัตว์น้ำที่จับได้"
+      },
+      {
+        "word": "魚倉",
+        "kana": "ぎょそう",
+        "romaji": "gyosō",
+        "id": "palka ikan",
+        "en": "fish hold",
+        "ja": "漁船内で漁獲物を保管する区画",
+        "my": "ငါးဖမ်းသင်္ဘောတွင် ဖမ်းရသော ငါးသိုလှောင်သည့် အခန်း",
+        "th": "ระวางเก็บสัตว์น้ำบนเรือประมง"
+      },
+      {
+        "word": "海中転落",
+        "kana": "かいちゅうてんらく",
+        "romaji": "kaichū tenraku",
+        "id": "jatuh ke laut",
+        "en": "fall overboard",
+        "ja": "作業者などが船上や施設から海に落ちること",
+        "my": "အလုပ်သမား သင်္ဘော သို့မဟုတ် ရေပေါ်လုပ်ငန်းနေရာမှ ပင်လယ်ထဲ ပြုတ်ကျခြင်း",
+        "th": "การพลัดตกลงทะเล"
+      },
+      {
+        "word": "給餌養殖",
+        "kana": "きゅうじようしょく",
+        "romaji": "kyūji yōshoku",
+        "id": "budidaya dengan pemberian pakan",
+        "en": "fed aquaculture",
+        "ja": "飼育生物に餌を与えて育てる養殖",
+        "my": "မွေးမြူရေသတ္တဝါများကို အစာကျွေး၍ ကြီးထွားစေသော မွေးမြူရေး",
+        "th": "การเพาะเลี้ยงแบบให้อาหาร"
+      },
+      {
+        "word": "無給餌養殖",
+        "kana": "むきゅうじようしょく",
+        "romaji": "mukyūji yōshoku",
+        "id": "budidaya tanpa pemberian pakan tambahan",
+        "en": "unfed aquaculture",
+        "ja": "自然の餌や栄養などを利用して餌を与えずに育てる養殖",
+        "my": "သဘာဝအစာနှင့် အာဟာရကို အသုံးပြု၍ ထပ်ဆောင်းအစာမကျွေးဘဲ မွေးမြူခြင်း",
+        "th": "การเพาะเลี้ยงโดยไม่ให้อาหารเสริม"
+      },
+      {
+        "word": "垂下式養殖",
+        "kana": "すいかしきようしょく",
+        "romaji": "suikashiki yōshoku",
+        "id": "budidaya sistem gantung",
+        "en": "suspended aquaculture",
+        "ja": "貝類などを水中に吊り下げて育てる養殖方法",
+        "my": "ခရုနှင့် ခုံး စသည့် ရေသတ္တဝါများကို ရေထဲတွင် ချိတ်ဆွဲမွေးမြူသည့် နည်း",
+        "th": "การเพาะเลี้ยงแบบแขวนใต้น้ำ"
+      },
+      {
+        "word": "地まき式養殖",
+        "kana": "じまきしきようしょく",
+        "romaji": "jimakishiki yōshoku",
+        "id": "budidaya tebar dasar perairan",
+        "en": "bottom sowing aquaculture",
+        "ja": "貝類などの種苗を海底に放して育てる養殖方法",
+        "my": "ခရုမျိုးစေ့များကို ပင်လယ်အောက်ခြေတွင် ဖြန့်ချမွေးမြူသည့် နည်း",
+        "th": "การเพาะเลี้ยงแบบหว่านพันธุ์ลงพื้นทะเล"
+      },
+      {
+        "word": "採苗",
+        "kana": "さいびょう",
+        "romaji": "saibyō",
+        "id": "pengumpulan benih budidaya",
+        "en": "seed collection",
+        "ja": "養殖に使う貝類や海藻などの種苗を得ること",
+        "my": "မွေးမြူရန် ခရုနှင့် ရေညှိ စသည့် မျိုးစေ့များ ရယူခြင်း",
+        "th": "การรวบรวมพันธุ์หอยหรือสาหร่ายสำหรับเพาะเลี้ยง"
+      },
+      {
+        "word": "稚貝",
+        "kana": "ちがい",
+        "romaji": "chigai",
+        "id": "benih kerang muda",
+        "en": "juvenile shellfish",
+        "ja": "成長の初期段階にある貝類",
+        "my": "ကြီးထွားမှု အစောပိုင်းအဆင့်ရှိ ခရုခွံပါ ရေသတ္တဝါ",
+        "th": "ลูกหอยวัยอ่อน"
+      },
+      {
+        "word": "垂下連",
+        "kana": "すいかれん",
+        "romaji": "suikaren",
+        "id": "rangkaian gantung benih kerang",
+        "en": "suspended culture string",
+        "ja": "貝類などを水中に吊るすための連になった用具",
+        "my": "ခရုများကို ရေထဲတွင် အစဉ်လိုက် ချိတ်ဆွဲရန်သုံးသော ကိရိယာ",
+        "th": "ชุดเชือกแขวนเลี้ยงหอยในน้ำ"
+      },
+      {
+        "word": "付着生物",
+        "kana": "ふちゃくせいぶつ",
+        "romaji": "fuchaku seibutsu",
+        "id": "organisme penempel",
+        "en": "fouling organisms",
+        "ja": "養殖施設や飼育生物の表面に付着する生物",
+        "my": "မွေးမြူရေးစက်ပစ္စည်း သို့မဟုတ် ရေသတ္တဝါ မျက်နှာပြင်တွင် ကပ်နေသည့် သက်ရှိ",
+        "th": "สิ่งมีชีวิตที่เกาะติดอุปกรณ์หรือตัวสัตว์น้ำ"
+      },
+      {
+        "word": "生け簀",
+        "kana": "いけす",
+        "romaji": "ikesu",
+        "id": "keramba atau kolam penampungan hidup",
+        "en": "live fish pen",
+        "ja": "魚などを生きたまま飼育する設備",
+        "my": "ငါးများကို အရှင်အဖြစ် မွေးမြူထားသည့် ကန် သို့မဟုတ် ပိုက်လှောင်အိမ်",
+        "th": "กระชังหรือบ่อเลี้ยงปลาเป็น"
+      },
+      {
+        "word": "残餌",
+        "kana": "ざんじ",
+        "romaji": "zanji",
+        "id": "sisa pakan yang tidak termakan",
+        "en": "uneaten feed",
+        "ja": "与えた餌のうち食べ残されたもの",
+        "my": "ကျွေးထားသည့် အစာထဲမှ မစားဘဲ ကျန်ရှိသော အစာ",
+        "th": "อาหารที่เหลือจากการกินของสัตว์น้ำ"
+      },
+      {
+        "word": "日間成長率",
+        "kana": "にっかんせいちょうりつ",
+        "romaji": "nikkan seichōritsu",
+        "id": "laju pertumbuhan harian",
+        "en": "daily growth rate",
+        "ja": "一日当たりの成長の割合を表す指標",
+        "my": "တစ်ရက်လျှင် ကြီးထွားမှုအချိုးကို ဖော်ပြသည့် ညွှန်ကိန်း",
+        "th": "อัตราการเจริญเติบโตต่อวัน"
+      },
+      {
+        "word": "換水",
+        "kana": "かんすい",
+        "romaji": "kansui",
+        "id": "penggantian air budidaya",
+        "en": "water exchange",
+        "ja": "飼育水の一部などを新しい水に入れ替えること",
+        "my": "မွေးမြူရေတစ်စိတ်တစ်ပိုင်းကို ရေအသစ်ဖြင့် လဲလှယ်ခြင်း",
+        "th": "การเปลี่ยนถ่ายน้ำของระบบเลี้ยง"
+      },
+      {
+        "word": "貝毒",
+        "kana": "かいどく",
+        "romaji": "kaidoku",
+        "id": "toksin pada kerang",
+        "en": "shellfish toxins",
+        "ja": "貝類が有毒プランクトンなどを取り込み蓄積する毒",
+        "my": "ခရုများ အဆိပ်ရှိပလန်တွန် စသည်ကို စား၍ စုဆောင်းထားသော အဆိပ်",
+        "th": "สารพิษที่สะสมในหอยจากแพลงก์ตอนพิษ"
+      },
+      {
+        "word": "養殖施設点検",
+        "kana": "ようしょくしせつてんけん",
+        "romaji": "yōshoku shisetsu tenken",
+        "id": "inspeksi fasilitas budidaya",
+        "en": "aquaculture facility inspection",
+        "ja": "養殖設備の状態や安全性を確認すること",
+        "my": "မွေးမြူရေးကိရိယာ အခြေအနေနှင့် ဘေးကင်းမှု စစ်ဆေးခြင်း",
+        "th": "การตรวจสภาพและความปลอดภัยสถานที่เพาะเลี้ยง"
+      },
+      {
+        "word": "作業責任者",
+        "kana": "さぎょうせきにんしゃ",
+        "romaji": "sagyō sekininsha",
+        "id": "penanggung jawab pekerjaan",
+        "en": "person responsible for work",
+        "ja": "作業の安全や進行に責任を持つ人",
+        "my": "အလုပ်ဘေးကင်းမှုနှင့် တိုးတက်မှုအတွက် တာဝန်ရှိသူ",
+        "th": "ผู้รับผิดชอบความปลอดภัยและความคืบหน้าของงาน"
+      }
+    ],
+    "titles": {
+      "id": "Perikanan tangkap dan budidaya (pakan/tanpa pakan) — dua jalur",
+      "en": "Capture fisheries and fed/unfed aquaculture (two tracks)",
+      "ja": "漁業・養殖業（給餌・無給餌）の別区分",
+      "my": "ငါးဖမ်းနှင့် အစာကျွေး/မကျွေး မွေးမြူရေး (သီးခြားကဏ္ဍနှစ်ခု)",
+      "th": "ประมงจับและเพาะเลี้ยงแบบให้อาหาร/ไม่ให้อาหาร (สองสาขาแยกกัน)"
     }
   }
 ]

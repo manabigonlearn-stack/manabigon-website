@@ -260,5 +260,267 @@
       "my": "အဆောက်အအုံသန့်ရှင်းရေးနှင့် ကိရိယာ အခြေခံ",
       "th": "พื้นฐานการทำความสะอาดอาคารและอุปกรณ์"
     }
+  },
+  {
+    "title": "Area, peralatan dan jenis kotoran",
+    "cards": [
+      {
+        "word": "玄関",
+        "kana": "げんかん",
+        "romaji": "genkan",
+        "id": "Pintu masuk utama",
+        "en": "Entrance",
+        "ja": "建物の出入り口",
+        "my": "အဆောက်အအုံ၏ အဝင်အထွက်ပေါက်",
+        "th": "ทางเข้าอาคาร"
+      },
+      {
+        "word": "廊下",
+        "kana": "ろうか",
+        "romaji": "rōka",
+        "id": "Koridor",
+        "en": "Corridor",
+        "ja": "建物内の通路",
+        "my": "အဆောက်အအုံအတွင်း လမ်းကြောင်း",
+        "th": "ทางเดินภายในอาคาร"
+      },
+      {
+        "word": "階段",
+        "kana": "かいだん",
+        "romaji": "kaidan",
+        "id": "Tangga",
+        "en": "Stairs",
+        "ja": "段を使って上下に移動する通路",
+        "my": "အဆင့်များဖြင့် အတက်အဆင်းလုပ်ရာ လှေကား",
+        "th": "บันได"
+      },
+      {
+        "word": "手すり",
+        "kana": "てすり",
+        "romaji": "tesuri",
+        "id": "Pegangan tangan",
+        "en": "Handrail",
+        "ja": "手でつかんで体を支える設備",
+        "my": "လက်ဖြင့် ကိုင်၍ ကိုယ်ခန္ဓာကို ထိန်းနိုင်သော လက်ရန်း",
+        "th": "ราวจับ"
+      },
+      {
+        "word": "壁面",
+        "kana": "へきめん",
+        "romaji": "hekimen",
+        "id": "Permukaan dinding",
+        "en": "Wall surface",
+        "ja": "壁の表面",
+        "my": "နံရံမျက်နှာပြင်",
+        "th": "พื้นผิวผนัง"
+      },
+      {
+        "word": "天井",
+        "kana": "てんじょう",
+        "romaji": "tenjō",
+        "id": "Langit-langit ruangan",
+        "en": "Ceiling",
+        "ja": "部屋の上側を覆う面",
+        "my": "အခန်း၏ အပေါ်ဘက် မျက်နှာကြက်",
+        "th": "เพดาน"
+      },
+      {
+        "word": "洗面台",
+        "kana": "せんめんだい",
+        "romaji": "senmendai",
+        "id": "Wastafel atau meja cuci muka",
+        "en": "Washbasin",
+        "ja": "顔や手を洗うための設備",
+        "my": "မျက်နှာနှင့် လက်ဆေးရန် အသုံးပြုသည့် ဇလုံ",
+        "th": "อ่างล้างหน้า"
+      },
+      {
+        "word": "鏡",
+        "kana": "かがみ",
+        "romaji": "kagami",
+        "id": "Cermin",
+        "en": "Mirror",
+        "ja": "光を反射して姿を映す器具",
+        "my": "ပုံရိပ်ကို ထင်ဟပ်ပြသော မှန်",
+        "th": "กระจกเงา"
+      },
+      {
+        "word": "蛇口",
+        "kana": "じゃぐち",
+        "romaji": "jaguchi",
+        "id": "Keran air",
+        "en": "Water tap",
+        "ja": "水道の水を出したり止めたりする器具",
+        "my": "ရေကို ဖွင့်ပိတ်ရန် အသုံးပြုသည့် ဘုံဘိုင်",
+        "th": "ก๊อกน้ำ"
+      },
+      {
+        "word": "排水口",
+        "kana": "はいすいこう",
+        "romaji": "haisuikō",
+        "id": "Lubang pembuangan air",
+        "en": "Drain opening",
+        "ja": "使った水などを流す口",
+        "my": "အသုံးပြုပြီးရေ စီးဆင်းထွက်ရာ အပေါက်",
+        "th": "ช่องระบายน้ำ"
+      },
+      {
+        "word": "ごみ箱",
+        "kana": "ごみばこ",
+        "romaji": "gomibako",
+        "id": "Tempat sampah",
+        "en": "Waste bin",
+        "ja": "ごみを入れる容器",
+        "my": "အမှိုက်ထည့်သောပုံး",
+        "th": "ถังขยะ"
+      },
+      {
+        "word": "ごみ袋",
+        "kana": "ごみぶくろ",
+        "romaji": "gomibukuro",
+        "id": "Kantong sampah",
+        "en": "Garbage bag",
+        "ja": "ごみを入れる袋",
+        "my": "အမှိုက်ထည့်သောအိတ်",
+        "th": "ถุงขยะ"
+      },
+      {
+        "word": "床用ブラシ",
+        "kana": "ゆかようぶらし",
+        "romaji": "yukayō burashi",
+        "id": "Sikat pembersih lantai",
+        "en": "Floor brush",
+        "ja": "床をこすって清掃するブラシ",
+        "my": "ကြမ်းပြင် ပွတ်တိုက်သန့်ရှင်းရန် ဘရပ်ရှ်",
+        "th": "แปรงขัดพื้น"
+      },
+      {
+        "word": "自在ぼうき",
+        "kana": "じざいぼうき",
+        "romaji": "jizai bōki",
+        "id": "Sapu kepala fleksibel",
+        "en": "Swivel-head broom",
+        "ja": "柄と穂の角度を変えられるほうき",
+        "my": "ခေါင်းပိုင်းနှင့် လက်ကိုင်ထောင့် ပြောင်းနိုင်သော တံမြက်စည်း",
+        "th": "ไม้กวาดหัวปรับมุมได้"
+      },
+      {
+        "word": "ダスタークロス",
+        "kana": "だすたーくろす",
+        "romaji": "dasutā kurosu",
+        "id": "Kain pengangkat debu",
+        "en": "Dusting cloth",
+        "ja": "ほこりを取り除くためのクロス",
+        "my": "ဖုန်မှုန့် ဖယ်ရှားရန် အသုံးပြုသော အဝတ်",
+        "th": "ผ้าดักฝุ่น"
+      },
+      {
+        "word": "スポンジ",
+        "kana": "すぽんじ",
+        "romaji": "suponji",
+        "id": "Spons pembersih",
+        "en": "Cleaning sponge",
+        "ja": "水を含ませて汚れをこすれる用具",
+        "my": "ရေစုပ်၍ အညစ်အကြေး ပွတ်တိုက်နိုင်သော ရေမြှုပ်",
+        "th": "ฟองน้ำทำความสะอาด"
+      },
+      {
+        "word": "ポリッシャー",
+        "kana": "ぽりっしゃー",
+        "romaji": "porisshā",
+        "id": "Mesin pemoles atau penyikat lantai",
+        "en": "Rotary floor machine",
+        "ja": "回転するパッドなどで床を洗浄したり磨いたりする機械",
+        "my": "လည်ပတ်သော ပတ်ပြားဖြင့် ကြမ်းပြင်ဆေးကြော သို့မဟုတ် ပွတ်တိုက်သည့်စက်",
+        "th": "เครื่องขัดพื้นแบบหมุน"
+      },
+      {
+        "word": "パッド",
+        "kana": "ぱっど",
+        "romaji": "paddo",
+        "id": "Bantalan sikat pemoles",
+        "en": "Floor-machine pad",
+        "ja": "床用機械などに取り付ける清掃用の円盤状部材",
+        "my": "ကြမ်းပြင်သန့်ရှင်းစက်တွင် တပ်ဆင်သည့် ပြားဝိုင်းပစ္စည်း",
+        "th": "แผ่นขัดสำหรับเครื่องขัดพื้น"
+      },
+      {
+        "word": "吸水",
+        "kana": "きゅうすい",
+        "romaji": "kyūsui",
+        "id": "Penyerapan air",
+        "en": "Water absorption",
+        "ja": "水を吸い取ること",
+        "my": "ရေစုပ်ယူခြင်း",
+        "th": "การดูดซับน้ำ"
+      },
+      {
+        "word": "水切り",
+        "kana": "みずきり",
+        "romaji": "mizukiri",
+        "id": "Menghilangkan sisa air",
+        "en": "Removing residual water",
+        "ja": "表面などに残った水を取り除くこと",
+        "my": "မျက်နှာပြင်ပေါ် ကျန်ရေကို ဖယ်ရှားခြင်း",
+        "th": "การรีดหรือกำจัดน้ำที่ตกค้าง"
+      },
+      {
+        "word": "しみ",
+        "kana": "しみ",
+        "romaji": "shimi",
+        "id": "Noda yang meresap",
+        "en": "Stain",
+        "ja": "物の表面や内部に残った汚れの跡",
+        "my": "ပစ္စည်းပေါ် သို့မဟုတ် အတွင်း စွန်းထင်းကျန်ခဲ့သော အမှတ်",
+        "th": "คราบฝังแน่น"
+      },
+      {
+        "word": "油汚れ",
+        "kana": "あぶらよごれ",
+        "romaji": "aburayogore",
+        "id": "Kotoran berminyak",
+        "en": "Greasy dirt",
+        "ja": "油が付着してできた汚れ",
+        "my": "ဆီကပ်၍ ဖြစ်ပေါ်သော အညစ်အကြေး",
+        "th": "คราบมัน"
+      },
+      {
+        "word": "水あか",
+        "kana": "みずあか",
+        "romaji": "mizuaka",
+        "id": "Kerak mineral dari air",
+        "en": "Limescale or mineral deposits",
+        "ja": "水分が蒸発して残るミネラルなどの汚れ",
+        "my": "ရေအငွေ့ပျံပြီး ကျန်ခဲ့သော သတ္တုဓာတ်အနည်",
+        "th": "คราบตะกรันจากน้ำ"
+      },
+      {
+        "word": "滑り",
+        "kana": "すべり",
+        "romaji": "suberi",
+        "id": "Kelicinan atau risiko terpeleset",
+        "en": "Slipperiness",
+        "ja": "足元などが滑りやすい状態",
+        "my": "ခြေထောက်ချော်ရန် လွယ်ကူသောအခြေအနေ",
+        "th": "ความลื่น"
+      },
+      {
+        "word": "乾燥",
+        "kana": "かんそう",
+        "romaji": "kansō",
+        "id": "Pengeringan",
+        "en": "Drying",
+        "ja": "水分がなくなること、またはなくすこと",
+        "my": "အစိုဓာတ် ပျောက်သွားခြင်း သို့မဟုတ် ဖယ်ရှားခြင်း",
+        "th": "การทำให้แห้ง"
+      }
+    ],
+    "titles": {
+      "id": "Area, peralatan dan jenis kotoran",
+      "en": "Cleaning areas, equipment and types of soiling",
+      "ja": "清掃箇所・用具・汚れの種類",
+      "my": "သန့်ရှင်းရေး နေရာများ၊ ကိရိယာများနှင့် အညစ်အကြေးအမျိုးအစားများ",
+      "th": "พื้นที่ทำความสะอาด อุปกรณ์ และประเภทคราบสกปรก"
+    }
   }
 ]

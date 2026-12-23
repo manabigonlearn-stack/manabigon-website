@@ -106,7 +106,7 @@
         "word": "手荷物",
         "kana": "てにもつ",
         "romaji": "tenimotsu",
-        "id": "bagasi bawaan penumpang",
+        "id": "Bagasi penumpang (umum)",
         "en": "passenger baggage",
         "ja": "旅客が持ち運ぶ荷物",
         "my": "ခရီးသည်၏ အထုပ်အပိုး",
@@ -259,6 +259,268 @@
       "ja": "空港地上業務と航空機整備",
       "my": "လေဆိပ်မြေပြင်လုပ်ငန်းနှင့် လေယာဉ်ထိန်းသိမ်းရေး",
       "th": "งานภาคพื้นและการซ่อมบำรุงอากาศยาน"
+    }
+  },
+  {
+    "title": "Ground handling dan pemeliharaan pesawat (dua jalur)",
+    "cards": [
+      {
+        "word": "搭乗口",
+        "kana": "とうじょうぐち",
+        "romaji": "tōjōguchi",
+        "id": "gerbang keberangkatan penumpang",
+        "en": "boarding gate",
+        "ja": "旅客が航空機に搭乗するための出入口",
+        "my": "ခရီးသည်များ လေယာဉ်ပေါ် တက်ရန် ဝင်ပေါက်",
+        "th": "ประตูขึ้นเครื่อง"
+      },
+      {
+        "word": "搭乗橋",
+        "kana": "とうじょうきょう",
+        "romaji": "tōjōkyō",
+        "id": "jembatan penghubung penumpang ke pesawat",
+        "en": "passenger boarding bridge",
+        "ja": "空港建物と航空機をつなぐ旅客用の通路",
+        "my": "လေဆိပ်အဆောက်အအုံနှင့် လေယာဉ်ကို ဆက်သွယ်သည့် ခရီးသည်လမ်း",
+        "th": "สะพานเทียบเครื่องบิน"
+      },
+      {
+        "word": "手荷物タグ",
+        "kana": "てにもつたぐ",
+        "romaji": "tenimotsu tagu",
+        "id": "label bagasi",
+        "en": "baggage tag",
+        "ja": "荷物の行き先などを識別するための札",
+        "my": "အထုပ်အပိုး၏ ခရီးဆုံးနေရာ စသည်ကို ခွဲခြားသည့် အမှတ်တံဆိပ်",
+        "th": "ป้ายกำกับสัมภาระ"
+      },
+      {
+        "word": "仕分け",
+        "kana": "しわけ",
+        "romaji": "shiwake",
+        "id": "pemilahan bagasi atau kargo",
+        "en": "baggage or cargo sorting",
+        "ja": "行き先などに従い荷物を分けること",
+        "my": "ခရီးဆုံးနေရာအလိုက် အထုပ်အပိုးများ ခွဲခြားခြင်း",
+        "th": "การคัดแยกสัมภาระหรือสินค้า"
+      },
+      {
+        "word": "積載量",
+        "kana": "せきさいりょう",
+        "romaji": "sekisairyō",
+        "id": "jumlah muatan yang dimuat",
+        "en": "loaded cargo quantity",
+        "ja": "航空機などに載せた荷物の量",
+        "my": "လေယာဉ်ပေါ်တင်ထားသည့် ကုန်ပမာဏ",
+        "th": "ปริมาณสิ่งของที่บรรทุก"
+      },
+      {
+        "word": "重量重心",
+        "kana": "じゅうりょうじゅうしん",
+        "romaji": "jūryō jūshin",
+        "id": "berat dan titik berat pesawat",
+        "en": "aircraft weight and balance",
+        "ja": "航空機の重量と重心位置",
+        "my": "လေယာဉ်၏ အလေးချိန်နှင့် ဒြပ်ထုဗဟိုနေရာ",
+        "th": "น้ำหนักและตำแหน่งจุดศูนย์ถ่วงอากาศยาน"
+      },
+      {
+        "word": "コンテナ",
+        "kana": "こんてな",
+        "romaji": "kontena",
+        "id": "kontainer kargo udara",
+        "en": "air cargo container",
+        "ja": "航空貨物や荷物をまとめて収納する容器",
+        "my": "လေကြောင်းကုန်ပစ္စည်းနှင့် အထုပ်အပိုး ထည့်သည့် ကွန်တိန်နာ",
+        "th": "ตู้บรรจุสินค้าทางอากาศ"
+      },
+      {
+        "word": "パレット",
+        "kana": "ぱれっと",
+        "romaji": "paretto",
+        "id": "palet kargo udara",
+        "en": "air cargo pallet",
+        "ja": "貨物を載せてまとめる平らな台",
+        "my": "ကုန်ပစ္စည်းများ စုပေါင်းတင်ရန် အပြားခံ",
+        "th": "แท่นรองสินค้าทางอากาศ"
+      },
+      {
+        "word": "制動",
+        "kana": "せいどう",
+        "romaji": "seidō",
+        "id": "pengereman",
+        "en": "braking",
+        "ja": "車両などの動きを遅くしたり止めたりすること",
+        "my": "ယာဉ်လှုပ်ရှားမှုကို နှေးစေခြင်း သို့မဟုတ် ရပ်တန့်စေခြင်း",
+        "th": "การเบรก"
+      },
+      {
+        "word": "誘導員",
+        "kana": "ゆうどういん",
+        "romaji": "yūdōin",
+        "id": "petugas pemandu kendaraan atau pesawat",
+        "en": "ground guide",
+        "ja": "地上の車両や航空機などの移動を誘導する人",
+        "my": "မြေပြင်ယာဉ် သို့မဟုတ် လေယာဉ် ရွေ့လျားမှု လမ်းညွှန်သူ",
+        "th": "เจ้าหน้าที่ให้สัญญาณนำยานพาหนะหรืออากาศยาน"
+      },
+      {
+        "word": "地上電源",
+        "kana": "ちじょうでんげん",
+        "romaji": "chijō dengen",
+        "id": "pasokan listrik dari darat",
+        "en": "ground power supply",
+        "ja": "駐機中の航空機などに地上から供給する電力",
+        "my": "ရပ်နားထားသော လေယာဉ်အား မြေပြင်မှ ပေးသည့် လျှပ်စစ်အား",
+        "th": "แหล่งจ่ายไฟภาคพื้น"
+      },
+      {
+        "word": "客室清掃",
+        "kana": "きゃくしつせいそう",
+        "romaji": "kyakushitsu seisō",
+        "id": "pembersihan kabin pesawat",
+        "en": "aircraft cabin cleaning",
+        "ja": "航空機の旅客用室内を清掃すること",
+        "my": "လေယာဉ်ခရီးသည်ခန်း သန့်ရှင်းရေးလုပ်ခြင်း",
+        "th": "การทำความสะอาดห้องโดยสาร"
+      },
+      {
+        "word": "安全確認",
+        "kana": "あんぜんかくにん",
+        "romaji": "anzen kakunin",
+        "id": "konfirmasi keselamatan",
+        "en": "safety check",
+        "ja": "作業前後などに危険がないか確かめること",
+        "my": "အလုပ်မလုပ်မီနှင့် လုပ်ပြီးနောက် အန္တရာယ်ရှိမရှိ စစ်ဆေးခြင်း",
+        "th": "การตรวจยืนยันความปลอดภัย"
+      },
+      {
+        "word": "主翼",
+        "kana": "しゅよく",
+        "romaji": "shuyoku",
+        "id": "sayap utama pesawat",
+        "en": "main wing",
+        "ja": "航空機の揚力を主に生み出す翼",
+        "my": "လေယာဉ် မြှောက်အားကို အဓိကဖြစ်ပေါ်စေသည့် တောင်ပံ",
+        "th": "ปีกหลักของเครื่องบิน"
+      },
+      {
+        "word": "胴体",
+        "kana": "どうたい",
+        "romaji": "dōtai",
+        "id": "badan utama pesawat",
+        "en": "fuselage",
+        "ja": "翼などを除く航空機の主要な本体部分",
+        "my": "တောင်ပံစသည်မှလွဲ၍ လေယာဉ်၏ ပင်မကိုယ်ထည်",
+        "th": "ลำตัวเครื่องบิน"
+      },
+      {
+        "word": "降着装置",
+        "kana": "こうちゃくそうち",
+        "romaji": "kōchaku sōchi",
+        "id": "perangkat pendaratan pesawat",
+        "en": "landing gear",
+        "ja": "地上で機体を支え着陸などに用いる装置",
+        "my": "မြေပြင်တွင် လေယာဉ်ကို ထောက်ပြီး ဆင်းသက်ရာတွင် သုံးသည့် ကိရိယာ",
+        "th": "ชุดฐานล้อขึ้นลงอากาศยาน"
+      },
+      {
+        "word": "油圧",
+        "kana": "ゆあつ",
+        "romaji": "yuatsu",
+        "id": "tekanan hidraulik",
+        "en": "hydraulic pressure",
+        "ja": "液体の圧力を利用する仕組みにおける圧力",
+        "my": "အရည်ဖိအား အသုံးပြုစနစ်ရှိ ဖိအား",
+        "th": "แรงดันไฮดรอลิก"
+      },
+      {
+        "word": "電圧",
+        "kana": "でんあつ",
+        "romaji": "den'atsu",
+        "id": "tegangan listrik",
+        "en": "voltage",
+        "ja": "電気的な二点間の電位差",
+        "my": "လျှပ်စစ်နေရာနှစ်ခုကြား ဗို့အားကွာခြားချက်",
+        "th": "แรงดันไฟฟ้า"
+      },
+      {
+        "word": "電流",
+        "kana": "でんりゅう",
+        "romaji": "denryū",
+        "id": "arus listrik",
+        "en": "electric current",
+        "ja": "電荷の流れ",
+        "my": "လျှပ်စစ်ဓာတ် စီးဆင်းမှု",
+        "th": "กระแสไฟฟ้า"
+      },
+      {
+        "word": "抵抗",
+        "kana": "ていこう",
+        "romaji": "teikō",
+        "id": "hambatan listrik",
+        "en": "electrical resistance",
+        "ja": "電流の流れにくさを表す量",
+        "my": "လျှပ်စီးကြောင်းကို တားဆီးသည့် ပမာဏ",
+        "th": "ความต้านทานไฟฟ้า"
+      },
+      {
+        "word": "絶縁",
+        "kana": "ぜつえん",
+        "romaji": "zetsuen",
+        "id": "isolasi listrik",
+        "en": "electrical insulation",
+        "ja": "電気が通らないように隔てること",
+        "my": "လျှပ်စစ် မစီးဆင်းစေရန် ခွဲကာထားခြင်း",
+        "th": "การเป็นฉนวนไฟฟ้า"
+      },
+      {
+        "word": "ボルト",
+        "kana": "ぼると",
+        "romaji": "boruto",
+        "id": "baut",
+        "en": "bolt",
+        "ja": "部品を固定するためのねじ付き締結部品",
+        "my": "အစိတ်အပိုင်းချိတ်ဆက်ရန် ရစ်ပါသော ဘောလ်",
+        "th": "สลักเกลียว"
+      },
+      {
+        "word": "ナット",
+        "kana": "なっと",
+        "romaji": "natto",
+        "id": "mur baut",
+        "en": "nut",
+        "ja": "ボルトなどと組み合わせる内ねじ付き部品",
+        "my": "ဘောလ်နှင့် တွဲသုံးသည့် အတွင်းရစ်ပါ အစိတ်အပိုင်း",
+        "th": "นอตตัวเมีย"
+      },
+      {
+        "word": "腐食",
+        "kana": "ふしょく",
+        "romaji": "fushoku",
+        "id": "korosi",
+        "en": "corrosion",
+        "ja": "材料が環境との反応などで劣化すること",
+        "my": "ပတ်ဝန်းကျင်နှင့် ဓာတ်ပြု၍ ပစ္စည်းယိုယွင်းခြင်း",
+        "th": "การกัดกร่อน"
+      },
+      {
+        "word": "点検表",
+        "kana": "てんけんひょう",
+        "romaji": "tenkenhyō",
+        "id": "daftar periksa inspeksi",
+        "en": "inspection checklist",
+        "ja": "点検する項目を一覧にした表",
+        "my": "စစ်ဆေးရန် အချက်များ စာရင်းပြုထားသော ဇယား",
+        "th": "รายการตรวจสอบ"
+      }
+    ],
+    "titles": {
+      "id": "Ground handling dan pemeliharaan pesawat (dua jalur)",
+      "en": "Ground handling and aircraft maintenance (two tracks)",
+      "ja": "空港グランドハンドリング・航空機整備（別区分）",
+      "my": "မြေပြင်ဝန်ဆောင်မှုနှင့် လေယာဉ်ပြုပြင်ထိန်းသိမ်းမှု (သီးခြားကဏ္ဍနှစ်ခု)",
+      "th": "งานบริการภาคพื้นและซ่อมบำรุงอากาศยาน (สองสาขาแยกกัน)"
     }
   }
 ]

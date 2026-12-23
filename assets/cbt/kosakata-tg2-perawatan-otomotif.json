@@ -96,7 +96,7 @@
         "word": "過給機",
         "kana": "かきゅうき",
         "romaji": "kakyūki",
-        "id": "alat pengisian udara tekan",
+        "id": "Perangkat peningkat tekanan udara masuk mesin (turbocharger atau supercharger)",
         "en": "engine supercharger or turbocharger",
         "ja": "吸入空気の圧力を高める装置",
         "my": "အင်ဂျင်သို့ ဝင်သောလေ ဖိအားမြှင့်ကိရိယာ",
@@ -108,8 +108,8 @@
         "romaji": "yuatsu",
         "id": "tekanan hidraulis",
         "en": "hydraulic pressure",
-        "ja": "油などの液体を介して伝わる圧力",
-        "my": "ဆီကဲ့သို့ အရည်မှတစ်ဆင့် ပေးပို့သော ဖိအား",
+        "ja": "油を介して伝わる圧力",
+        "my": "ဆီမှတစ်ဆင့် ပေးပို့သော ဖိအား",
         "th": "แรงดันไฮดรอลิก"
       },
       {
@@ -259,6 +259,268 @@
       "ja": "自動車の故障診断と応用整備",
       "my": "ယာဉ်ချို့ယွင်းမှု စစ်ဆေးခြင်းနှင့် အဆင့်မြင့်ပြုပြင်ထိန်းသိမ်းရေး",
       "th": "การวินิจฉัยและซ่อมบำรุงรถยนต์ขั้นสูง"
+    }
+  },
+  {
+    "title": "Diagnosis lanjutan, inspeksi dan pengawasan bengkel",
+    "cards": [
+      {
+        "word": "故障箇所",
+        "kana": "こしょうかしょ",
+        "romaji": "koshō kasho",
+        "id": "bagian yang mengalami kerusakan",
+        "en": "fault location",
+        "ja": "故障が発生している部位",
+        "my": "ချို့ယွင်းနေသော အစိတ်အပိုင်းနေရာ",
+        "th": "ตำแหน่งที่เกิดความขัดข้อง"
+      },
+      {
+        "word": "再現性",
+        "kana": "さいげんせい",
+        "romaji": "saigensei",
+        "id": "keterulangan gejala",
+        "en": "reproducibility",
+        "ja": "同じ条件で現象が再び起こる性質",
+        "my": "တူညီသော အခြေအနေတွင် ဖြစ်စဉ် ထပ်ဖြစ်နိုင်မှု",
+        "th": "ความสามารถในการเกิดอาการซ้ำ"
+      },
+      {
+        "word": "異常振動",
+        "kana": "いじょうしんどう",
+        "romaji": "ijō shindō",
+        "id": "getaran abnormal",
+        "en": "abnormal vibration",
+        "ja": "通常の状態とは異なる振動",
+        "my": "ပုံမှန်မဟုတ်သော တုန်ခါမှု",
+        "th": "การสั่นสะเทือนผิดปกติ"
+      },
+      {
+        "word": "異音",
+        "kana": "いおん",
+        "romaji": "ion",
+        "id": "bunyi abnormal",
+        "en": "abnormal noise",
+        "ja": "通常とは異なる音",
+        "my": "ပုံမှန်မဟုတ်သော အသံ",
+        "th": "เสียงผิดปกติ"
+      },
+      {
+        "word": "測定値",
+        "kana": "そくていち",
+        "romaji": "sokuteichi",
+        "id": "nilai hasil pengukuran",
+        "en": "measured value",
+        "ja": "測定によって得た数値",
+        "my": "တိုင်းတာ၍ ရရှိသော တန်ဖိုး",
+        "th": "ค่าที่วัดได้"
+      },
+      {
+        "word": "基準値",
+        "kana": "きじゅんち",
+        "romaji": "kijunchi",
+        "id": "nilai acuan",
+        "en": "reference value",
+        "ja": "判断や比較の基準となる値",
+        "my": "ဆုံးဖြတ်ခြင်းနှင့် နှိုင်းယှဉ်ခြင်းအတွက် စံတန်ဖိုး",
+        "th": "ค่าอ้างอิง"
+      },
+      {
+        "word": "許容差",
+        "kana": "きょようさ",
+        "romaji": "kyoyōsa",
+        "id": "toleransi penyimpangan",
+        "en": "permissible deviation",
+        "ja": "基準値から許容される差",
+        "my": "စံတန်ဖိုးမှ ခွင့်ပြုထားသော ကွာခြားချက်",
+        "th": "ค่าความคลาดเคลื่อนที่ยอมรับได้"
+      },
+      {
+        "word": "摩耗限界",
+        "kana": "まもうげんかい",
+        "romaji": "mamō genkai",
+        "id": "batas keausan",
+        "en": "wear limit",
+        "ja": "摩耗した部品の使用可否を判断する限界",
+        "my": "ပွန်းစားနေသော အစိတ်အပိုင်း ဆက်သုံးနိုင်မှု သတ်မှတ်သည့် အကန့်အသတ်",
+        "th": "ขีดจำกัดการสึกหรอ"
+      },
+      {
+        "word": "偏摩耗",
+        "kana": "へんまもう",
+        "romaji": "henmamō",
+        "id": "keausan tidak merata",
+        "en": "uneven wear",
+        "ja": "部品の一部に偏って生じる摩耗",
+        "my": "အစိတ်အပိုင်း တစ်နေရာတွင် ပို၍ ပွန်းစားမှု",
+        "th": "การสึกหรอไม่สม่ำเสมอ"
+      },
+      {
+        "word": "液漏れ",
+        "kana": "えきもれ",
+        "romaji": "ekimore",
+        "id": "kebocoran cairan",
+        "en": "fluid leakage",
+        "ja": "液体が本来の系統の外へ漏れること",
+        "my": "အရည်သည် မူလစနစ်အပြင်သို့ ယိုထွက်ခြင်း",
+        "th": "การรั่วไหลของของเหลว"
+      },
+      {
+        "word": "短絡",
+        "kana": "たんらく",
+        "romaji": "tanraku",
+        "id": "hubung singkat",
+        "en": "short circuit",
+        "ja": "電気回路が意図しない低抵抗の経路で接続されること",
+        "my": "လျှပ်စစ်ဆားကစ်တွင် မရည်ရွယ်သော ခုခံမှုနည်းလမ်းကြောင်း ဆက်သွယ်ခြင်း",
+        "th": "การลัดวงจร"
+      },
+      {
+        "word": "断線",
+        "kana": "だんせん",
+        "romaji": "dansen",
+        "id": "kabel atau rangkaian terputus",
+        "en": "open circuit due to broken wiring",
+        "ja": "電線などが切れて電気が通じなくなること",
+        "my": "လျှပ်စစ်ကြိုး ပြတ်၍ လျှပ်စစ်မစီးနိုင်ခြင်း",
+        "th": "สายไฟขาดทำให้วงจรเปิด"
+      },
+      {
+        "word": "接触不良",
+        "kana": "せっしょくふりょう",
+        "romaji": "sesshoku furyō",
+        "id": "kontak listrik buruk",
+        "en": "poor electrical contact",
+        "ja": "端子などの接触状態が悪く通電が不安定なこと",
+        "my": "လျှပ်စစ်အဆက်အသွယ် မကောင်း၍ စီးဆင်းမှု မတည်ငြိမ်ခြင်း",
+        "th": "หน้าสัมผัสไฟฟ้าไม่ดี"
+      },
+      {
+        "word": "電流値",
+        "kana": "でんりゅうち",
+        "romaji": "denryūchi",
+        "id": "nilai arus listrik",
+        "en": "current reading",
+        "ja": "電流の大きさを表す値",
+        "my": "လျှပ်စစ်စီးကြောင်း ပမာဏတန်ဖိုး",
+        "th": "ค่ากระแสไฟฟ้า"
+      },
+      {
+        "word": "充電系統",
+        "kana": "じゅうでんけいとう",
+        "romaji": "jūden keitō",
+        "id": "sistem pengisian daya",
+        "en": "charging system",
+        "ja": "蓄電池などに電気を供給し充電する系統",
+        "my": "ဘက်ထရီအား ဖြည့်ပေးသော စနစ်",
+        "th": "ระบบชาร์จไฟ"
+      },
+      {
+        "word": "排出ガス",
+        "kana": "はいしゅつがす",
+        "romaji": "haishutsu gasu",
+        "id": "gas buang kendaraan",
+        "en": "vehicle exhaust emissions",
+        "ja": "車両から排出されるガス",
+        "my": "ယာဉ်မှ ထုတ်လွှတ်သော ဓာတ်ငွေ့",
+        "th": "ก๊าซไอเสียจากรถยนต์"
+      },
+      {
+        "word": "検査基準",
+        "kana": "けんさきじゅん",
+        "romaji": "kensa kijun",
+        "id": "standar inspeksi",
+        "en": "inspection criteria",
+        "ja": "検査で適否を判断するための基準",
+        "my": "စစ်ဆေးရာတွင် ကိုက်ညီမှု ဆုံးဖြတ်ရန် စံနှုန်း",
+        "th": "เกณฑ์การตรวจสอบ"
+      },
+      {
+        "word": "作業指示書",
+        "kana": "さぎょうしじしょ",
+        "romaji": "sagyō shijisho",
+        "id": "surat perintah kerja",
+        "en": "work order",
+        "ja": "作業内容と指示事項を記した文書",
+        "my": "အလုပ်အကြောင်းအရာနှင့် ညွှန်ကြားချက် မှတ်တမ်း",
+        "th": "ใบสั่งงาน"
+      },
+      {
+        "word": "整備見積書",
+        "kana": "せいびみつもりしょ",
+        "romaji": "seibi mitsumorisho",
+        "id": "estimasi biaya pemeliharaan",
+        "en": "maintenance estimate",
+        "ja": "整備に必要な作業や費用の見積りを示す書類",
+        "my": "ပြုပြင်ထိန်းသိမ်းရေး အလုပ်နှင့် ကုန်ကျစရိတ် ခန့်မှန်းစာ",
+        "th": "ใบประมาณราคาซ่อมบำรุง"
+      },
+      {
+        "word": "作業工数",
+        "kana": "さぎょうこうすう",
+        "romaji": "sagyō kōsū",
+        "id": "jam tenaga kerja yang diperlukan",
+        "en": "labor hours required",
+        "ja": "作業に必要な労働量を時間などで表したもの",
+        "my": "လိုအပ်သော လုပ်အားကို အချိန်ဖြင့် ဖော်ပြချက်",
+        "th": "ชั่วโมงแรงงานที่ต้องใช้"
+      },
+      {
+        "word": "部品管理",
+        "kana": "ぶひんかんり",
+        "romaji": "buhin kanri",
+        "id": "manajemen suku cadang",
+        "en": "parts management",
+        "ja": "部品の在庫や使用状況を管理すること",
+        "my": "အပိုပစ္စည်း စတော့နှင့် အသုံးပြုမှု စီမံခြင်း",
+        "th": "การจัดการอะไหล่"
+      },
+      {
+        "word": "工具管理",
+        "kana": "こうぐかんり",
+        "romaji": "kōgu kanri",
+        "id": "manajemen perkakas",
+        "en": "tool management",
+        "ja": "工具の保管状態や使用状況を管理すること",
+        "my": "ကိရိယာများ သိမ်းဆည်းမှုနှင့် အသုံးပြုမှု စီမံခြင်း",
+        "th": "การจัดการเครื่องมือ"
+      },
+      {
+        "word": "作業進捗",
+        "kana": "さぎょうしんちょく",
+        "romaji": "sagyō shinchoku",
+        "id": "progres pekerjaan",
+        "en": "work progress",
+        "ja": "作業がどこまで進んでいるかの状況",
+        "my": "အလုပ် ပြီးစီးတိုးတက်နေမှု အခြေအနေ",
+        "th": "ความคืบหน้าของงาน"
+      },
+      {
+        "word": "品質確認",
+        "kana": "ひんしつかくにん",
+        "romaji": "hinshitsu kakunin",
+        "id": "verifikasi mutu",
+        "en": "quality verification",
+        "ja": "作業結果が要求品質を満たすか確かめること",
+        "my": "အလုပ်ရလဒ် လိုအပ်သော အရည်အသွေး ပြည့်မီမှု စစ်ဆေးခြင်း",
+        "th": "การตรวจยืนยันคุณภาพ"
+      },
+      {
+        "word": "後輩指導",
+        "kana": "こうはいしどう",
+        "romaji": "kōhai shidō",
+        "id": "pembinaan staf junior",
+        "en": "coaching junior staff",
+        "ja": "経験の少ない作業者に知識や技能を教えること",
+        "my": "အတွေ့အကြုံနည်းသော လုပ်သားကို အသိပညာနှင့် ကျွမ်းကျင်မှု သင်ကြားခြင်း",
+        "th": "การสอนงานพนักงานรุ่นน้อง"
+      }
+    ],
+    "titles": {
+      "id": "Diagnosis lanjutan, inspeksi dan pengawasan bengkel",
+      "en": "Advanced diagnosis, inspection and workshop supervision",
+      "ja": "応用診断・検査・整備現場の管理",
+      "my": "အဆင့်မြင့် ချို့ယွင်းမှုစစ်ဆေးခြင်း၊ စစ်ဆေးမှုနှင့် ပြုပြင်ရေးလုပ်ငန်း ကြီးကြပ်မှု",
+      "th": "การวินิจฉัยขั้นสูง การตรวจสอบ และการควบคุมงานซ่อมบำรุง"
     }
   }
 ]

@@ -260,5 +260,267 @@
       "my": "တက္ကစီဝန်ဆောင်မှုနှင့် ယာဉ်စီးခ",
       "th": "การบริการแท็กซี่และค่าโดยสาร"
     }
+  },
+  {
+    "title": "Operasi taksi, pembayaran dan bantuan pelanggan",
+    "cards": [
+      {
+        "word": "営業区域",
+        "kana": "えいぎょうくいき",
+        "romaji": "eigyō kuiki",
+        "id": "Wilayah operasional taksi",
+        "en": "Taxi operating area",
+        "ja": "営業の対象となる地域",
+        "my": "လုပ်ငန်းပြေးဆွဲရာ သတ်မှတ်ဒေသ",
+        "th": "เขตให้บริการแท็กซี่"
+      },
+      {
+        "word": "営業車",
+        "kana": "えいぎょうしゃ",
+        "romaji": "eigyōsha",
+        "id": "Kendaraan untuk layanan berbayar",
+        "en": "Commercial service vehicle",
+        "ja": "営業用に使う車両",
+        "my": "လုပ်ငန်းအတွက် အသုံးပြုသော ယာဉ်",
+        "th": "รถที่ใช้ให้บริการเชิงพาณิชย์"
+      },
+      {
+        "word": "乗務",
+        "kana": "じょうむ",
+        "romaji": "jōmu",
+        "id": "Bertugas mengoperasikan kendaraan",
+        "en": "Driving duty",
+        "ja": "業務として車両に乗って仕事をすること",
+        "my": "ယာဉ်ပေါ် တာဝန်ထမ်းဆောင်ခြင်း",
+        "th": "การปฏิบัติหน้าที่ขับรถ"
+      },
+      {
+        "word": "点呼",
+        "kana": "てんこ",
+        "romaji": "tenko",
+        "id": "Pemeriksaan kesiapan pengemudi",
+        "en": "Driver roll call and checks",
+        "ja": "運転者の健康や運行に必要な事項を確認すること",
+        "my": "ယာဉ်မောင်း၏ ကျန်းမာရေးနှင့် လိုအပ်သည့် အချက်များ စစ်ဆေးခြင်း",
+        "th": "การตรวจความพร้อมของคนขับ"
+      },
+      {
+        "word": "日常点検",
+        "kana": "にちじょうてんけん",
+        "romaji": "nichijō tenken",
+        "id": "Pemeriksaan harian kendaraan",
+        "en": "Daily vehicle inspection",
+        "ja": "日常的に車両の状態を確認すること",
+        "my": "ယာဉ်အခြေအနေကို နေ့စဉ် စစ်ဆေးခြင်း",
+        "th": "การตรวจสภาพรถประจำวัน"
+      },
+      {
+        "word": "無線配車",
+        "kana": "むせんはいしゃ",
+        "romaji": "musen haisha",
+        "id": "Pengalokasian taksi melalui radio",
+        "en": "Radio dispatch",
+        "ja": "無線を使って車両を割り当てること",
+        "my": "ရေဒီယိုဆက်သွယ်ရေးဖြင့် ယာဉ်ကို ခွဲဝေစီစဉ်ပေးခြင်း",
+        "th": "การจัดรถผ่านวิทยุสื่อสาร"
+      },
+      {
+        "word": "配車アプリ",
+        "kana": "はいしゃあぷり",
+        "romaji": "haisha apuri",
+        "id": "Aplikasi pemesanan atau alokasi taksi",
+        "en": "Taxi dispatch app",
+        "ja": "車両の手配などに使うアプリ",
+        "my": "ယာဉ်မှာယူ စီစဉ်ရန် သုံးသည့် အက်ပ်",
+        "th": "แอปเรียกรถแท็กซี่"
+      },
+      {
+        "word": "現在地",
+        "kana": "げんざいち",
+        "romaji": "genzaichi",
+        "id": "Lokasi saat ini",
+        "en": "Current location",
+        "ja": "今いる場所",
+        "my": "ယခုရောက်နေသော နေရာ",
+        "th": "ตำแหน่งปัจจุบัน"
+      },
+      {
+        "word": "住所",
+        "kana": "じゅうしょ",
+        "romaji": "jūsho",
+        "id": "Alamat",
+        "en": "Address",
+        "ja": "場所を特定する表記",
+        "my": "နေရာကို သတ်မှတ်ဖော်ပြသော လိပ်စာ",
+        "th": "ที่อยู่"
+      },
+      {
+        "word": "目印",
+        "kana": "めじるし",
+        "romaji": "mejirushi",
+        "id": "Penanda lokasi",
+        "en": "Landmark",
+        "ja": "場所などを見つける手掛かりとなるもの",
+        "my": "နေရာရှာရာတွင် အမှတ်အသားအဖြစ် အသုံးပြုနိုင်သော အရာ",
+        "th": "จุดสังเกต"
+      },
+      {
+        "word": "交差点",
+        "kana": "こうさてん",
+        "romaji": "kōsaten",
+        "id": "Persimpangan",
+        "en": "Intersection",
+        "ja": "道路が交わる地点",
+        "my": "လမ်းများ ဆုံသော နေရာ",
+        "th": "ทางแยก"
+      },
+      {
+        "word": "一方通行",
+        "kana": "いっぽうつうこう",
+        "romaji": "ippō tsūkō",
+        "id": "Jalan satu arah",
+        "en": "One-way traffic",
+        "ja": "車両の通行方向が一方向に限られること",
+        "my": "ယာဉ် သွားလာခွင့် တစ်ဘက်တည်း သတ်မှတ်ထားခြင်း",
+        "th": "การจราจรทางเดียว"
+      },
+      {
+        "word": "停車場所",
+        "kana": "ていしゃばしょ",
+        "romaji": "teisha basho",
+        "id": "Tempat berhenti kendaraan",
+        "en": "Stopping location",
+        "ja": "車両を止める場所",
+        "my": "ယာဉ်ရပ်မည့် နေရာ",
+        "th": "จุดหยุดรถ"
+      },
+      {
+        "word": "乗降介助",
+        "kana": "じょうこうかいじょ",
+        "romaji": "jōkō kaijo",
+        "id": "Bantuan saat penumpang naik dan turun",
+        "en": "Boarding and alighting assistance",
+        "ja": "客が乗り降りする際の手助け",
+        "my": "ခရီးသည် တက်ဆင်းရာတွင် ကူညီခြင်း",
+        "th": "การช่วยเหลือผู้โดยสารขึ้นลงรถ"
+      },
+      {
+        "word": "シートベルト",
+        "kana": "しーとべると",
+        "romaji": "shīto beruto",
+        "id": "Sabuk keselamatan",
+        "en": "Seat belt",
+        "ja": "座席で体を固定する安全装置",
+        "my": "ထိုင်ခုံတွင် ကိုယ်ခန္ဓာကို ထိန်းထားသည့် ဘေးကင်းရေးခါးပတ်",
+        "th": "เข็มขัดนิรภัย"
+      },
+      {
+        "word": "迎車料金",
+        "kana": "げいしゃりょうきん",
+        "romaji": "geisha ryōkin",
+        "id": "Biaya penjemputan",
+        "en": "Pickup fee",
+        "ja": "車両を迎えに向かわせることに伴う料金",
+        "my": "ယာဉ်လာကြိုမှုအတွက် ကောက်ခံသော အခ",
+        "th": "ค่าบริการไปรับผู้โดยสาร"
+      },
+      {
+        "word": "待機",
+        "kana": "たいき",
+        "romaji": "taiki",
+        "id": "Menunggu dalam keadaan siap",
+        "en": "Standby",
+        "ja": "次の指示や客を待つこと",
+        "my": "နောက်ထပ် ညွှန်ကြားချက် သို့မဟုတ် ခရီးသည်ကို စောင့်ဆိုင်းခြင်း",
+        "th": "การรอเตรียมพร้อม"
+      },
+      {
+        "word": "遠距離割引",
+        "kana": "えんきょりわりびき",
+        "romaji": "enkyori waribiki",
+        "id": "Potongan tarif perjalanan jauh",
+        "en": "Long-distance fare discount",
+        "ja": "一定の条件で長距離利用の運賃を割り引くこと",
+        "my": "သတ်မှတ်ချက်နှင့် ကိုက်ညီသော ခရီးဝေး စီးခကို လျှော့ပေးခြင်း",
+        "th": "ส่วนลดค่าโดยสารระยะไกล"
+      },
+      {
+        "word": "現金払い",
+        "kana": "げんきんばらい",
+        "romaji": "genkinbarai",
+        "id": "Pembayaran tunai",
+        "en": "Cash payment",
+        "ja": "現金で代金を支払うこと",
+        "my": "ငွေသားဖြင့် ပေးချေခြင်း",
+        "th": "การชำระด้วยเงินสด"
+      },
+      {
+        "word": "キャッシュレス決済",
+        "kana": "きゃっしゅれすけっさい",
+        "romaji": "kyasshuresu kessai",
+        "id": "Pembayaran nontunai",
+        "en": "Cashless payment",
+        "ja": "現金を使わずに支払うこと",
+        "my": "ငွေသားမသုံးဘဲ ပေးချေခြင်း",
+        "th": "การชำระเงินแบบไม่ใช้เงินสด"
+      },
+      {
+        "word": "料金説明",
+        "kana": "りょうきんせつめい",
+        "romaji": "ryōkin setsumei",
+        "id": "Penjelasan biaya kepada penumpang",
+        "en": "Fare explanation",
+        "ja": "客に料金の内容を説明すること",
+        "my": "ခရီးသည်ကို ကျသင့်ငွေအကြောင်း ရှင်းပြခြင်း",
+        "th": "การอธิบายค่าโดยสาร"
+      },
+      {
+        "word": "クレーム",
+        "kana": "くれーむ",
+        "romaji": "kurēmu",
+        "id": "Keluhan pelanggan",
+        "en": "Customer complaint",
+        "ja": "サービスに関して不満などを申し出ること",
+        "my": "ဝန်ဆောင်မှုနှင့် ပတ်သက်၍ မကျေနပ်ချက် တင်ပြခြင်း",
+        "th": "ข้อร้องเรียนของลูกค้า"
+      },
+      {
+        "word": "体調不良",
+        "kana": "たいちょうふりょう",
+        "romaji": "taichō furyō",
+        "id": "Kondisi kesehatan yang tidak baik",
+        "en": "Feeling unwell",
+        "ja": "体の調子が悪い状態",
+        "my": "နေမကောင်းသော ကိုယ်ခန္ဓာအခြေအနေ",
+        "th": "อาการไม่สบาย"
+      },
+      {
+        "word": "車内清掃",
+        "kana": "しゃないせいそう",
+        "romaji": "shanai seisō",
+        "id": "Pembersihan interior kendaraan",
+        "en": "Vehicle interior cleaning",
+        "ja": "車内の汚れやごみを取り除くこと",
+        "my": "ယာဉ်အတွင်း အညစ်အကြေးနှင့် အမှိုက် ဖယ်ရှားခြင်း",
+        "th": "การทำความสะอาดภายในรถ"
+      },
+      {
+        "word": "乗務記録",
+        "kana": "じょうむきろく",
+        "romaji": "jōmu kiroku",
+        "id": "Catatan tugas pengemudi",
+        "en": "Driving duty record",
+        "ja": "乗務の時間や内容などを記録したもの",
+        "my": "ယာဉ်မောင်းတာဝန် အချိန်နှင့် အကြောင်းအရာ မှတ်တမ်း",
+        "th": "บันทึกการปฏิบัติหน้าที่ขับรถ"
+      }
+    ],
+    "titles": {
+      "id": "Operasi taksi, pembayaran dan bantuan pelanggan",
+      "en": "Taxi operations, payments and passenger assistance",
+      "ja": "タクシーの運行・支払い・乗客介助",
+      "my": "တက္ကစီပြေးဆွဲမှု၊ ငွေပေးချေမှုနှင့် ခရီးသည်ကူညီမှု",
+      "th": "การเดินรถแท็กซี่ การชำระเงิน และการช่วยเหลือผู้โดยสาร"
+    }
   }
 ]

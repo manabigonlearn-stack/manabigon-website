@@ -260,5 +260,267 @@
       "my": "ဟိုတယ်ကြိုတင်မှာယူမှု၊ ဝန်ဆောင်မှုနှင့် ဝန်ထမ်းစီမံမှု",
       "th": "การจัดการการจอง บริการ และพนักงานโรงแรม"
     }
+  },
+  {
+    "title": "Operasional hotel, pengendalian biaya, layanan dan pembinaan staf",
+    "cards": [
+      {
+        "word": "宿泊約款",
+        "kana": "しゅくはくやっかん",
+        "romaji": "shukuhaku yakkan",
+        "id": "ketentuan kontrak menginap",
+        "en": "accommodation terms and conditions",
+        "ja": "宿泊契約に関する条件を定めた文書",
+        "my": "တည်းခိုစာချုပ်ဆိုင်ရာ စည်းကမ်းသတ်မှတ်ချက် စာရွက်စာတမ်း",
+        "th": "ข้อกำหนดและเงื่อนไขการเข้าพัก"
+      },
+      {
+        "word": "宿泊契約",
+        "kana": "しゅくはくけいやく",
+        "romaji": "shukuhaku keiyaku",
+        "id": "kontrak akomodasi",
+        "en": "accommodation contract",
+        "ja": "施設と宿泊客の間で結ぶ宿泊に関する契約",
+        "my": "တည်းခိုရာဌာနနှင့် ဧည့်သည်ကြား တည်းခိုမှုစာချုပ်",
+        "th": "สัญญาการเข้าพัก"
+      },
+      {
+        "word": "団体客",
+        "kana": "だんたいきゃく",
+        "romaji": "dantai kyaku",
+        "id": "tamu rombongan",
+        "en": "group guests",
+        "ja": "団体として利用する客",
+        "my": "အဖွဲ့လိုက် အသုံးပြုသော ဧည့်သည်များ",
+        "th": "แขกหมู่คณะ"
+      },
+      {
+        "word": "長期滞在",
+        "kana": "ちょうきたいざい",
+        "romaji": "chōki taizai",
+        "id": "menginap jangka panjang",
+        "en": "long-term stay",
+        "ja": "長い期間にわたって滞在すること",
+        "my": "ကာလရှည်ကြာ တည်းခိုခြင်း",
+        "th": "การเข้าพักระยะยาว"
+      },
+      {
+        "word": "連泊",
+        "kana": "れんぱく",
+        "romaji": "renpaku",
+        "id": "menginap beberapa malam berturut-turut",
+        "en": "consecutive overnight stays",
+        "ja": "同じ施設などに続けて複数泊すること",
+        "my": "တည်းခိုရာ တစ်နေရာတွင် ညများ ဆက်တိုက်တည်းခြင်း",
+        "th": "การพักหลายคืนติดต่อกัน"
+      },
+      {
+        "word": "客室割当",
+        "kana": "きゃくしつわりあて",
+        "romaji": "kyakushitsu wariate",
+        "id": "alokasi kamar",
+        "en": "room assignment",
+        "ja": "宿泊客や予約に客室を割り当てること",
+        "my": "ဧည့်သည် သို့မဟုတ် ကြိုတင်မှာယူမှုအတွက် အခန်းခွဲဝေခြင်း",
+        "th": "การจัดสรรห้องพัก"
+      },
+      {
+        "word": "満室",
+        "kana": "まんしつ",
+        "romaji": "manshitsu",
+        "id": "semua kamar penuh",
+        "en": "fully booked",
+        "ja": "利用可能な客室に空きがない状態",
+        "my": "အသုံးပြုနိုင်သော အခန်းလွတ် မရှိသည့် အခြေအနေ",
+        "th": "ห้องพักเต็ม"
+      },
+      {
+        "word": "空室照会",
+        "kana": "くうしつしょうかい",
+        "romaji": "kūshitsu shōkai",
+        "id": "permintaan informasi kamar kosong",
+        "en": "room availability enquiry",
+        "ja": "利用可能な客室があるか問い合わせること",
+        "my": "အခန်းလွတ် ရှိမရှိ စုံစမ်းခြင်း",
+        "th": "การสอบถามห้องว่าง"
+      },
+      {
+        "word": "客室変更",
+        "kana": "きゃくしつへんこう",
+        "romaji": "kyakushitsu henkō",
+        "id": "perubahan kamar tamu",
+        "en": "room change",
+        "ja": "割り当て済みの客室を別の客室に変更すること",
+        "my": "ခွဲဝေထားသော အခန်းကို အခြားအခန်းသို့ ပြောင်းခြင်း",
+        "th": "การเปลี่ยนห้องพัก"
+      },
+      {
+        "word": "追加料金",
+        "kana": "ついかりょうきん",
+        "romaji": "tsuika ryōkin",
+        "id": "biaya tambahan",
+        "en": "additional charge",
+        "ja": "基本料金とは別に加算される料金",
+        "my": "အခြေခံအခကြေးငွေမှအပ ထပ်မံကောက်ခံသော အခ",
+        "th": "ค่าบริการเพิ่มเติม"
+      },
+      {
+        "word": "精算",
+        "kana": "せいさん",
+        "romaji": "seisan",
+        "id": "penyelesaian tagihan",
+        "en": "bill settlement",
+        "ja": "利用料金などの過不足を計算して支払いを確定すること",
+        "my": "ကျသင့်ငွေကို တွက်ချက်၍ ငွေရှင်းခြင်း",
+        "th": "การชำระบัญชีค่าใช้จ่าย"
+      },
+      {
+        "word": "売上目標",
+        "kana": "うりあげもくひょう",
+        "romaji": "uriage mokuhyō",
+        "id": "target penjualan",
+        "en": "sales target",
+        "ja": "達成を目指す売上高",
+        "my": "ရရှိရန် ရည်မှန်းထားသော ရောင်းရငွေ",
+        "th": "เป้าหมายยอดขาย"
+      },
+      {
+        "word": "収支",
+        "kana": "しゅうし",
+        "romaji": "shūshi",
+        "id": "penerimaan dan pengeluaran",
+        "en": "income and expenditure",
+        "ja": "収入と支出の関係",
+        "my": "ဝင်ငွေနှင့် ထွက်ငွေ ဆက်နွယ်မှု",
+        "th": "รายรับและรายจ่าย"
+      },
+      {
+        "word": "人件費",
+        "kana": "じんけんひ",
+        "romaji": "jinkenhi",
+        "id": "biaya tenaga kerja",
+        "en": "personnel expenses",
+        "ja": "給与など従業員に関する費用",
+        "my": "လစာ စသည့် ဝန်ထမ်းဆိုင်ရာ ကုန်ကျစရိတ်",
+        "th": "ค่าใช้จ่ายด้านบุคลากร"
+      },
+      {
+        "word": "備品管理",
+        "kana": "びひんかんり",
+        "romaji": "bihin kanri",
+        "id": "manajemen perlengkapan hotel",
+        "en": "equipment and supplies management",
+        "ja": "業務で使用する備品の状態や数量を管理すること",
+        "my": "လုပ်ငန်းသုံး ပစ္စည်းကိရိယာ အခြေအနေနှင့် အရေအတွက် စီမံခြင်း",
+        "th": "การจัดการอุปกรณ์และของใช้"
+      },
+      {
+        "word": "発注管理",
+        "kana": "はっちゅうかんり",
+        "romaji": "hatchū kanri",
+        "id": "manajemen pemesanan barang",
+        "en": "purchase order management",
+        "ja": "必要な物品の注文と納入状況を管理すること",
+        "my": "လိုအပ်သော ပစ္စည်းမှာယူမှုနှင့် ပေးပို့မှု စီမံခြင်း",
+        "th": "การจัดการคำสั่งซื้อ"
+      },
+      {
+        "word": "清掃点検",
+        "kana": "せいそうてんけん",
+        "romaji": "seisō tenken",
+        "id": "inspeksi hasil kebersihan",
+        "en": "cleaning inspection",
+        "ja": "清掃後の状態が基準を満たすか確認すること",
+        "my": "သန့်ရှင်းပြီး အခြေအနေ စံနှုန်းနှင့် ကိုက်ညီမှု စစ်ဆေးခြင်း",
+        "th": "การตรวจงานทำความสะอาด"
+      },
+      {
+        "word": "遺失物管理",
+        "kana": "いしつぶつかんり",
+        "romaji": "ishitsubutsu kanri",
+        "id": "manajemen barang hilang atau tertinggal",
+        "en": "lost property management",
+        "ja": "施設で見つかった忘れ物などを管理すること",
+        "my": "အဆောက်အအုံတွင် တွေ့ရသော မေ့ကျန်ပစ္စည်းများ စီမံခြင်း",
+        "th": "การจัดการทรัพย์สินสูญหายและของตกค้าง"
+      },
+      {
+        "word": "個人情報管理",
+        "kana": "こじんじょうほうかんり",
+        "romaji": "kojin jōhō kanri",
+        "id": "pengelolaan data pribadi",
+        "en": "personal information management",
+        "ja": "客や従業員の個人情報を適切に管理すること",
+        "my": "ဧည့်သည်နှင့် ဝန်ထမ်း ကိုယ်ရေးအချက်အလက် စနစ်တကျ စီမံခြင်း",
+        "th": "การจัดการข้อมูลส่วนบุคคล"
+      },
+      {
+        "word": "食物アレルギー",
+        "kana": "しょくもつあれるぎー",
+        "romaji": "shokumotsu arerugī",
+        "id": "alergi makanan",
+        "en": "food allergy",
+        "ja": "特定の食品に対する免疫反応による症状",
+        "my": "သတ်မှတ်အစားအစာအပေါ် ခုခံအားတုံ့ပြန်မှုကြောင့် ဖြစ်သော လက္ခဏာ",
+        "th": "อาการแพ้อาหารจากปฏิกิริยาภูมิคุ้มกัน"
+      },
+      {
+        "word": "避難誘導",
+        "kana": "ひなんゆうどう",
+        "romaji": "hinan yūdō",
+        "id": "pemanduan evakuasi",
+        "en": "evacuation guidance",
+        "ja": "危険時に人を安全な場所へ案内すること",
+        "my": "အန္တရာယ်အချိန်တွင် လူများကို ဘေးကင်းရာသို့ လမ်းညွှန်ခြင်း",
+        "th": "การนำทางอพยพไปยังที่ปลอดภัย"
+      },
+      {
+        "word": "接遇評価",
+        "kana": "せつぐうひょうか",
+        "romaji": "setsugū hyōka",
+        "id": "evaluasi kualitas pelayanan tamu",
+        "en": "hospitality service evaluation",
+        "ja": "客への応対の質を評価すること",
+        "my": "ဧည့်သည်အား ဆက်ဆံဝန်ဆောင်မှု အရည်အသွေး သုံးသပ်ခြင်း",
+        "th": "การประเมินคุณภาพการต้อนรับ"
+      },
+      {
+        "word": "業務分担",
+        "kana": "ぎょうむぶんたん",
+        "romaji": "gyōmu buntan",
+        "id": "pembagian tugas operasional",
+        "en": "division of duties",
+        "ja": "従業員間で担当する業務を分けること",
+        "my": "ဝန်ထမ်းများကြား တာဝန်များ ခွဲဝေခြင်း",
+        "th": "การแบ่งหน้าที่งาน"
+      },
+      {
+        "word": "勤務実績",
+        "kana": "きんむじっせき",
+        "romaji": "kinmu jisseki",
+        "id": "catatan realisasi waktu kerja",
+        "en": "actual work attendance records",
+        "ja": "実際に勤務した日や時間などの記録",
+        "my": "အမှန်တကယ် အလုပ်လုပ်ခဲ့သည့် ရက်နှင့် အချိန် မှတ်တမ်း",
+        "th": "บันทึกวันและเวลาทำงานจริง"
+      },
+      {
+        "word": "業務改善",
+        "kana": "ぎょうむかいぜん",
+        "romaji": "gyōmu kaizen",
+        "id": "peningkatan proses kerja",
+        "en": "operational improvement",
+        "ja": "業務の方法や結果をより良くする取組",
+        "my": "လုပ်ငန်းနည်းလမ်းနှင့် ရလဒ် ပိုမိုကောင်းမွန်စေရန် ကြိုးပမ်းခြင်း",
+        "th": "การปรับปรุงการดำเนินงาน"
+      }
+    ],
+    "titles": {
+      "id": "Operasional hotel, pengendalian biaya, layanan dan pembinaan staf",
+      "en": "Hotel operations, cost control, service and staff supervision",
+      "ja": "宿泊施設運営・費用管理・接遇・従業員指導",
+      "my": "ဟိုတယ်လုပ်ငန်း၊ ကုန်ကျစရိတ်စီမံမှု၊ ဝန်ဆောင်မှုနှင့် ဝန်ထမ်းကြီးကြပ်မှု",
+      "th": "การดำเนินงานโรงแรม ควบคุมต้นทุน บริการ และการดูแลพนักงาน"
+    }
   }
 ]

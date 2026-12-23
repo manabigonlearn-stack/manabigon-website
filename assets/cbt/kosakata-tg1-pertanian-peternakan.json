@@ -26,9 +26,9 @@
         "word": "畑",
         "kana": "はたけ",
         "romaji": "hatake",
-        "id": "Lahan tanaman kering",
-        "en": "Crop field",
-        "ja": "作物を育てる土地",
+        "id": "Lahan budidaya tanaman selain sawah",
+        "en": "Upland crop field",
+        "ja": "水田ではない作物栽培用の土地",
         "my": "သီးနှံစိုက်ခင်း",
         "th": "แปลงเพาะปลูก"
       },
@@ -259,6 +259,268 @@
       "ja": "耕種農業と畜産農業の基本",
       "my": "သီးနှံစိုက်ပျိုးရေးနှင့် မွေးမြူရေး အခြေခံ",
       "th": "พื้นฐานการเพาะปลูกและปศุสัตว์"
+    }
+  },
+  {
+    "title": "Perawatan tanaman dan pekerjaan kandang",
+    "cards": [
+      {
+        "word": "耕うん",
+        "kana": "こううん",
+        "romaji": "kōun",
+        "id": "Pengolahan dan penggemburan tanah",
+        "en": "Tillage",
+        "ja": "土を耕して作物が育ちやすくすること",
+        "my": "သီးနှံစိုက်ရန် မြေကို ထွန်ယက်ပေးခြင်း",
+        "th": "การไถพรวนดิน"
+      },
+      {
+        "word": "畝",
+        "kana": "うね",
+        "romaji": "une",
+        "id": "Guludan atau bedengan tanam",
+        "en": "Raised planting row",
+        "ja": "作物を植えるため土を盛り上げた列",
+        "my": "သီးနှံစိုက်ရန် မြေဖို့ထားသော တန်း",
+        "th": "แปลงดินยกร่อง"
+      },
+      {
+        "word": "覆土",
+        "kana": "ふくど",
+        "romaji": "fukudo",
+        "id": "Menutup benih dengan tanah",
+        "en": "Covering seeds with soil",
+        "ja": "まいた種の上に土をかけること",
+        "my": "ချထားသော မျိုးစေ့ပေါ်တွင် မြေဖုံးပေးခြင်း",
+        "th": "การกลบเมล็ดด้วยดิน"
+      },
+      {
+        "word": "発芽",
+        "kana": "はつが",
+        "romaji": "hatsuga",
+        "id": "Perkecambahan",
+        "en": "Germination",
+        "ja": "種から芽が出ること",
+        "my": "မျိုးစေ့မှ အညှောက်ပေါက်ခြင်း",
+        "th": "การงอกของเมล็ด"
+      },
+      {
+        "word": "育苗",
+        "kana": "いくびょう",
+        "romaji": "ikubyō",
+        "id": "Pembibitan tanaman",
+        "en": "Raising seedlings",
+        "ja": "苗を育てること",
+        "my": "ပျိုးပင်များ ပျိုးထောင်ခြင်း",
+        "th": "การเพาะเลี้ยงต้นกล้า"
+      },
+      {
+        "word": "間引き",
+        "kana": "まびき",
+        "romaji": "mabiki",
+        "id": "Penjarangan tanaman",
+        "en": "Thinning seedlings",
+        "ja": "生育に必要な間隔を確保するため一部の苗を除くこと",
+        "my": "အပင်ပေါက်များ အကွာအဝေးလုံလောက်စေရန် အချို့ကို ဖယ်ရှားခြင်း",
+        "th": "การถอนแยกต้นกล้าให้มีระยะห่าง"
+      },
+      {
+        "word": "追肥",
+        "kana": "ついひ",
+        "romaji": "tsuihi",
+        "id": "Pemupukan susulan",
+        "en": "Additional fertilization",
+        "ja": "作物の生育途中で肥料を追加すること",
+        "my": "သီးနှံကြီးထွားစဉ် မြေဩဇာ ထပ်ထည့်ခြင်း",
+        "th": "การใส่ปุ๋ยเพิ่มเติมระหว่างการเจริญเติบโต"
+      },
+      {
+        "word": "支柱",
+        "kana": "しちゅう",
+        "romaji": "shichū",
+        "id": "Ajir penyangga tanaman",
+        "en": "Plant support stake",
+        "ja": "作物を支える棒など",
+        "my": "အပင်ကို ထောက်ပံ့ရန် တိုင်",
+        "th": "ไม้ค้ำต้นพืช"
+      },
+      {
+        "word": "誘引",
+        "kana": "ゆういん",
+        "romaji": "yūin",
+        "id": "Pengarahan batang atau sulur",
+        "en": "Plant training",
+        "ja": "茎やつるを支柱などに沿って整えること",
+        "my": "ပင်စည်နှင့် နွယ်ကို တိုင်အတိုင်း ညှိပေးခြင်း",
+        "th": "การจัดเถาหรือลำต้นให้เลื้อยตามแนวค้ำ"
+      },
+      {
+        "word": "剪定",
+        "kana": "せんてい",
+        "romaji": "sentei",
+        "id": "Pemangkasan cabang",
+        "en": "Pruning",
+        "ja": "枝などを切って樹形や生育を整えること",
+        "my": "အပင်ပုံသဏ္ဌာန်နှင့် ကြီးထွားမှုကို ညှိရန် အကိုင်းဖြတ်ခြင်း",
+        "th": "การตัดแต่งกิ่ง"
+      },
+      {
+        "word": "摘果",
+        "kana": "てきか",
+        "romaji": "tekika",
+        "id": "Penjarangan buah",
+        "en": "Fruit thinning",
+        "ja": "果実の数を調整するため一部の実を取り除くこと",
+        "my": "အသီးအရေအတွက် ညှိရန် အချို့အသီးများ ဖယ်ရှားခြင်း",
+        "th": "การปลิดผลบางส่วน"
+      },
+      {
+        "word": "収穫適期",
+        "kana": "しゅうかくてきき",
+        "romaji": "shūkaku tekiki",
+        "id": "Waktu panen yang tepat",
+        "en": "Optimum harvest time",
+        "ja": "作物を収穫するのに適した時期",
+        "my": "သီးနှံရိတ်သိမ်းရန် သင့်တော်သော အချိန်",
+        "th": "ช่วงเวลาที่เหมาะสมในการเก็บเกี่ยว"
+      },
+      {
+        "word": "出荷",
+        "kana": "しゅっか",
+        "romaji": "shukka",
+        "id": "Pengiriman hasil produksi",
+        "en": "Shipment of produce",
+        "ja": "生産物を販売先などへ送り出すこと",
+        "my": "ထုတ်ကုန်များကို ရောင်းချရာသို့ ပို့ခြင်း",
+        "th": "การจัดส่งผลผลิต"
+      },
+      {
+        "word": "牛舎",
+        "kana": "ぎゅうしゃ",
+        "romaji": "gyūsha",
+        "id": "Kandang sapi",
+        "en": "Cattle barn",
+        "ja": "牛を飼育する建物",
+        "my": "နွားမွေးမြူရုံ",
+        "th": "โรงเรือนเลี้ยงโค"
+      },
+      {
+        "word": "豚舎",
+        "kana": "とんしゃ",
+        "romaji": "tonsha",
+        "id": "Kandang babi",
+        "en": "Pig house",
+        "ja": "豚を飼育する建物",
+        "my": "ဝက်မွေးမြူရုံ",
+        "th": "โรงเรือนเลี้ยงสุกร"
+      },
+      {
+        "word": "鶏舎",
+        "kana": "けいしゃ",
+        "romaji": "keisha",
+        "id": "Kandang ayam",
+        "en": "Poultry house",
+        "ja": "鶏を飼育する建物",
+        "my": "ကြက်မွေးမြူရုံ",
+        "th": "โรงเรือนเลี้ยงไก่"
+      },
+      {
+        "word": "哺乳",
+        "kana": "ほにゅう",
+        "romaji": "honyū",
+        "id": "Pemberian susu kepada anak ternak",
+        "en": "Milk feeding of young animals",
+        "ja": "子畜に乳を飲ませること",
+        "my": "သားငယ်တိရစ္ဆာန်ကို နို့တိုက်ခြင်း",
+        "th": "การให้นมลูกสัตว์"
+      },
+      {
+        "word": "離乳",
+        "kana": "りにゅう",
+        "romaji": "rinyū",
+        "id": "Penyapihan",
+        "en": "Weaning",
+        "ja": "子畜が乳以外の飼料に移行すること",
+        "my": "သားငယ်တိရစ္ဆာန် နို့မှ အခြားအစာသို့ ကူးပြောင်းခြင်း",
+        "th": "การหย่านม"
+      },
+      {
+        "word": "採卵",
+        "kana": "さいらん",
+        "romaji": "sairan",
+        "id": "Pengumpulan telur",
+        "en": "Egg collection",
+        "ja": "鶏などの産んだ卵を集めること",
+        "my": "ကြက် စသည်မှ ဥများကို စုဆောင်းခြင်း",
+        "th": "การเก็บไข่"
+      },
+      {
+        "word": "糞尿",
+        "kana": "ふんにょう",
+        "romaji": "funnyō",
+        "id": "Kotoran dan urine ternak",
+        "en": "Animal manure and urine",
+        "ja": "家畜のふんと尿",
+        "my": "တိရစ္ဆာန်၏ မစင်နှင့် ဆီး",
+        "th": "มูลและปัสสาวะสัตว์"
+      },
+      {
+        "word": "堆肥",
+        "kana": "たいひ",
+        "romaji": "taihi",
+        "id": "Kompos",
+        "en": "Compost",
+        "ja": "有機物を分解して作る肥料",
+        "my": "အော်ဂဲနစ်ပစ္စည်း ဆွေးမြည့်၍ ပြုလုပ်သော မြေဩဇာ",
+        "th": "ปุ๋ยหมัก"
+      },
+      {
+        "word": "清掃",
+        "kana": "せいそう",
+        "romaji": "seisō",
+        "id": "Pembersihan area kerja dan kandang",
+        "en": "Cleaning",
+        "ja": "作業場所などの汚れを取り除くこと",
+        "my": "လုပ်ငန်းခွင်နှင့် မွေးမြူရုံရှိ အညစ်အကြေး ဖယ်ရှားခြင်း",
+        "th": "การทำความสะอาดพื้นที่และคอกสัตว์"
+      },
+      {
+        "word": "消毒",
+        "kana": "しょうどく",
+        "romaji": "shōdoku",
+        "id": "Disinfeksi",
+        "en": "Disinfection",
+        "ja": "病原微生物を減らす処置",
+        "my": "ရောဂါဖြစ်စေသော ပိုးမွှားများ လျှော့ချခြင်း",
+        "th": "การลดหรือกำจัดเชื้อก่อโรค"
+      },
+      {
+        "word": "体重",
+        "kana": "たいじゅう",
+        "romaji": "taijū",
+        "id": "Berat badan ternak",
+        "en": "Body weight",
+        "ja": "動物の体の重さ",
+        "my": "တိရစ္ဆာန်၏ ကိုယ်အလေးချိန်",
+        "th": "น้ำหนักตัวสัตว์"
+      },
+      {
+        "word": "食欲",
+        "kana": "しょくよく",
+        "romaji": "shokuyoku",
+        "id": "Nafsu makan ternak",
+        "en": "Appetite",
+        "ja": "えさを食べようとする欲求",
+        "my": "အစာစားလိုစိတ်",
+        "th": "ความอยากอาหารของสัตว์"
+      }
+    ],
+    "titles": {
+      "id": "Perawatan tanaman dan pekerjaan kandang",
+      "en": "Crop care and livestock housing tasks",
+      "ja": "作物の手入れと畜舎作業",
+      "my": "သီးနှံပြုစုခြင်းနှင့် မွေးမြူရုံလုပ်ငန်းများ",
+      "th": "การดูแลพืชและงานในโรงเรือนสัตว์"
     }
   }
 ]
