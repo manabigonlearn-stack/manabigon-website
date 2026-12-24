@@ -9,7 +9,7 @@
   const verifying = fragment.get('type') === 'signup';
   const invalidLink = fragment.has('error') || new URLSearchParams(location.search).has('error');
   let mode = 'login', busy = false, recovering = fragment.get('type') === 'recovery';
-  let client;
+  let client, guard;
   const labels = {login:'Masuk', signup:'Daftar akun', forgot:'Kirim tautan pemulihan', recover:'Simpan kata sandi baru'};
   function render(next, session) {
     mode = next;
@@ -48,8 +48,11 @@
   lock(true);
   if (!window.supabase) {status.textContent='Layanan akun belum termuat. Muat ulang halaman.';return}
   client = window.supabase.createClient('https://fsmkqbctsmjuxmegsutt.supabase.co','sb_publishable_WiQ1L5L9kie0zQR7HBfsCg_n4dvOkHI');
+  guard=window.ManabigonSingleSession(client,{onTakeover:()=>{render('login');status.textContent='Sesi ini dinonaktifkan karena login di browser atau perangkat lain.'}});
+  guard.start();
   client.auth.onAuthStateChange((event,session) => {
-    if (event === 'PASSWORD_RECOVERY') recovering = true;
+    setTimeout(async()=>{try{
+    if (event === 'PASSWORD_RECOVERY') {recovering=true;guard.reset()}
     if (event === 'INITIAL_SESSION') {
       lock(false);
       if (invalidLink) status.textContent='Tautan email sudah tidak berlaku. Silakan minta tautan baru.';
@@ -57,9 +60,13 @@
     if (session && recovering && ['PASSWORD_RECOVERY','INITIAL_SESSION','SIGNED_IN'].includes(event)) {render('recover');return}
     if (busy || event === 'TOKEN_REFRESHED') return;
     if (session && ['INITIAL_SESSION','SIGNED_IN'].includes(event)) {
+      if(!await guard.activate(session))return;
       if (verifying && !invalidLink) location.replace(nextPage);
       else render('member',session);
-    } else if (event === 'SIGNED_OUT') render('login');
+    } else if (event === 'SIGNED_OUT') {
+      const {data}=await client.auth.getSession();if(!data?.session){guard.reset();render('login')}
+    }
+    }catch(err){status.textContent=errorMessage(err)}},0);
   });
   form.onsubmit = async e => {
     e.preventDefault();
@@ -69,13 +76,13 @@
     lock(true);status.textContent='Memproses…';
     try {
       if (mode === 'login') {
-        const {error} = await client.auth.signInWithPassword({email,password});
+        const {data,error} = await client.auth.signInWithPassword({email,password});
         if (error) throw error;
-        location.replace(nextPage);
+        if(await guard.activate(data.session))location.replace(nextPage);
       } else if (mode === 'signup') {
         const {data,error} = await client.auth.signUp({email,password,options:{emailRedirectTo:callback}});
         if (error) throw error;
-        if (data.session) location.replace(nextPage);
+        if (data.session) {if(await guard.activate(data.session))location.replace(nextPage)}
         else {render('login');status.textContent='Periksa email untuk verifikasi akun, lalu masuk.'}
       } else if (mode === 'forgot') {
         const {error} = await client.auth.resetPasswordForEmail(email,{redirectTo:callback});
