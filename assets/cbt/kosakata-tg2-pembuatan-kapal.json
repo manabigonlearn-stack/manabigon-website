@@ -522,5 +522,267 @@
       "my": "သင်္ဘောဂဟေဆက်၊ သံထည်ပြုလုပ်မှု၊ ဆေးသုတ်ခြင်း (သီးခြားအလုပ်အမျိုးအစား)",
       "th": "งานเชื่อม งานเหล็ก และงานพ่นสีเรือ (ประเภทงานแยกกัน)"
     }
+  },
+  {
+    "title": "Struktur, permesinan, kelistrikan dan koordinasi kerja kapal",
+    "cards": [
+      {
+        "word": "船体構造",
+        "kana": "せんたいこうぞう",
+        "romaji": "sentai kōzō",
+        "id": "Struktur badan kapal",
+        "en": "Hull structure",
+        "ja": "船体を構成する骨組みや外板などの構造",
+        "my": "သင်္ဘောကိုယ်ထည်ဖြစ်စေသော အရိုးစုနှင့် အပြင်ပြား ဖွဲ့စည်းပုံ",
+        "th": "โครงสร้างตัวเรือรวมโครงและแผ่นเปลือกเรือ"
+      },
+      {
+        "word": "艤装",
+        "kana": "ぎそう",
+        "romaji": "gisō",
+        "id": "Pemasangan perlengkapan kapal",
+        "en": "Ship outfitting",
+        "ja": "船に機器や設備などを取り付けること",
+        "my": "သင်္ဘောတွင် စက်နှင့် အဆောက်အကူပစ္စည်းများ တပ်ဆင်ခြင်း",
+        "th": "การติดตั้งเครื่องจักรและอุปกรณ์ภายในเรือ"
+      },
+      {
+        "word": "艤装品",
+        "kana": "ぎそうひん",
+        "romaji": "gisōhin",
+        "id": "Komponen perlengkapan kapal",
+        "en": "Ship outfitting components",
+        "ja": "船に取り付ける機器や設備などの部品",
+        "my": "သင်္ဘောတွင် တပ်ဆင်မည့် စက်နှင့် ကိရိယာအစိတ်အပိုင်းများ",
+        "th": "ชิ้นส่วนเครื่องจักรและอุปกรณ์สำหรับติดตั้งบนเรือ"
+      },
+      {
+        "word": "船台",
+        "kana": "せんだい",
+        "romaji": "sendai",
+        "id": "Landasan penyangga kapal selama pembuatan",
+        "en": "Shipbuilding berth or slipway",
+        "ja": "船の建造や進水などに使う台や施設",
+        "my": "သင်္ဘောတည်ဆောက်ခြင်းနှင့် ရေပေါ်ချခြင်းတွင် အသုံးပြုသော အောက်ခံစင် သို့မဟုတ် အဆောက်အအုံ",
+        "th": "แท่นหรือสถานที่รองรับเรือระหว่างต่อเรือ"
+      },
+      {
+        "word": "船舶機関",
+        "kana": "せんぱくきかん",
+        "romaji": "senpaku kikan",
+        "id": "Mesin atau permesinan kapal",
+        "en": "Marine machinery",
+        "ja": "船舶の推進や運航を支える機関",
+        "my": "သင်္ဘော မောင်းနှင်မှုနှင့် ပြေးဆွဲမှုကို ထောက်ပံ့သော စက်",
+        "th": "เครื่องจักรกลเรือที่รองรับการขับเคลื่อนและเดินเรือ"
+      },
+      {
+        "word": "機関室",
+        "kana": "きかんしつ",
+        "romaji": "kikanshitsu",
+        "id": "Ruang mesin kapal",
+        "en": "Engine room",
+        "ja": "船内で主機などを設置する区画",
+        "my": "သင်္ဘောတွင်း အဓိကအင်ဂျင် စသည် တပ်ဆင်ထားသော အခန်း",
+        "th": "ห้องติดตั้งเครื่องจักรหลักของเรือ"
+      },
+      {
+        "word": "原動機",
+        "kana": "げんどうき",
+        "romaji": "gendōki",
+        "id": "Mesin penggerak sumber tenaga mekanis",
+        "en": "Prime mover",
+        "ja": "機械を動かすための動力を生み出す装置",
+        "my": "စက်များကို လည်ပတ်စေရန် မောင်းနှင်အား ထုတ်ပေးသော စက်",
+        "th": "เครื่องต้นกำลังที่ผลิตกำลังกล"
+      },
+      {
+        "word": "推進軸",
+        "kana": "すいしんじく",
+        "romaji": "suishinjiku",
+        "id": "Poros penggerak propulsi kapal",
+        "en": "Propulsion shaft",
+        "ja": "原動機の力を推進器に伝える軸",
+        "my": "အင်ဂျင်အားကို သင်္ဘောမောင်းနှင်ပန်ကာထံ လွှဲပြောင်းသော ရှပ်တံ",
+        "th": "เพลาส่งกำลังไปยังอุปกรณ์ขับเคลื่อนเรือ"
+      },
+      {
+        "word": "軸受",
+        "kana": "じくうけ",
+        "romaji": "jikuuke",
+        "id": "Bantalan poros",
+        "en": "Bearing",
+        "ja": "回転する軸などを支える部品",
+        "my": "လည်ပတ်နေသော ရှပ်တံကို ထောက်ပံ့သည့် အစိတ်အပိုင်း",
+        "th": "แบริ่งสำหรับรองรับเพลา"
+      },
+      {
+        "word": "熱交換器",
+        "kana": "ねつこうかんき",
+        "romaji": "netsu kōkanki",
+        "id": "Penukar panas",
+        "en": "Heat exchanger",
+        "ja": "流体などの間で熱を移す機器",
+        "my": "အရည် သို့မဟုတ် ဓာတ်ငွေ့များအကြား အပူလွှဲပြောင်းသော ကိရိယာ",
+        "th": "เครื่องแลกเปลี่ยนความร้อนระหว่างของไหล"
+      },
+      {
+        "word": "配管系統",
+        "kana": "はいかんけいとう",
+        "romaji": "haikan keitō",
+        "id": "Rangkaian sistem perpipaan",
+        "en": "Piping system",
+        "ja": "目的別につながった管や機器の系統",
+        "my": "ရည်ရွယ်ချက်အလိုက် ဆက်ထားသော ပိုက်နှင့် ကိရိယာစနစ်",
+        "th": "ระบบท่อและอุปกรณ์ที่เชื่อมต่อกันตามหน้าที่"
+      },
+      {
+        "word": "フランジ",
+        "kana": "フランジ",
+        "romaji": "furanji",
+        "id": "Flensa sambungan",
+        "en": "Flange",
+        "ja": "管や機器を接続するためのつば状の部分",
+        "my": "ပိုက်နှင့် ကိရိယာ ဆက်ရန် အသုံးပြုသော အနားဝိုင်းပုံ အစိတ်အပိုင်း",
+        "th": "หน้าแปลนสำหรับเชื่อมต่อท่อหรืออุปกรณ์"
+      },
+      {
+        "word": "ガスケット",
+        "kana": "ガスケット",
+        "romaji": "gasuketto",
+        "id": "Gasket atau paking sambungan",
+        "en": "Gasket",
+        "ja": "接合部のすき間を密封する部品",
+        "my": "ဆက်ကြောင်းအကြား ပိတ်ဆို့ရန် သုံးသည့် အစိတ်အပိုင်း",
+        "th": "ปะเก็นสำหรับปิดผนึกรอยต่อ"
+      },
+      {
+        "word": "気密性",
+        "kana": "きみつせい",
+        "romaji": "kimitsusei",
+        "id": "Kemampuan menahan kebocoran udara atau gas",
+        "en": "Gas-tightness",
+        "ja": "空気や気体が漏れにくい性質",
+        "my": "လေ သို့မဟုတ် ဓာတ်ငွေ့ မယိုစိမ့်နိုင်မှု ဂုဏ်သတ္တိ",
+        "th": "ความสามารถในการป้องกันการรั่วของอากาศหรือก๊าซ"
+      },
+      {
+        "word": "水密性",
+        "kana": "すいみつせい",
+        "romaji": "suimitsusei",
+        "id": "Kemampuan menahan kebocoran air",
+        "en": "Watertightness",
+        "ja": "水の侵入や漏れを防ぐ性質",
+        "my": "ရေဝင်ရောက်ခြင်းနှင့် ယိုစိမ့်ခြင်းကို ကာကွယ်နိုင်မှု",
+        "th": "ความสามารถในการป้องกันน้ำไหลเข้าหรือรั่วออก"
+      },
+      {
+        "word": "船内電源",
+        "kana": "せんないでんげん",
+        "romaji": "sennai dengen",
+        "id": "Pasokan listrik kapal",
+        "en": "Shipboard power supply",
+        "ja": "船内の電気設備などに供給される電源",
+        "my": "သင်္ဘောတွင်း လျှပ်စစ်ပစ္စည်းများကို ပေးသည့် လျှပ်စစ်အား",
+        "th": "แหล่งจ่ายไฟสำหรับอุปกรณ์ไฟฟ้าบนเรือ"
+      },
+      {
+        "word": "配電盤",
+        "kana": "はいでんばん",
+        "romaji": "haidenban",
+        "id": "Panel distribusi kelistrikan kapal",
+        "en": "Electrical distribution board",
+        "ja": "船内の各回路に電力を分配する盤",
+        "my": "သင်္ဘောတွင်း ဆားကစ်အသီးသီးထံ လျှပ်စစ်အား ဖြန့်ပေးသည့် ဘုတ်",
+        "th": "แผงจ่ายไฟไปยังวงจรต่าง ๆ บนเรือ"
+      },
+      {
+        "word": "絶縁抵抗",
+        "kana": "ぜつえんていこう",
+        "romaji": "zetsuen teikō",
+        "id": "Tahanan isolasi listrik",
+        "en": "Insulation resistance",
+        "ja": "絶縁物による電流の流れにくさを表す抵抗",
+        "my": "လျှပ်ကာပစ္စည်းက လျှပ်စစ်စီးဆင်းမှုကို တားဆီးသည့် ခုခံမှု",
+        "th": "ค่าความต้านทานฉนวนไฟฟ้า"
+      },
+      {
+        "word": "接地",
+        "kana": "せっち",
+        "romaji": "setchi",
+        "id": "Pembumian kelistrikan kapal",
+        "en": "Shipboard electrical grounding",
+        "ja": "電気設備を接地系統や船体などに接続すること",
+        "my": "လျှပ်စစ်ပစ္စည်းကို မြေချစနစ် သို့မဟုတ် သင်္ဘောကိုယ်ထည်နှင့် ဆက်သွယ်ခြင်း",
+        "th": "การต่ออุปกรณ์ไฟฟ้าเข้าระบบกราวด์หรือตัวเรือตามความเหมาะสม"
+      },
+      {
+        "word": "表面粗さ",
+        "kana": "ひょうめんあらさ",
+        "romaji": "hyōmen arasa",
+        "id": "Kekasaran permukaan material",
+        "en": "Surface roughness",
+        "ja": "材料表面の細かな凹凸の程度",
+        "my": "ပစ္စည်းမျက်နှာပြင်၏ အသေးစားအဖုအထစ် အဆင့်",
+        "th": "ความหยาบของพื้นผิววัสดุ"
+      },
+      {
+        "word": "塗り残し",
+        "kana": "ぬりのこし",
+        "romaji": "nurinokoshi",
+        "id": "Bagian permukaan yang terlewat saat pengecatan",
+        "en": "Uncoated area",
+        "ja": "塗装するべきなのに塗られていない箇所",
+        "my": "ဆေးသုတ်ရမည့် နေရာတွင် ဆေးမသုတ်ဘဲ ကျန်ခဲ့သော အပိုင်း",
+        "th": "บริเวณที่ควรทาสีแต่ยังไม่ได้ทา"
+      },
+      {
+        "word": "密着不良",
+        "kana": "みっちゃくふりょう",
+        "romaji": "mitchaku furyō",
+        "id": "Kelekatan lapisan yang tidak memadai",
+        "en": "Poor coating adhesion",
+        "ja": "塗膜などが下地に十分付着していない状態",
+        "my": "ဆေးအလွှာသည် အောက်ခံမျက်နှာပြင်တွင် လုံလောက်စွာ မကပ်သော အခြေအနေ",
+        "th": "ชั้นเคลือบยึดติดพื้นผิวไม่เพียงพอ"
+      },
+      {
+        "word": "受入検査",
+        "kana": "うけいれけんさ",
+        "romaji": "ukeire kensa",
+        "id": "Inspeksi penerimaan komponen dan bahan",
+        "en": "Incoming inspection",
+        "ja": "受け入れる部品や材料が要求に適合するか確認する検査",
+        "my": "လက်ခံမည့် အစိတ်အပိုင်းနှင့် ကုန်ကြမ်းသည် လိုအပ်ချက်နှင့် ကိုက်ညီမညီ စစ်ဆေးခြင်း",
+        "th": "การตรวจรับชิ้นส่วนและวัสดุตามข้อกำหนด"
+      },
+      {
+        "word": "作業分担",
+        "kana": "さぎょうぶんたん",
+        "romaji": "sagyō buntan",
+        "id": "Pembagian tugas antar pekerja",
+        "en": "Division of work",
+        "ja": "作業の役割を複数の人に分けること",
+        "my": "အလုပ်တာဝန်များကို လူအများအကြား ခွဲဝေခြင်း",
+        "th": "การแบ่งหน้าที่งานระหว่างผู้ปฏิบัติงาน"
+      },
+      {
+        "word": "作業間調整",
+        "kana": "さぎょうかんちょうせい",
+        "romaji": "sagyōkan chōsei",
+        "id": "Koordinasi antar tim dan kegiatan",
+        "en": "Coordination between work activities",
+        "ja": "複数の作業が円滑に進むよう調整すること",
+        "my": "အလုပ်များ ချောမွေ့စွာ ဆောင်ရွက်နိုင်စေရန် ညှိနှိုင်းခြင်း",
+        "th": "การประสานงานหลายกิจกรรมให้ดำเนินไปอย่างราบรื่น"
+      }
+    ],
+    "titles": {
+      "id": "Struktur, permesinan, kelistrikan dan koordinasi kerja kapal",
+      "en": "Ship structure, machinery, electrical systems and work coordination",
+      "ja": "船体・機関・電装・作業調整",
+      "my": "သင်္ဘောကိုယ်ထည်၊ စက်ပစ္စည်း၊ လျှပ်စစ်စနစ်နှင့် လုပ်ငန်းညှိနှိုင်းမှု",
+      "th": "ตัวเรือ เครื่องจักร ระบบไฟฟ้า และการประสานงาน"
+    }
   }
 ]

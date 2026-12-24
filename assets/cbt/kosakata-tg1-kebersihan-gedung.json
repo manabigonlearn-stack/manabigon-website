@@ -522,5 +522,267 @@
       "my": "သန့်ရှင်းရေး နေရာများ၊ ကိရိယာများနှင့် အညစ်အကြေးအမျိုးအစားများ",
       "th": "พื้นที่ทำความสะอาด อุปกรณ์ และประเภทคราบสกปรก"
     }
+  },
+  {
+    "title": "Bahan lantai, kondisi permukaan dan keselamatan kerja",
+    "cards": [
+      {
+        "word": "床材",
+        "kana": "ゆかざい",
+        "romaji": "yukazai",
+        "id": "bahan lantai",
+        "en": "flooring material",
+        "ja": "床を構成する材料",
+        "my": "ကြမ်းပြင် ဖွဲ့စည်းသည့် ပစ္စည်း",
+        "th": "วัสดุปูพื้น"
+      },
+      {
+        "word": "カーペット",
+        "kana": "かーぺっと",
+        "romaji": "kāpetto",
+        "id": "karpet",
+        "en": "carpet",
+        "ja": "床面に敷く繊維製の敷物",
+        "my": "ကြမ်းပြင်ပေါ် ခင်းသော အမျှင်ပစ္စည်း",
+        "th": "พรมปูพื้น"
+      },
+      {
+        "word": "石材",
+        "kana": "せきざい",
+        "romaji": "sekizai",
+        "id": "material batu",
+        "en": "stone material",
+        "ja": "建築などに用いる石の材料",
+        "my": "အဆောက်အအုံ စသည်တွင် သုံးသော ကျောက်ပစ္စည်း",
+        "th": "วัสดุหิน"
+      },
+      {
+        "word": "弾性床材",
+        "kana": "だんせいゆかざい",
+        "romaji": "dansei yukazai",
+        "id": "bahan lantai elastis",
+        "en": "resilient flooring",
+        "ja": "適度な弾力をもつ床用材料",
+        "my": "သင့်တော်သော ပျော့ပျောင်းမှုရှိသည့် ကြမ်းခင်းပစ္စည်း",
+        "th": "วัสดุปูพื้นชนิดยืดหยุ่น"
+      },
+      {
+        "word": "タイル",
+        "kana": "たいる",
+        "romaji": "tairu",
+        "id": "ubin",
+        "en": "tile",
+        "ja": "床や壁などを覆う板状の材料",
+        "my": "ကြမ်းပြင် သို့မဟုတ် နံရံ ဖုံးအုပ်သည့် ပြားချပ်ပစ္စည်း",
+        "th": "กระเบื้อง"
+      },
+      {
+        "word": "表面",
+        "kana": "ひょうめん",
+        "romaji": "hyōmen",
+        "id": "permukaan",
+        "en": "surface",
+        "ja": "物の外側に現れている面",
+        "my": "ပစ္စည်း၏ အပြင်ဘက် မျက်နှာပြင်",
+        "th": "พื้นผิว"
+      },
+      {
+        "word": "光沢",
+        "kana": "こうたく",
+        "romaji": "kōtaku",
+        "id": "kilap permukaan",
+        "en": "gloss",
+        "ja": "光を反射してつやがある状態",
+        "my": "အလင်းရောင် ပြန်ဟပ်၍ တောက်ပသော အခြေအနေ",
+        "th": "ความเงางาม"
+      },
+      {
+        "word": "摩耗",
+        "kana": "まもう",
+        "romaji": "mamō",
+        "id": "keausan",
+        "en": "wear",
+        "ja": "摩擦などによって物がすり減ること",
+        "my": "ပွတ်တိုက်မှုကြောင့် ပစ္စည်း တဖြည်းဖြည်း ပွန်းစားခြင်း",
+        "th": "การสึกหรอ"
+      },
+      {
+        "word": "変色",
+        "kana": "へんしょく",
+        "romaji": "henshoku",
+        "id": "perubahan warna",
+        "en": "discoloration",
+        "ja": "元の色から変化すること",
+        "my": "မူလအရောင်မှ ပြောင်းလဲခြင်း",
+        "th": "การเปลี่ยนสี"
+      },
+      {
+        "word": "傷",
+        "kana": "きず",
+        "romaji": "kizu",
+        "id": "goresan atau kerusakan permukaan",
+        "en": "scratch or surface damage",
+        "ja": "物の表面などにできた損傷",
+        "my": "ပစ္စည်း မျက်နှာပြင်ပေါ် ဖြစ်သော ပျက်စီးမှု",
+        "th": "รอยขีดข่วนหรือความเสียหายบนพื้นผิว"
+      },
+      {
+        "word": "粘着物",
+        "kana": "ねんちゃくぶつ",
+        "romaji": "nenchakubutsu",
+        "id": "benda atau kotoran lengket",
+        "en": "sticky substance",
+        "ja": "物の表面に付着する粘りのある物質",
+        "my": "မျက်နှာပြင်ပေါ် ကပ်နေသော စေးကပ်ပစ္စည်း",
+        "th": "สารเหนียวที่ติดอยู่บนพื้นผิว"
+      },
+      {
+        "word": "付着",
+        "kana": "ふちゃく",
+        "romaji": "fuchaku",
+        "id": "menempel",
+        "en": "adhesion",
+        "ja": "物が別の物の表面に付くこと",
+        "my": "ပစ္စည်းတစ်ခု အခြားပစ္စည်း မျက်နှာပြင်တွင် ကပ်ခြင်း",
+        "th": "การเกาะติดบนพื้นผิว"
+      },
+      {
+        "word": "除去",
+        "kana": "じょきょ",
+        "romaji": "jokyo",
+        "id": "penghilangan kotoran",
+        "en": "removal",
+        "ja": "不要な物や汚れなどを取り除くこと",
+        "my": "မလိုအပ်သော ပစ္စည်းနှင့် အညစ်အကြေး ဖယ်ရှားခြင်း",
+        "th": "การขจัดสิ่งสกปรกหรือสิ่งไม่ต้องการ"
+      },
+      {
+        "word": "尿石",
+        "kana": "にょうせき",
+        "romaji": "nyōseki",
+        "id": "kerak mineral dari urin",
+        "en": "urine scale",
+        "ja": "尿に含まれる成分が固まって生じる付着物",
+        "my": "ဆီးတွင် ပါဝင်သော ဓာတ်များ ခဲ၍ ဖြစ်သော အညစ်အကြေး",
+        "th": "คราบหินปูนจากปัสสาวะ"
+      },
+      {
+        "word": "かび",
+        "kana": "かび",
+        "romaji": "kabi",
+        "id": "jamur kapang",
+        "en": "mold",
+        "ja": "湿気のある場所などで繁殖する菌類",
+        "my": "စိုထိုင်းသော နေရာများတွင် ပေါက်ပွားသော မှို",
+        "th": "เชื้อรา"
+      },
+      {
+        "word": "酸性洗剤",
+        "kana": "さんせいせんざい",
+        "romaji": "sansei senzai",
+        "id": "detergen bersifat asam",
+        "en": "acidic detergent",
+        "ja": "酸性の性質をもつ洗剤",
+        "my": "အက်စစ်ဓာတ်ရှိသော သန့်ရှင်းရေးဆေး",
+        "th": "น้ำยาทำความสะอาดที่มีฤทธิ์เป็นกรด"
+      },
+      {
+        "word": "アルカリ性洗剤",
+        "kana": "あるかりせいせんざい",
+        "romaji": "arukarisei senzai",
+        "id": "detergen bersifat basa",
+        "en": "alkaline detergent",
+        "ja": "アルカリ性の性質をもつ洗剤",
+        "my": "အယ်လ်ကာလီ ဓာတ်ရှိသော သန့်ရှင်းရေးဆေး",
+        "th": "น้ำยาทำความสะอาดที่มีฤทธิ์เป็นด่าง"
+      },
+      {
+        "word": "保護眼鏡",
+        "kana": "ほごめがね",
+        "romaji": "hogo megane",
+        "id": "kacamata pelindung",
+        "en": "protective eyewear",
+        "ja": "目を危険から守るための眼鏡",
+        "my": "မျက်စိကို အန္တရာယ်မှ ကာကွယ်သည့် မျက်မှန်",
+        "th": "แว่นตานิรภัย"
+      },
+      {
+        "word": "換気",
+        "kana": "かんき",
+        "romaji": "kanki",
+        "id": "ventilasi atau pertukaran udara",
+        "en": "ventilation",
+        "ja": "室内の空気を入れ替えること",
+        "my": "အခန်းအတွင်း လေထုကို လဲလှယ်ပေးခြင်း",
+        "th": "การระบายอากาศ"
+      },
+      {
+        "word": "立入禁止",
+        "kana": "たちいりきんし",
+        "romaji": "tachiiri kinshi",
+        "id": "dilarang masuk",
+        "en": "no entry",
+        "ja": "指定された場所に入ってはいけないこと",
+        "my": "သတ်မှတ်နေရာသို့ ဝင်ရောက်ခွင့် မရှိခြင်း",
+        "th": "ห้ามเข้า"
+      },
+      {
+        "word": "電源コード",
+        "kana": "でんげんこーど",
+        "romaji": "dengen kōdo",
+        "id": "kabel daya listrik",
+        "en": "power cord",
+        "ja": "機器に電気を供給するためのコード",
+        "my": "စက်ကိရိယာကို လျှပ်စစ်အား ပေးသော ကြိုး",
+        "th": "สายไฟจ่ายพลังงาน"
+      },
+      {
+        "word": "作業中",
+        "kana": "さぎょうちゅう",
+        "romaji": "sagyōchū",
+        "id": "sedang dalam pengerjaan",
+        "en": "work in progress",
+        "ja": "作業を行っている途中の状態",
+        "my": "လုပ်ငန်း ဆောင်ရွက်နေဆဲ အခြေအနေ",
+        "th": "กำลังปฏิบัติงาน"
+      },
+      {
+        "word": "清掃後",
+        "kana": "せいそうご",
+        "romaji": "seisōgo",
+        "id": "setelah pembersihan",
+        "en": "after cleaning",
+        "ja": "清掃作業が終わった後",
+        "my": "သန့်ရှင်းရေး အလုပ်ပြီးနောက်",
+        "th": "หลังทำความสะอาด"
+      },
+      {
+        "word": "仕上がり",
+        "kana": "しあがり",
+        "romaji": "shiagari",
+        "id": "hasil akhir pekerjaan",
+        "en": "finished result",
+        "ja": "作業が完了したときの状態や品質",
+        "my": "လုပ်ငန်းပြီးစီးချိန် အခြေအနေနှင့် အရည်အသွေး",
+        "th": "สภาพและคุณภาพของงานที่เสร็จแล้ว"
+      },
+      {
+        "word": "片付け",
+        "kana": "かたづけ",
+        "romaji": "katazuke",
+        "id": "merapikan kembali peralatan",
+        "en": "tidying up",
+        "ja": "作業に使った物などを整理して元に戻すこと",
+        "my": "အသုံးပြုခဲ့သော ပစ္စည်းများ စီစဉ်၍ မူလနေရာသို့ ပြန်ထားခြင်း",
+        "th": "การเก็บอุปกรณ์ให้เป็นระเบียบหลังงาน"
+      }
+    ],
+    "titles": {
+      "id": "Bahan lantai, kondisi permukaan dan keselamatan kerja",
+      "en": "Flooring, surface conditions and occupational safety",
+      "ja": "床材・表面の状態・作業安全",
+      "my": "ကြမ်းခင်းပစ္စည်း၊ မျက်နှာပြင် အခြေအနေနှင့် လုပ်ငန်းဘေးကင်းရေး",
+      "th": "วัสดุปูพื้น สภาพพื้นผิว และความปลอดภัยในการทำงาน"
+    }
   }
 ]

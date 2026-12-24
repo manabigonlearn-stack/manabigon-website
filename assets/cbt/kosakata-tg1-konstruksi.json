@@ -522,5 +522,267 @@
       "my": "တည်ဆောက်ပုံ၊ ကွန်ကရစ်လုပ်ငန်းနှင့် ဘေးကင်းရေး",
       "th": "โครงสร้าง งานคอนกรีต และความปลอดภัย"
     }
+  },
+  {
+    "title": "Struktur, pekerjaan jalan, penyelesaian dan pengangkatan",
+    "cards": [
+      {
+        "word": "杭",
+        "kana": "くい",
+        "romaji": "kui",
+        "id": "Tiang pancang atau patok",
+        "en": "Pile or stake",
+        "ja": "地面に打ち込む棒状の部材",
+        "my": "မြေထဲသို့ ရိုက်သွင်းသော တိုင်",
+        "th": "เสาเข็มหรือหลักที่ตอกลงดิน"
+      },
+      {
+        "word": "支持層",
+        "kana": "しじそう",
+        "romaji": "shijisō",
+        "id": "Lapisan tanah penopang beban struktur",
+        "en": "Bearing stratum",
+        "ja": "構造物の荷重を支える地層",
+        "my": "အဆောက်အအုံဝန်အားကို ခံနိုင်သော မြေလွှာ",
+        "th": "ชั้นดินรับน้ำหนักโครงสร้าง"
+      },
+      {
+        "word": "路盤",
+        "kana": "ろばん",
+        "romaji": "roban",
+        "id": "Lapis fondasi perkerasan jalan",
+        "en": "Road base course",
+        "ja": "舗装の表層などを支える層",
+        "my": "လမ်းအပေါ်ယံလွှာကို ထောက်ပံ့သည့် အခြေခံလွှာ",
+        "th": "ชั้นพื้นทางรองรับผิวทาง"
+      },
+      {
+        "word": "舗装",
+        "kana": "ほそう",
+        "romaji": "hosō",
+        "id": "Perkerasan permukaan jalan",
+        "en": "Paving",
+        "ja": "道路などの表面を材料で覆い整えること",
+        "my": "လမ်းမျက်နှာပြင်ကို ပစ္စည်းဖြင့် ဖုံးအုပ်ညီညာစေခြင်း",
+        "th": "การปูผิวทาง"
+      },
+      {
+        "word": "側溝",
+        "kana": "そっこう",
+        "romaji": "sokkō",
+        "id": "Saluran drainase tepi jalan",
+        "en": "Roadside drainage ditch",
+        "ja": "道路の側に設ける排水用の溝",
+        "my": "လမ်းဘေးတွင် ပြုလုပ်ထားသော ရေမြောင်း",
+        "th": "รางระบายน้ำข้างทาง"
+      },
+      {
+        "word": "土留め",
+        "kana": "どどめ",
+        "romaji": "dodome",
+        "id": "Penahan tanah agar tidak runtuh",
+        "en": "Earth-retaining support",
+        "ja": "土が崩れるのを防ぐ構造や措置",
+        "my": "မြေပြိုခြင်းကို ကာကွယ်ရန် ထိန်းထားသည့် အဆောက်အကူ",
+        "th": "โครงสร้างหรืออุปกรณ์ค้ำยันดินกันพัง"
+      },
+      {
+        "word": "土砂",
+        "kana": "どしゃ",
+        "romaji": "dosha",
+        "id": "Tanah, pasir dan material lepas",
+        "en": "Earth and sand",
+        "ja": "土や砂などの地面の材料",
+        "my": "မြေ သဲ စသည့် မြေပြင်ပစ္စည်းများ",
+        "th": "ดินและทราย"
+      },
+      {
+        "word": "残土",
+        "kana": "ざんど",
+        "romaji": "zando",
+        "id": "Tanah sisa penggalian",
+        "en": "Surplus excavated soil",
+        "ja": "工事の掘削などで余った土",
+        "my": "တူးဖော်လုပ်ငန်းမှ ပိုလျှံသော မြေသား",
+        "th": "ดินส่วนเกินจากการขุด"
+      },
+      {
+        "word": "鉄骨",
+        "kana": "てっこつ",
+        "romaji": "tekkotsu",
+        "id": "Rangka struktur baja",
+        "en": "Structural steel frame",
+        "ja": "建物の骨組みとなる鋼材",
+        "my": "အဆောက်အအုံ၏ အရိုးစုဖြစ်သော သံမဏိ",
+        "th": "โครงเหล็กรับน้ำหนักอาคาร"
+      },
+      {
+        "word": "継手",
+        "kana": "つぎて",
+        "romaji": "tsugite",
+        "id": "Sambungan antarbagian konstruksi atau pipa",
+        "en": "Joint or coupling",
+        "ja": "部材や管をつなぐ部分や部品",
+        "my": "အစိတ်အပိုင်း သို့မဟုတ် ပိုက်များ ဆက်သွယ်သည့် အပိုင်း",
+        "th": "ข้อต่อระหว่างชิ้นส่วนหรือท่อ"
+      },
+      {
+        "word": "結束線",
+        "kana": "けっそくせん",
+        "romaji": "kessokusen",
+        "id": "Kawat pengikat tulangan",
+        "en": "Rebar tie wire",
+        "ja": "鉄筋などを結び固定するための線",
+        "my": "သံချောင်းများ ချည်နှောင်ရန် အသုံးပြုသည့် ဝါယာကြိုး",
+        "th": "ลวดผูกเหล็กเสริม"
+      },
+      {
+        "word": "かぶり厚さ",
+        "kana": "かぶりあつさ",
+        "romaji": "kaburi atsusa",
+        "id": "Tebal selimut beton",
+        "en": "Concrete cover thickness",
+        "ja": "鉄筋の表面からコンクリート表面までの距離",
+        "my": "သံချောင်း၏မျက်နှာပြင်မှ ကွန်ကရစ်မျက်နှာပြင်အထိ အကွာအဝေး",
+        "th": "ระยะคอนกรีตหุ้มเหล็กเสริม"
+      },
+      {
+        "word": "支保工",
+        "kana": "しほこう",
+        "romaji": "shihokō",
+        "id": "Struktur penyangga sementara",
+        "en": "Temporary shoring or falsework",
+        "ja": "工事中に荷重などを一時的に支える仮設構造",
+        "my": "ဆောက်လုပ်နေစဉ် ဝန်အားကို ယာယီထောက်ပံ့သည့် ဖွဲ့စည်းပုံ",
+        "th": "โครงสร้างค้ำยันชั่วคราว"
+      },
+      {
+        "word": "脱型",
+        "kana": "だっけい",
+        "romaji": "dakkei",
+        "id": "Pelepasan bekisting atau cetakan",
+        "en": "Formwork stripping",
+        "ja": "固まったコンクリートなどから型を外すこと",
+        "my": "ခဲသွားသော ကွန်ကရစ်မှ ပုံစံခွက်ကို ဖယ်ရှားခြင်း",
+        "th": "การถอดแบบหล่อออก"
+      },
+      {
+        "word": "目地",
+        "kana": "めじ",
+        "romaji": "meji",
+        "id": "Nat atau celah sambungan antarbagian",
+        "en": "Joint gap",
+        "ja": "タイルやコンクリートなどの部材の間のすき間",
+        "my": "အုတ်ပြား သို့မဟုတ် ကွန်ကရစ် အစိတ်အပိုင်းများအကြား ဆက်ကြောင်း",
+        "th": "ร่องต่อระหว่างกระเบื้องหรือชิ้นส่วนคอนกรีต"
+      },
+      {
+        "word": "下地",
+        "kana": "したじ",
+        "romaji": "shitaji",
+        "id": "Lapisan dasar atau substrat sebelum penyelesaian",
+        "en": "Substrate or base layer",
+        "ja": "仕上げ材の下にある土台となる部分",
+        "my": "အချောသတ်ပစ္စည်းအောက်ရှိ အခြေခံလွှာ",
+        "th": "ชั้นพื้นรองรับวัสดุปิดผิว"
+      },
+      {
+        "word": "仕上げ材",
+        "kana": "しあげざい",
+        "romaji": "shiagezai",
+        "id": "Material lapisan akhir",
+        "en": "Finishing material",
+        "ja": "建物の表面を仕上げるための材料",
+        "my": "အဆောက်အအုံ မျက်နှာပြင် အချောသတ်ရန် အသုံးပြုသည့် ပစ္စည်း",
+        "th": "วัสดุสำหรับงานปิดผิวขั้นสุดท้าย"
+      },
+      {
+        "word": "天井",
+        "kana": "てんじょう",
+        "romaji": "tenjō",
+        "id": "Plafon",
+        "en": "Ceiling",
+        "ja": "室内の上部を区切る面",
+        "my": "အခန်းအပေါ်ဘက်ရှိ မျက်နှာကျက်",
+        "th": "ฝ้าเพดาน"
+      },
+      {
+        "word": "建具",
+        "kana": "たてぐ",
+        "romaji": "tategu",
+        "id": "Elemen seperti pintu dan jendela",
+        "en": "Doors, windows and similar fittings",
+        "ja": "建物の開口部などに取り付ける戸や窓など",
+        "my": "အဆောက်အအုံ အဖွင့်နေရာများတွင် တပ်ဆင်သော တံခါး ပြတင်းပေါက် စသည်",
+        "th": "องค์ประกอบช่องเปิด เช่น ประตูและหน้าต่าง"
+      },
+      {
+        "word": "電線管",
+        "kana": "でんせんかん",
+        "romaji": "densenkan",
+        "id": "Pipa pelindung kabel listrik",
+        "en": "Electrical conduit",
+        "ja": "電線を通して保護する管",
+        "my": "လျှပ်စစ်ဝါယာကြိုးကို ထည့်သွင်းကာကွယ်သော ပိုက်",
+        "th": "ท่อร้อยสายไฟ"
+      },
+      {
+        "word": "玉掛け",
+        "kana": "たまかけ",
+        "romaji": "tamakake",
+        "id": "Pemasangan dan pelepasan pengikat beban pada alat angkat",
+        "en": "Slinging and unslinging loads",
+        "ja": "クレーンなどの荷をつり具に掛けたり外したりする作業",
+        "my": "ကရိန်းဖြင့် မြှောက်မည့်ဝန်ကို မြှောက်တင်ကိရိယာတွင် ချိတ်ခြင်းနှင့် ဖြုတ်ခြင်း",
+        "th": "งานผูกยึดและปลดวัสดุจากอุปกรณ์ยก"
+      },
+      {
+        "word": "吊り荷",
+        "kana": "つりに",
+        "romaji": "tsurini",
+        "id": "Beban yang sedang diangkat atau tergantung",
+        "en": "Suspended load",
+        "ja": "クレーンなどにつられた荷物",
+        "my": "ကရိန်းစသည့် ကိရိယာဖြင့် ချိတ်ဆွဲထားသော ဝန်",
+        "th": "สัมภาระที่แขวนอยู่กับอุปกรณ์ยก"
+      },
+      {
+        "word": "重機",
+        "kana": "じゅうき",
+        "romaji": "jūki",
+        "id": "Alat berat konstruksi",
+        "en": "Heavy construction machinery",
+        "ja": "掘削などに使う大型の作業機械",
+        "my": "တူးဖော်ခြင်းစသည့် လုပ်ငန်းများတွင် သုံးသော စက်ကြီးများ",
+        "th": "เครื่องจักรหนักสำหรับงานก่อสร้าง"
+      },
+      {
+        "word": "誘導員",
+        "kana": "ゆうどういん",
+        "romaji": "yūdōin",
+        "id": "Petugas pemandu pergerakan kendaraan atau alat berat",
+        "en": "Traffic or equipment guide",
+        "ja": "車両や機械の動きを安全に誘導する人",
+        "my": "ယာဉ်နှင့် စက်ကိရိယာများ၏ လှုပ်ရှားမှုကို ဘေးကင်းစွာ လမ်းညွှန်သူ",
+        "th": "ผู้ให้สัญญาณนำทางรถหรือเครื่องจักร"
+      },
+      {
+        "word": "保護具",
+        "kana": "ほごぐ",
+        "romaji": "hogogu",
+        "id": "Perlengkapan pelindung diri",
+        "en": "Protective equipment",
+        "ja": "作業者の体を危険から守る器具や服装",
+        "my": "လုပ်သား၏ ကိုယ်ခန္ဓာကို အန္တရာယ်မှကာကွယ်သော ကိရိယာနှင့် အဝတ်အစား",
+        "th": "อุปกรณ์หรือเครื่องแต่งกายป้องกันอันตรายแก่ผู้ปฏิบัติงาน"
+      }
+    ],
+    "titles": {
+      "id": "Struktur, pekerjaan jalan, penyelesaian dan pengangkatan",
+      "en": "Structures, roadworks, finishing and lifting",
+      "ja": "構造・道路工事・仕上げ・つり上げ",
+      "my": "ဖွဲ့စည်းပုံ၊ လမ်းဆောက်လုပ်ရေး၊ အချောသတ်ခြင်းနှင့် မြှောက်တင်ခြင်း",
+      "th": "โครงสร้าง งานถนน งานตกแต่ง และงานยก"
+    }
   }
 ]

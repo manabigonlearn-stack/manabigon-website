@@ -522,5 +522,267 @@
       "my": "ယေဘုယျလုပ်ငန်းသုံး စကားလုံးများ：အထည်အမျှင်၊ လုပ်ငန်းစဉ်နှင့် သန့်ရှင်းရေး",
       "th": "คำศัพท์การทำงานทั่วไป: วัสดุสิ่งทอ กระบวนการ และสุขอนามัย"
     }
+  },
+  {
+    "title": "Kosakata umum: jenis linen, kualitas kain dan alur kerja",
+    "cards": [
+      {
+        "word": "掛け布団カバー",
+        "kana": "かけぶとんカバー",
+        "romaji": "kakebuton kabā",
+        "id": "Sarung selimut tebal",
+        "en": "Duvet cover",
+        "ja": "掛け布団を覆うカバー",
+        "my": "စောင်ထူကို ဖုံးအုပ်သော အစွပ်",
+        "th": "ปลอกผ้านวม"
+      },
+      {
+        "word": "バスタオル",
+        "kana": "バスタオル",
+        "romaji": "basu taoru",
+        "id": "Handuk mandi",
+        "en": "Bath towel",
+        "ja": "入浴後などに体を拭く大きなタオル",
+        "my": "ရေချိုးပြီး ကိုယ်ခန္ဓာသုတ်သည့် ပဝါကြီး",
+        "th": "ผ้าเช็ดตัวหลังอาบน้ำ"
+      },
+      {
+        "word": "テーブルクロス",
+        "kana": "テーブルクロス",
+        "romaji": "tēburu kurosu",
+        "id": "Taplak meja",
+        "en": "Tablecloth",
+        "ja": "テーブルを覆う布",
+        "my": "စားပွဲကို ဖုံးအုပ်သော အဝတ်",
+        "th": "ผ้าปูโต๊ะ"
+      },
+      {
+        "word": "ナプキン",
+        "kana": "ナプキン",
+        "romaji": "napukin",
+        "id": "Serbet makan",
+        "en": "Table napkin",
+        "ja": "食事の際に口元などを拭く布",
+        "my": "စားသောက်ရာတွင် ပါးစပ်စသည် သုတ်သည့် အဝတ်",
+        "th": "ผ้าเช็ดปากสำหรับรับประทานอาหาร"
+      },
+      {
+        "word": "白衣",
+        "kana": "はくい",
+        "romaji": "hakui",
+        "id": "Jas kerja putih",
+        "en": "White work coat",
+        "ja": "医療関係者などが着用する白い作業衣",
+        "my": "ဆေးဘက်ဆိုင်ရာဝန်ထမ်းတို့ ဝတ်ဆင်သည့် အဖြူရောင်အလုပ်ဝတ်",
+        "th": "เสื้อกาวน์หรือชุดทำงานสีขาว"
+      },
+      {
+        "word": "ポリエステル",
+        "kana": "ポリエステル",
+        "romaji": "poriesuteru",
+        "id": "Poliester",
+        "en": "Polyester",
+        "ja": "合成繊維などに使われる高分子材料",
+        "my": "ဓာတုမျှင် ထုတ်လုပ်ရာတွင်သုံးသော ပေါ်လီမာပစ္စည်း",
+        "th": "พอลิเอสเตอร์ วัสดุที่ใช้ผลิตเส้นใยสังเคราะห์"
+      },
+      {
+        "word": "混紡",
+        "kana": "こんぼう",
+        "romaji": "konbō",
+        "id": "Benang atau kain campuran serat",
+        "en": "Blended fiber yarn or fabric",
+        "ja": "異なる種類の繊維を混ぜて紡ぐことやその製品",
+        "my": "အမျှင်အမျိုးအစားမတူသည်ကို ရောယှက်ချည်လုပ်ခြင်းနှင့် ထုတ်ကုန်",
+        "th": "เส้นด้ายหรือผ้าที่ผลิตจากเส้นใยผสม"
+      },
+      {
+        "word": "織物",
+        "kana": "おりもの",
+        "romaji": "orimono",
+        "id": "Kain tenun",
+        "en": "Woven fabric",
+        "ja": "縦糸と横糸などを織り合わせた布",
+        "my": "အလျားနှင့် အနံချည်များ ယှက်၍ ယက်ထားသော အထည်",
+        "th": "ผ้าที่ทอจากเส้นด้ายยืนและเส้นด้ายพุ่ง"
+      },
+      {
+        "word": "吸水性",
+        "kana": "きゅうすいせい",
+        "romaji": "kyūsuisei",
+        "id": "Daya serap air",
+        "en": "Water absorbency",
+        "ja": "水を吸収する性質",
+        "my": "ရေကို စုပ်ယူနိုင်သော ဂုဏ်သတ္တိ",
+        "th": "ความสามารถในการดูดซับน้ำ"
+      },
+      {
+        "word": "ほつれ",
+        "kana": "ほつれ",
+        "romaji": "hotsure",
+        "id": "Benang kain yang terurai",
+        "en": "Unraveled or loose threads",
+        "ja": "布や縫い目の糸がほどけた状態",
+        "my": "အထည် သို့မဟုတ် ချုပ်ရိုးချည်များ ပြေလွတ်သည့် အခြေအနေ",
+        "th": "ด้ายผ้าหรือตะเข็บที่หลุดลุ่ย"
+      },
+      {
+        "word": "毛羽立ち",
+        "kana": "けばだち",
+        "romaji": "kebadachi",
+        "id": "Serat halus yang mencuat dari permukaan kain",
+        "en": "Fabric fuzzing",
+        "ja": "布の表面の細い繊維が立つ状態",
+        "my": "အထည်မျက်နှာပြင်ရှိ အမျှင်သေးများ ထောင်တက်ခြင်း",
+        "th": "สภาพเส้นใยเล็ก ๆ ฟูขึ้นบนผิวผ้า"
+      },
+      {
+        "word": "黄ばみ",
+        "kana": "きばみ",
+        "romaji": "kibami",
+        "id": "Perubahan kain menjadi kekuningan",
+        "en": "Fabric yellowing",
+        "ja": "布などが黄色っぽく変色すること",
+        "my": "အထည် အဝါရောင်သို့ ပြောင်းလဲခြင်း",
+        "th": "การเปลี่ยนสีผ้าเป็นสีเหลือง"
+      },
+      {
+        "word": "糸くず",
+        "kana": "いとくず",
+        "romaji": "itokuzu",
+        "id": "Serpihan benang",
+        "en": "Lint or thread scraps",
+        "ja": "繊維や糸の細かな切れ端",
+        "my": "အမျှင်နှင့် ချည်မျှင် အပိုင်းအစလေးများ",
+        "th": "เศษด้ายหรือใยผ้า"
+      },
+      {
+        "word": "洗濯ネット",
+        "kana": "せんたくネット",
+        "romaji": "sentaku netto",
+        "id": "Kantong jaring cucian",
+        "en": "Laundry mesh bag",
+        "ja": "洗濯物を入れる網状の袋",
+        "my": "အဝတ်လျှော်ရာတွင် ထည့်သည့် ဇကာပုံအိတ်",
+        "th": "ถุงตาข่ายซักผ้า"
+      },
+      {
+        "word": "洗濯機",
+        "kana": "せんたくき",
+        "romaji": "sentakuki",
+        "id": "Mesin pencuci kain",
+        "en": "Washing machine",
+        "ja": "布類などを洗う装置",
+        "my": "အထည်များကို လျှော်ဖွပ်သောစက်",
+        "th": "เครื่องซักผ้า"
+      },
+      {
+        "word": "投入口",
+        "kana": "とうにゅうぐち",
+        "romaji": "tōnyūguchi",
+        "id": "Bukaan pemasukan bahan ke mesin",
+        "en": "Loading inlet",
+        "ja": "洗濯物などを機械に入れる開口部",
+        "my": "လျှော်စရာအထည်များ စက်ထဲထည့်သည့် အပေါက်",
+        "th": "ช่องนำผ้าเข้าสู่เครื่องจักร"
+      },
+      {
+        "word": "排水",
+        "kana": "はいすい",
+        "romaji": "haisui",
+        "id": "Air buangan proses pencucian",
+        "en": "Laundry wastewater",
+        "ja": "洗濯工程などから排出される水",
+        "my": "အဝတ်လျှော်လုပ်ငန်းမှ ထွက်သော စွန့်ပစ်ရေ",
+        "th": "น้ำทิ้งจากกระบวนการซักผ้า"
+      },
+      {
+        "word": "泡",
+        "kana": "あわ",
+        "romaji": "awa",
+        "id": "Busa",
+        "en": "Foam",
+        "ja": "液体の中や表面などにできる気泡",
+        "my": "အရည်ထဲ သို့မဟုတ် မျက်နှာပြင်ပေါ် ဖြစ်သော အမြှုပ်",
+        "th": "ฟองที่เกิดในของเหลวหรือบนผิวของเหลว"
+      },
+      {
+        "word": "残留洗剤",
+        "kana": "ざんりゅうせんざい",
+        "romaji": "zanryū senzai",
+        "id": "Sisa deterjen pada kain",
+        "en": "Residual detergent",
+        "ja": "洗濯後に布に残った洗剤",
+        "my": "လျှော်ဖွပ်ပြီးနောက် အထည်တွင် ကျန်သော ဆပ်ပြာဆေး",
+        "th": "สารซักฟอกตกค้างบนผ้า"
+      },
+      {
+        "word": "乾燥むら",
+        "kana": "かんそうむら",
+        "romaji": "kansō mura",
+        "id": "Hasil pengeringan tidak merata",
+        "en": "Uneven drying",
+        "ja": "布の部分ごとに乾き方が異なること",
+        "my": "အထည် အပိုင်းအလိုက် ခြောက်သွေ့မှု မညီမျှခြင်း",
+        "th": "การแห้งของผ้าไม่ทั่วถึง"
+      },
+      {
+        "word": "折り目",
+        "kana": "おりめ",
+        "romaji": "orime",
+        "id": "Bekas lipatan",
+        "en": "Fold line or crease",
+        "ja": "布を折ったときにできる線",
+        "my": "အထည်ခေါက်ရာတွင် ဖြစ်ပေါ်သော မျဉ်းကြောင်း",
+        "th": "รอยพับของผ้า"
+      },
+      {
+        "word": "包装資材",
+        "kana": "ほうそうしざい",
+        "romaji": "hōsō shizai",
+        "id": "Bahan pengemasan linen",
+        "en": "Packaging materials",
+        "ja": "製品を包むための資材",
+        "my": "အထည်ထုတ်ကုန်များ ထုပ်ပိုးရန် ပစ္စည်း",
+        "th": "วัสดุที่ใช้บรรจุห่อผ้า"
+      },
+      {
+        "word": "納品先",
+        "kana": "のうひんさき",
+        "romaji": "nōhinsaki",
+        "id": "Tempat tujuan pengiriman hasil linen",
+        "en": "Delivery destination",
+        "ja": "仕上げた製品を届ける相手や場所",
+        "my": "အချောသတ်ပြီးသော ထုတ်ကုန်ကို ပို့မည့်လူ သို့မဟုတ် နေရာ",
+        "th": "ผู้รับหรือสถานที่ส่งมอบสินค้า"
+      },
+      {
+        "word": "廃棄",
+        "kana": "はいき",
+        "romaji": "haiki",
+        "id": "Pembuangan barang yang tidak dapat digunakan",
+        "en": "Disposal",
+        "ja": "使えなくなった物などを捨てること",
+        "my": "အသုံးမပြုနိုင်တော့သော ပစ္စည်းကို စွန့်ပစ်ခြင်း",
+        "th": "การทิ้งสิ่งของที่ไม่สามารถใช้งานได้"
+      },
+      {
+        "word": "作業記録",
+        "kana": "さぎょうきろく",
+        "romaji": "sagyō kiroku",
+        "id": "Catatan pelaksanaan pekerjaan",
+        "en": "Work record",
+        "ja": "行った作業の内容などを記録したもの",
+        "my": "လုပ်ဆောင်ခဲ့သော အလုပ်အကြောင်းအရာ မှတ်တမ်း",
+        "th": "บันทึกรายละเอียดงานที่ทำ"
+      }
+    ],
+    "titles": {
+      "id": "Kosakata umum: jenis linen, kualitas kain dan alur kerja",
+      "en": "General vocabulary: linen types, fabric quality and workflow",
+      "ja": "一般用語：リネンの種類・繊維品質・作業工程",
+      "my": "ယေဘုယျဝေါဟာရ၊ အထည်အမျိုးအစား၊ အရည်အသွေးနှင့် လုပ်ငန်းစဉ်",
+      "th": "คำศัพท์ทั่วไป: ประเภทผ้าลินิน คุณภาพผ้า และขั้นตอนงาน"
+    }
   }
 ]

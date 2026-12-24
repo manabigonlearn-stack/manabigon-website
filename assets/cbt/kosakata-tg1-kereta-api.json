@@ -522,5 +522,267 @@
       "my": "ဘူတာဝန်ဆောင်မှု၊ ပြေးဆွဲမှု၊ ထိန်းသိမ်းမှုနှင့် သန့်ရှင်းရေး",
       "th": "งานสถานี การเดินรถ การบำรุงรักษา และการทำความสะอาด"
     }
+  },
+  {
+    "title": "Layanan stasiun, kendaraan, jalur rel dan pembersihan",
+    "cards": [
+      {
+        "word": "駅名標",
+        "kana": "えきめいひょう",
+        "romaji": "ekimeihyō",
+        "id": "Papan nama stasiun",
+        "en": "Station name sign",
+        "ja": "駅の名前を表示する標識",
+        "my": "ဘူတာအမည် ဖော်ပြသော ဆိုင်းဘုတ်",
+        "th": "ป้ายชื่อสถานี"
+      },
+      {
+        "word": "券売機",
+        "kana": "けんばいき",
+        "romaji": "kenbaiki",
+        "id": "Mesin penjual tiket",
+        "en": "Ticket vending machine",
+        "ja": "乗車券などを販売する機械",
+        "my": "ရထားစီးလက်မှတ် ရောင်းချသော စက်",
+        "th": "เครื่องจำหน่ายตั๋วโดยสาร"
+      },
+      {
+        "word": "精算機",
+        "kana": "せいさんき",
+        "romaji": "seisanki",
+        "id": "Mesin penyelesaian selisih tarif",
+        "en": "Fare adjustment machine",
+        "ja": "運賃の不足分などを精算する機械",
+        "my": "မလုံလောက်သော ယာဉ်စီးခကို ဖြည့်သွင်းပေးချေသည့် စက်",
+        "th": "เครื่องปรับค่าโดยสารส่วนต่าง"
+      },
+      {
+        "word": "乗降",
+        "kana": "じょうこう",
+        "romaji": "jōkō",
+        "id": "Naik dan turun kereta",
+        "en": "Boarding and alighting",
+        "ja": "乗客が車両に乗ったり降りたりすること",
+        "my": "ခရီးသည် ရထားပေါ် တက်ဆင်းခြင်း",
+        "th": "การขึ้นและลงรถไฟของผู้โดยสาร"
+      },
+      {
+        "word": "優先席",
+        "kana": "ゆうせんせき",
+        "romaji": "yūsenseki",
+        "id": "Tempat duduk prioritas",
+        "en": "Priority seat",
+        "ja": "配慮を必要とする乗客を優先する席",
+        "my": "အကူအညီ လိုအပ်သော ခရီးသည်များကို ဦးစားပေး ထိုင်ခုံ",
+        "th": "ที่นั่งสำรองสำหรับผู้โดยสารที่ควรได้รับการดูแล"
+      },
+      {
+        "word": "点字ブロック",
+        "kana": "てんじブロック",
+        "romaji": "tenji burokku",
+        "id": "Ubin pemandu taktil",
+        "en": "Tactile paving blocks",
+        "ja": "視覚障害者の移動を助ける突起付きのブロック",
+        "my": "အမြင်အာရုံ မသန်စွမ်းသူများ သွားလာရန် အဖုပါ ကြမ်းခင်းပြား",
+        "th": "แผ่นพื้นผิวสัมผัสนำทางผู้พิการทางสายตา"
+      },
+      {
+        "word": "終電",
+        "kana": "しゅうでん",
+        "romaji": "shūden",
+        "id": "Kereta terakhir pada hari itu",
+        "en": "Last train of the day",
+        "ja": "その日の最後の電車",
+        "my": "ထိုနေ့၏ နောက်ဆုံး လျှပ်စစ်ရထား",
+        "th": "รถไฟเที่ยวสุดท้ายของวัน"
+      },
+      {
+        "word": "運休",
+        "kana": "うんきゅう",
+        "romaji": "unkyū",
+        "id": "Peniadaan perjalanan kereta terjadwal",
+        "en": "Service suspension",
+        "ja": "予定された列車の運行を取りやめること",
+        "my": "စီစဉ်ထားသော ရထားခရီးစဉ်ကို ဖျက်သိမ်းခြင်း",
+        "th": "การงดเดินรถตามกำหนด"
+      },
+      {
+        "word": "折返し運転",
+        "kana": "おりかえしうんてん",
+        "romaji": "orikaeshi unten",
+        "id": "Pengoperasian kereta kembali ke arah sebaliknya",
+        "en": "Turnback operation",
+        "ja": "列車が到着後に逆方向へ運転すること",
+        "my": "ရထားရောက်ရှိပြီးနောက် ဆန့်ကျင်ဘက်သို့ ပြန်လည်ပြေးဆွဲခြင်း",
+        "th": "การเดินรถกลับทิศทางหลังถึงจุดปลายทาง"
+      },
+      {
+        "word": "車両基地",
+        "kana": "しゃりょうきち",
+        "romaji": "sharyō kichi",
+        "id": "Depo kereta",
+        "en": "Railway rolling stock depot",
+        "ja": "鉄道車両を留置したり整備したりする施設",
+        "my": "ရထားတွဲများ ထားရှိခြင်းနှင့် ပြုပြင်ခြင်း ပြုလုပ်သည့် နေရာ",
+        "th": "ศูนย์จอดและซ่อมบำรุงรถไฟ"
+      },
+      {
+        "word": "車両番号",
+        "kana": "しゃりょうばんごう",
+        "romaji": "sharyō bangō",
+        "id": "Nomor identifikasi kendaraan kereta",
+        "en": "Railcar identification number",
+        "ja": "個々の鉄道車両を識別する番号",
+        "my": "ရထားတွဲတစ်တွဲချင်းစီကို ခွဲခြားသည့် နံပါတ်",
+        "th": "หมายเลขระบุรถไฟแต่ละคัน"
+      },
+      {
+        "word": "客室",
+        "kana": "きゃくしつ",
+        "romaji": "kyakushitsu",
+        "id": "Kabin penumpang kereta",
+        "en": "Passenger compartment",
+        "ja": "鉄道車両で客が利用する区画",
+        "my": "ရထားတွဲအတွင်း ခရီးသည် အသုံးပြုသည့် အခန်း",
+        "th": "ห้องโดยสารรถไฟ"
+      },
+      {
+        "word": "運転台",
+        "kana": "うんてんだい",
+        "romaji": "untendai",
+        "id": "Ruang atau posisi kontrol masinis",
+        "en": "Driver's cab and control station",
+        "ja": "運転士が列車を操作する場所",
+        "my": "ရထားမောင်းသူက ရထားကို ထိန်းချုပ်သည့်နေရာ",
+        "th": "ตำแหน่งควบคุมรถของพนักงานขับรถไฟ"
+      },
+      {
+        "word": "戸閉め装置",
+        "kana": "とじめそうち",
+        "romaji": "tojime sōchi",
+        "id": "Perangkat penutup pintu kereta",
+        "en": "Train door operating equipment",
+        "ja": "車両の乗降扉を開閉する装置",
+        "my": "ခရီးသည်တက်ဆင်းတံခါးကို ဖွင့်ပိတ်သည့် ကိရိယာ",
+        "th": "อุปกรณ์เปิดปิดประตูรถไฟ"
+      },
+      {
+        "word": "空気ばね",
+        "kana": "くうきばね",
+        "romaji": "kūki bane",
+        "id": "Pegas udara pada suspensi kereta",
+        "en": "Air spring",
+        "ja": "圧縮空気を利用して車体などを支えるばね",
+        "my": "ဖိသိပ်ထားသောလေဖြင့် ရထားကိုယ်ထည်ကို ထောက်ပံ့သည့် စပရင်",
+        "th": "สปริงลมที่รองรับตัวรถ"
+      },
+      {
+        "word": "ブレーキシュー",
+        "kana": "ブレーキシュー",
+        "romaji": "burēki shū",
+        "id": "Sepatu rem kereta",
+        "en": "Railway brake shoe",
+        "ja": "車輪などに押し付けて制動に使う摩擦部品",
+        "my": "ဘီးစသည်ကို ဖိ၍ ဘရိတ်အတွက် သုံးသော ပွတ်တိုက်အစိတ်အပိုင်း",
+        "th": "ก้ามเบรกที่ใช้แรงเสียดทานกับล้อ"
+      },
+      {
+        "word": "配電盤",
+        "kana": "はいでんばん",
+        "romaji": "haidenban",
+        "id": "Panel distribusi kelistrikan",
+        "en": "Electrical distribution board",
+        "ja": "電力を各回路に分配する盤",
+        "my": "လျှပ်စစ်အားကို ဆားကစ်အမျိုးမျိုးသို့ ဖြန့်ဝေသည့် ဘုတ်",
+        "th": "แผงจ่ายไฟไปยังวงจรต่าง ๆ"
+      },
+      {
+        "word": "絶縁抵抗",
+        "kana": "ぜつえんていこう",
+        "romaji": "zetsuen teikō",
+        "id": "Tahanan isolasi listrik",
+        "en": "Insulation resistance",
+        "ja": "絶縁物による電流の流れにくさを表す抵抗",
+        "my": "လျှပ်ကာပစ္စည်းက လျှပ်စစ်စီးဆင်းမှုကို တားဆီးသည့် ခုခံမှု",
+        "th": "ค่าความต้านทานฉนวนไฟฟ้า"
+      },
+      {
+        "word": "締結装置",
+        "kana": "ていけつそうち",
+        "romaji": "teiketsu sōchi",
+        "id": "Perangkat pengikat rel ke bantalan",
+        "en": "Rail fastening assembly",
+        "ja": "レールをまくらぎなどに固定する装置",
+        "my": "ရထားသံလမ်းကို လမ်းခင်းတုံးတွင် ခိုင်မြဲစေသည့် ကိရိယာ",
+        "th": "อุปกรณ์ยึดรางกับหมอนรองราง"
+      },
+      {
+        "word": "軌道検測",
+        "kana": "きどうけんそく",
+        "romaji": "kidō kensoku",
+        "id": "Pengukuran kondisi geometris jalur rel",
+        "en": "Track geometry measurement",
+        "ja": "軌道の状態を測定すること",
+        "my": "ရထားလမ်း၏ ပုံသဏ္ဌာန်အခြေအနေကို တိုင်းတာခြင်း",
+        "th": "การวัดสภาพเรขาคณิตของทางรถไฟ"
+      },
+      {
+        "word": "作業員",
+        "kana": "さぎょういん",
+        "romaji": "sagyōin",
+        "id": "Petugas pelaksana pekerjaan",
+        "en": "Railway work crew member",
+        "ja": "保守などの作業に従事する人",
+        "my": "ထိန်းသိမ်းရေးစသည့် လုပ်ငန်းများ လုပ်ကိုင်သူ",
+        "th": "ผู้ปฏิบัติงานซ่อมบำรุงหรือด้านอื่น"
+      },
+      {
+        "word": "清掃用具",
+        "kana": "せいそうようぐ",
+        "romaji": "seisō yōgu",
+        "id": "Perlengkapan pembersihan",
+        "en": "Cleaning tools",
+        "ja": "車両や駅などの清掃に使う用具",
+        "my": "ရထားနှင့် ဘူတာတို့ကို သန့်ရှင်းရန် သုံးသောကိရိယာများ",
+        "th": "อุปกรณ์ทำความสะอาดสถานีหรือรถไฟ"
+      },
+      {
+        "word": "窓ガラス",
+        "kana": "まどガラス",
+        "romaji": "mado garasu",
+        "id": "Kaca jendela",
+        "en": "Window glass",
+        "ja": "窓に取り付けられたガラス",
+        "my": "ပြတင်းပေါက်တွင် တပ်ဆင်ထားသော မှန်",
+        "th": "กระจกหน้าต่าง"
+      },
+      {
+        "word": "汚れ",
+        "kana": "よごれ",
+        "romaji": "yogore",
+        "id": "Kotoran atau noda",
+        "en": "Dirt or stain",
+        "ja": "表面などに付着した汚い物",
+        "my": "မျက်နှာပြင်ပေါ် ကပ်နေသော အညစ်အကြေး",
+        "th": "สิ่งสกปรกหรือคราบบนพื้นผิว"
+      },
+      {
+        "word": "手すり",
+        "kana": "てすり",
+        "romaji": "tesuri",
+        "id": "Pegangan tangan untuk penumpang",
+        "en": "Handrail",
+        "ja": "乗客がつかまるための設備",
+        "my": "ခရီးသည်များ ကိုင်ထားရန် လက်ကိုင်တန်း",
+        "th": "ราวจับสำหรับผู้โดยสาร"
+      }
+    ],
+    "titles": {
+      "id": "Layanan stasiun, kendaraan, jalur rel dan pembersihan",
+      "en": "Station services, rolling stock, track and cleaning",
+      "ja": "駅業務・車両・軌道・清掃",
+      "my": "ဘူတာဝန်ဆောင်မှု၊ ရထားတွဲ၊ ရထားလမ်းနှင့် သန့်ရှင်းရေး",
+      "th": "งานสถานี รถไฟ ทางรถไฟ และการทำความสะอาด"
+    }
   }
 ]

@@ -522,5 +522,267 @@
       "my": "သီးနှံပြုစုခြင်းနှင့် မွေးမြူရုံလုပ်ငန်းများ",
       "th": "การดูแลพืชและงานในโรงเรือนสัตว์"
     }
+  },
+  {
+    "title": "Siklus tanaman, hasil panen dan reproduksi ternak",
+    "cards": [
+      {
+        "word": "作型",
+        "kana": "さくがた",
+        "romaji": "sakugata",
+        "id": "Pola budidaya berdasarkan musim dan kondisi tanam",
+        "en": "Cropping pattern by season and growing conditions",
+        "ja": "栽培時期や栽培方法による作物の作り方の型",
+        "my": "စိုက်ပျိုးချိန်နှင့် နည်းလမ်းအလိုက် သီးနှံစိုက်ပျိုးမှုပုံစံ",
+        "th": "รูปแบบการเพาะปลูกตามฤดูและวิธีการปลูก"
+      },
+      {
+        "word": "連作",
+        "kana": "れんさく",
+        "romaji": "rensaku",
+        "id": "Penanaman jenis tanaman sama berturut-turut pada lahan yang sama",
+        "en": "Continuous cropping",
+        "ja": "同じ畑に同じ種類の作物を続けて作ること",
+        "my": "မြေကွက်တစ်ခုတည်းတွင် သီးနှံအမျိုးအစားတူကို ဆက်တိုက်စိုက်ခြင်း",
+        "th": "การปลูกพืชชนิดเดิมซ้ำในแปลงเดิม"
+      },
+      {
+        "word": "輪作",
+        "kana": "りんさく",
+        "romaji": "rinsaku",
+        "id": "Rotasi tanaman",
+        "en": "Crop rotation",
+        "ja": "同じ農地で異なる作物を順番に栽培すること",
+        "my": "သီးနှံအမျိုးမျိုးကို အလှည့်ကျစိုက်ပျိုးခြင်း",
+        "th": "การปลูกพืชหมุนเวียน"
+      },
+      {
+        "word": "排水",
+        "kana": "はいすい",
+        "romaji": "haisui",
+        "id": "Pembuangan kelebihan air",
+        "en": "Drainage",
+        "ja": "余分な水を外へ流すこと",
+        "my": "ပိုလျှံသောရေကို ထုတ်ပယ်ခြင်း",
+        "th": "การระบายน้ำส่วนเกิน"
+      },
+      {
+        "word": "土壌酸度",
+        "kana": "どじょうさんど",
+        "romaji": "dojō sando",
+        "id": "Keasaman tanah",
+        "en": "Soil acidity",
+        "ja": "土壌がどの程度酸性かを表す性質",
+        "my": "မြေဆီလွှာ၏ အက်စစ်ဓာတ်အဆင့်",
+        "th": "ความเป็นกรดของดิน"
+      },
+      {
+        "word": "石灰",
+        "kana": "せっかい",
+        "romaji": "sekkai",
+        "id": "Kapur pertanian",
+        "en": "Agricultural lime",
+        "ja": "農地の土壌改良などに使う石灰資材",
+        "my": "မြေဆီလွှာပြုပြင်ရန်သုံးသော ထုံး",
+        "th": "ปูนสำหรับปรับปรุงดิน"
+      },
+      {
+        "word": "温室",
+        "kana": "おんしつ",
+        "romaji": "onshitsu",
+        "id": "Rumah kaca atau bangunan budidaya terlindung",
+        "en": "Greenhouse",
+        "ja": "作物を育てるため温度などを管理する施設",
+        "my": "အပင်စိုက်ပျိုးရန် အပူချိန်ထိန်းသည့် ဖန်လုံအိမ်",
+        "th": "โรงเรือนเพาะปลูกที่ควบคุมอุณหภูมิ"
+      },
+      {
+        "word": "被覆資材",
+        "kana": "ひふくしざい",
+        "romaji": "hifuku shizai",
+        "id": "Bahan penutup tanaman atau tanah",
+        "en": "Crop or soil covering material",
+        "ja": "作物や地面を覆うための資材",
+        "my": "သီးနှံ သို့မဟုတ် မြေပြင်ကို ဖုံးအုပ်သည့် ပစ္စည်း",
+        "th": "วัสดุคลุมพืชหรือดิน"
+      },
+      {
+        "word": "受粉",
+        "kana": "じゅふん",
+        "romaji": "jufun",
+        "id": "Penyerbukan",
+        "en": "Pollination",
+        "ja": "花粉がめしべの柱頭につくこと",
+        "my": "ဝတ်မှုန်သည် အမဝတ်ဆံထိပ်တွင် ကပ်ရောက်ခြင်း",
+        "th": "การที่ละอองเรณูไปตกบนยอดเกสรตัวเมีย"
+      },
+      {
+        "word": "開花",
+        "kana": "かいか",
+        "romaji": "kaika",
+        "id": "Pembungaan",
+        "en": "Flowering",
+        "ja": "花が開くこと",
+        "my": "ပန်းပွင့်ခြင်း",
+        "th": "การออกดอก"
+      },
+      {
+        "word": "結実",
+        "kana": "けつじつ",
+        "romaji": "ketsujitsu",
+        "id": "Pembentukan buah",
+        "en": "Fruit set",
+        "ja": "植物が実をつけること",
+        "my": "အပင်တွင် အသီးဖြစ်ပေါ်လာခြင်း",
+        "th": "การติดผล"
+      },
+      {
+        "word": "収量",
+        "kana": "しゅうりょう",
+        "romaji": "shūryō",
+        "id": "Jumlah hasil panen",
+        "en": "Crop yield",
+        "ja": "収穫した作物の量",
+        "my": "ရိတ်သိမ်းရရှိသည့် သီးနှံပမာဏ",
+        "th": "ปริมาณผลผลิตที่เก็บเกี่ยวได้"
+      },
+      {
+        "word": "規格外品",
+        "kana": "きかくがいひん",
+        "romaji": "kikakugaihin",
+        "id": "Hasil produksi di luar standar ukuran atau mutu",
+        "en": "Off-spec produce",
+        "ja": "定められた規格に合わない生産物",
+        "my": "သတ်မှတ်စံနှုန်းနှင့် မကိုက်ညီသော ထွက်ကုန်",
+        "th": "ผลผลิตที่ไม่ตรงตามมาตรฐาน"
+      },
+      {
+        "word": "反すう",
+        "kana": "はんすう",
+        "romaji": "hansū",
+        "id": "Memamah biak",
+        "en": "Rumination",
+        "ja": "飲み込んだ飼料を口に戻してかみ直すこと",
+        "my": "မျိုချထားသောအစာကို ပါးစပ်သို့ပြန်တင်ပြီး ထပ်မံဝါးခြင်း",
+        "th": "การสำรอกอาหารกลับมาเคี้ยวเอื้อง"
+      },
+      {
+        "word": "粗飼料",
+        "kana": "そしりょう",
+        "romaji": "soshiryō",
+        "id": "Pakan berserat tinggi seperti rumput",
+        "en": "Roughage",
+        "ja": "牧草など繊維の多い飼料",
+        "my": "မြက်ကဲ့သို့ အမျှင်ဓာတ်များသော တိရစ္ဆာန်အစာ",
+        "th": "อาหารหยาบที่มีเส้นใยสูง เช่น หญ้า"
+      },
+      {
+        "word": "濃厚飼料",
+        "kana": "のうこうしりょう",
+        "romaji": "nōkō shiryō",
+        "id": "Pakan konsentrat",
+        "en": "Concentrate feed",
+        "ja": "穀物など栄養成分が濃い飼料",
+        "my": "ကောက်နှံကဲ့သို့ အာဟာရဓာတ်သိပ်သည်းသော တိရစ္ဆာန်အစာ",
+        "th": "อาหารข้นที่มีสารอาหารเข้มข้น เช่น ธัญพืช"
+      },
+      {
+        "word": "牧草",
+        "kana": "ぼくそう",
+        "romaji": "bokusō",
+        "id": "Rumput pakan ternak",
+        "en": "Forage grass",
+        "ja": "家畜の飼料にする草",
+        "my": "မွေးမြူရေးတိရစ္ဆာန်အစာအဖြစ်သုံးသည့် မြက်",
+        "th": "หญ้าสำหรับเลี้ยงสัตว์"
+      },
+      {
+        "word": "発情",
+        "kana": "はつじょう",
+        "romaji": "hatsujō",
+        "id": "Birahi ternak",
+        "en": "Estrus",
+        "ja": "雌の家畜が繁殖を受け入れる状態になること",
+        "my": "တိရစ္ဆာန်အမတွင် မိတ်လိုက်နိုင်သည့် အခြေအနေဖြစ်ပေါ်ခြင်း",
+        "th": "การเป็นสัดของสัตว์เพศเมีย"
+      },
+      {
+        "word": "妊娠",
+        "kana": "にんしん",
+        "romaji": "ninshin",
+        "id": "Kebuntingan",
+        "en": "Pregnancy",
+        "ja": "雌の体内に胎子がいる状態",
+        "my": "တိရစ္ဆာန်အမတွင် ကိုယ်ဝန်ရှိခြင်း",
+        "th": "การตั้งท้องของสัตว์"
+      },
+      {
+        "word": "分娩",
+        "kana": "ぶんべん",
+        "romaji": "bunben",
+        "id": "Kelahiran anak ternak",
+        "en": "Parturition",
+        "ja": "母畜が子を産むこと",
+        "my": "တိရစ္ဆာန်မိခင် သားပေါက်မွေးဖွားခြင်း",
+        "th": "การคลอดลูกของแม่สัตว์"
+      },
+      {
+        "word": "初乳",
+        "kana": "しょにゅう",
+        "romaji": "shonyū",
+        "id": "Kolostrum (susu pertama setelah kelahiran)",
+        "en": "Colostrum",
+        "ja": "分娩後の初期に分泌される乳",
+        "my": "မွေးဖွားပြီးနောက် ပထမဆုံးထွက်သော နို့ဦးရည်",
+        "th": "นมน้ำเหลืองที่หลั่งช่วงแรกหลังคลอด"
+      },
+      {
+        "word": "乳房",
+        "kana": "にゅうぼう",
+        "romaji": "nyūbō",
+        "id": "Ambing ternak penghasil susu",
+        "en": "Udder",
+        "ja": "乳を出す家畜の器官",
+        "my": "နို့ထွက်သော တိရစ္ဆာန်၏ နို့အုံ",
+        "th": "เต้านมของสัตว์ให้นม"
+      },
+      {
+        "word": "蹄",
+        "kana": "ひづめ",
+        "romaji": "hizume",
+        "id": "Kuku kaki hewan berkuku",
+        "en": "Hoof",
+        "ja": "牛や馬などの足先を覆う硬い部分",
+        "my": "နွား မြင်းစသည့် တိရစ္ဆာန်တို့၏ ခြေခွံ",
+        "th": "กีบเท้าของสัตว์"
+      },
+      {
+        "word": "個体識別",
+        "kana": "こたいしきべつ",
+        "romaji": "kotai shikibetsu",
+        "id": "Identifikasi masing-masing ternak",
+        "en": "Individual animal identification",
+        "ja": "家畜を一頭ずつ見分けて管理すること",
+        "my": "မွေးမြူထားသော တိရစ္ဆာန်တစ်ကောင်ချင်းကို ခွဲခြားမှတ်သားခြင်း",
+        "th": "การระบุเอกลักษณ์สัตว์แต่ละตัว"
+      },
+      {
+        "word": "防疫",
+        "kana": "ぼうえき",
+        "romaji": "bōeki",
+        "id": "Pencegahan masuk dan menyebarnya penyakit menular ternak",
+        "en": "Disease prevention and biosecurity",
+        "ja": "家畜の伝染病の侵入や拡大を防ぐこと",
+        "my": "တိရစ္ဆာန်ကူးစက်ရောဂါ ဝင်ရောက်ပျံ့နှံ့မှု တားဆီးခြင်း",
+        "th": "การป้องกันโรคติดต่อสัตว์เข้าสู่ฟาร์มและแพร่กระจาย"
+      }
+    ],
+    "titles": {
+      "id": "Siklus tanaman, hasil panen dan reproduksi ternak",
+      "en": "Crop cycles, yields and livestock reproduction",
+      "ja": "作物の生育・収量・家畜の繁殖",
+      "my": "သီးနှံကြီးထွားမှု၊ ထွက်နှုန်းနှင့် တိရစ္ဆာန်မျိုးပွားမှု",
+      "th": "การเติบโตของพืช ผลผลิต และการสืบพันธุ์สัตว์"
+    }
   }
 ]

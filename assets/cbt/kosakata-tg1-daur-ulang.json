@@ -522,5 +522,267 @@
       "my": "ယေဘုယျလုပ်ငန်းသုံး စကားလုံးများ：စွန့်ပစ်ပစ္စည်းအမျိုးအစား၊ ပြန်လည်အသုံးချမှုနှင့် ဘေးကင်းရေး",
       "th": "คำศัพท์การทำงานทั่วไป: ประเภทของเสีย การรีไซเคิล และความปลอดภัย"
     }
+  },
+  {
+    "title": "Kosakata umum: bahan daur ulang, penyortiran dan lingkungan kerja",
+    "cards": [
+      {
+        "word": "再生原料",
+        "kana": "さいせいげんりょう",
+        "romaji": "saisei genryō",
+        "id": "Bahan baku hasil pemulihan",
+        "en": "Recycled feedstock",
+        "ja": "回収した資源から作られた原料",
+        "my": "ပြန်လည်ရယူထားသော အရင်းအမြစ်မှ ထုတ်လုပ်သော ကုန်ကြမ်း",
+        "th": "วัตถุดิบที่ได้จากทรัพยากรนำกลับมาใช้ใหม่"
+      },
+      {
+        "word": "有価物",
+        "kana": "ゆうかぶつ",
+        "romaji": "yūkabutsu",
+        "id": "Material yang memiliki nilai jual",
+        "en": "Material with commercial value",
+        "ja": "売却などによって経済的価値を持つ物",
+        "my": "ရောင်းချနိုင်သည့် စီးပွားရေးတန်ဖိုးရှိသော ပစ္စည်း",
+        "th": "วัสดุที่มีมูลค่าทางเศรษฐกิจ"
+      },
+      {
+        "word": "残さ",
+        "kana": "ざんさ",
+        "romaji": "zansa",
+        "id": "Residu proses pengolahan",
+        "en": "Processing residue",
+        "ja": "処理などの後に残る物",
+        "my": "ပြုပြင်စီမံပြီးနောက် ကျန်ရှိသော ပစ္စည်း",
+        "th": "วัสดุตกค้างหลังผ่านกระบวนการ"
+      },
+      {
+        "word": "混合廃棄物",
+        "kana": "こんごうはいきぶつ",
+        "romaji": "kongō haikibutsu",
+        "id": "Limbah campuran berbagai jenis",
+        "en": "Mixed waste",
+        "ja": "種類の異なる物が混ざった廃棄物",
+        "my": "အမျိုးအစားမတူသော ပစ္စည်းများ ရောနှောနေသည့် စွန့်ပစ်ပစ္စည်း",
+        "th": "ของเสียหลายชนิดที่ปะปนกัน"
+      },
+      {
+        "word": "木くず",
+        "kana": "きくず",
+        "romaji": "kikuzu",
+        "id": "Limbah potongan kayu",
+        "en": "Wood waste",
+        "ja": "木材の加工などで生じるくず",
+        "my": "သစ်သားပြုပြင်မှုမှ ထွက်လာသော သစ်သားစွန့်ပစ်ပစ္စည်း",
+        "th": "เศษไม้จากการแปรรูป"
+      },
+      {
+        "word": "ゴムくず",
+        "kana": "ゴムくず",
+        "romaji": "gomu kuzu",
+        "id": "Limbah karet",
+        "en": "Rubber waste",
+        "ja": "不要になったゴムのくず",
+        "my": "အသုံးမလိုတော့သော ရာဘာအပိုင်းအစ",
+        "th": "เศษยางที่ไม่ต้องการ"
+      },
+      {
+        "word": "繊維くず",
+        "kana": "せんいくず",
+        "romaji": "sen'i kuzu",
+        "id": "Limbah serat atau tekstil",
+        "en": "Textile and fiber waste",
+        "ja": "繊維や布などの不要な部分",
+        "my": "အမျှင်နှင့် အထည်၏ စွန့်ပစ်အစိတ်အပိုင်း",
+        "th": "เศษเส้นใยหรือผ้าเหลือทิ้ง"
+      },
+      {
+        "word": "非鉄金属",
+        "kana": "ひてつきんぞく",
+        "romaji": "hitetsu kinzoku",
+        "id": "Logam nonbesi",
+        "en": "Non-ferrous metals",
+        "ja": "鉄を主成分としない金属材料",
+        "my": "သံကို အဓိကမပါဝင်သော သတ္တုပစ္စည်း",
+        "th": "โลหะที่ไม่ใช่เหล็กเป็นองค์ประกอบหลัก"
+      },
+      {
+        "word": "銅線",
+        "kana": "どうせん",
+        "romaji": "dōsen",
+        "id": "Kawat tembaga",
+        "en": "Copper wire",
+        "ja": "銅でできた線",
+        "my": "ကြေးနီဖြင့် ပြုလုပ်ထားသော ဝါယာကြိုး",
+        "th": "สายลวดทองแดง"
+      },
+      {
+        "word": "発泡スチロール",
+        "kana": "はっぽうスチロール",
+        "romaji": "happō suchirōru",
+        "id": "Busa polistirena",
+        "en": "Expanded polystyrene foam",
+        "ja": "ポリスチレンを発泡させた材料",
+        "my": "ပိုလီစတိုင်ရင်းကို အမြှုပ်ဖြစ်စေထားသော ပစ္စည်း",
+        "th": "โฟมพอลิสไตรีน"
+      },
+      {
+        "word": "樹脂識別表示",
+        "kana": "じゅししきべつひょうじ",
+        "romaji": "jushi shikibetsu hyōji",
+        "id": "Tanda identifikasi jenis resin plastik",
+        "en": "Plastic resin identification marking",
+        "ja": "プラスチックの樹脂の種類を示す表示",
+        "my": "ပလတ်စတစ် ရက်ဇင်အမျိုးအစား ဖော်ပြသည့် အမှတ်အသား",
+        "th": "เครื่องหมายระบุชนิดเรซินพลาสติก"
+      },
+      {
+        "word": "汚泥",
+        "kana": "おでい",
+        "romaji": "odei",
+        "id": "Lumpur residu pengolahan",
+        "en": "Sludge",
+        "ja": "処理工程などで生じる泥状の物質",
+        "my": "ပြုပြင်စီမံမှုလုပ်ငန်းမှ ဖြစ်ပေါ်သည့် နုန်းပစ္စည်း",
+        "th": "ตะกอนเลนที่เกิดจากกระบวนการบำบัด"
+      },
+      {
+        "word": "脱水",
+        "kana": "だっすい",
+        "romaji": "dassui",
+        "id": "Pengurangan kandungan air dari material atau lumpur",
+        "en": "Dewatering",
+        "ja": "汚泥などに含まれる水分を取り除くこと",
+        "my": "နုန်းစသည့် ပစ္စည်းများထဲရှိ ရေကို ဖယ်ရှားခြင်း",
+        "th": "การแยกน้ำออกจากตะกอนหรือวัสดุ"
+      },
+      {
+        "word": "手選別",
+        "kana": "てせんべつ",
+        "romaji": "tesenbetsu",
+        "id": "Penyortiran secara manual",
+        "en": "Manual sorting",
+        "ja": "人の手で物を種類ごとに分けること",
+        "my": "လူ၏ လက်ဖြင့် ပစ္စည်းများကို အမျိုးအစားအလိုက် ခွဲခြားခြင်း",
+        "th": "การคัดแยกวัสดุด้วยมือ"
+      },
+      {
+        "word": "比重選別",
+        "kana": "ひじゅうせんべつ",
+        "romaji": "hijū senbetsu",
+        "id": "Pemisahan berdasarkan berat jenis",
+        "en": "Specific gravity sorting",
+        "ja": "物の比重の違いを使って選別すること",
+        "my": "ပစ္စည်းတို့၏ နှိုင်းရသိပ်သည်းမှု ကွာခြားချက်ဖြင့် ခွဲခြားခြင်း",
+        "th": "การคัดแยกตามความถ่วงจำเพาะ"
+      },
+      {
+        "word": "光学選別",
+        "kana": "こうがくせんべつ",
+        "romaji": "kōgaku senbetsu",
+        "id": "Pemisahan dengan sensor optik",
+        "en": "Optical sorting",
+        "ja": "光の性質などを利用して物を選別すること",
+        "my": "အလင်း၏ ဂုဏ်သတ္တိများ အသုံးပြု၍ ပစ္စည်းများ ခွဲခြားခြင်း",
+        "th": "การคัดแยกวัสดุโดยใช้คุณสมบัติของแสง"
+      },
+      {
+        "word": "圧縮梱包機",
+        "kana": "あっしゅくこんぽうき",
+        "romaji": "asshuku konpōki",
+        "id": "Mesin pemadat dan pengikat bal",
+        "en": "Baling machine",
+        "ja": "材料を圧縮してまとめる機械",
+        "my": "ပစ္စည်းများကို ဖိသိပ်၍ စည်းထုပ်ပြုလုပ်သည့် စက်",
+        "th": "เครื่องอัดและมัดวัสดุเป็นก้อน"
+      },
+      {
+        "word": "破砕片",
+        "kana": "はさいへん",
+        "romaji": "hasaihen",
+        "id": "Pecahan kecil hasil penghancuran",
+        "en": "Shredded or crushed fragments",
+        "ja": "破砕によって生じた小さな破片",
+        "my": "ကြိတ်ခွဲခြင်းမှ ထွက်လာသော အပိုင်းအစငယ်များ",
+        "th": "ชิ้นส่วนเล็ก ๆ ที่ได้จากการบดหรือย่อย"
+      },
+      {
+        "word": "粒径",
+        "kana": "りゅうけい",
+        "romaji": "ryūkei",
+        "id": "Ukuran partikel",
+        "en": "Particle size",
+        "ja": "粒の大きさを表す径",
+        "my": "အမှုန်၏ အရွယ်အစားဖော်ပြသည့် အချင်း",
+        "th": "ขนาดเส้นผ่านศูนย์กลางของอนุภาค"
+      },
+      {
+        "word": "保管容器",
+        "kana": "ほかんようき",
+        "romaji": "hokan yōki",
+        "id": "Wadah penyimpanan material",
+        "en": "Storage container",
+        "ja": "資材や廃棄物などを保管する容器",
+        "my": "ကုန်ကြမ်း သို့မဟုတ် စွန့်ပစ်ပစ္စည်း သိမ်းဆည်းသည့် ဘူး",
+        "th": "ภาชนะเก็บวัสดุหรือของเสีย"
+      },
+      {
+        "word": "排水",
+        "kana": "はいすい",
+        "romaji": "haisui",
+        "id": "Air buangan dari fasilitas",
+        "en": "Facility wastewater",
+        "ja": "施設などから排出される水",
+        "my": "လုပ်ငန်းခွင်မှ ထုတ်လွှတ်သော ရေ",
+        "th": "น้ำที่ระบายออกจากสถานประกอบการ"
+      },
+      {
+        "word": "排水処理",
+        "kana": "はいすいしょり",
+        "romaji": "haisui shori",
+        "id": "Pengolahan air buangan",
+        "en": "Wastewater treatment",
+        "ja": "排水中の汚れを取り除く処理",
+        "my": "စွန့်ထုတ်ရေမှ ညစ်ညမ်းမှု ဖယ်ရှားခြင်း",
+        "th": "การบำบัดน้ำทิ้ง"
+      },
+      {
+        "word": "騒音",
+        "kana": "そうおん",
+        "romaji": "sōon",
+        "id": "Kebisingan",
+        "en": "Noise",
+        "ja": "作業機械などから出るうるさい音",
+        "my": "လုပ်ငန်းသုံးစက်များမှ ထွက်သော ဆူညံသံ",
+        "th": "เสียงดังรบกวนจากเครื่องจักร"
+      },
+      {
+        "word": "発熱",
+        "kana": "はつねつ",
+        "romaji": "hatsunetsu",
+        "id": "Timbulnya panas",
+        "en": "Heat generation",
+        "ja": "物質や機械などが熱を発すること",
+        "my": "ပစ္စည်း သို့မဟုတ် စက်မှ အပူထွက်ခြင်း",
+        "th": "การเกิดความร้อนจากวัสดุหรือเครื่องจักร"
+      },
+      {
+        "word": "保護眼鏡",
+        "kana": "ほごめがね",
+        "romaji": "hogo megane",
+        "id": "Kacamata pelindung",
+        "en": "Safety glasses",
+        "ja": "作業中の目を守る眼鏡",
+        "my": "လုပ်ငန်းခွင်တွင် မျက်လုံးကို ကာကွယ်သော မျက်မှန်",
+        "th": "แว่นตานิรภัย"
+      }
+    ],
+    "titles": {
+      "id": "Kosakata umum: bahan daur ulang, penyortiran dan lingkungan kerja",
+      "en": "General vocabulary: recycled materials, sorting and workplace environment",
+      "ja": "一般用語：再生資源・選別・作業環境",
+      "my": "ယေဘုယျဝေါဟာရ၊ ပြန်လည်အသုံးချကုန်ကြမ်း၊ ခွဲခြားခြင်းနှင့် လုပ်ငန်းပတ်ဝန်းကျင်",
+      "th": "คำศัพท์ทั่วไป: วัสดุรีไซเคิล การคัดแยก และสภาพแวดล้อมงาน"
+    }
   }
 ]

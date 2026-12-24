@@ -522,5 +522,267 @@
       "my": "သစ်တောအစုအဝေး၊ ထိန်းသိမ်းမှုနှင့် လုပ်ငန်းသုံးစက်",
       "th": "หมู่ไม้ การดูแลป่า และเครื่องจักรป่าไม้"
     }
+  },
+  {
+    "title": "Kondisi tegakan, pertumbuhan, medan dan bahaya kerja",
+    "cards": [
+      {
+        "word": "林分",
+        "kana": "りんぶん",
+        "romaji": "rinbun",
+        "id": "Tegakan hutan dengan karakteristik relatif seragam",
+        "en": "Forest stand",
+        "ja": "樹種や成長状態などがある程度共通する森林のまとまり",
+        "my": "သစ်မျိုးနှင့် ကြီးထွားမှုအခြေအနေ အတော်တူညီသော သစ်တောအစု",
+        "th": "หมู่ไม้ที่มีชนิดหรือสภาพการเติบโตค่อนข้างเหมือนกัน"
+      },
+      {
+        "word": "樹幹",
+        "kana": "じゅかん",
+        "romaji": "jukan",
+        "id": "Batang utama pohon",
+        "en": "Tree trunk",
+        "ja": "樹木の主な幹",
+        "my": "သစ်ပင်၏ အဓိကပင်စည်",
+        "th": "ลำต้นหลักของต้นไม้"
+      },
+      {
+        "word": "根元",
+        "kana": "ねもと",
+        "romaji": "nemoto",
+        "id": "Pangkal pohon dekat akar",
+        "en": "Base of a tree",
+        "ja": "木の幹の根に近い部分",
+        "my": "သစ်ပင်စည်၏ အမြစ်နှင့် နီးသော အောက်ခြေ",
+        "th": "โคนต้นไม้ใกล้ราก"
+      },
+      {
+        "word": "表土",
+        "kana": "ひょうど",
+        "romaji": "hyōdo",
+        "id": "Lapisan tanah paling atas",
+        "en": "Topsoil",
+        "ja": "地表に近い表面の土",
+        "my": "မြေမျက်နှာပြင်နှင့် နီးသော အပေါ်ယံမြေလွှာ",
+        "th": "ชั้นดินบน"
+      },
+      {
+        "word": "腐植",
+        "kana": "ふしょく",
+        "romaji": "fushoku",
+        "id": "Humus tanah",
+        "en": "Soil humus",
+        "ja": "落葉などの有機物が分解されてできる物質",
+        "my": "ရွက်ကြွေစသည့် အော်ဂဲနစ်ပစ္စည်းများ ပြိုကွဲမှုမှ ဖြစ်သော မြေဆွေးဓာတ်",
+        "th": "ฮิวมัสจากการย่อยสลายอินทรียวัตถุ"
+      },
+      {
+        "word": "尾根",
+        "kana": "おね",
+        "romaji": "one",
+        "id": "Punggung bukit atau gunung",
+        "en": "Ridge",
+        "ja": "山の高い部分が連なった地形",
+        "my": "တောင်၏ မြင့်သော အပိုင်းများ ဆက်စပ်နေသည့် မြေသဏ္ဌာန်",
+        "th": "สันเขา"
+      },
+      {
+        "word": "谷",
+        "kana": "たに",
+        "romaji": "tani",
+        "id": "Lembah",
+        "en": "Valley",
+        "ja": "山や丘の間にある低い地形",
+        "my": "တောင်ကုန်းများအကြားရှိ နိမ့်သော မြေသဏ္ဌာန်",
+        "th": "หุบเขา"
+      },
+      {
+        "word": "等高線",
+        "kana": "とうこうせん",
+        "romaji": "tōkōsen",
+        "id": "Garis kontur ketinggian",
+        "en": "Contour line",
+        "ja": "地図上で同じ標高の地点を結んだ線",
+        "my": "မြေပုံတွင် အမြင့်တူနေရာများကို ဆက်ထားသောမျဉ်း",
+        "th": "เส้นชั้นความสูงบนแผนที่"
+      },
+      {
+        "word": "方位",
+        "kana": "ほうい",
+        "romaji": "hōi",
+        "id": "Arah mata angin",
+        "en": "Compass direction",
+        "ja": "東西南北などで示す方向",
+        "my": "အရှေ့ အနောက် တောင် မြောက် စသည်ဖြင့် ပြသသော ဦးတည်ချက်",
+        "th": "ทิศตามเข็มทิศ"
+      },
+      {
+        "word": "林分密度",
+        "kana": "りんぶんみつど",
+        "romaji": "rinbun mitsudo",
+        "id": "Kepadatan pohon per satuan luas",
+        "en": "Tree density",
+        "ja": "単位面積にある木の本数などの程度",
+        "my": "ဧရိယာတစ်ယူနစ်အတွင်း ရှိသော သစ်ပင်အရေအတွက်အဆင့်",
+        "th": "ความหนาแน่นของต้นไม้ต่อหน่วยพื้นที่"
+      },
+      {
+        "word": "植栽間隔",
+        "kana": "しょくさいかんかく",
+        "romaji": "shokusai kankaku",
+        "id": "Jarak antar bibit saat penanaman",
+        "en": "Planting spacing",
+        "ja": "植え付けた苗木の間の距離",
+        "my": "စိုက်ထားသော ပျိုးပင်များကြား အကွာအဝေး",
+        "th": "ระยะห่างระหว่างกล้าไม้ที่ปลูก"
+      },
+      {
+        "word": "成長量",
+        "kana": "せいちょうりょう",
+        "romaji": "seichōryō",
+        "id": "Besarnya pertambahan pertumbuhan pohon",
+        "en": "Tree growth increment",
+        "ja": "一定期間に樹木が成長した量",
+        "my": "သတ်မှတ်ကာလအတွင်း သစ်ပင် ကြီးထွားလာသော ပမာဏ",
+        "th": "ปริมาณการเติบโตของต้นไม้ในช่วงเวลาหนึ่ง"
+      },
+      {
+        "word": "枯死",
+        "kana": "こし",
+        "romaji": "koshi",
+        "id": "Kematian pohon atau tanaman",
+        "en": "Plant mortality",
+        "ja": "樹木などが枯れて死ぬこと",
+        "my": "သစ်ပင်စသည် ညှိုးနွမ်း၍ သေဆုံးခြင်း",
+        "th": "การตายของต้นไม้หรือพืช"
+      },
+      {
+        "word": "実生",
+        "kana": "みしょう",
+        "romaji": "mishō",
+        "id": "Tanaman yang tumbuh dari biji",
+        "en": "Seed-grown plant",
+        "ja": "種子から発芽して育った植物",
+        "my": "မျိုးစေ့မှ အပင်ပေါက်၍ ကြီးထွားသော အပင်",
+        "th": "ต้นพืชที่งอกจากเมล็ด"
+      },
+      {
+        "word": "挿し木",
+        "kana": "さしき",
+        "romaji": "sashiki",
+        "id": "Perbanyakan tanaman dengan stek",
+        "en": "Propagation from cuttings",
+        "ja": "枝などを利用して新しい植物を育てる方法",
+        "my": "အကိုင်းအခက်ကို အသုံးပြု၍ အပင်အသစ် ပျိုးထောင်ခြင်း",
+        "th": "การขยายพันธุ์พืชด้วยกิ่งปักชำ"
+      },
+      {
+        "word": "雑草木",
+        "kana": "ざっそうぼく",
+        "romaji": "zassōboku",
+        "id": "Tumbuhan semak atau gulma yang tumbuh liar",
+        "en": "Unwanted woody and herbaceous vegetation",
+        "ja": "目的の樹木の周囲などに生える草木",
+        "my": "ရည်ရွယ်စိုက်ထားသော သစ်ပင်အနီးတွင် ပေါက်သော မြက်နှင့် ချုံပင်များ",
+        "th": "วัชพืชและไม้พุ่มที่ขึ้นรอบต้นไม้เป้าหมาย"
+      },
+      {
+        "word": "根返り",
+        "kana": "ねがえり",
+        "romaji": "negaeri",
+        "id": "Pohon tumbang beserta akar",
+        "en": "Uprooting of a tree",
+        "ja": "根が地面から抜けて木が倒れること",
+        "my": "အမြစ် မြေပြင်မှ လွတ်ထွက်၍ သစ်ပင်လဲခြင်း",
+        "th": "ต้นไม้ล้มพร้อมรากที่หลุดจากพื้นดิน"
+      },
+      {
+        "word": "風倒木",
+        "kana": "ふうとうぼく",
+        "romaji": "fūtōboku",
+        "id": "Pohon tumbang akibat angin",
+        "en": "Windthrown tree",
+        "ja": "強い風によって倒れた木",
+        "my": "လေပြင်းကြောင့် လဲကျသော သစ်ပင်",
+        "th": "ต้นไม้ที่ล้มจากแรงลม"
+      },
+      {
+        "word": "かかり木",
+        "kana": "かかりぎ",
+        "romaji": "kakarigi",
+        "id": "Pohon yang tersangkut pada pohon lain",
+        "en": "Hung-up tree",
+        "ja": "倒れずに他の木などに引っかかった木",
+        "my": "အခြားသစ်ပင်တွင် ငြိကပ်နေပြီး အပြည့်အဝမလဲကျသော သစ်ပင်",
+        "th": "ต้นไม้ที่ค้างหรือพาดติดกับต้นไม้อื่น"
+      },
+      {
+        "word": "切り株",
+        "kana": "きりかぶ",
+        "romaji": "kirikabu",
+        "id": "Tunggul yang tersisa setelah penebangan",
+        "en": "Tree stump",
+        "ja": "木を伐った後に地面に残る根元部分",
+        "my": "ဖြတ်လှဲပြီးနောက် မြေပြင်တွင် ကျန်သော သစ်ငုတ်",
+        "th": "ตอไม้ที่เหลือหลังตัดต้นไม้"
+      },
+      {
+        "word": "検知",
+        "kana": "けんち",
+        "romaji": "kenchi",
+        "id": "Pengukuran volume atau ukuran kayu bulat",
+        "en": "Log scaling",
+        "ja": "丸太の長さや径などを測って数量を確認すること",
+        "my": "သစ်လုံး၏ အရှည်နှင့် အချင်းကို တိုင်း၍ ပမာဏစစ်ဆေးခြင်း",
+        "th": "การวัดความยาวและเส้นผ่านศูนย์กลางไม้ซุงเพื่อหาปริมาณ"
+      },
+      {
+        "word": "土場",
+        "kana": "どば",
+        "romaji": "doba",
+        "id": "Tempat penampungan sementara kayu",
+        "en": "Log landing area",
+        "ja": "集めた木材を一時的に置く場所",
+        "my": "စုဆောင်းထားသော သစ်လုံးများ ယာယီထားရှိရာနေရာ",
+        "th": "ลานพักไม้ซุงชั่วคราว"
+      },
+      {
+        "word": "地滑り",
+        "kana": "じすべり",
+        "romaji": "jisuberi",
+        "id": "Longsor berupa pergeseran massa tanah",
+        "en": "Landslide",
+        "ja": "斜面の地盤がまとまって移動する現象",
+        "my": "တောင်စောင်း မြေထုအစုလိုက် ရွေ့လျားကျဆင်းခြင်း",
+        "th": "ปรากฏการณ์มวลดินบนลาดเขาเคลื่อนตัว"
+      },
+      {
+        "word": "落石",
+        "kana": "らくせき",
+        "romaji": "rakuseki",
+        "id": "Batu yang jatuh dari lereng",
+        "en": "Rockfall",
+        "ja": "斜面などから石が落ちてくること",
+        "my": "တောင်စောင်းမှ ကျောက်တုံးများ ကျလာခြင်း",
+        "th": "หินที่ตกลงมาจากพื้นที่ลาดชัน"
+      },
+      {
+        "word": "防護ズボン",
+        "kana": "ぼうごズボン",
+        "romaji": "bōgo zubon",
+        "id": "Celana pelindung kerja kehutanan",
+        "en": "Protective forestry trousers",
+        "ja": "林業作業などで脚を守る保護用のズボン",
+        "my": "သစ်တောလုပ်ငန်းတွင် ခြေထောက်ကို ကာကွယ်သည့် ဘောင်းဘီ",
+        "th": "กางเกงป้องกันอันตรายต่อขาในงานป่าไม้"
+      }
+    ],
+    "titles": {
+      "id": "Kondisi tegakan, pertumbuhan, medan dan bahaya kerja",
+      "en": "Forest stand conditions, growth, terrain and hazards",
+      "ja": "林分・樹木の成長・地形・作業の危険",
+      "my": "သစ်တောအစုအခြေအနေ၊ ကြီးထွားမှု၊ မြေမျက်နှာသွင်ပြင်နှင့် အန္တရာယ်များ",
+      "th": "สภาพหมู่ไม้ การเจริญเติบโต ภูมิประเทศ และอันตรายในการทำงาน"
+    }
   }
 ]

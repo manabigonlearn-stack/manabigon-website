@@ -522,5 +522,267 @@
       "my": "ကြိုတင်မှာယူမှု၊ ဧည့်သည်ဝန်ဆောင်မှုနှင့် ဟိုတယ်လုပ်ငန်း",
       "th": "การจอง บริการแขก และงานโรงแรม"
     }
+  },
+  {
+    "title": "Jenis kamar, reservasi dan layanan tamu",
+    "cards": [
+      {
+        "word": "宿泊日",
+        "kana": "しゅくはくび",
+        "romaji": "shukuhakubi",
+        "id": "Tanggal menginap",
+        "en": "Stay date",
+        "ja": "客が宿泊する日",
+        "my": "ဧည့်သည် တည်းခိုသည့်ရက်",
+        "th": "วันที่เข้าพัก"
+      },
+      {
+        "word": "宿泊人数",
+        "kana": "しゅくはくにんずう",
+        "romaji": "shukuhaku ninzū",
+        "id": "Jumlah tamu menginap",
+        "en": "Number of staying guests",
+        "ja": "宿泊する客の人数",
+        "my": "တည်းခိုမည့် ဧည့်သည်အရေအတွက်",
+        "th": "จำนวนผู้เข้าพัก"
+      },
+      {
+        "word": "定員",
+        "kana": "ていいん",
+        "romaji": "teiin",
+        "id": "Kapasitas maksimum orang",
+        "en": "Maximum occupancy",
+        "ja": "部屋などで利用できる人数の上限",
+        "my": "အခန်းတွင် အသုံးပြုနိုင်သော လူဦးရေ အများဆုံး",
+        "th": "จำนวนคนสูงสุดที่รองรับได้"
+      },
+      {
+        "word": "シングルルーム",
+        "kana": "シングルルーム",
+        "romaji": "shinguru rūmu",
+        "id": "Kamar untuk satu orang",
+        "en": "Single room",
+        "ja": "主に一人用の客室",
+        "my": "အဓိက လူတစ်ဦးအတွက် ဧည့်သည်တည်းခိုခန်း",
+        "th": "ห้องพักสำหรับหนึ่งคน"
+      },
+      {
+        "word": "ツインルーム",
+        "kana": "ツインルーム",
+        "romaji": "tsuin rūmu",
+        "id": "Kamar dengan dua tempat tidur terpisah",
+        "en": "Twin room",
+        "ja": "ベッドが二台ある客室",
+        "my": "သီးခြားကုတင်နှစ်လုံးပါသော အခန်း",
+        "th": "ห้องพักที่มีเตียงแยกสองเตียง"
+      },
+      {
+        "word": "ダブルルーム",
+        "kana": "ダブルルーム",
+        "romaji": "daburu rūmu",
+        "id": "Kamar dengan satu tempat tidur double",
+        "en": "Double room",
+        "ja": "ダブルベッドが一台ある客室",
+        "my": "နှစ်ယောက်အိပ်ကုတင်တစ်လုံးပါသော အခန်း",
+        "th": "ห้องพักที่มีเตียงคู่หนึ่งเตียง"
+      },
+      {
+        "word": "喫煙室",
+        "kana": "きつえんしつ",
+        "romaji": "kitsuen shitsu",
+        "id": "Kamar tamu yang memperbolehkan merokok",
+        "en": "Smoking guest room",
+        "ja": "たばこを吸うことができる客室",
+        "my": "ဆေးလိပ်သောက်ခွင့်ရှိသော ဧည့်သည်တည်းခိုခန်း",
+        "th": "ห้องพักที่อนุญาตให้สูบบุหรี่"
+      },
+      {
+        "word": "延泊",
+        "kana": "えんぱく",
+        "romaji": "enpaku",
+        "id": "Perpanjangan masa menginap",
+        "en": "Stay extension",
+        "ja": "予定より宿泊日数を延ばすこと",
+        "my": "သတ်မှတ်ထားသော တည်းခိုရက်ကို တိုးခြင်း",
+        "th": "การขยายระยะเวลาเข้าพัก"
+      },
+      {
+        "word": "到着予定時刻",
+        "kana": "とうちゃくよていじこく",
+        "romaji": "tōchaku yotei jikoku",
+        "id": "Perkiraan waktu kedatangan",
+        "en": "Estimated arrival time",
+        "ja": "到着すると見込まれる時刻",
+        "my": "ရောက်ရှိမည့် ခန့်မှန်းအချိန်",
+        "th": "เวลาที่คาดว่าจะมาถึง"
+      },
+      {
+        "word": "館内着",
+        "kana": "かんないぎ",
+        "romaji": "kannaigi",
+        "id": "Pakaian untuk digunakan di dalam penginapan",
+        "en": "Indoor guest wear",
+        "ja": "宿泊施設の館内で着る服",
+        "my": "တည်းခိုရာအဆောက်အအုံအတွင်း ဝတ်ဆင်သည့် အဝတ်အစား",
+        "th": "ชุดสำหรับสวมภายในที่พัก"
+      },
+      {
+        "word": "大浴場",
+        "kana": "だいよくじょう",
+        "romaji": "daiyokujō",
+        "id": "Pemandian umum besar di penginapan",
+        "en": "Large communal bath",
+        "ja": "宿泊客などが共同で利用する広い浴場",
+        "my": "တည်းခိုသူများ အတူသုံးသော ရေချိုးခန်းကျယ်",
+        "th": "ห้องอาบน้ำรวมขนาดใหญ่"
+      },
+      {
+        "word": "露天風呂",
+        "kana": "ろてんぶろ",
+        "romaji": "rotenburo",
+        "id": "Pemandian terbuka",
+        "en": "Open-air bath",
+        "ja": "屋外などに設けられた風呂",
+        "my": "ပြင်ပတွင် ပြုလုပ်ထားသော ရေချိုးကန်",
+        "th": "บ่ออาบน้ำกลางแจ้ง"
+      },
+      {
+        "word": "客室係",
+        "kana": "きゃくしつがかり",
+        "romaji": "kyakushitsu gakari",
+        "id": "Petugas layanan kamar tamu",
+        "en": "Guest room attendant",
+        "ja": "客室に関わるサービスを担当する人",
+        "my": "တည်းခိုခန်း ဝန်ဆောင်မှုကို တာဝန်ယူသောသူ",
+        "th": "พนักงานดูแลห้องพัก"
+      },
+      {
+        "word": "宿泊約款",
+        "kana": "しゅくはくやっかん",
+        "romaji": "shukuhaku yakkan",
+        "id": "Ketentuan perjanjian menginap",
+        "en": "Accommodation terms and conditions",
+        "ja": "宿泊契約に関する取り決め",
+        "my": "တည်းခိုရေး စာချုပ်ဆိုင်ရာ သတ်မှတ်ချက်များ",
+        "th": "ข้อกำหนดและเงื่อนไขการเข้าพัก"
+      },
+      {
+        "word": "予約番号",
+        "kana": "よやくばんごう",
+        "romaji": "yoyaku bangō",
+        "id": "Nomor reservasi",
+        "en": "Reservation number",
+        "ja": "予約を識別する番号",
+        "my": "ကြိုတင်မှာယူမှုကို ခွဲခြားသည့် နံပါတ်",
+        "th": "หมายเลขการจอง"
+      },
+      {
+        "word": "ルームキー",
+        "kana": "ルームキー",
+        "romaji": "rūmu kī",
+        "id": "Kunci kamar hotel",
+        "en": "Room key",
+        "ja": "客室の扉を開ける鍵",
+        "my": "ဧည့်သည်တည်းခိုခန်းတံခါးကို ဖွင့်ရန်သော့",
+        "th": "กุญแจห้องพัก"
+      },
+      {
+        "word": "清掃不要",
+        "kana": "せいそうふよう",
+        "romaji": "seisō fuyō",
+        "id": "Tidak perlu pembersihan",
+        "en": "No housekeeping required",
+        "ja": "客室の清掃を必要としないこと",
+        "my": "အခန်းသန့်ရှင်းရေး မလိုအပ်ခြင်း",
+        "th": "ไม่ต้องการทำความสะอาดห้อง"
+      },
+      {
+        "word": "入室",
+        "kana": "にゅうしつ",
+        "romaji": "nyūshitsu",
+        "id": "Masuk ke dalam kamar",
+        "en": "Entering a room",
+        "ja": "部屋の中に入ること",
+        "my": "အခန်းအတွင်းသို့ ဝင်ရောက်ခြင်း",
+        "th": "การเข้าไปในห้อง"
+      },
+      {
+        "word": "遺失物台帳",
+        "kana": "いしつぶつだいちょう",
+        "romaji": "ishitsubutsu daichō",
+        "id": "Buku catatan barang hilang atau tertinggal",
+        "en": "Lost property log",
+        "ja": "拾得した物などを記録する台帳",
+        "my": "တွေ့ရှိသည့် ပျောက်ဆုံးပစ္စည်းကို စာရင်းမှတ်သောစာအုပ်",
+        "th": "สมุดบันทึกทรัพย์สินสูญหายที่พบ"
+      },
+      {
+        "word": "金庫",
+        "kana": "きんこ",
+        "romaji": "kinko",
+        "id": "Brankas",
+        "en": "Safe",
+        "ja": "貴重品などを保管するための錠付き箱",
+        "my": "တန်ဖိုးရှိသောပစ္စည်းများ သိမ်းဆည်းရန် သော့ပါသေတ္တာ",
+        "th": "ตู้นิรภัยเก็บของมีค่า"
+      },
+      {
+        "word": "貸切",
+        "kana": "かしきり",
+        "romaji": "kashikiri",
+        "id": "Penggunaan fasilitas secara eksklusif",
+        "en": "Private hire or exclusive use",
+        "ja": "他の利用者を入れず特定の客だけが利用すること",
+        "my": "အခြားဧည့်သည်မပါဘဲ သတ်မှတ်သူများသာ သီးသန့် အသုံးပြုခြင်း",
+        "th": "การใช้บริการหรือสถานที่แบบส่วนตัว"
+      },
+      {
+        "word": "食事制限",
+        "kana": "しょくじせいげん",
+        "romaji": "shokuji seigen",
+        "id": "Pembatasan makanan tamu",
+        "en": "Dietary restriction",
+        "ja": "健康や宗教などの理由で食べる物に制限があること",
+        "my": "ကျန်းမာရေး သို့မဟုတ် ဘာသာရေးကြောင့် စားသောက်နိုင်သည့် အစားအစာ ကန့်သတ်မှု",
+        "th": "ข้อจำกัดด้านอาหารจากสุขภาพหรือศาสนา"
+      },
+      {
+        "word": "朝食券",
+        "kana": "ちょうしょくけん",
+        "romaji": "chōshokuken",
+        "id": "Kupon sarapan",
+        "en": "Breakfast voucher",
+        "ja": "朝食を利用するための券",
+        "my": "နံနက်စာ သုံးဆောင်ရန် လက်မှတ်",
+        "th": "คูปองอาหารเช้า"
+      },
+      {
+        "word": "館内放送",
+        "kana": "かんないほうそう",
+        "romaji": "kannai hōsō",
+        "id": "Pengumuman di dalam fasilitas",
+        "en": "In-house announcement",
+        "ja": "施設内の利用者に音声で情報を知らせること",
+        "my": "အဆောက်အအုံအတွင်း အသံဖြင့် အသိပေးခြင်း",
+        "th": "การประกาศเสียงภายในสถานที่"
+      },
+      {
+        "word": "満足度",
+        "kana": "まんぞくど",
+        "romaji": "manzokudo",
+        "id": "Tingkat kepuasan tamu",
+        "en": "Guest satisfaction level",
+        "ja": "客がサービスにどの程度満足したか",
+        "my": "ဝန်ဆောင်မှုအပေါ် ဧည့်သည် ကျေနပ်မှုအဆင့်",
+        "th": "ระดับความพึงพอใจของผู้เข้าพัก"
+      }
+    ],
+    "titles": {
+      "id": "Jenis kamar, reservasi dan layanan tamu",
+      "en": "Room types, reservations and guest services",
+      "ja": "客室の種類・予約・宿泊サービス",
+      "my": "တည်းခိုခန်းအမျိုးအစား၊ ကြိုတင်မှာယူမှုနှင့် ဧည့်သည်ဝန်ဆောင်မှု",
+      "th": "ประเภทห้องพัก การจอง และการบริการผู้เข้าพัก"
+    }
   }
 ]
