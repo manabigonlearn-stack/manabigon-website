@@ -213,7 +213,7 @@ function render(focus=false){
  const badge=document.querySelector('#jft-language-badge');if(badge)badge.textContent=introLanguage.toUpperCase();
 
  app.innerHTML=(state?.phase==='exam'?exam():state?.phase==='result'?review():intro())+
- '<p class="footer">'+h(ui.foot[0])+' <a href="https://www.jpf.go.jp/jft-basic/id/about/index.html" target="_blank" rel="noopener">'+h(ui.foot[1])+'</a> · <a href="https://www.jpf.go.jp/jft-basic/sample/q01.html" target="_blank" rel="noopener">'+h(ui.foot[2])+'</a> · <a href="audio-credits.html">'+h(ui.foot[3])+'</a>.</p>'+dialogMarkup();
+ '<p class="footer">'+h(ui.foot[0])+'</p>'+dialogMarkup();
  if(focus){window.scrollTo(0,0);document.querySelector('#title')?.focus({preventScroll:true})}else if(y!==window.scrollY)window.scrollTo(0,y);
  tick();
 }
