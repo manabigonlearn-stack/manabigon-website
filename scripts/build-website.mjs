@@ -1,4 +1,5 @@
 import { renderFooters } from './render-footers.mjs';
+import { renderSeo } from './render-seo.mjs';
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -19,6 +20,7 @@ for (const entry of readdirSync('.', {withFileTypes:true})) {
   cpSync(entry.name, join(output,entry.name), {recursive:true, filter:path => path !== oldAudio});
 }
 renderFooters(output);
+renderSeo(output);
 mkdirSync(destination, {recursive:true});
 cpSync(join(oldAudio,'credits.html'), join(output,oldAudio,'credits.html'));
 
