@@ -784,5 +784,267 @@
       "my": "ယေဘုယျဝေါဟာရ၊ စာရွက်စာတမ်း၊ သိုလှောင်ကုန်ထိန်းချုပ်မှုနှင့် ပို့ဆောင်ခြင်း",
       "th": "คำศัพท์ทั่วไป: เอกสาร การควบคุมสินค้าคงคลัง และการจัดส่ง"
     }
+  },
+  {
+    "title": "Pengiriman dan pengendalian gudang (kosakata kerja umum)",
+    "cards": [
+      {
+        "word": "荷主",
+        "kana": "にぬし",
+        "romaji": "ninushi",
+        "id": "pemilik atau pengirim barang",
+        "en": "cargo owner or shipper",
+        "ja": "貨物の所有者や輸送を依頼する者",
+        "my": "ကုန်စည်ပိုင်ရှင် သို့မဟုတ် ပို့ဆောင်ရေး အပ်နှံသူ",
+        "th": "เจ้าของหรือผู้ส่งสินค้า"
+      },
+      {
+        "word": "配送先",
+        "kana": "はいそうさき",
+        "romaji": "haisōsaki",
+        "id": "tujuan pengantaran",
+        "en": "delivery destination",
+        "ja": "貨物を届ける場所",
+        "my": "ကုန်ပစ္စည်း ပို့ရမည့်နေရာ",
+        "th": "ปลายทางจัดส่ง"
+      },
+      {
+        "word": "納期",
+        "kana": "のうき",
+        "romaji": "nōki",
+        "id": "batas waktu penyerahan",
+        "en": "delivery deadline",
+        "ja": "品物を納める期限",
+        "my": "ပစ္စည်း ပေးပို့ရမည့် နောက်ဆုံးအချိန်",
+        "th": "กำหนดส่งมอบ"
+      },
+      {
+        "word": "配送ルート",
+        "kana": "はいそうるーと",
+        "romaji": "haisō rūto",
+        "id": "rute pengiriman",
+        "en": "delivery route",
+        "ja": "貨物を届けるための経路",
+        "my": "ကုန်ပစ္စည်း ပို့သည့် လမ်းကြောင်း",
+        "th": "เส้นทางจัดส่ง"
+      },
+      {
+        "word": "集荷",
+        "kana": "しゅうか",
+        "romaji": "shūka",
+        "id": "pengambilan barang kiriman",
+        "en": "shipment collection",
+        "ja": "発送する荷物を集めること",
+        "my": "ပို့မည့် ကုန်ပစ္စည်းများ စုပေါင်းယူခြင်း",
+        "th": "การรับรวบรวมสินค้า"
+      },
+      {
+        "word": "検数",
+        "kana": "けんすう",
+        "romaji": "kensū",
+        "id": "pemeriksaan jumlah barang",
+        "en": "cargo tally",
+        "ja": "貨物の数量を確認すること",
+        "my": "ကုန်ပစ္စည်း အရေအတွက် စစ်ဆေးခြင်း",
+        "th": "การตรวจนับสินค้า"
+      },
+      {
+        "word": "受領印",
+        "kana": "じゅりょういん",
+        "romaji": "juryōin",
+        "id": "stempel penerimaan",
+        "en": "receipt stamp",
+        "ja": "品物を受け取ったことを示す印",
+        "my": "ပစ္စည်း လက်ခံရရှိကြောင်း အမှတ်တံဆိပ်",
+        "th": "ตราประทับรับสินค้า"
+      },
+      {
+        "word": "入庫票",
+        "kana": "にゅうこひょう",
+        "romaji": "nyūkohyō",
+        "id": "form barang masuk",
+        "en": "inbound slip",
+        "ja": "倉庫に入る貨物の情報を記載する票",
+        "my": "သိုလှောင်ရုံ ဝင်ကုန် အချက်အလက် စာရွက်",
+        "th": "ใบรับสินค้าเข้าคลัง"
+      },
+      {
+        "word": "出荷締切",
+        "kana": "しゅっかしめきり",
+        "romaji": "shukka shimekiri",
+        "id": "batas waktu barang siap dikirim",
+        "en": "dispatch cutoff",
+        "ja": "出荷作業の締切時刻など",
+        "my": "ကုန်ပို့လုပ်ငန်း ပြီးရမည့် နောက်ဆုံးအချိန်",
+        "th": "เวลาปิดรับการจัดส่ง"
+      },
+      {
+        "word": "検品台",
+        "kana": "けんぴんだい",
+        "romaji": "kenpindai",
+        "id": "meja inspeksi barang",
+        "en": "inspection table",
+        "ja": "商品の検品を行う作業台",
+        "my": "ကုန်ပစ္စည်း စစ်ဆေးသည့် စားပွဲ",
+        "th": "โต๊ะตรวจสินค้า"
+      },
+      {
+        "word": "保管期限",
+        "kana": "ほかんきげん",
+        "romaji": "hokan kigen",
+        "id": "batas waktu penyimpanan",
+        "en": "storage time limit",
+        "ja": "保管が可能な期限",
+        "my": "သိုလှောင်ထားနိုင်သည့် နောက်ဆုံးရက်",
+        "th": "ระยะเวลาที่เก็บได้"
+      },
+      {
+        "word": "長期滞留品",
+        "kana": "ちょうきたいりゅうひん",
+        "romaji": "chōki tairyūhin",
+        "id": "stok yang lama tidak bergerak",
+        "en": "slow-moving stock",
+        "ja": "長期間倉庫に残っている品物",
+        "my": "သိုလှောင်ရုံထဲ ကြာမြင့်စွာ ကျန်နေသည့် ပစ္စည်း",
+        "th": "สินค้าค้างคลังนาน"
+      },
+      {
+        "word": "引当",
+        "kana": "ひきあて",
+        "romaji": "hikiate",
+        "id": "alokasi stok untuk pesanan",
+        "en": "inventory allocation",
+        "ja": "注文などに対して在庫を割り当てること",
+        "my": "အော်ဒါအတွက် လက်ကျန်ပစ္စည်း ခွဲဝေခြင်း",
+        "th": "การจัดสรรสต็อกให้คำสั่งซื้อ"
+      },
+      {
+        "word": "入出庫履歴",
+        "kana": "にゅうしゅっこりれき",
+        "romaji": "nyūshukko rireki",
+        "id": "riwayat keluar masuk gudang",
+        "en": "inbound and outbound history",
+        "ja": "倉庫の入庫・出庫の記録",
+        "my": "သိုလှောင်ရုံ ကုန်ဝင်ကုန်ထွက် မှတ်တမ်း",
+        "th": "ประวัติสินค้าเข้าออกคลัง"
+      },
+      {
+        "word": "作業指示書",
+        "kana": "さぎょうしじしょ",
+        "romaji": "sagyō shijisho",
+        "id": "lembar instruksi kerja",
+        "en": "work instruction sheet",
+        "ja": "作業の内容や指示を記載した書類",
+        "my": "အလုပ်အကြောင်းအရာနှင့် ညွှန်ကြားချက် စာရွက်",
+        "th": "ใบสั่งงาน"
+      },
+      {
+        "word": "通路幅",
+        "kana": "つうろはば",
+        "romaji": "tsūro haba",
+        "id": "lebar lorong",
+        "en": "aisle width",
+        "ja": "通路の幅",
+        "my": "လမ်းကြောင်း၏ အကျယ်",
+        "th": "ความกว้างทางเดิน"
+      },
+      {
+        "word": "ラベルプリンター",
+        "kana": "らべるぷりんたー",
+        "romaji": "raberu purintā",
+        "id": "pencetak label",
+        "en": "label printer",
+        "ja": "ラベルを印刷する機器",
+        "my": "တံဆိပ်များ ရိုက်နှိပ်သည့် စက်",
+        "th": "เครื่องพิมพ์ฉลาก"
+      },
+      {
+        "word": "ストレッチフィルム",
+        "kana": "すとれっちふぃるむ",
+        "romaji": "sutoretchi firumu",
+        "id": "plastik pembungkus elastis",
+        "en": "stretch film",
+        "ja": "荷物を固定する伸縮性のあるフィルム",
+        "my": "ကုန်ပစ္စည်းကို တည်ငြိမ်စေရန် ပတ်သည့် ဆန့်နိုင်သောဖလင်",
+        "th": "ฟิล์มยืดพันสินค้า"
+      },
+      {
+        "word": "コーナーガード",
+        "kana": "こーなーがーど",
+        "romaji": "kōnā gādo",
+        "id": "pelindung sudut",
+        "en": "corner protector",
+        "ja": "荷物の角を保護する部材",
+        "my": "ကုန်ပစ္စည်းထောင့် ကာကွယ်သည့်ပစ္စည်း",
+        "th": "ที่ป้องกันมุมสินค้า"
+      },
+      {
+        "word": "荷締めベルト",
+        "kana": "にじめべると",
+        "romaji": "nijime beruto",
+        "id": "sabuk pengikat muatan",
+        "en": "cargo securing strap",
+        "ja": "荷物が動かないよう締めるベルト",
+        "my": "ကုန်ပစ္စည်း မရွေ့အောင် ချည်သည့် ခါးပတ်",
+        "th": "สายรัดสินค้า"
+      },
+      {
+        "word": "荷重",
+        "kana": "かじゅう",
+        "romaji": "kajū",
+        "id": "beban",
+        "en": "load",
+        "ja": "物にかかる力や重さ",
+        "my": "ပစ္စည်းပေါ် သက်ရောက်သော အား သို့မဟုတ် အလေးချိန်",
+        "th": "น้ำหนักบรรทุกหรือแรงกระทำ"
+      },
+      {
+        "word": "重心",
+        "kana": "じゅうしん",
+        "romaji": "jūshin",
+        "id": "pusat gravitasi",
+        "en": "center of gravity",
+        "ja": "物体の重さの中心とみなせる点",
+        "my": "အရာဝတ္ထု အလေးချိန် ဗဟိုချက်",
+        "th": "จุดศูนย์ถ่วง"
+      },
+      {
+        "word": "荷物用エレベーター",
+        "kana": "にもつようえれべーたー",
+        "romaji": "nimotsuyō erebētā",
+        "id": "lift barang",
+        "en": "freight elevator",
+        "ja": "荷物を上下に運ぶ昇降機",
+        "my": "ကုန်ပစ္စည်း အထက်အောက် သယ်သည့် ဓာတ်လှေကား",
+        "th": "ลิฟต์ขนสินค้า"
+      },
+      {
+        "word": "車止め",
+        "kana": "くるまどめ",
+        "romaji": "kurumadome",
+        "id": "penahan kendaraan",
+        "en": "vehicle stop",
+        "ja": "車両の移動を防ぐ器具",
+        "my": "ယာဉ် မရွေ့အောင် တားသည့်ကိရိယာ",
+        "th": "อุปกรณ์กันรถเคลื่อน"
+      },
+      {
+        "word": "防火扉",
+        "kana": "ぼうかとびら",
+        "romaji": "bōka tobira",
+        "id": "pintu tahan api",
+        "en": "fire door",
+        "ja": "火災の拡大を抑えるための扉",
+        "my": "မီးပျံ့နှံ့မှု တားရန် တံခါး",
+        "th": "ประตูกันไฟ"
+      }
+    ],
+    "titles": {
+      "id": "Pengiriman dan pengendalian gudang (kosakata kerja umum)",
+      "en": "Dispatch and warehouse control (general occupational vocabulary)",
+      "ja": "出荷・倉庫管理（一般職場用語）",
+      "my": "ကုန်ပို့ခြင်းနှင့် သိုလှောင်ရုံစီမံမှု (အထွေထွေလုပ်ငန်းဝေါဟာရ)",
+      "th": "การจัดส่งและจัดการคลัง (คำศัพท์งานทั่วไป)"
+    }
   }
 ]

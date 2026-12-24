@@ -784,5 +784,267 @@
       "my": "ယာဉ်အမျိုးအစား၊ ကုန်စည်ပို့ဆောင်ရေးနှင့် မောင်းနှင်မှုဘေးကင်းရေး",
       "th": "ประเภทรถ การส่งสินค้า และความปลอดภัยในการขับขี่"
     }
+  },
+  {
+    "title": "Keselamatan berkendara dan pengelolaan muatan",
+    "cards": [
+      {
+        "word": "出庫",
+        "kana": "しゅっこ",
+        "romaji": "shukko",
+        "id": "Keluar dari garasi atau depot",
+        "en": "Departure from depot",
+        "ja": "車両が車庫から出ること",
+        "my": "ယာဉ်ဂိုဒေါင်မှ ထွက်ခွာခြင်း",
+        "th": "การนำรถออกจากอู่"
+      },
+      {
+        "word": "帰庫",
+        "kana": "きこ",
+        "romaji": "kiko",
+        "id": "Kembali ke garasi atau depot",
+        "en": "Return to depot",
+        "ja": "運行を終えて車庫に戻ること",
+        "my": "ယာဉ်ပြေးဆွဲပြီးနောက် ဂိုဒေါင်သို့ ပြန်လာခြင်း",
+        "th": "การนำรถกลับอู่"
+      },
+      {
+        "word": "積載重量",
+        "kana": "せきさいじゅうりょう",
+        "romaji": "sekisai jūryō",
+        "id": "Berat muatan aktual",
+        "en": "Actual load weight",
+        "ja": "実際に車両へ積んでいる荷物の重量",
+        "my": "ယာဉ်ပေါ်တွင် တကယ်တင်ထားသော ကုန်ပစ္စည်းအလေးချိန်",
+        "th": "น้ำหนักบรรทุกจริง"
+      },
+      {
+        "word": "荷札",
+        "kana": "にふだ",
+        "romaji": "nifuda",
+        "id": "Label identitas barang",
+        "en": "Cargo tag",
+        "ja": "荷物に付ける内容や届け先などの札",
+        "my": "ကုန်ပစ္စည်းအကြောင်းအရာနှင့် ပို့ရန်နေရာ ဖော်ပြသည့်တံဆိပ်",
+        "th": "ป้ายกำกับสินค้า"
+      },
+      {
+        "word": "封印",
+        "kana": "ふういん",
+        "romaji": "fūin",
+        "id": "Segel pengaman",
+        "en": "Security seal",
+        "ja": "荷室などが開けられていないことを示す封",
+        "my": "ကုန်တင်ခန်း ဖွင့်ထားခြင်းမရှိကြောင်းပြသသော တံဆိပ်ပိတ်",
+        "th": "ซีลรักษาความปลอดภัย"
+      },
+      {
+        "word": "荷室温度",
+        "kana": "にしつおんど",
+        "romaji": "nishitsu ondo",
+        "id": "Suhu ruang kargo",
+        "en": "Cargo compartment temperature",
+        "ja": "荷物を載せる室内の温度",
+        "my": "ကုန်ပစ္စည်းတင်ခန်း၏ အပူချိန်",
+        "th": "อุณหภูมิห้องบรรทุกสินค้า"
+      },
+      {
+        "word": "温度記録",
+        "kana": "おんどきろく",
+        "romaji": "ondo kiroku",
+        "id": "Catatan suhu",
+        "en": "Temperature log",
+        "ja": "測定した温度を記録すること",
+        "my": "တိုင်းတာထားသော အပူချိန်ကို မှတ်တမ်းတင်ခြင်း",
+        "th": "บันทึกอุณหภูมิ"
+      },
+      {
+        "word": "温度逸脱",
+        "kana": "おんどいつだつ",
+        "romaji": "ondo itsudatsu",
+        "id": "Penyimpangan suhu dari batas yang ditentukan",
+        "en": "Temperature deviation",
+        "ja": "荷室などの温度が定められた範囲から外れること",
+        "my": "ကုန်တင်ခန်းအပူချိန် သတ်မှတ်ထားသော အကွာအဝေးမှ ကျော်လွန်ခြင်း",
+        "th": "อุณหภูมิออกนอกช่วงที่กำหนด"
+      },
+      {
+        "word": "荷受人",
+        "kana": "にうけにん",
+        "romaji": "niukenin",
+        "id": "Penerima barang",
+        "en": "Consignee",
+        "ja": "運ばれた荷物を受け取る人や会社",
+        "my": "ပို့ဆောင်သော ကုန်ပစ္စည်းကို လက်ခံသူ သို့မဟုတ် ကုမ္ပဏီ",
+        "th": "ผู้รับสินค้า"
+      },
+      {
+        "word": "配車",
+        "kana": "はいしゃ",
+        "romaji": "haisha",
+        "id": "Penugasan kendaraan",
+        "en": "Vehicle dispatch",
+        "ja": "運送に必要な車両を割り当てること",
+        "my": "သယ်ယူပို့ဆောင်မှုအတွက် ယာဉ်ခွဲဝေသတ်မှတ်ခြင်း",
+        "th": "การจัดรถขนส่ง"
+      },
+      {
+        "word": "迂回路",
+        "kana": "うかいろ",
+        "romaji": "ukairo",
+        "id": "Jalur memutar",
+        "en": "Detour route",
+        "ja": "通行できない区間などを避けるための道",
+        "my": "ဖြတ်သန်းမရသော လမ်းပိုင်းကို ရှောင်ရန် အခြားလမ်းကြောင်း",
+        "th": "เส้นทางเลี่ยง"
+      },
+      {
+        "word": "通行止め",
+        "kana": "つうこうどめ",
+        "romaji": "tsūkōdome",
+        "id": "Penutupan jalan",
+        "en": "Road closure",
+        "ja": "一定の場所で車などの通行を止めること",
+        "my": "သတ်မှတ်နေရာတွင် ယာဉ်များ ဖြတ်သန်းခွင့်ပိတ်ခြင်း",
+        "th": "การปิดการจราจร"
+      },
+      {
+        "word": "踏切",
+        "kana": "ふみきり",
+        "romaji": "fumikiri",
+        "id": "Perlintasan kereta api",
+        "en": "Railway level crossing",
+        "ja": "道路と線路が平面で交わる場所",
+        "my": "လမ်းနှင့် ရထားလမ်း တစ်ပြင်တည်း ဖြတ်ဆုံရာနေရာ",
+        "th": "ทางข้ามทางรถไฟ"
+      },
+      {
+        "word": "横断歩道",
+        "kana": "おうだんほどう",
+        "romaji": "ōdan hodō",
+        "id": "Penyeberangan pejalan kaki",
+        "en": "Pedestrian crossing",
+        "ja": "歩行者が道路を横断するための場所",
+        "my": "လမ်းလျှောက်သူများ လမ်းဖြတ်ကူးရန် သတ်မှတ်နေရာ",
+        "th": "ทางม้าลาย"
+      },
+      {
+        "word": "優先道路",
+        "kana": "ゆうせんどうろ",
+        "romaji": "yūsen dōro",
+        "id": "Jalan yang mendapat prioritas",
+        "en": "Priority road",
+        "ja": "交差点などで通行が優先される道路",
+        "my": "လမ်းဆုံတွင် ယာဉ်သွားလာမှု ဦးစားပေးထားသောလမ်း",
+        "th": "ทางเอกที่มีสิทธิ์ผ่านก่อน"
+      },
+      {
+        "word": "合流",
+        "kana": "ごうりゅう",
+        "romaji": "gōryū",
+        "id": "Bergabung ke arus lalu lintas",
+        "en": "Merging",
+        "ja": "別の進路から交通の流れに入ること",
+        "my": "အခြားလမ်းကြောင်းမှ ယာဉ်စီးဆင်းမှုအတွင်း ဝင်ရောက်ခြင်း",
+        "th": "การรวมเข้าสู่กระแสจราจร"
+      },
+      {
+        "word": "車線変更",
+        "kana": "しゃせんへんこう",
+        "romaji": "shasen henkō",
+        "id": "Perpindahan lajur",
+        "en": "Lane change",
+        "ja": "走行する車線を変えること",
+        "my": "မောင်းနှင်နေသော ယာဉ်လမ်းကြောင်း ပြောင်းခြင်း",
+        "th": "การเปลี่ยนช่องจราจร"
+      },
+      {
+        "word": "安全確認",
+        "kana": "あんぜんかくにん",
+        "romaji": "anzen kakunin",
+        "id": "Konfirmasi keselamatan",
+        "en": "Safety check",
+        "ja": "周囲などを確認し安全か確かめること",
+        "my": "ပတ်ဝန်းကျင်ကို စစ်ဆေး၍ လုံခြုံမှု အတည်ပြုခြင်း",
+        "th": "การตรวจสอบความปลอดภัย"
+      },
+      {
+        "word": "速度超過",
+        "kana": "そくどちょうか",
+        "romaji": "sokudo chōka",
+        "id": "Melampaui batas kecepatan",
+        "en": "Speeding",
+        "ja": "定められた速度を超えて走ること",
+        "my": "သတ်မှတ်အမြန်နှုန်းထက် ကျော်လွန်၍ မောင်းနှင်ခြင်း",
+        "th": "การขับรถเร็วเกินกำหนด"
+      },
+      {
+        "word": "急ハンドル",
+        "kana": "きゅうはんどる",
+        "romaji": "kyū handoru",
+        "id": "Membelokkan setir secara mendadak",
+        "en": "Sudden steering",
+        "ja": "ハンドルを急に大きく操作すること",
+        "my": "စတီယာရင်ကို ရုတ်တရက် အများကြီးလှည့်ခြင်း",
+        "th": "การหักพวงมาลัยกะทันหัน"
+      },
+      {
+        "word": "居眠り運転",
+        "kana": "いねむりうんてん",
+        "romaji": "inemuri unten",
+        "id": "Mengemudi sambil mengantuk hingga tertidur",
+        "en": "Driving while dozing off",
+        "ja": "運転中に居眠りすること",
+        "my": "အိပ်ငိုက်၍ သတိလျော့နည်းနေစဉ် ယာဉ်မောင်းခြင်း",
+        "th": "การขับรถขณะง่วงจนเผลอหลับ"
+      },
+      {
+        "word": "飲酒運転",
+        "kana": "いんしゅうんてん",
+        "romaji": "inshu unten",
+        "id": "Mengemudi setelah minum alkohol",
+        "en": "Drunk driving",
+        "ja": "酒を飲んだ状態で車両を運転すること",
+        "my": "အရက်သောက်ထားစဉ် ယာဉ်မောင်းခြင်း",
+        "th": "การขับรถหลังดื่มแอลกอฮอล์"
+      },
+      {
+        "word": "タイヤチェーン",
+        "kana": "たいやちぇーん",
+        "romaji": "taiya chēn",
+        "id": "Rantai ban",
+        "en": "Tire chain",
+        "ja": "雪道などでタイヤの滑りを抑えるための鎖",
+        "my": "နှင်းဖုံးလမ်းတွင် တာယာချော်မှု လျော့စေရန် အသုံးပြုသည့် သံကြိုး",
+        "th": "โซ่พันยางสำหรับทางหิมะ"
+      },
+      {
+        "word": "排気ブレーキ",
+        "kana": "はいきぶれーき",
+        "romaji": "haiki burēki",
+        "id": "Rem gas buang",
+        "en": "Exhaust brake",
+        "ja": "排気の流れを制限してエンジンの抵抗を利用する補助ブレーキ",
+        "my": "အိတ်ဇောဓာတ်ငွေ့စီးဆင်းမှုကို ကန့်သတ်၍ အင်ဂျင်ခုခံအား အသုံးပြုသော အပိုဘရိတ်",
+        "th": "เบรกไอเสีย"
+      },
+      {
+        "word": "発炎筒",
+        "kana": "はつえんとう",
+        "romaji": "hatsu'entō",
+        "id": "Suar sinyal darurat",
+        "en": "Emergency signal flare",
+        "ja": "事故や故障などを周囲に知らせる発炎器具",
+        "my": "ယာဉ်တိုက်မှု သို့မဟုတ် ပျက်စီးမှုကို အနီးပတ်ဝန်းကျင်သို့ အသိပေးသော မီးအချက်ပြကိရိယာ",
+        "th": "อุปกรณ์จุดสัญญาณไฟฉุกเฉิน"
+      }
+    ],
+    "titles": {
+      "id": "Keselamatan berkendara dan pengelolaan muatan",
+      "en": "Driving safety and cargo management",
+      "ja": "安全運転と貨物管理",
+      "my": "ဘေးကင်းစွာ ယာဉ်မောင်းခြင်းနှင့် ကုန်စည်စီမံမှု",
+      "th": "ความปลอดภัยในการขับขี่และการจัดการสินค้า"
+    }
   }
 ]

@@ -784,5 +784,267 @@
       "my": "တည်းခိုခန်းအမျိုးအစား၊ ကြိုတင်မှာယူမှုနှင့် ဧည့်သည်ဝန်ဆောင်မှု",
       "th": "ประเภทห้องพัก การจอง และการบริการผู้เข้าพัก"
     }
+  },
+  {
+    "title": "Reservasi, layanan tamu, fasilitas dan kebersihan hotel",
+    "cards": [
+      {
+        "word": "宿泊施設",
+        "kana": "しゅくはくしせつ",
+        "romaji": "shukuhaku shisetsu",
+        "id": "Fasilitas penginapan",
+        "en": "Accommodation facility",
+        "ja": "客が宿泊するための施設",
+        "my": "ဧည့်သည်များ တည်းခိုရန် အဆောက်အအုံ",
+        "th": "สถานที่พักแรม"
+      },
+      {
+        "word": "予約受付",
+        "kana": "よやくうけつけ",
+        "romaji": "yoyaku uketsuke",
+        "id": "Penerimaan reservasi",
+        "en": "Reservation reception",
+        "ja": "宿泊などの予約を受け付けること",
+        "my": "တည်းခိုရန် ကြိုတင်မှာယူမှုကို လက်ခံခြင်း",
+        "th": "การรับจอง"
+      },
+      {
+        "word": "当日予約",
+        "kana": "とうじつよやく",
+        "romaji": "tōjitsu yoyaku",
+        "id": "Reservasi pada hari menginap",
+        "en": "Same-day reservation",
+        "ja": "宿泊当日に予約すること",
+        "my": "တည်းခိုမည့်နေ့တွင် ကြိုတင်နေရာမှာယူခြင်း",
+        "th": "การจองในวันเข้าพัก"
+      },
+      {
+        "word": "キャンセル待ち",
+        "kana": "きゃんせるまち",
+        "romaji": "kyanseru machi",
+        "id": "Daftar tunggu jika reservasi dibatalkan",
+        "en": "Cancellation waitlist",
+        "ja": "予約の取り消しで空きが出るのを待つこと",
+        "my": "ကြိုတင်မှာယူမှု ပယ်ဖျက်ပြီး နေရာလွတ်ရရန် စောင့်ဆိုင်းခြင်း",
+        "th": "การรอคิวเมื่อมีการยกเลิกการจอง"
+      },
+      {
+        "word": "団体客",
+        "kana": "だんたいきゃく",
+        "romaji": "dantai kyaku",
+        "id": "Tamu rombongan",
+        "en": "Group guests",
+        "ja": "まとまった人数で来る客",
+        "my": "အဖွဲ့လိုက် လာရောက်သော ဧည့်သည်များ",
+        "th": "แขกที่มาเป็นหมู่คณะ"
+      },
+      {
+        "word": "宿泊証明書",
+        "kana": "しゅくはくしょうめいしょ",
+        "romaji": "shukuhaku shōmeisho",
+        "id": "Surat bukti menginap",
+        "en": "Certificate of stay",
+        "ja": "施設に宿泊したことを証明する書類",
+        "my": "တည်းခိုခဲ့ကြောင်း သက်သေပြသည့် စာရွက်စာတမ်း",
+        "th": "หนังสือรับรองการเข้าพัก"
+      },
+      {
+        "word": "本人確認",
+        "kana": "ほんにんかくにん",
+        "romaji": "honnin kakunin",
+        "id": "Verifikasi identitas tamu",
+        "en": "Identity verification",
+        "ja": "申し出た人が本人かどうか確かめること",
+        "my": "အဆိုပါသူသည် အမှန်တကယ် မိမိကိုယ်တိုင် ဟုတ်မဟုတ် စစ်ဆေးခြင်း",
+        "th": "การยืนยันตัวตน"
+      },
+      {
+        "word": "支払方法",
+        "kana": "しはらいほうほう",
+        "romaji": "shiharai hōhō",
+        "id": "Metode pembayaran",
+        "en": "Payment method",
+        "ja": "料金を支払う方法",
+        "my": "တည်းခိုခ ပေးချေသည့် နည်းလမ်း",
+        "th": "วิธีการชำระเงิน"
+      },
+      {
+        "word": "前払い",
+        "kana": "まえばらい",
+        "romaji": "maebarai",
+        "id": "Pembayaran di muka",
+        "en": "Advance payment",
+        "ja": "サービス利用前に代金を支払うこと",
+        "my": "ဝန်ဆောင်မှု မသုံးမီ ကြိုတင်ငွေပေးချေခြင်း",
+        "th": "การชำระเงินล่วงหน้า"
+      },
+      {
+        "word": "追加料金",
+        "kana": "ついかりょうきん",
+        "romaji": "tsuika ryōkin",
+        "id": "Biaya tambahan",
+        "en": "Additional charge",
+        "ja": "基本料金以外に加わる料金",
+        "my": "အခြေခံကျသင့်ငွေအပြင် ထပ်တိုးကျသင့်ငွေ",
+        "th": "ค่าใช้จ่ายเพิ่มเติม"
+      },
+      {
+        "word": "宿泊カード",
+        "kana": "しゅくはくかーど",
+        "romaji": "shukuhaku kādo",
+        "id": "Formulir data tamu menginap",
+        "en": "Guest registration card",
+        "ja": "宿泊客が氏名などを記入する用紙",
+        "my": "ဧည့်သည်က အမည်စသည့် အချက်အလက် ဖြည့်သွင်းသည့် စာရွက်",
+        "th": "แบบฟอร์มลงทะเบียนเข้าพัก"
+      },
+      {
+        "word": "エレベーター",
+        "kana": "えれべーたー",
+        "romaji": "erebētā",
+        "id": "Lift",
+        "en": "Elevator",
+        "ja": "人や物を上下の階へ運ぶ設備",
+        "my": "လူနှင့် ပစ္စည်းများကို အထပ်အကြား တင်ဆင်းသည့် စက်",
+        "th": "ลิฟต์"
+      },
+      {
+        "word": "ロビー",
+        "kana": "ろびー",
+        "romaji": "robī",
+        "id": "Lobi hotel",
+        "en": "Hotel lobby",
+        "ja": "宿泊施設の入口付近にある共用空間",
+        "my": "တည်းခိုရာ အဆောက်အအုံဝင်ပေါက်အနီး အများသုံးနေရာ",
+        "th": "ล็อบบี้โรงแรม"
+      },
+      {
+        "word": "共用部",
+        "kana": "きょうようぶ",
+        "romaji": "kyōyōbu",
+        "id": "Area bersama hotel",
+        "en": "Common area",
+        "ja": "複数の利用者が共同で使う部分",
+        "my": "အသုံးပြုသူ အများအပြား အတူသုံးသည့် နေရာ",
+        "th": "พื้นที่ส่วนกลาง"
+      },
+      {
+        "word": "売店",
+        "kana": "ばいてん",
+        "romaji": "baiten",
+        "id": "Toko kecil di penginapan",
+        "en": "Hotel shop",
+        "ja": "施設内で商品を販売する店",
+        "my": "တည်းခိုရာအတွင်း ပစ္စည်းများရောင်းသော ဆိုင်",
+        "th": "ร้านค้าภายในที่พัก"
+      },
+      {
+        "word": "自動販売機",
+        "kana": "じどうはんばいき",
+        "romaji": "jidō hanbaiki",
+        "id": "Mesin penjual otomatis",
+        "en": "Vending machine",
+        "ja": "代金を入れると商品を販売する機械",
+        "my": "ငွေပေးချေပါက ပစ္စည်းရောင်းပေးသည့် အလိုအလျောက်စက်",
+        "th": "เครื่องจำหน่ายสินค้าอัตโนมัติ"
+      },
+      {
+        "word": "空調設備",
+        "kana": "くうちょうせつび",
+        "romaji": "kūchō setsubi",
+        "id": "Peralatan pengaturan suhu dan udara",
+        "en": "Air conditioning equipment",
+        "ja": "室内の温度などを調整する設備",
+        "my": "အခန်းတွင်း အပူချိန် စသည်ကို ထိန်းညှိသည့် စနစ်",
+        "th": "อุปกรณ์ปรับอากาศ"
+      },
+      {
+        "word": "照明",
+        "kana": "しょうめい",
+        "romaji": "shōmei",
+        "id": "Penerangan",
+        "en": "Lighting",
+        "ja": "室内などを明るく照らす設備",
+        "my": "အခန်း စသည်တို့ကို လင်းစေသည့် မီးအလင်း",
+        "th": "ระบบส่องสว่าง"
+      },
+      {
+        "word": "バスタオル",
+        "kana": "ばすたおる",
+        "romaji": "basutaoru",
+        "id": "Handuk mandi",
+        "en": "Bath towel",
+        "ja": "入浴後に体を拭く大きなタオル",
+        "my": "ရေချိုးပြီး ကိုယ်သုတ်ရန် အရွယ်ကြီး မျက်နှာသုတ်ပဝါ",
+        "th": "ผ้าขนหนูสำหรับเช็ดตัว"
+      },
+      {
+        "word": "交換希望",
+        "kana": "こうかんきぼう",
+        "romaji": "kōkan kibō",
+        "id": "Permintaan penggantian perlengkapan",
+        "en": "Request for replacement",
+        "ja": "使用中の備品などの交換を希望すること",
+        "my": "အသုံးပြုနေသော ပစ္စည်းများ လဲလှယ်ပေးရန် တောင်းဆိုခြင်း",
+        "th": "คำขอเปลี่ยนอุปกรณ์"
+      },
+      {
+        "word": "清掃済み",
+        "kana": "せいそうずみ",
+        "romaji": "seisōzumi",
+        "id": "Sudah dibersihkan",
+        "en": "Cleaned",
+        "ja": "清掃が完了した状態",
+        "my": "သန့်ရှင်းရေး ပြီးစီးသော အခြေအနေ",
+        "th": "ทำความสะอาดเรียบร้อยแล้ว"
+      },
+      {
+        "word": "点検",
+        "kana": "てんけん",
+        "romaji": "tenken",
+        "id": "Pengecekan kondisi fasilitas",
+        "en": "Inspection",
+        "ja": "設備などの状態を確認すること",
+        "my": "ပစ္စည်းကိရိယာ အခြေအနေကို စစ်ဆေးခြင်း",
+        "th": "การตรวจเช็กสภาพ"
+      },
+      {
+        "word": "消耗品",
+        "kana": "しょうもうひん",
+        "romaji": "shōmōhin",
+        "id": "Perlengkapan habis pakai",
+        "en": "Consumables",
+        "ja": "使用によって減ったり使い切ったりする物品",
+        "my": "အသုံးပြုသည်နှင့် လျော့နည်း၍ ကုန်ဆုံးသော ပစ္စည်း",
+        "th": "วัสดุสิ้นเปลือง"
+      },
+      {
+        "word": "衛生管理",
+        "kana": "えいせいかんり",
+        "romaji": "eisei kanri",
+        "id": "Pengelolaan kebersihan dan kesehatan",
+        "en": "Hygiene management",
+        "ja": "施設や食品などの衛生状態を管理すること",
+        "my": "အဆောက်အအုံ၊ အစားအစာ စသည်တို့၏ သန့်ရှင်းမှုကို ထိန်းသိမ်းစီမံခြင်း",
+        "th": "การจัดการสุขอนามัย"
+      },
+      {
+        "word": "火災報知器",
+        "kana": "かさいほうちき",
+        "romaji": "kasai hōchiki",
+        "id": "Perangkat pemberitahuan kebakaran",
+        "en": "Fire alarm device",
+        "ja": "火災の発生を知らせる設備",
+        "my": "မီးလောင်မှု ဖြစ်ပေါ်ကြောင်း အသိပေးသည့် ကိရိယာ",
+        "th": "อุปกรณ์แจ้งเหตุเพลิงไหม้"
+      }
+    ],
+    "titles": {
+      "id": "Reservasi, layanan tamu, fasilitas dan kebersihan hotel",
+      "en": "Reservations, guest service, facilities and hotel hygiene",
+      "ja": "予約・接客・設備・衛生",
+      "my": "အခန်းကြိုတင်မှာယူမှု၊ ဧည့်သည်ဝန်ဆောင်မှု၊ ပစ္စည်းကိရိယာနှင့် သန့်ရှင်းမှု",
+      "th": "การจอง การบริการแขก สิ่งอำนวยความสะดวก และสุขอนามัยโรงแรม"
+    }
   }
 ]

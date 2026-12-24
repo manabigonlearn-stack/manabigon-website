@@ -784,5 +784,267 @@
       "my": "ယေဘုယျဝေါဟာရ၊ ပြန်လည်အသုံးချကုန်ကြမ်း၊ ခွဲခြားခြင်းနှင့် လုပ်ငန်းပတ်ဝန်းကျင်",
       "th": "คำศัพท์ทั่วไป: วัสดุรีไซเคิล การคัดแยก และสภาพแวดล้อมงาน"
     }
+  },
+  {
+    "title": "Penanganan bahan dan keselamatan (kosakata kerja umum)",
+    "cards": [
+      {
+        "word": "収集車",
+        "kana": "しゅうしゅうしゃ",
+        "romaji": "shūshūsha",
+        "id": "kendaraan pengumpul sampah",
+        "en": "waste collection vehicle",
+        "ja": "廃棄物を集めて運ぶ車両",
+        "my": "စွန့်ပစ်ပစ္စည်းများ စုဆောင်းသယ်ယူသည့် ယာဉ်",
+        "th": "รถเก็บขยะ"
+      },
+      {
+        "word": "積込口",
+        "kana": "つみこみぐち",
+        "romaji": "tsumikomiguchi",
+        "id": "mulut pemuatan",
+        "en": "loading opening",
+        "ja": "物を積み込むための開口部",
+        "my": "ပစ္စည်းတင်သွင်းရန် အပေါက်",
+        "th": "ช่องบรรทุก"
+      },
+      {
+        "word": "投入ホッパー",
+        "kana": "とうにゅうほっぱー",
+        "romaji": "tōnyū hoppā",
+        "id": "hopper pemasukan",
+        "en": "feed hopper",
+        "ja": "材料を機械に供給するための受け口",
+        "my": "စက်ထဲသို့ ပစ္စည်း ထည့်ပေးသည့် ခံခွက်",
+        "th": "ถังป้อนวัสดุ"
+      },
+      {
+        "word": "計量票",
+        "kana": "けいりょうひょう",
+        "romaji": "keiryōhyō",
+        "id": "bukti penimbangan",
+        "en": "weighing slip",
+        "ja": "計量結果を記載した票",
+        "my": "အလေးချိန်တိုင်းတာမှု မှတ်တမ်းစာရွက်",
+        "th": "ใบชั่งน้ำหนัก"
+      },
+      {
+        "word": "風袋重量",
+        "kana": "ふうたいじゅうりょう",
+        "romaji": "fūtai jūryō",
+        "id": "berat wadah (tara)",
+        "en": "tare weight",
+        "ja": "容器や包装の重量",
+        "my": "ထည့်စရာဘူးနှင့် ထုပ်ပိုးပစ္စည်း အလေးချိန်",
+        "th": "น้ำหนักภาชนะเปล่า"
+      },
+      {
+        "word": "正味重量",
+        "kana": "しょうみじゅうりょう",
+        "romaji": "shōmi jūryō",
+        "id": "berat bersih",
+        "en": "net weight",
+        "ja": "容器などを除いた中身の重量",
+        "my": "ဘူး စသည်တို့ မပါသည့် ပစ္စည်းအလေးချိန်",
+        "th": "น้ำหนักสุทธิ"
+      },
+      {
+        "word": "積替え保管",
+        "kana": "つみかえほかん",
+        "romaji": "tsumikae hokan",
+        "id": "penyimpanan sementara saat pemindahan muatan",
+        "en": "transfer storage",
+        "ja": "運搬途中で積み替えるために保管すること",
+        "my": "သယ်ယူစဉ် ပြောင်းတင်ရန် ယာယီသိုလှောင်ခြင်း",
+        "th": "การพักเก็บเพื่อเปลี่ยนถ่าย"
+      },
+      {
+        "word": "分別表示",
+        "kana": "ぶんべつひょうじ",
+        "romaji": "bunbetsu hyōji",
+        "id": "label pemilahan",
+        "en": "sorting label",
+        "ja": "分別区分を示す表示",
+        "my": "ခွဲခြားအမျိုးအစား ပြသချက်",
+        "th": "ป้ายแยกประเภท"
+      },
+      {
+        "word": "混合防止",
+        "kana": "こんごうぼうし",
+        "romaji": "kongō bōshi",
+        "id": "pencegahan tercampurnya bahan",
+        "en": "mixing prevention",
+        "ja": "異なる材料が混ざるのを防ぐこと",
+        "my": "ပစ္စည်းအမျိုးမျိုး ရောနှောမှု ကာကွယ်ခြင်း",
+        "th": "การป้องกันการปะปน"
+      },
+      {
+        "word": "金属探知機",
+        "kana": "きんぞくたんちき",
+        "romaji": "kinzoku tanchiki",
+        "id": "detektor logam",
+        "en": "metal detector",
+        "ja": "金属の存在を検知する機器",
+        "my": "သတ္တု ရှိမရှိ စစ်သည့် စက်",
+        "th": "เครื่องตรวจจับโลหะ"
+      },
+      {
+        "word": "集じん装置",
+        "kana": "しゅうじんそうち",
+        "romaji": "shūjin sōchi",
+        "id": "alat pengumpul debu",
+        "en": "dust collection device",
+        "ja": "空気中の粉じんを集める設備",
+        "my": "လေထဲရှိ ဖုန်မှုန့် စုသည့်စက်",
+        "th": "เครื่องดักฝุ่น"
+      },
+      {
+        "word": "散水",
+        "kana": "さんすい",
+        "romaji": "sansui",
+        "id": "penyiraman air",
+        "en": "water spraying",
+        "ja": "水をまくこと",
+        "my": "ရေဖြန်းခြင်း",
+        "th": "การฉีดพรมน้ำ"
+      },
+      {
+        "word": "防音壁",
+        "kana": "ぼうおんへき",
+        "romaji": "bōonheki",
+        "id": "dinding peredam suara",
+        "en": "noise barrier",
+        "ja": "音の伝わりを抑える壁",
+        "my": "အသံ ပျံ့နှံ့မှု တားသည့် နံရံ",
+        "th": "กำแพงกันเสียง"
+      },
+      {
+        "word": "漏出",
+        "kana": "ろうしゅつ",
+        "romaji": "rōshutsu",
+        "id": "keluarnya cairan atau gas",
+        "en": "leakage",
+        "ja": "液体や気体などが外に漏れること",
+        "my": "အရည် သို့မဟုတ် ဓာတ်ငွေ့ အပြင်သို့ ယိုထွက်ခြင်း",
+        "th": "การรั่วไหล"
+      },
+      {
+        "word": "吸着材",
+        "kana": "きゅうちゃくざい",
+        "romaji": "kyūchakuzai",
+        "id": "bahan adsorben",
+        "en": "adsorbent",
+        "ja": "物質を表面に付着させて捕らえる材料",
+        "my": "မျက်နှာပြင်ပေါ်တွင် ပစ္စည်းများ စုပ်ကပ်ဖမ်းယူသည့်ပစ္စည်း",
+        "th": "วัสดุดูดซับที่ผิว"
+      },
+      {
+        "word": "保護柵",
+        "kana": "ほごさく",
+        "romaji": "hogosaku",
+        "id": "pagar pelindung",
+        "en": "protective guard fence",
+        "ja": "危険箇所への接近を防ぐ柵",
+        "my": "အန္တရာယ်ရှိ နေရာသို့ မချဉ်းကပ်စေရန် ခြံစည်းရိုး",
+        "th": "รั้วป้องกัน"
+      },
+      {
+        "word": "回転部",
+        "kana": "かいてんぶ",
+        "romaji": "kaitenbu",
+        "id": "bagian mesin berputar",
+        "en": "rotating part",
+        "ja": "機械の回転する部分",
+        "my": "စက်၏ လည်ပတ်သော အစိတ်အပိုင်း",
+        "th": "ส่วนหมุนของเครื่องจักร"
+      },
+      {
+        "word": "巻き込まれ",
+        "kana": "まきこまれ",
+        "romaji": "makikomare",
+        "id": "terseret masuk ke mesin",
+        "en": "entanglement hazard",
+        "ja": "機械などに体や衣服が巻き込まれること",
+        "my": "စက်ထဲသို့ ကိုယ်ခန္ဓာ သို့မဟုတ် အဝတ် ဆွဲဝင်ခြင်း",
+        "th": "การถูกเครื่องจักรดึงพัน"
+      },
+      {
+        "word": "挟まれ",
+        "kana": "はさまれ",
+        "romaji": "hasamare",
+        "id": "terjepit",
+        "en": "caught-between hazard",
+        "ja": "物と物の間に体が挟まれること",
+        "my": "ပစ္စည်းနှစ်ခုကြား ကိုယ်ခန္ဓာ ညပ်ခြင်း",
+        "th": "การถูกหนีบ"
+      },
+      {
+        "word": "滑り止め",
+        "kana": "すべりどめ",
+        "romaji": "suberidome",
+        "id": "pencegah selip",
+        "en": "anti-slip measure",
+        "ja": "滑りを防ぐもの",
+        "my": "ချော်လဲမှုကို ကာကွယ်သည့် ပစ္စည်း",
+        "th": "อุปกรณ์กันลื่น"
+      },
+      {
+        "word": "耐切創手袋",
+        "kana": "たいせっそうてぶくろ",
+        "romaji": "taisessō tebukuro",
+        "id": "sarung tangan tahan sayatan",
+        "en": "cut-resistant gloves",
+        "ja": "刃などによる切り傷を防ぐ手袋",
+        "my": "ချွန်ထက်သောပစ္စည်း မှ ပြတ်ရှဒဏ်ရာ ကာကွယ်သည့် လက်အိတ်",
+        "th": "ถุงมือกันบาด"
+      },
+      {
+        "word": "感染性廃棄物",
+        "kana": "かんせんせいはいきぶつ",
+        "romaji": "kansensei haikibutsu",
+        "id": "limbah infeksius",
+        "en": "infectious waste",
+        "ja": "感染のおそれのある廃棄物",
+        "my": "ကူးစက်နိုင်သော စွန့်ပစ်ပစ္စည်း",
+        "th": "ขยะติดเชื้อ"
+      },
+      {
+        "word": "蛍光管",
+        "kana": "けいこうかん",
+        "romaji": "keikōkan",
+        "id": "tabung lampu fluoresen",
+        "en": "fluorescent tube",
+        "ja": "蛍光灯の管状の部分",
+        "my": "မီးချောင်း၏ ဖန်ပြွန်",
+        "th": "หลอดฟลูออเรสเซนต์"
+      },
+      {
+        "word": "廃家電",
+        "kana": "はいかでん",
+        "romaji": "haikaden",
+        "id": "peralatan elektronik rumah tangga terbuang",
+        "en": "discarded home appliances",
+        "ja": "不要となった家庭用電気製品",
+        "my": "မလိုအပ်တော့သော အိမ်သုံး လျှပ်စစ်ပစ္စည်း",
+        "th": "เครื่องใช้ไฟฟ้าในบ้านที่ทิ้งแล้ว"
+      },
+      {
+        "word": "マニフェスト",
+        "kana": "まにふぇすと",
+        "romaji": "manifesuto",
+        "id": "dokumen pelacakan limbah industri",
+        "en": "industrial waste manifest",
+        "ja": "産業廃棄物の処理経路を確認する管理票",
+        "my": "စက်မှုစွန့်ပစ်ပစ္စည်း ကိုင်တွယ်လမ်းကြောင်း စစ်ဆေးသည့် စာရွက်",
+        "th": "เอกสารกำกับการขนส่งและกำจัดของเสียอุตสาหกรรม"
+      }
+    ],
+    "titles": {
+      "id": "Penanganan bahan dan keselamatan (kosakata kerja umum)",
+      "en": "Material handling and safety (general occupational vocabulary)",
+      "ja": "資材取扱い・安全（一般職場用語）",
+      "my": "ပစ္စည်း ကိုင်တွယ်မှုနှင့် ဘေးကင်းရေး (အထွေထွေလုပ်ငန်းဝေါဟာရ)",
+      "th": "การจัดการวัสดุและความปลอดภัย (คำศัพท์งานทั่วไป)"
+    }
   }
 ]

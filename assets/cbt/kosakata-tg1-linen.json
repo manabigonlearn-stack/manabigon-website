@@ -784,5 +784,267 @@
       "my": "ယေဘုယျဝေါဟာရ၊ အထည်အမျိုးအစား၊ အရည်အသွေးနှင့် လုပ်ငန်းစဉ်",
       "th": "คำศัพท์ทั่วไป: ประเภทผ้าลินิน คุณภาพผ้า และขั้นตอนงาน"
     }
+  },
+  {
+    "title": "Pencucian dan pemeriksaan tekstil (kosakata kerja umum)",
+    "cards": [
+      {
+        "word": "貸与",
+        "kana": "たいよ",
+        "romaji": "taiyo",
+        "id": "peminjaman kepada pelanggan",
+        "en": "lending to customers",
+        "ja": "物品を相手に貸し与えること",
+        "my": "ပစ္စည်းကို ဖောက်သည်ထံ ငှားပေးခြင်း",
+        "th": "การให้ยืม"
+      },
+      {
+        "word": "回収便",
+        "kana": "かいしゅうびん",
+        "romaji": "kaishūbin",
+        "id": "layanan pengambilan linen",
+        "en": "collection service",
+        "ja": "使用済み品を回収する配送便",
+        "my": "အသုံးပြုပြီးပစ္စည်းများ ပြန်သိမ်းသည့် ယာဉ်ခရီးစဉ်",
+        "th": "เที่ยวรับผ้าคืน"
+      },
+      {
+        "word": "ガウン",
+        "kana": "がうん",
+        "romaji": "gaun",
+        "id": "jubah",
+        "en": "gown",
+        "ja": "身体を覆うゆったりした衣服",
+        "my": "ကိုယ်ခန္ဓာဖုံးသည့် ချောင်သောဝတ်ရုံ",
+        "th": "เสื้อคลุม"
+      },
+      {
+        "word": "おしぼり",
+        "kana": "おしぼり",
+        "romaji": "oshibori",
+        "id": "handuk tangan lembap",
+        "en": "damp hand towel",
+        "ja": "手を拭くための湿った布",
+        "my": "လက်သုတ်ရန် စိုစွတ်သော အဝတ်",
+        "th": "ผ้าเช็ดมือชุบน้ำ"
+      },
+      {
+        "word": "マット",
+        "kana": "まっと",
+        "romaji": "matto",
+        "id": "keset",
+        "en": "mat",
+        "ja": "床などに敷く敷物",
+        "my": "ကြမ်းပြင် စသည်တို့တွင် ခင်းသောဖျာ",
+        "th": "แผ่นรองพื้น"
+      },
+      {
+        "word": "縫い目",
+        "kana": "ぬいめ",
+        "romaji": "nuime",
+        "id": "jahitan",
+        "en": "seam",
+        "ja": "布を縫い合わせた部分",
+        "my": "အထည်များ ချုပ်ဆက်ထားသည့်နေရာ",
+        "th": "รอยเย็บ"
+      },
+      {
+        "word": "生地",
+        "kana": "きじ",
+        "romaji": "kiji",
+        "id": "bahan kain",
+        "en": "fabric",
+        "ja": "衣類などに使う布",
+        "my": "အဝတ်အစား စသည်တို့ ပြုလုပ်ရန် အထည်",
+        "th": "เนื้อผ้า"
+      },
+      {
+        "word": "繊維製品",
+        "kana": "せんいせいひん",
+        "romaji": "sen'i seihin",
+        "id": "produk tekstil",
+        "en": "textile product",
+        "ja": "繊維を使って作った製品",
+        "my": "အမျှင်များဖြင့် ပြုလုပ်သည့် ထုတ်ကုန်",
+        "th": "ผลิตภัณฑ์สิ่งทอ"
+      },
+      {
+        "word": "色柄",
+        "kana": "いろがら",
+        "romaji": "irogara",
+        "id": "warna dan motif",
+        "en": "color and pattern",
+        "ja": "布などの色と模様",
+        "my": "အထည်၏ အရောင်နှင့် အဆင်",
+        "th": "สีและลวดลาย"
+      },
+      {
+        "word": "糸の強度",
+        "kana": "いとのきょうど",
+        "romaji": "ito no kyōdo",
+        "id": "kekuatan benang",
+        "en": "yarn strength",
+        "ja": "糸が外力に耐える程度",
+        "my": "ချည်မျှင်၏ ပြင်ပအားကို ခံနိုင်မှု အတိုင်းအတာ",
+        "th": "ความแข็งแรงของเส้นด้าย"
+      },
+      {
+        "word": "補修",
+        "kana": "ほしゅう",
+        "romaji": "hoshū",
+        "id": "perbaikan kerusakan kain",
+        "en": "textile repair",
+        "ja": "傷んだ部分を直すこと",
+        "my": "ပျက်စီးနေသော အထည်နေရာကို ပြန်ပြုပြင်ခြင်း",
+        "th": "การซ่อมแซมผ้า"
+      },
+      {
+        "word": "洗濯前処理",
+        "kana": "せんたくまえしょり",
+        "romaji": "sentaku mae shori",
+        "id": "perlakuan awal sebelum mencuci",
+        "en": "laundry pretreatment",
+        "ja": "本洗いの前に行う処理",
+        "my": "အဓိကလျှော်ခြင်းမတိုင်မီ ပြင်ဆင်မှု",
+        "th": "การเตรียมผ้าก่อนซัก"
+      },
+      {
+        "word": "本洗い",
+        "kana": "ほんあらい",
+        "romaji": "hon'arai",
+        "id": "pencucian utama",
+        "en": "main wash",
+        "ja": "前処理の後などに行う主な洗浄工程",
+        "my": "ကြိုတင်ပြင်ဆင်ပြီးနောက် အဓိကလျှော်ခြင်း",
+        "th": "การซักหลัก"
+      },
+      {
+        "word": "水量",
+        "kana": "すいりょう",
+        "romaji": "suiryō",
+        "id": "jumlah air",
+        "en": "water volume",
+        "ja": "使用する水の量",
+        "my": "အသုံးပြုသော ရေပမာဏ",
+        "th": "ปริมาณน้ำ"
+      },
+      {
+        "word": "洗剤濃度",
+        "kana": "せんざいのうど",
+        "romaji": "senzai nōdo",
+        "id": "konsentrasi deterjen",
+        "en": "detergent concentration",
+        "ja": "洗浄液中の洗剤の濃さ",
+        "my": "လျှော်ရည်ထဲတွင် ဆပ်ပြာပါဝင်သည့် အချိုးအစား",
+        "th": "ความเข้มข้นของน้ำยาซักผ้า"
+      },
+      {
+        "word": "中和",
+        "kana": "ちゅうわ",
+        "romaji": "chūwa",
+        "id": "netralisasi",
+        "en": "neutralization",
+        "ja": "酸性とアルカリ性を打ち消し合うこと",
+        "my": "အက်ဆစ်နှင့် အယ်လ်ကာလီ ဓာတ်များ အချင်းချင်း ဓာတ်ပြယ်စေခြင်း",
+        "th": "การทำให้เป็นกลาง"
+      },
+      {
+        "word": "残留水分",
+        "kana": "ざんりゅうすいぶん",
+        "romaji": "zanryū suibun",
+        "id": "kadar air yang tersisa",
+        "en": "residual moisture",
+        "ja": "処理後に残っている水分",
+        "my": "ပြုပြင်ပြီးနောက် ကျန်ရှိသော စိုထိုင်းမှု",
+        "th": "ความชื้นตกค้าง"
+      },
+      {
+        "word": "熱風",
+        "kana": "ねっぷう",
+        "romaji": "neppū",
+        "id": "udara panas",
+        "en": "hot air",
+        "ja": "加熱された空気の流れ",
+        "my": "အပူပေးထားသော လေစီးကြောင်း",
+        "th": "ลมร้อน"
+      },
+      {
+        "word": "排気口",
+        "kana": "はいきこう",
+        "romaji": "haikikō",
+        "id": "lubang pembuangan udara",
+        "en": "exhaust vent",
+        "ja": "空気を外に出す開口部",
+        "my": "လေကို အပြင်ထုတ်သည့် အပေါက်",
+        "th": "ช่องระบายอากาศ"
+      },
+      {
+        "word": "フィルター清掃",
+        "kana": "ふぃるたーせいそう",
+        "romaji": "firutā seisō",
+        "id": "pembersihan filter",
+        "en": "filter cleaning",
+        "ja": "フィルターに付いた汚れなどを除くこと",
+        "my": "စစ်ထုတ်ကိရိယာပေါ်ရှိ အညစ်အကြေး ဖယ်ရှားခြင်း",
+        "th": "การทำความสะอาดตัวกรอง"
+      },
+      {
+        "word": "搬送ベルト",
+        "kana": "はんそうべると",
+        "romaji": "hansō beruto",
+        "id": "sabuk pengangkut",
+        "en": "conveyor belt",
+        "ja": "製品を移動させるベルト",
+        "my": "ထုတ်ကုန်ကို ရွှေ့ပြောင်းသည့် ခါးပတ်စက်",
+        "th": "สายพานลำเลียง"
+      },
+      {
+        "word": "畳み機",
+        "kana": "たたみき",
+        "romaji": "tatamiki",
+        "id": "mesin pelipat",
+        "en": "folding machine",
+        "ja": "布製品を自動で畳む機械",
+        "my": "အထည်များကို အလိုအလျောက် ခေါက်သည့်စက်",
+        "th": "เครื่องพับผ้า"
+      },
+      {
+        "word": "結束機",
+        "kana": "けっそくき",
+        "romaji": "kessokuki",
+        "id": "mesin pengikat",
+        "en": "bundling machine",
+        "ja": "品物をまとめて縛る機械",
+        "my": "ပစ္စည်းများကို စုစည်းချည်နှောင်သည့်စက်",
+        "th": "เครื่องมัดรวม"
+      },
+      {
+        "word": "保管棚",
+        "kana": "ほかんだな",
+        "romaji": "hokandana",
+        "id": "rak penyimpanan",
+        "en": "storage shelf",
+        "ja": "製品などを置いて保管する棚",
+        "my": "ထုတ်ကုန်များ ထားသည့် စင်",
+        "th": "ชั้นเก็บของ"
+      },
+      {
+        "word": "手指消毒",
+        "kana": "しゅししょうどく",
+        "romaji": "shushi shōdoku",
+        "id": "disinfeksi tangan",
+        "en": "hand disinfection",
+        "ja": "手指についた微生物を減らすための消毒",
+        "my": "လက်ပေါ်ရှိ ပိုးမွှားများ လျော့နည်းစေရန် ပိုးသတ်ခြင်း",
+        "th": "การฆ่าเชื้อที่มือ"
+      }
+    ],
+    "titles": {
+      "id": "Pencucian dan pemeriksaan tekstil (kosakata kerja umum)",
+      "en": "Laundry and textile inspection (general occupational vocabulary)",
+      "ja": "洗濯・繊維検査（一般職場用語）",
+      "my": "အဝတ်လျှော်ခြင်းနှင့် အထည်စစ်ဆေးမှု (အထွေထွေလုပ်ငန်းဝေါဟာရ)",
+      "th": "การซักและตรวจสิ่งทอ (คำศัพท์งานทั่วไป)"
+    }
   }
 ]

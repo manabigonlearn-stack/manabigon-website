@@ -784,5 +784,267 @@
       "my": "သင်္ဘောဖွဲ့စည်းပုံ၊ စက်ပစ္စည်းတပ်ဆင်မှု၊ ဆေးသုတ်မှုနှင့် စနစ်များ",
       "th": "โครงสร้างเรือ การติดตั้งอุปกรณ์ การเคลือบสี และระบบต่าง ๆ"
     }
+  },
+  {
+    "title": "Perkakas dan komponen kapal",
+    "cards": [
+      {
+        "word": "隔壁貫通部",
+        "kana": "かくへきかんつうぶ",
+        "romaji": "kakuheki kantsūbu",
+        "id": "bagian penetrasi sekat kapal",
+        "en": "bulkhead penetration",
+        "ja": "配管などが隔壁を通る部分",
+        "my": "ပိုက်များ စသည်တို့ နံရံကန့်ကို ဖြတ်သန်းသည့်နေရာ",
+        "th": "จุดที่ท่อทะลุผนังกั้น"
+      },
+      {
+        "word": "舵",
+        "kana": "かじ",
+        "romaji": "kaji",
+        "id": "kemudi kapal",
+        "en": "rudder",
+        "ja": "船の進む方向を変える装置",
+        "my": "သင်္ဘော လမ်းကြောင်းပြောင်းသည့် ပဲ့",
+        "th": "หางเสือ"
+      },
+      {
+        "word": "係船索",
+        "kana": "けいせんさく",
+        "romaji": "keisensaku",
+        "id": "tali tambat kapal",
+        "en": "mooring line",
+        "ja": "船を係留するための索",
+        "my": "သင်္ဘော ချည်နှောင်သည့်ကြိုး",
+        "th": "เชือกผูกเรือ"
+      },
+      {
+        "word": "ハッチ",
+        "kana": "はっち",
+        "romaji": "hatchi",
+        "id": "bukaan palka",
+        "en": "hatch",
+        "ja": "甲板などに設けた開口部",
+        "my": "ကုန်းပတ်ရှိ ဝင်ထွက်ပေါက်",
+        "th": "ช่องเปิดบนดาดฟ้า"
+      },
+      {
+        "word": "マンホール",
+        "kana": "まんほーる",
+        "romaji": "manhōru",
+        "id": "lubang akses orang",
+        "en": "manhole",
+        "ja": "人が内部に出入りするための穴",
+        "my": "လူဝင်ထွက်ရန် အပေါက်",
+        "th": "ช่องทางคนเข้าออก"
+      },
+      {
+        "word": "水準器",
+        "kana": "すいじゅんき",
+        "romaji": "suijunki",
+        "id": "alat ukur kerataan horizontal",
+        "en": "spirit level",
+        "ja": "水平や傾きを確認する器具",
+        "my": "အလျားလိုက်ညီမှု စစ်သည့်ကိရိယာ",
+        "th": "ระดับน้ำ"
+      },
+      {
+        "word": "直角定規",
+        "kana": "ちょっかくじょうぎ",
+        "romaji": "chokkaku jōgi",
+        "id": "penggaris siku",
+        "en": "try square",
+        "ja": "直角を確認する定規",
+        "my": "ထောင့်မှန် စစ်သည့် ပေတံ",
+        "th": "ฉากวัดมุม"
+      },
+      {
+        "word": "ノギス",
+        "kana": "のぎす",
+        "romaji": "nogisu",
+        "id": "jangka sorong",
+        "en": "vernier caliper",
+        "ja": "寸法を測る測定器",
+        "my": "အရွယ်အစား တိုင်းသည့် ကယ်လီပါ",
+        "th": "เวอร์เนียร์คาลิปเปอร์"
+      },
+      {
+        "word": "ハンマー",
+        "kana": "はんまー",
+        "romaji": "hanmā",
+        "id": "palu",
+        "en": "hammer",
+        "ja": "打撃を加える工具",
+        "my": "ရိုက်နှက်သည့် တူ",
+        "th": "ค้อน"
+      },
+      {
+        "word": "たがね",
+        "kana": "たがね",
+        "romaji": "tagane",
+        "id": "pahat logam",
+        "en": "chisel",
+        "ja": "金属などを削る工具",
+        "my": "သတ္တု ထွင်းဖြတ်သည့် ကိရိယာ",
+        "th": "สิ่วเหล็ก"
+      },
+      {
+        "word": "やすり",
+        "kana": "やすり",
+        "romaji": "yasuri",
+        "id": "kikir",
+        "en": "file",
+        "ja": "材料の表面を削る工具",
+        "my": "သတ္တုမျက်နှာပြင်ကို တိုက်ချောသည့် ကိရိယာ",
+        "th": "ตะไบ"
+      },
+      {
+        "word": "万力",
+        "kana": "まんりき",
+        "romaji": "manriki",
+        "id": "ragum",
+        "en": "vise",
+        "ja": "材料を挟んで固定する工具",
+        "my": "ပစ္စည်းကို ညှပ်ဖမ်းထားသည့် ကိရိယာ",
+        "th": "ปากกาจับชิ้นงาน"
+      },
+      {
+        "word": "けがき針",
+        "kana": "けがきばり",
+        "romaji": "kegakibari",
+        "id": "jarum penggores logam",
+        "en": "scriber",
+        "ja": "金属などに線を引く工具",
+        "my": "သတ္တုပေါ် လိုင်းခြစ်သည့်အပ်",
+        "th": "เหล็กขีด"
+      },
+      {
+        "word": "穴あけ",
+        "kana": "あなあけ",
+        "romaji": "anaake",
+        "id": "pembuatan lubang",
+        "en": "hole drilling",
+        "ja": "材料に穴を設ける加工",
+        "my": "ပစ္စည်းတွင် အပေါက်ဖောက်ခြင်း",
+        "th": "การเจาะรู"
+      },
+      {
+        "word": "ねじ切り",
+        "kana": "ねじきり",
+        "romaji": "nejikiri",
+        "id": "pembuatan ulir",
+        "en": "thread cutting",
+        "ja": "ねじ山を加工すること",
+        "my": "ဝက်အူရစ် ပြုလုပ်ခြင်း",
+        "th": "การตัดเกลียว"
+      },
+      {
+        "word": "面取り",
+        "kana": "めんとり",
+        "romaji": "mentori",
+        "id": "pembuatan chamfer",
+        "en": "chamfering",
+        "ja": "角を削って落とす加工",
+        "my": "အစွန်းထောင့်ကို ဖြတ်ချောခြင်း",
+        "th": "การลบมุม"
+      },
+      {
+        "word": "芯出し",
+        "kana": "しんだし",
+        "romaji": "shindashi",
+        "id": "penyetelan keselarasan sumbu",
+        "en": "axis alignment",
+        "ja": "軸などの中心を合わせること",
+        "my": "ဝင်ရိုး ဗဟိုချက်များ ညှိခြင်း",
+        "th": "การจัดแนวศูนย์"
+      },
+      {
+        "word": "切削油",
+        "kana": "せっさくゆ",
+        "romaji": "sessakuyu",
+        "id": "oli pemotongan",
+        "en": "cutting oil",
+        "ja": "切削時の潤滑や冷却に使う油",
+        "my": "ဖြတ်တောက်စဉ် ချောဆီနှင့် အအေးပေးသည့်ဆီ",
+        "th": "น้ำมันตัดกลึง"
+      },
+      {
+        "word": "遮光板",
+        "kana": "しゃこうばん",
+        "romaji": "shakōban",
+        "id": "pelat penyaring cahaya las",
+        "en": "welding filter plate",
+        "ja": "強い光を弱める板",
+        "my": "ပြင်းထန်သော အလင်းကို လျော့စေသည့်ပြား",
+        "th": "แผ่นกรองแสงเชื่อม"
+      },
+      {
+        "word": "溶接電源",
+        "kana": "ようせつでんげん",
+        "romaji": "yōsetsu dengen",
+        "id": "sumber daya las",
+        "en": "welding power source",
+        "ja": "溶接に電力を供給する装置",
+        "my": "ဂဟေဆော်ရန် လျှပ်စစ်ပေးသည့် စက်",
+        "th": "แหล่งจ่ายไฟเชื่อม"
+      },
+      {
+        "word": "塗料",
+        "kana": "とりょう",
+        "romaji": "toryō",
+        "id": "bahan cat",
+        "en": "coating paint",
+        "ja": "表面に塗る材料",
+        "my": "မျက်နှာပြင် ပေါ် သုတ်သည့်ဆေး",
+        "th": "สีเคลือบ"
+      },
+      {
+        "word": "膜厚",
+        "kana": "まくあつ",
+        "romaji": "makuatsu",
+        "id": "ketebalan lapisan cat",
+        "en": "coating thickness",
+        "ja": "塗膜などの厚さ",
+        "my": "ဆေးလွှာ၏ အထူ",
+        "th": "ความหนาฟิล์มเคลือบ"
+      },
+      {
+        "word": "圧力計",
+        "kana": "あつりょくけい",
+        "romaji": "atsuryokukei",
+        "id": "pengukur tekanan",
+        "en": "pressure gauge",
+        "ja": "圧力を測定する計器",
+        "my": "ဖိအားတိုင်းကိရိယာ",
+        "th": "มาตรวัดแรงดัน"
+      },
+      {
+        "word": "流量計",
+        "kana": "りゅうりょうけい",
+        "romaji": "ryūryōkei",
+        "id": "pengukur laju aliran",
+        "en": "flow meter",
+        "ja": "流体の流量を測る計器",
+        "my": "အရည် သို့မဟုတ် ဓာတ်ငွေ့ စီးဆင်းနှုန်းတိုင်းကိရိယာ",
+        "th": "เครื่องวัดอัตราการไหล"
+      },
+      {
+        "word": "接地",
+        "kana": "せっち",
+        "romaji": "setchi",
+        "id": "pembumian listrik",
+        "en": "electrical grounding",
+        "ja": "電気設備を大地に接続すること",
+        "my": "လျှပ်စစ်ပစ္စည်းကို မြေချိတ်ဆက်ခြင်း",
+        "th": "การต่อลงดิน"
+      }
+    ],
+    "titles": {
+      "id": "Perkakas dan komponen kapal",
+      "en": "Tools and ship components",
+      "ja": "工具と船舶部品",
+      "my": "ကိရိယာများနှင့် သင်္ဘော အစိတ်အပိုင်းများ",
+      "th": "เครื่องมือและชิ้นส่วนเรือ"
+    }
   }
 ]

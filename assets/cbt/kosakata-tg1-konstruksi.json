@@ -784,5 +784,267 @@
       "my": "ဖွဲ့စည်းပုံ၊ လမ်းဆောက်လုပ်ရေး၊ အချောသတ်ခြင်းနှင့် မြှောက်တင်ခြင်း",
       "th": "โครงสร้าง งานถนน งานตกแต่ง และงานยก"
     }
+  },
+  {
+    "title": "Pelaksanaan pekerjaan dan pengamanan lokasi",
+    "cards": [
+      {
+        "word": "測量",
+        "kana": "そくりょう",
+        "romaji": "sokuryō",
+        "id": "Pengukuran survei",
+        "en": "Surveying",
+        "ja": "土地などの位置や高さを測ること",
+        "my": "မြေနေရာနှင့် အမြင့်ကို တိုင်းတာခြင်း",
+        "th": "การสำรวจรังวัด"
+      },
+      {
+        "word": "基準点",
+        "kana": "きじゅんてん",
+        "romaji": "kijunten",
+        "id": "Titik acuan",
+        "en": "Reference point",
+        "ja": "位置や高さを測る基準となる点",
+        "my": "နေရာနှင့် အမြင့်တိုင်းတာရာ အခြေခံမှတ်",
+        "th": "จุดอ้างอิง"
+      },
+      {
+        "word": "標高",
+        "kana": "ひょうこう",
+        "romaji": "hyōkō",
+        "id": "Elevasi terhadap permukaan laut",
+        "en": "Elevation above sea level",
+        "ja": "基準となる海面からの高さ",
+        "my": "ပင်လယ်ရေမျက်နှာပြင်မှ အမြင့်",
+        "th": "ระดับความสูงเหนือระดับน้ำทะเล"
+      },
+      {
+        "word": "勾配",
+        "kana": "こうばい",
+        "romaji": "kōbai",
+        "id": "Kemiringan",
+        "en": "Slope or gradient",
+        "ja": "水平面に対する傾き",
+        "my": "အလျားလိုက်မျက်နှာပြင်နှင့် နှိုင်းယှဉ်သော စောင်းထောင့်",
+        "th": "ความลาดชัน"
+      },
+      {
+        "word": "法面",
+        "kana": "のりめん",
+        "romaji": "norimen",
+        "id": "Lereng hasil pekerjaan tanah",
+        "en": "Cut or fill slope",
+        "ja": "切土や盛土によりできた斜面",
+        "my": "မြေဖြတ်ခြင်း သို့မဟုတ် မြေဖို့ခြင်းကြောင့် ဖြစ်လာသော စောင်းမျက်နှာပြင်",
+        "th": "ลาดดินตัดหรือดินถม"
+      },
+      {
+        "word": "切土",
+        "kana": "きりど",
+        "romaji": "kirido",
+        "id": "Galian untuk merendahkan permukaan tanah",
+        "en": "Cut earthwork",
+        "ja": "地盤を削って低くすること",
+        "my": "မြေပြင်ကို နိမ့်စေရန် တူးဖြတ်ခြင်း",
+        "th": "งานตัดดิน"
+      },
+      {
+        "word": "盛土",
+        "kana": "もりど",
+        "romaji": "morido",
+        "id": "Timbunan untuk meninggikan lahan",
+        "en": "Fill earthwork",
+        "ja": "土を盛って地盤を高くすること",
+        "my": "မြေပြင်မြင့်စေရန် မြေဖို့ခြင်း",
+        "th": "งานถมดิน"
+      },
+      {
+        "word": "転圧",
+        "kana": "てんあつ",
+        "romaji": "ten'atsu",
+        "id": "Pemadatan menggunakan alat gilas",
+        "en": "Roller compaction",
+        "ja": "ローラーなどで土や舗装材を押し固めること",
+        "my": "ရိုလာစက်ဖြင့် မြေ သို့မဟုတ် လမ်းခင်းပစ္စည်း ဖိသိပ်ခြင်း",
+        "th": "การบดอัดด้วยลูกกลิ้ง"
+      },
+      {
+        "word": "擁壁",
+        "kana": "ようへき",
+        "romaji": "yōheki",
+        "id": "Dinding penahan tanah",
+        "en": "Retaining wall",
+        "ja": "土圧を受けて土砂の崩れを防ぐ壁",
+        "my": "မြေဖိအားခံ၍ မြေပြိုမှုကာကွယ်သော နံရံ",
+        "th": "กำแพงกันดิน"
+      },
+      {
+        "word": "排水管",
+        "kana": "はいすいかん",
+        "romaji": "haisuikan",
+        "id": "Pipa pembuangan air",
+        "en": "Drainpipe",
+        "ja": "排水を流すための管",
+        "my": "ရေဆိုးနှင့် စွန့်ပစ်ရေ စီးဆင်းစေသောပိုက်",
+        "th": "ท่อระบายน้ำ"
+      },
+      {
+        "word": "給水管",
+        "kana": "きゅうすいかん",
+        "romaji": "kyūsuikan",
+        "id": "Pipa suplai air",
+        "en": "Water supply pipe",
+        "ja": "必要な場所へ水を送る管",
+        "my": "လိုအပ်သည့်နေရာသို့ ရေပို့ပေးသောပိုက်",
+        "th": "ท่อจ่ายน้ำ"
+      },
+      {
+        "word": "バルブ",
+        "kana": "ばるぶ",
+        "romaji": "barubu",
+        "id": "Katup",
+        "en": "Valve",
+        "ja": "流体の流れを開閉・調整する部品",
+        "my": "အရည် သို့မဟုတ် ဓာတ်ငွေ့ စီးဆင်းမှုကို ဖွင့်ပိတ်ညှိပေးသည့် အစိတ်အပိုင်း",
+        "th": "วาล์ว"
+      },
+      {
+        "word": "漏水",
+        "kana": "ろうすい",
+        "romaji": "rōsui",
+        "id": "Kebocoran air",
+        "en": "Water leakage",
+        "ja": "管や容器から水が漏れること",
+        "my": "ပိုက် သို့မဟုတ် ဘူးမှ ရေယိုစိမ့်ခြင်း",
+        "th": "น้ำรั่ว"
+      },
+      {
+        "word": "気密",
+        "kana": "きみつ",
+        "romaji": "kimitsu",
+        "id": "Kerapatan terhadap kebocoran udara",
+        "en": "Airtightness",
+        "ja": "空気が出入りしにくい性質",
+        "my": "လေဝင်လေထွက် ယိုစိမ့်မှုနည်းသော ဂုဏ်သတ္တိ",
+        "th": "ความแน่นอากาศ"
+      },
+      {
+        "word": "継ぎ目",
+        "kana": "つぎめ",
+        "romaji": "tsugime",
+        "id": "Garis sambungan antarbagian",
+        "en": "Joint seam",
+        "ja": "部材同士が接する境目",
+        "my": "အစိတ်အပိုင်းများ ဆက်စပ်နေသော အစပ်",
+        "th": "แนวรอยต่อ"
+      },
+      {
+        "word": "アンカーボルト",
+        "kana": "あんかーぼると",
+        "romaji": "ankā boruto",
+        "id": "Baut angkur",
+        "en": "Anchor bolt",
+        "ja": "構造物などをコンクリート等に固定するボルト",
+        "my": "ဖွဲ့စည်းပုံကို ကွန်ကရစ်ပေါ် ခိုင်ခံ့စေရန် ချိတ်ဆက်သော ဘို့လုံး",
+        "th": "สลักเกลียวฝังยึด"
+      },
+      {
+        "word": "スペーサー",
+        "kana": "すぺーさー",
+        "romaji": "supēsā",
+        "id": "Pengatur jarak",
+        "en": "Spacer",
+        "ja": "鉄筋などの位置や間隔を保つ部材",
+        "my": "သံချောင်းများ၏ နေရာနှင့် အကွာအဝေးကို ထိန်းပေးသော အပိုပစ္စည်း",
+        "th": "ตัวเว้นระยะ"
+      },
+      {
+        "word": "足場板",
+        "kana": "あしばいた",
+        "romaji": "ashibaita",
+        "id": "Papan pijakan perancah",
+        "en": "Scaffold plank",
+        "ja": "足場上の作業床を作る板",
+        "my": "ယာယီငြမ်း၏ အလုပ်လုပ်ရန် ခြေနင်းပြား",
+        "th": "แผ่นพื้นนั่งร้าน"
+      },
+      {
+        "word": "幅木",
+        "kana": "はばき",
+        "romaji": "habaki",
+        "id": "Papan penahan benda jatuh di tepi perancah",
+        "en": "Scaffold toe board",
+        "ja": "作業床の端に設け物の落下を防ぐ板",
+        "my": "ငြမ်းအစွန်းတွင် ပစ္စည်းပြုတ်ကျမှု ကာကွယ်ရန် တပ်ထားသောပြား",
+        "th": "แผ่นกันของตกขอบนั่งร้าน"
+      },
+      {
+        "word": "親綱",
+        "kana": "おやづな",
+        "romaji": "oyazuna",
+        "id": "Tali pengaman utama",
+        "en": "Safety lifeline",
+        "ja": "墜落制止用器具などを掛ける綱",
+        "my": "အမြင့်မှပြုတ်ကျမှု ကာကွယ်ရေးကိရိယာ ချိတ်သည့် အဓိကကြိုး",
+        "th": "เชือกนิรภัยสำหรับเกี่ยวอุปกรณ์กันตก"
+      },
+      {
+        "word": "安全ネット",
+        "kana": "あんぜんねっと",
+        "romaji": "anzen netto",
+        "id": "Jaring pengaman",
+        "en": "Safety net",
+        "ja": "墜落や物の落下を防ぐために張る網",
+        "my": "လူ သို့မဟုတ် ပစ္စည်းပြုတ်ကျခြင်း ကာကွယ်ရန် ချိတ်ဆွဲထားသောပိုက်ကွန်",
+        "th": "ตาข่ายนิรภัยป้องกันการตก"
+      },
+      {
+        "word": "粉じん",
+        "kana": "ふんじん",
+        "romaji": "funjin",
+        "id": "Debu partikel halus",
+        "en": "Airborne dust",
+        "ja": "空気中に浮遊する細かい粒子",
+        "my": "လေထဲတွင် ပျံ့လွင့်နေသော အမှုန်အမွှား",
+        "th": "ฝุ่นละออง"
+      },
+      {
+        "word": "防じんマスク",
+        "kana": "ぼうじんますく",
+        "romaji": "bōjin masuku",
+        "id": "Masker pelindung debu",
+        "en": "Dust respirator",
+        "ja": "粉じんを吸い込まないようにするマスク",
+        "my": "ဖုန်မှုန့် မရှူမိစေရန် ကာကွယ်သည့်မျက်နှာဖုံး",
+        "th": "หน้ากากป้องกันฝุ่น"
+      },
+      {
+        "word": "作業半径",
+        "kana": "さぎょうはんけい",
+        "romaji": "sagyō hankei",
+        "id": "Radius kerja mesin",
+        "en": "Working radius",
+        "ja": "機械などが作業できる範囲の半径",
+        "my": "စက်ကိရိယာ အလုပ်လုပ်နိုင်သည့် နယ်ပယ်၏ အချင်းဝက်",
+        "th": "รัศมีการทำงาน"
+      },
+      {
+        "word": "指差し呼称",
+        "kana": "ゆびさしこしょう",
+        "romaji": "yubisashi koshō",
+        "id": "Konfirmasi dengan menunjuk dan menyebut",
+        "en": "Pointing and calling",
+        "ja": "対象を指差し名前や状態を声に出して確認すること",
+        "my": "အရာဝတ္ထုကို လက်ညှိုးထိုး၍ အမည် သို့မဟုတ် အခြေအနေကို အသံထွက် အတည်ပြုခြင်း",
+        "th": "การชี้นิ้วและขานยืนยัน"
+      }
+    ],
+    "titles": {
+      "id": "Pelaksanaan pekerjaan dan pengamanan lokasi",
+      "en": "Work execution and site safety",
+      "ja": "施工と現場の安全",
+      "my": "ဆောက်လုပ်ရေးလုပ်ငန်းဆောင်ရွက်မှုနှင့် လုပ်ငန်းခွင်ဘေးကင်းရေး",
+      "th": "การปฏิบัติงานก่อสร้างและความปลอดภัยหน้างาน"
+    }
   }
 ]

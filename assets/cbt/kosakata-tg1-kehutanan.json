@@ -784,5 +784,267 @@
       "my": "သစ်တောအစုအခြေအနေ၊ ကြီးထွားမှု၊ မြေမျက်နှာသွင်ပြင်နှင့် အန္တရာယ်များ",
       "th": "สภาพหมู่ไม้ การเจริญเติบโต ภูมิประเทศ และอันตรายในการทำงาน"
     }
+  },
+  {
+    "title": "Habitat hutan, alat dan keselamatan kerja",
+    "cards": [
+      {
+        "word": "針葉樹",
+        "kana": "しんようじゅ",
+        "romaji": "shin'yōju",
+        "id": "pohon berdaun jarum",
+        "en": "conifer",
+        "ja": "針状やうろこ状の葉を持つ樹木",
+        "my": "အပ်ပုံ သို့မဟုတ် အကြေးပုံ အရွက်ရှိသော သစ်ပင်",
+        "th": "ไม้สนหรือไม้ใบเข็ม"
+      },
+      {
+        "word": "広葉樹",
+        "kana": "こうようじゅ",
+        "romaji": "kōyōju",
+        "id": "pohon berdaun lebar",
+        "en": "broadleaf tree",
+        "ja": "幅の広い葉を持つ樹木",
+        "my": "အရွက်ပြားကျယ်သော သစ်ပင်",
+        "th": "ไม้ใบกว้าง"
+      },
+      {
+        "word": "常緑樹",
+        "kana": "じょうりょくじゅ",
+        "romaji": "jōryokuju",
+        "id": "pohon hijau sepanjang tahun",
+        "en": "evergreen tree",
+        "ja": "一年を通して葉が茂っている樹木",
+        "my": "တစ်နှစ်ပတ်လုံး စိမ်းလန်းသော သစ်ပင်",
+        "th": "ไม้ไม่ผลัดใบ"
+      },
+      {
+        "word": "落葉樹",
+        "kana": "らくようじゅ",
+        "romaji": "rakuyōju",
+        "id": "pohon gugur daun",
+        "en": "deciduous tree",
+        "ja": "一定の季節に葉を落とす樹木",
+        "my": "သတ်မှတ်ရာသီတွင် အရွက်ကြွေသည့် သစ်ပင်",
+        "th": "ไม้ผลัดใบ"
+      },
+      {
+        "word": "林縁",
+        "kana": "りんえん",
+        "romaji": "rin'en",
+        "id": "tepi hutan",
+        "en": "forest edge",
+        "ja": "森林の外側との境界付近",
+        "my": "သစ်တော၏ အပြင်ဘက် နယ်နိမိတ်အနီး",
+        "th": "ชายป่า"
+      },
+      {
+        "word": "水源",
+        "kana": "すいげん",
+        "romaji": "suigen",
+        "id": "sumber air",
+        "en": "water source",
+        "ja": "水が供給されるもととなる場所",
+        "my": "ရေ ထွက်ရှိသည့် အရင်းအမြစ်နေရာ",
+        "th": "แหล่งน้ำ"
+      },
+      {
+        "word": "流域",
+        "kana": "りゅういき",
+        "romaji": "ryūiki",
+        "id": "daerah aliran sungai",
+        "en": "river basin",
+        "ja": "雨水などが同じ河川に集まる地域",
+        "my": "မိုးရေ စသည်တို့ မြစ်တစ်စင်းတည်းသို့ စုစည်းရာ ဒေသ",
+        "th": "ลุ่มน้ำ"
+      },
+      {
+        "word": "保安林",
+        "kana": "ほあんりん",
+        "romaji": "hoanrin",
+        "id": "hutan lindung yang ditetapkan",
+        "en": "designated protection forest",
+        "ja": "災害防止や水源確保などのため指定された森林",
+        "my": "ဘေးအန္တရာယ် ကာကွယ်ရန်နှင့် ရေအရင်းအမြစ် ထိန်းရန် သတ်မှတ်ထားသော သစ်တော",
+        "th": "ป่าคุ้มครองที่กำหนดไว้"
+      },
+      {
+        "word": "土質",
+        "kana": "どしつ",
+        "romaji": "doshitsu",
+        "id": "karakteristik tanah",
+        "en": "soil properties",
+        "ja": "土の性質や種類",
+        "my": "မြေဆီလွှာ၏ သဘောသဘာဝနှင့် အမျိုးအစား",
+        "th": "ลักษณะดิน"
+      },
+      {
+        "word": "排水",
+        "kana": "はいすい",
+        "romaji": "haisui",
+        "id": "pembuangan air",
+        "en": "drainage",
+        "ja": "不要な水を排出すること",
+        "my": "မလိုအပ်သော ရေကို ထုတ်ပစ်ခြင်း",
+        "th": "การระบายน้ำ"
+      },
+      {
+        "word": "植生",
+        "kana": "しょくせい",
+        "romaji": "shokusei",
+        "id": "vegetasi",
+        "en": "vegetation",
+        "ja": "ある場所に生育する植物の集まり",
+        "my": "နေရာတစ်ခုတွင် ပေါက်ရောက်သော အပင်အစုအဝေး",
+        "th": "พืชพรรณ"
+      },
+      {
+        "word": "林内照度",
+        "kana": "りんないしょうど",
+        "romaji": "rinnai shōdo",
+        "id": "tingkat pencahayaan dalam hutan",
+        "en": "forest interior illuminance",
+        "ja": "林内で測る明るさ",
+        "my": "သစ်တောအတွင်း တိုင်းတာသည့် အလင်းရောင်အဆင့်",
+        "th": "ระดับความสว่างในป่า"
+      },
+      {
+        "word": "樹皮",
+        "kana": "じゅひ",
+        "romaji": "juhi",
+        "id": "kulit pohon",
+        "en": "tree bark",
+        "ja": "樹木の幹や枝の外側を覆う部分",
+        "my": "သစ်ပင် ပင်စည်နှင့် အကိုင်း အပြင်ဘက် အခေါက်",
+        "th": "เปลือกไม้"
+      },
+      {
+        "word": "年輪",
+        "kana": "ねんりん",
+        "romaji": "nenrin",
+        "id": "lingkaran pertumbuhan tahunan",
+        "en": "annual growth ring",
+        "ja": "幹の断面などに見られる一年ごとの成長の跡",
+        "my": "သစ်ပင် ပင်စည် အပိုင်းဖြတ်မျက်နှာတွင် မြင်ရသည့် နှစ်စဉ်ကြီးထွားမှု အဝိုင်း",
+        "th": "วงปีไม้"
+      },
+      {
+        "word": "腐朽",
+        "kana": "ふきゅう",
+        "romaji": "fukyū",
+        "id": "pelapukan kayu oleh organisme",
+        "en": "wood decay",
+        "ja": "菌などにより木材が分解されること",
+        "my": "မှို စသည်တို့ကြောင့် သစ်သား ဆွေးမြည့်ခြင်း",
+        "th": "การผุของไม้"
+      },
+      {
+        "word": "森林火災",
+        "kana": "しんりんかさい",
+        "romaji": "shinrin kasai",
+        "id": "kebakaran hutan",
+        "en": "forest fire",
+        "ja": "森林で発生する火災",
+        "my": "သစ်တောတွင် ဖြစ်ပေါ်သည့် မီးလောင်မှု",
+        "th": "ไฟป่า"
+      },
+      {
+        "word": "防火帯",
+        "kana": "ぼうかたい",
+        "romaji": "bōkatai",
+        "id": "jalur pemisah kebakaran",
+        "en": "firebreak",
+        "ja": "火災の延焼を防ぐため設ける帯状の区域",
+        "my": "မီးကူးစက်မှု ကာကွယ်ရန် သတ်မှတ်ထားသော အကန့်ဧရိယာ",
+        "th": "แนวกันไฟ"
+      },
+      {
+        "word": "刃物",
+        "kana": "はもの",
+        "romaji": "hamono",
+        "id": "alat bermata tajam",
+        "en": "cutting tool",
+        "ja": "物を切るための刃のある道具",
+        "my": "ဖြတ်ရန် ဓားသွားပါသည့်ကိရိယာ",
+        "th": "เครื่องมือตัดที่มีคม"
+      },
+      {
+        "word": "目立て",
+        "kana": "めたて",
+        "romaji": "metate",
+        "id": "pengasahan gigi gergaji",
+        "en": "saw tooth sharpening",
+        "ja": "のこぎりなどの刃を整えて研ぐこと",
+        "my": "လွှသွားများကို ချိန်ညှိပြီး သွေးခြင်း",
+        "th": "การลับฟันเลื่อย"
+      },
+      {
+        "word": "ガイドバー",
+        "kana": "がいどばー",
+        "romaji": "gaidobā",
+        "id": "bilah pemandu gergaji rantai",
+        "en": "chainsaw guide bar",
+        "ja": "ソーチェーンを案内する板状の部品",
+        "my": "ချိန်းဆော သံကြိုးကို လမ်းညွှန်သည့် ပြားပုံ အစိတ်အပိုင်း",
+        "th": "บาร์นำโซ่เลื่อย"
+      },
+      {
+        "word": "ソーチェーン",
+        "kana": "そーちぇーん",
+        "romaji": "sōchēn",
+        "id": "rantai mata gergaji",
+        "en": "saw chain",
+        "ja": "チェーンソーで切断を行う刃付きチェーン",
+        "my": "ချိန်းဆောတွင် ဖြတ်တောက်ရန် သွားပါသည့် ကြိုး",
+        "th": "โซ่เลื่อย"
+      },
+      {
+        "word": "手袋",
+        "kana": "てぶくろ",
+        "romaji": "tebukuro",
+        "id": "sarung tangan",
+        "en": "gloves",
+        "ja": "手を保護するために着けるもの",
+        "my": "လက်ကို ကာကွယ်ရန် ဝတ်သည့် လက်အိတ်",
+        "th": "ถุงมือ"
+      },
+      {
+        "word": "安全靴",
+        "kana": "あんぜんぐつ",
+        "romaji": "anzengutsu",
+        "id": "sepatu keselamatan",
+        "en": "safety boots",
+        "ja": "足を落下物などから守る作業靴",
+        "my": "ခြေထောက်ကို ပစ္စည်းပြုတ်ကျမှု စသည်မှ ကာကွယ်သည့် ဖိနပ်",
+        "th": "รองเท้านิรภัย"
+      },
+      {
+        "word": "救急箱",
+        "kana": "きゅうきゅうばこ",
+        "romaji": "kyūkyūbako",
+        "id": "kotak P3K",
+        "en": "first aid kit",
+        "ja": "応急手当用品を入れる箱",
+        "my": "ရှေးဦးသူနာပြု ပစ္စည်းများ ထည့်သည့်ဘူး",
+        "th": "กล่องปฐมพยาบาล"
+      },
+      {
+        "word": "作業前点検",
+        "kana": "さぎょうまえてんけん",
+        "romaji": "sagyō mae tenken",
+        "id": "pemeriksaan sebelum bekerja",
+        "en": "pre-work inspection",
+        "ja": "作業を始める前に機材などを確認すること",
+        "my": "အလုပ်မစမီ စက်ကိရိယာများ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบก่อนเริ่มงาน"
+      }
+    ],
+    "titles": {
+      "id": "Habitat hutan, alat dan keselamatan kerja",
+      "en": "Forest habitat, tools and work safety",
+      "ja": "森林環境・工具・作業安全",
+      "my": "သစ်တော ပတ်ဝန်းကျင်၊ ကိရိယာများနှင့် အလုပ်ဘေးကင်းရေး",
+      "th": "สภาพแวดล้อมป่า เครื่องมือ และความปลอดภัย"
+    }
   }
 ]

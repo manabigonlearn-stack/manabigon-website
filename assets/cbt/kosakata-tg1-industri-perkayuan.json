@@ -784,5 +784,267 @@
       "my": "သစ်သားဂုဏ်သတ္တိ၊ ချို့ယွင်းချက်၊ ပြုပြင်ထုတ်လုပ်မှုနှင့် အရည်အသွေး",
       "th": "สมบัติไม้ ตำหนิ การแปรรูป และคุณภาพ"
     }
+  },
+  {
+    "title": "Bahan kayu, pengolahan, inspeksi dan lingkungan kerja",
+    "cards": [
+      {
+        "word": "小径木",
+        "kana": "しょうけいぼく",
+        "romaji": "shōkeiboku",
+        "id": "Kayu berdiameter kecil",
+        "en": "Small-diameter timber",
+        "ja": "直径が比較的小さい木材",
+        "my": "အချင်း အတော်လေး ငယ်သော သစ်သား",
+        "th": "ไม้ขนาดเส้นผ่านศูนย์กลางเล็ก"
+      },
+      {
+        "word": "木材加工",
+        "kana": "もくざいかこう",
+        "romaji": "mokuzai kakō",
+        "id": "Pengolahan kayu menjadi bahan atau produk",
+        "en": "Wood processing",
+        "ja": "木材を目的に応じた形や製品に加工すること",
+        "my": "သစ်သားကို လိုအပ်သည့် ပုံစံ သို့မဟုတ် ထုတ်ကုန်အဖြစ် ပြုပြင်ခြင်း",
+        "th": "การแปรรูปไม้ให้ได้รูปแบบหรือผลิตภัณฑ์ที่ต้องการ"
+      },
+      {
+        "word": "木片",
+        "kana": "もくへん",
+        "romaji": "mokuhen",
+        "id": "Potongan kecil kayu",
+        "en": "Wood fragment",
+        "ja": "木材の小さな破片",
+        "my": "သစ်သားအစိတ်အပိုင်း အငယ်စား",
+        "th": "ชิ้นไม้ขนาดเล็ก"
+      },
+      {
+        "word": "おがくず",
+        "kana": "おがくず",
+        "romaji": "ogakuzu",
+        "id": "Serbuk gergaji",
+        "en": "Sawdust",
+        "ja": "木をのこぎりで切るときに出る細かいくず",
+        "my": "သစ်သားလွှဖြတ်ရာမှ ထွက်သော သစ်မှုန့်",
+        "th": "ขี้เลื่อย"
+      },
+      {
+        "word": "背板",
+        "kana": "せいた",
+        "romaji": "seita",
+        "id": "Papan luar hasil penggergajian pertama",
+        "en": "Outer slab from sawing",
+        "ja": "丸太の外側を切り出した板",
+        "my": "သစ်တုံး၏ အပြင်ဘက်မှ ဖြတ်ထုတ်ထားသော သစ်ပြား",
+        "th": "แผ่นไม้ส่วนโค้งด้านนอกที่เลื่อยออก"
+      },
+      {
+        "word": "厚さ",
+        "kana": "あつさ",
+        "romaji": "atsusa",
+        "id": "Ketebalan bahan",
+        "en": "Thickness",
+        "ja": "板などの表と裏の間の寸法",
+        "my": "သစ်ပြား၏ ရှေ့နှင့် နောက်ကြား အထူ",
+        "th": "ความหนา"
+      },
+      {
+        "word": "幅",
+        "kana": "はば",
+        "romaji": "haba",
+        "id": "Lebar bahan",
+        "en": "Width",
+        "ja": "材料の横方向の長さ",
+        "my": "ပစ္စည်း၏ အနံ",
+        "th": "ความกว้าง"
+      },
+      {
+        "word": "長さ",
+        "kana": "ながさ",
+        "romaji": "nagasa",
+        "id": "Panjang bahan",
+        "en": "Length",
+        "ja": "材料の端から端までの寸法",
+        "my": "ပစ္စည်း၏ အစွန်းတစ်ဖက်မှ အခြားဖက်အထိ အလျား",
+        "th": "ความยาว"
+      },
+      {
+        "word": "切断面",
+        "kana": "せつだんめん",
+        "romaji": "setsudanmen",
+        "id": "Permukaan hasil pemotongan",
+        "en": "Cut surface",
+        "ja": "材料を切断したところにできる面",
+        "my": "ပစ္စည်း ဖြတ်ပြီး ပေါ်လာသော မျက်နှာပြင်",
+        "th": "ผิวหน้าที่เกิดจากการตัด"
+      },
+      {
+        "word": "表面仕上げ",
+        "kana": "ひょうめんしあげ",
+        "romaji": "hyōmen shiage",
+        "id": "Penyelesaian akhir permukaan",
+        "en": "Surface finishing",
+        "ja": "木材の表面を整えて仕上げること",
+        "my": "သစ်သားမျက်နှာပြင်ကို ချောမွေ့အောင် အချောသတ်ခြင်း",
+        "th": "การตกแต่งผิวไม้ขั้นสุดท้าย"
+      },
+      {
+        "word": "ほぞ",
+        "kana": "ほぞ",
+        "romaji": "hozo",
+        "id": "Purus sambungan kayu",
+        "en": "Tenon",
+        "ja": "木材の接合部で相手の穴に入る突起",
+        "my": "သစ်သားဆက်ရာတွင် အခြားအပိုင်းအပေါက်ထဲ ဝင်သော အဖုအစိတ်အပိုင်း",
+        "th": "เดือยไม้"
+      },
+      {
+        "word": "ほぞ穴",
+        "kana": "ほぞあな",
+        "romaji": "hozoana",
+        "id": "Lubang sambungan purus",
+        "en": "Mortise",
+        "ja": "ほぞを差し込むための穴",
+        "my": "ဆက်သွယ်မှုအဖုကို ထည့်ရန် အပေါက်",
+        "th": "รูรับเดือย"
+      },
+      {
+        "word": "接合",
+        "kana": "せつごう",
+        "romaji": "setsugō",
+        "id": "Penyambungan bagian kayu",
+        "en": "Joining",
+        "ja": "二つ以上の木材をつなぎ合わせること",
+        "my": "သစ်သား နှစ်ပိုင်း သို့မဟုတ် ထို့ထက်ပို၍ ဆက်ခြင်း",
+        "th": "การต่อชิ้นไม้"
+      },
+      {
+        "word": "接着不良",
+        "kana": "せっちゃくふりょう",
+        "romaji": "setchaku furyō",
+        "id": "Cacat perekatan",
+        "en": "Bonding defect",
+        "ja": "材料同士が十分に接着していない状態",
+        "my": "ပစ္စည်းများ လုံလောက်စွာ မကပ်သော အခြေအနေ",
+        "th": "ข้อบกพร่องของการยึดติด"
+      },
+      {
+        "word": "はく離",
+        "kana": "はくり",
+        "romaji": "hakuri",
+        "id": "Pengelupasan lapisan bahan",
+        "en": "Delamination",
+        "ja": "接着された層などがはがれること",
+        "my": "ကပ်ထားသော အလွှာများ ကွာထွက်ခြင်း",
+        "th": "การแยกชั้นหรือหลุดลอก"
+      },
+      {
+        "word": "木材等級",
+        "kana": "もくざいとうきゅう",
+        "romaji": "mokuzai tōkyū",
+        "id": "Kelas mutu kayu",
+        "en": "Wood quality grade",
+        "ja": "木材の品質を区分した等級",
+        "my": "သစ်သားအရည်အသွေးကို ခွဲခြားထားသော အဆင့်",
+        "th": "ชั้นคุณภาพไม้"
+      },
+      {
+        "word": "目視検査",
+        "kana": "もくしけんさ",
+        "romaji": "mokushi kensa",
+        "id": "Pemeriksaan visual",
+        "en": "Visual inspection",
+        "ja": "目で見て製品の状態を確認すること",
+        "my": "မျက်စိဖြင့် ထုတ်ကုန်အခြေအနေ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบด้วยสายตา"
+      },
+      {
+        "word": "測定器",
+        "kana": "そくていき",
+        "romaji": "sokuteiki",
+        "id": "Alat ukur",
+        "en": "Measuring instrument",
+        "ja": "寸法や状態を測定する機器",
+        "my": "အတိုင်းအတာနှင့် အခြေအနေကို တိုင်းတာသည့် ကိရိယာ",
+        "th": "เครื่องมือวัด"
+      },
+      {
+        "word": "検査記録",
+        "kana": "けんさきろく",
+        "romaji": "kensa kiroku",
+        "id": "Catatan hasil pemeriksaan",
+        "en": "Inspection record",
+        "ja": "検査の結果を記録したもの",
+        "my": "စစ်ဆေးမှုရလဒ် မှတ်တမ်း",
+        "th": "บันทึกผลการตรวจสอบ"
+      },
+      {
+        "word": "出荷",
+        "kana": "しゅっか",
+        "romaji": "shukka",
+        "id": "Pengiriman produk",
+        "en": "Shipment",
+        "ja": "製品を工場などから送り出すこと",
+        "my": "ထုတ်ကုန်ကို စက်ရုံစသည်မှ ပို့ဆောင်ခြင်း",
+        "th": "การจัดส่งผลิตภัณฑ์"
+      },
+      {
+        "word": "結束",
+        "kana": "けっそく",
+        "romaji": "kessoku",
+        "id": "Pengikatan bahan menjadi satu ikatan",
+        "en": "Bundling",
+        "ja": "木材などをまとめて縛ること",
+        "my": "သစ်သားစသည်တို့ကို စု၍ ချည်နှောင်ခြင်း",
+        "th": "การมัดรวมวัสดุ"
+      },
+      {
+        "word": "保護眼鏡",
+        "kana": "ほごめがね",
+        "romaji": "hogo megane",
+        "id": "Kacamata pelindung",
+        "en": "Safety glasses",
+        "ja": "目を飛散物などから守る眼鏡",
+        "my": "မျက်စိကို လွင့်ပျံသောပစ္စည်းများမှ ကာကွယ်သည့် မျက်မှန်",
+        "th": "แว่นตานิรภัย"
+      },
+      {
+        "word": "騒音",
+        "kana": "そうおん",
+        "romaji": "sōon",
+        "id": "Kebisingan",
+        "en": "Noise",
+        "ja": "作業環境などで生じる大きな音や不快な音",
+        "my": "လုပ်ငန်းခွင်တွင် ဖြစ်ပေါ်သော ဆူညံသံ",
+        "th": "เสียงดังรบกวน"
+      },
+      {
+        "word": "清掃",
+        "kana": "せいそう",
+        "romaji": "seisō",
+        "id": "Pembersihan area kerja",
+        "en": "Cleaning",
+        "ja": "作業場所などの汚れやくずを取り除くこと",
+        "my": "လုပ်ငန်းခွင်ရှိ အမှိုက်နှင့် အညစ်အကြေးကို ရှင်းလင်းခြင်း",
+        "th": "การทำความสะอาด"
+      },
+      {
+        "word": "火気厳禁",
+        "kana": "かきげんきん",
+        "romaji": "kaki genkin",
+        "id": "Dilarang keras menggunakan api",
+        "en": "Strictly no open flames",
+        "ja": "火を使うことを厳しく禁止する表示",
+        "my": "မီးအသုံးပြုခြင်းကို အတိအကျ တားမြစ်သည့် အမှတ်အသား",
+        "th": "ห้ามใช้เปลวไฟโดยเด็ดขาด"
+      }
+    ],
+    "titles": {
+      "id": "Bahan kayu, pengolahan, inspeksi dan lingkungan kerja",
+      "en": "Wood materials, processing, inspection and workplace",
+      "ja": "木材・加工・検査・作業環境",
+      "my": "သစ်သားကုန်ကြမ်း၊ ပြုပြင်ထုတ်လုပ်ခြင်း၊ စစ်ဆေးခြင်းနှင့် လုပ်ငန်းခွင်",
+      "th": "วัสดุไม้ การแปรรูป การตรวจสอบ และสภาพแวดล้อมการทำงาน"
+    }
   }
 ]

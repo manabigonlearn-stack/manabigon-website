@@ -784,5 +784,267 @@
       "my": "ကုန်ကြမ်း၊ စက်ဖြင့်ပြုပြင်မှု၊ အစိတ်အပိုင်းနှင့် စစ်ဆေးခြင်း",
       "th": "วัสดุ การขึ้นรูปด้วยเครื่องจักร ชิ้นส่วน และการตรวจสอบ"
     }
+  },
+  {
+    "title": "Kendali proses dan teknik manufaktur",
+    "cards": [
+      {
+        "word": "フライス盤",
+        "kana": "ふらいすばん",
+        "romaji": "furaisuban",
+        "id": "Mesin frais",
+        "en": "Milling machine",
+        "ja": "回転する刃物で工作物を削る機械",
+        "my": "လည်ပတ်နေသော ဖြတ်တောက်ကိရိယာဖြင့် ပစ္စည်းမျက်နှာပြင် ဖြတ်စက်",
+        "th": "เครื่องกัด"
+      },
+      {
+        "word": "送り速度",
+        "kana": "おくりそくど",
+        "romaji": "okuri sokudo",
+        "id": "Kecepatan pemakanan pahat",
+        "en": "Feed rate",
+        "ja": "工具と工作物の相対的な送りの速さ",
+        "my": "ကိရိယာနှင့် အလုပ်အပိုင်း ရွေ့လျားနှုန်း",
+        "th": "อัตราป้อนตัด"
+      },
+      {
+        "word": "回転数",
+        "kana": "かいてんすう",
+        "romaji": "kaitensū",
+        "id": "Jumlah putaran per satuan waktu",
+        "en": "Rotational speed",
+        "ja": "一定時間あたりの回転の回数",
+        "my": "သတ်မှတ်အချိန်အတွင်း လည်ပတ်သည့်အကြိမ်ရေ",
+        "th": "ความเร็วรอบ"
+      },
+      {
+        "word": "切削油",
+        "kana": "せっさくゆ",
+        "romaji": "sessakuyu",
+        "id": "Cairan pemotong",
+        "en": "Cutting oil",
+        "ja": "切削時の摩擦や熱を減らす油",
+        "my": "ဖြတ်တောက်စဉ် ပွတ်တိုက်မှုနှင့် အပူ လျော့စေသောဆီ",
+        "th": "น้ำมันตัดกลึง"
+      },
+      {
+        "word": "主軸",
+        "kana": "しゅじく",
+        "romaji": "shujiku",
+        "id": "Spindel utama",
+        "en": "Machine spindle",
+        "ja": "工具や工作物などを回転させる主要な軸",
+        "my": "ကိရိယာ သို့မဟုတ် အလုပ်အပိုင်းကို လည်ပတ်စေသည့် အဓိကဝင်ရိုး",
+        "th": "แกนหมุนหลัก"
+      },
+      {
+        "word": "タップ",
+        "kana": "たっぷ",
+        "romaji": "tappu",
+        "id": "Pahat pembuat ulir dalam",
+        "en": "Thread-cutting tap",
+        "ja": "穴の内側にねじを作る工具",
+        "my": "အပေါက်အတွင်း ဝက်အူရစ်ဖော်သည့်ကိရိယာ",
+        "th": "ดอกต๊าปเกลียวใน"
+      },
+      {
+        "word": "溝",
+        "kana": "みぞ",
+        "romaji": "mizo",
+        "id": "Alur",
+        "en": "Groove",
+        "ja": "表面に細長くくぼんだ部分",
+        "my": "မျက်နှာပြင်ပေါ် ရှည်လျားကျဉ်းမြောင်းသော အချိုင့်",
+        "th": "ร่อง"
+      },
+      {
+        "word": "寸法誤差",
+        "kana": "すんぽうごさ",
+        "romaji": "sunpō gosa",
+        "id": "Penyimpangan ukuran",
+        "en": "Dimensional error",
+        "ja": "測定値と基準寸法との差",
+        "my": "တိုင်းတာရရှိသည့် အရွယ်အစားနှင့် သတ်မှတ်တန်ဖိုး ကွာခြားမှု",
+        "th": "ความคลาดเคลื่อนของขนาด"
+      },
+      {
+        "word": "ひずみ",
+        "kana": "ひずみ",
+        "romaji": "hizumi",
+        "id": "Regangan atau distorsi",
+        "en": "Strain or distortion",
+        "ja": "力や熱により寸法や形状が変化すること",
+        "my": "အား သို့မဟုတ် အပူကြောင့် အရွယ်အစား သို့မဟုတ် ပုံသဏ္ဍာန်ပြောင်းလဲမှု",
+        "th": "ความเครียดหรือการบิดเบี้ยว"
+      },
+      {
+        "word": "硬さ",
+        "kana": "かたさ",
+        "romaji": "katasa",
+        "id": "Kekerasan bahan",
+        "en": "Material hardness",
+        "ja": "変形や傷が生じにくい程度",
+        "my": "ပုံသဏ္ဍာန်ပြောင်းလဲမှုနှင့် ခြစ်ရာခံနိုင်ရည်အတိုင်းအတာ",
+        "th": "ความแข็งของวัสดุ"
+      },
+      {
+        "word": "焼入れ",
+        "kana": "やきいれ",
+        "romaji": "yakiire",
+        "id": "Pengerasan dengan pendinginan cepat",
+        "en": "Quench hardening",
+        "ja": "金属を加熱して急冷し硬くする処理",
+        "my": "သတ္တုကို အပူပေးပြီး ချက်ချင်းအအေးခံ၍ မာကျောစေခြင်း",
+        "th": "การชุบแข็งด้วยการทำให้เย็นเร็ว"
+      },
+      {
+        "word": "焼戻し",
+        "kana": "やきもどし",
+        "romaji": "yakimodoshi",
+        "id": "Tempering setelah pengerasan",
+        "en": "Tempering",
+        "ja": "焼入れ後に再加熱して性質を調整する処理",
+        "my": "မာကျောစေပြီးနောက် ထပ်အပူပေး၍ ဂုဏ်သတ္တိညှိခြင်း",
+        "th": "การอบคืนไฟ"
+      },
+      {
+        "word": "射出成形",
+        "kana": "しゃしゅつせいけい",
+        "romaji": "shashutsu seikei",
+        "id": "Pencetakan injeksi",
+        "en": "Injection molding",
+        "ja": "溶かした材料を型内に注入して成形する方法",
+        "my": "အရည်ပျော်ပစ္စည်းကို ပုံစံခွက်အတွင်း ထိုးသွင်းပုံဖော်ခြင်း",
+        "th": "การฉีดขึ้นรูป"
+      },
+      {
+        "word": "離型",
+        "kana": "りけい",
+        "romaji": "rikei",
+        "id": "Pelepasan produk dari cetakan",
+        "en": "Demolding",
+        "ja": "成形品を金型から取り外すこと",
+        "my": "ပုံဖော်ပြီးပစ္စည်းကို ပုံစံခွက်မှ ထုတ်ယူခြင်း",
+        "th": "การถอดชิ้นงานออกจากแม่พิมพ์"
+      },
+      {
+        "word": "バリ取り",
+        "kana": "ばりとり",
+        "romaji": "baritori",
+        "id": "Pembersihan geram tajam",
+        "en": "Deburring",
+        "ja": "加工後に残る余分な突起を取り除く作業",
+        "my": "ဖြတ်တောက်ပြီးနောက် ကျန်သော အစွန်းစူးများ ဖယ်ရှားခြင်း",
+        "th": "การลบครีบ"
+      },
+      {
+        "word": "溶接ビード",
+        "kana": "ようせつびーど",
+        "romaji": "yōsetsu bīdo",
+        "id": "Jalur logam hasil las",
+        "en": "Weld bead",
+        "ja": "溶接によってできる盛り上がった金属の筋",
+        "my": "ဂဟေဆက်ပြီး ဖြစ်လာသော သတ္တုအမြောင်း",
+        "th": "แนวเชื่อม"
+      },
+      {
+        "word": "基板",
+        "kana": "きばん",
+        "romaji": "kiban",
+        "id": "Papan rangkaian",
+        "en": "Circuit board substrate",
+        "ja": "電子部品などを載せる板",
+        "my": "အီလက်ထရွန်းနစ်အစိတ်အပိုင်းများ တပ်ဆင်သောပြား",
+        "th": "แผ่นวงจร"
+      },
+      {
+        "word": "はんだごて",
+        "kana": "はんだごて",
+        "romaji": "handagote",
+        "id": "Solder listrik",
+        "en": "Soldering iron",
+        "ja": "はんだを溶かすための加熱工具",
+        "my": "ခဲဆော်ရန် အသုံးပြုသော အပူပေးကိရိယာ",
+        "th": "หัวแร้งบัดกรี"
+      },
+      {
+        "word": "静電気",
+        "kana": "せいでんき",
+        "romaji": "seidenki",
+        "id": "Listrik statis",
+        "en": "Static electricity",
+        "ja": "物体にたまった電荷",
+        "my": "ပစ္စည်းပေါ်တွင် စုပုံနေသော လျှပ်စစ်ဓာတ်",
+        "th": "ไฟฟ้าสถิต"
+      },
+      {
+        "word": "絶縁抵抗",
+        "kana": "ぜつえんていこう",
+        "romaji": "zetsuen teikō",
+        "id": "Resistansi isolasi",
+        "en": "Insulation resistance",
+        "ja": "絶縁部分が電流を通しにくくする度合い",
+        "my": "လျှပ်စစ်စီးဆင်းမှုကို ကာကွယ်သော အကာအကွယ်၏ ခုခံအား",
+        "th": "ความต้านทานฉนวน"
+      },
+      {
+        "word": "品質管理",
+        "kana": "ひんしつかんり",
+        "romaji": "hinshitsu kanri",
+        "id": "Pengendalian mutu",
+        "en": "Quality control",
+        "ja": "製品の品質を基準に合わせて管理すること",
+        "my": "ထုတ်ကုန် အရည်အသွေးကို စံနှုန်းအတိုင်း ထိန်းချုပ်ခြင်း",
+        "th": "การควบคุมคุณภาพ"
+      },
+      {
+        "word": "抜取検査",
+        "kana": "ぬきとりけんさ",
+        "romaji": "nukitori kensa",
+        "id": "Pemeriksaan sampel",
+        "en": "Sampling inspection",
+        "ja": "一部の製品を取り出して検査すること",
+        "my": "ထုတ်ကုန်အချို့ကို နမူနာယူ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบแบบสุ่มตัวอย่าง"
+      },
+      {
+        "word": "全数検査",
+        "kana": "ぜんすうけんさ",
+        "romaji": "zensū kensa",
+        "id": "Pemeriksaan seluruh unit",
+        "en": "100% inspection",
+        "ja": "すべての対象品を一つずつ検査すること",
+        "my": "ထုတ်ကုန်အားလုံး တစ်ခုချင်းစီ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบทุกชิ้น"
+      },
+      {
+        "word": "段取り",
+        "kana": "だんどり",
+        "romaji": "dandori",
+        "id": "Persiapan dan pengaturan kerja",
+        "en": "Setup and preparation",
+        "ja": "作業の前に必要な準備を整えること",
+        "my": "အလုပ်မစမီ လိုအပ်သည့် ပြင်ဆင်မှုများ ဆောင်ရွက်ခြင်း",
+        "th": "การเตรียมและจัดตั้งงาน"
+      },
+      {
+        "word": "安全カバー",
+        "kana": "あんぜんかばー",
+        "romaji": "anzen kabā",
+        "id": "Penutup pelindung mesin",
+        "en": "Machine safety cover",
+        "ja": "機械の危険な部分に触れないようにする覆い",
+        "my": "စက်၏အန္တရာယ်ရှိသော အစိတ်အပိုင်းကို မထိမိစေရန် ဖုံးအုပ်ပစ္စည်း",
+        "th": "ฝาครอบนิรภัย"
+      }
+    ],
+    "titles": {
+      "id": "Kendali proses dan teknik manufaktur",
+      "en": "Process control and manufacturing techniques",
+      "ja": "工程管理と製造技術",
+      "my": "လုပ်ငန်းစဉ်ထိန်းချုပ်မှုနှင့် ထုတ်လုပ်ရေးနည်းပညာ",
+      "th": "การควบคุมกระบวนการและเทคนิคการผลิต"
+    }
   }
 ]

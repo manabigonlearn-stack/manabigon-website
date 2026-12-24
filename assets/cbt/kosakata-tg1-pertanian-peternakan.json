@@ -784,5 +784,267 @@
       "my": "သီးနှံကြီးထွားမှု၊ ထွက်နှုန်းနှင့် တိရစ္ဆာန်မျိုးပွားမှု",
       "th": "การเติบโตของพืช ผลผลิต และการสืบพันธุ์สัตว์"
     }
+  },
+  {
+    "title": "Pemeliharaan tanaman, ternak dan peralatan",
+    "cards": [
+      {
+        "word": "元肥",
+        "kana": "もとごえ",
+        "romaji": "motogoe",
+        "id": "Pupuk dasar",
+        "en": "Basal fertilizer",
+        "ja": "播種や定植の前などに施す肥料",
+        "my": "မျိုးစေ့ချ သို့မဟုတ် အပင်မစိုက်မီ ထည့်သည့် မြေဩဇာ",
+        "th": "ปุ๋ยรองพื้น"
+      },
+      {
+        "word": "有機物",
+        "kana": "ゆうきぶつ",
+        "romaji": "yūkibutsu",
+        "id": "Bahan organik",
+        "en": "Organic matter",
+        "ja": "動植物に由来する物質など",
+        "my": "အပင်နှင့် တိရစ္ဆာန်မှ ရသော အော်ဂဲနစ်ပစ္စည်း",
+        "th": "อินทรียวัตถุ"
+      },
+      {
+        "word": "土寄せ",
+        "kana": "つちよせ",
+        "romaji": "tsuchiyose",
+        "id": "Pembumbunan tanah",
+        "en": "Hilling",
+        "ja": "株元に土を寄せる作業",
+        "my": "အပင်ခြေတွင် မြေဖို့ပေးခြင်း",
+        "th": "การพูนดินโคนต้น"
+      },
+      {
+        "word": "摘心",
+        "kana": "てきしん",
+        "romaji": "tekishin",
+        "id": "Pemangkasan pucuk tumbuh",
+        "en": "Pinching growing tips",
+        "ja": "茎の先端の芽を摘み取ること",
+        "my": "အပင်အညွန့်ထိပ် ဖြတ်ဖယ်ခြင်း",
+        "th": "การเด็ดยอด"
+      },
+      {
+        "word": "摘葉",
+        "kana": "てきよう",
+        "romaji": "tekiyō",
+        "id": "Pembuangan daun tertentu",
+        "en": "Leaf removal",
+        "ja": "不要な葉を取り除くこと",
+        "my": "မလိုအပ်သော အရွက် ဖယ်ရှားခြင်း",
+        "th": "การตัดใบที่ไม่ต้องการ"
+      },
+      {
+        "word": "芽かき",
+        "kana": "めかき",
+        "romaji": "mekaki",
+        "id": "Membuang tunas yang tidak diperlukan",
+        "en": "Shoot removal",
+        "ja": "不要な芽を取り除くこと",
+        "my": "မလိုအပ်သော အညွန့် ဖယ်ရှားခြင်း",
+        "th": "การเด็ดหน่อที่ไม่ต้องการ"
+      },
+      {
+        "word": "防虫ネット",
+        "kana": "ぼうちゅうねっと",
+        "romaji": "bōchū netto",
+        "id": "Jaring pencegah serangga",
+        "en": "Insect netting",
+        "ja": "害虫の侵入を防ぐ網",
+        "my": "ပိုးမွှားဝင်ရောက်မှု ကာကွယ်သည့်ပိုက်ကွန်",
+        "th": "ตาข่ายกันแมลง"
+      },
+      {
+        "word": "マルチング",
+        "kana": "まるちんぐ",
+        "romaji": "maruchingu",
+        "id": "Penutupan permukaan tanah dengan mulsa",
+        "en": "Mulching",
+        "ja": "地表を資材で覆うこと",
+        "my": "မြေမျက်နှာပြင်ကို အဖုံးပစ္စည်းဖြင့် ဖုံးခြင်း",
+        "th": "การคลุมดิน"
+      },
+      {
+        "word": "農薬",
+        "kana": "のうやく",
+        "romaji": "nōyaku",
+        "id": "Pestisida pertanian",
+        "en": "Agricultural pesticide",
+        "ja": "作物を病害虫などから守るための薬剤など",
+        "my": "စိုက်ပျိုးသီးနှံကို ရောဂါနှင့် ပိုးမွှားမှ ကာကွယ်သည့်ဆေး",
+        "th": "สารป้องกันกำจัดศัตรูพืช"
+      },
+      {
+        "word": "散布",
+        "kana": "さんぷ",
+        "romaji": "sanpu",
+        "id": "Penyemprotan atau penyebaran bahan",
+        "en": "Spraying or spreading",
+        "ja": "薬剤などを広くまくこと",
+        "my": "ဆေးရည် သို့မဟုတ် ပစ္စည်း ဖြန့်ကြဲခြင်း",
+        "th": "การฉีดพ่นหรือหว่านสาร"
+      },
+      {
+        "word": "噴霧器",
+        "kana": "ふんむき",
+        "romaji": "funmuki",
+        "id": "Alat semprot",
+        "en": "Sprayer",
+        "ja": "液体を細かな霧にして噴き出す器具",
+        "my": "အရည်ကို အမှုန်အမွှားအဖြစ် ပက်ဖျန်းသည့်ကိရိယာ",
+        "th": "เครื่องพ่นสาร"
+      },
+      {
+        "word": "耕うん機",
+        "kana": "こううんき",
+        "romaji": "kōunki",
+        "id": "Mesin pengolah tanah",
+        "en": "Cultivator",
+        "ja": "土を耕すための機械",
+        "my": "မြေထွန်စက်",
+        "th": "เครื่องพรวนดิน"
+      },
+      {
+        "word": "収穫かご",
+        "kana": "しゅうかくかご",
+        "romaji": "shūkaku kago",
+        "id": "Keranjang panen",
+        "en": "Harvest basket",
+        "ja": "収穫した作物を入れるかご",
+        "my": "ရိတ်သိမ်းပြီးသီးနှံထည့်သည့်ခြင်းတောင်း",
+        "th": "ตะกร้าเก็บเกี่ยว"
+      },
+      {
+        "word": "予冷",
+        "kana": "よれい",
+        "romaji": "yorei",
+        "id": "Pendinginan awal hasil panen",
+        "en": "Precooling",
+        "ja": "収穫物を出荷や貯蔵の前に冷やすこと",
+        "my": "ရိတ်သိမ်းပြီးသီးနှံကို မပို့ဆောင်မီ သို့မဟုတ် မသိုလှောင်မီ အအေးပေးခြင်း",
+        "th": "การลดอุณหภูมิผลผลิตก่อนขนส่งหรือเก็บรักษา"
+      },
+      {
+        "word": "飼槽",
+        "kana": "しそう",
+        "romaji": "shisō",
+        "id": "Palung pakan",
+        "en": "Feed trough",
+        "ja": "家畜に飼料を与える容器",
+        "my": "တိရစ္ဆာန်အစာထည့်ခွက်",
+        "th": "รางอาหารสัตว์"
+      },
+      {
+        "word": "給水器",
+        "kana": "きゅうすいき",
+        "romaji": "kyūsuiki",
+        "id": "Alat pemberi air minum ternak",
+        "en": "Livestock waterer",
+        "ja": "家畜に飲み水を供給する器具",
+        "my": "မွေးမြူရေးတိရစ္ဆာန် သောက်ရေပေးစက်",
+        "th": "อุปกรณ์ให้น้ำสัตว์"
+      },
+      {
+        "word": "哺乳瓶",
+        "kana": "ほにゅうびん",
+        "romaji": "honyūbin",
+        "id": "Botol susu",
+        "en": "Feeding bottle",
+        "ja": "幼い家畜などに乳を飲ませる瓶",
+        "my": "တိရစ္ဆာန်သားပေါက်များကို နို့တိုက်သည့်ဘူး",
+        "th": "ขวดนมสำหรับลูกสัตว์"
+      },
+      {
+        "word": "乳頭",
+        "kana": "にゅうとう",
+        "romaji": "nyūtō",
+        "id": "Puting susu ternak",
+        "en": "Teat",
+        "ja": "乳房から乳が出る部分",
+        "my": "နို့အုံမှ နို့ထွက်သည့် နို့သီးခေါင်း",
+        "th": "หัวนมสัตว์"
+      },
+      {
+        "word": "乳房炎",
+        "kana": "にゅうぼうえん",
+        "romaji": "nyūbōen",
+        "id": "Mastitis atau radang ambing",
+        "en": "Mastitis",
+        "ja": "乳房に炎症が起こる病気",
+        "my": "နို့အုံရောင်ရမ်းရောဂါ",
+        "th": "โรคเต้านมอักเสบ"
+      },
+      {
+        "word": "跛行",
+        "kana": "はこう",
+        "romaji": "hakō",
+        "id": "Kepincangan",
+        "en": "Lameness",
+        "ja": "脚の異常などで正常に歩けない状態",
+        "my": "ခြေထောက်ချို့ယွင်း၍ ပုံမှန်မလျှောက်နိုင်ခြင်း",
+        "th": "ภาวะเดินกะเผลก"
+      },
+      {
+        "word": "体温測定",
+        "kana": "たいおんそくてい",
+        "romaji": "taion sokutei",
+        "id": "Pengukuran suhu tubuh",
+        "en": "Body temperature measurement",
+        "ja": "家畜の体温を測ること",
+        "my": "တိရစ္ဆာန် ကိုယ်အပူချိန် တိုင်းတာခြင်း",
+        "th": "การวัดอุณหภูมิร่างกายสัตว์"
+      },
+      {
+        "word": "隔離",
+        "kana": "かくり",
+        "romaji": "kakuri",
+        "id": "Pemisahan atau isolasi ternak",
+        "en": "Animal isolation",
+        "ja": "病気の疑いなどがある家畜を他から分けること",
+        "my": "ရောဂါသံသယရှိ တိရစ္ဆာန်ကို သီးခြားခွဲထားခြင်း",
+        "th": "การแยกสัตว์ออกจากฝูง"
+      },
+      {
+        "word": "踏込消毒槽",
+        "kana": "ふみこみしょうどくそう",
+        "romaji": "fumikomi shōdokusō",
+        "id": "Bak disinfeksi alas kaki",
+        "en": "Footbath disinfection tank",
+        "ja": "靴底を消毒するために踏み入れる槽",
+        "my": "ဖိနပ်အောက်ခံ ပိုးသတ်ဆေးရည်နင်းကန်",
+        "th": "อ่างน้ำยาฆ่าเชื้อสำหรับจุ่มรองเท้า"
+      },
+      {
+        "word": "飼料保管庫",
+        "kana": "しりょうほかんこ",
+        "romaji": "shiryō hokanko",
+        "id": "Gudang penyimpanan pakan",
+        "en": "Feed storage facility",
+        "ja": "家畜の飼料を保管する場所",
+        "my": "တိရစ္ဆာန်အစာ သိုလှောင်ရာနေရာ",
+        "th": "สถานที่เก็บอาหารสัตว์"
+      },
+      {
+        "word": "柵",
+        "kana": "さく",
+        "romaji": "saku",
+        "id": "Pagar pembatas",
+        "en": "Fence",
+        "ja": "家畜などの移動範囲を区切る囲い",
+        "my": "တိရစ္ဆာန် သွားလာရာနယ်နိမိတ် ကာရံထားသောခြံ",
+        "th": "รั้วกั้น"
+      }
+    ],
+    "titles": {
+      "id": "Pemeliharaan tanaman, ternak dan peralatan",
+      "en": "Crop and livestock care and equipment",
+      "ja": "作物・家畜の管理と機材",
+      "my": "သီးနှံနှင့် မွေးမြူရေးတိရစ္ဆာန် ပြုစုမှု၊ စက်ကိရိယာ",
+      "th": "การดูแลพืชและปศุสัตว์ และอุปกรณ์"
+    }
   }
 ]

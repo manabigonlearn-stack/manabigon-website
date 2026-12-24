@@ -784,5 +784,267 @@
       "my": "ခရီးသည်ဝန်ဆောင်မှု၊ မြေပြင်အထောက်အပံ့နှင့် လေယာဉ်ပြုပြင်ထိန်းသိမ်းမှု",
       "th": "บริการผู้โดยสาร งานภาคพื้น และการซ่อมบำรุงอากาศยาน"
     }
+  },
+  {
+    "title": "Penanganan bagasi dan pemeriksaan komponen",
+    "cards": [
+      {
+        "word": "荷崩れ",
+        "kana": "にくずれ",
+        "romaji": "nikuzure",
+        "id": "muatan bergeser atau runtuh",
+        "en": "load shifting or collapse",
+        "ja": "積んだ荷物が崩れること",
+        "my": "တင်ထားသော ကုန်ပစ္စည်းများ ပြိုလဲခြင်း",
+        "th": "การล้มพังของสิ่งของที่บรรทุก"
+      },
+      {
+        "word": "積付け",
+        "kana": "つみつけ",
+        "romaji": "tsumitsuke",
+        "id": "penataan muatan",
+        "en": "cargo stowage",
+        "ja": "貨物を適切な位置に積むこと",
+        "my": "ကုန်ပစ္စည်းများကို သင့်တော်သည့်နေရာတွင် စီတင်ခြင်း",
+        "th": "การจัดวางสินค้า"
+      },
+      {
+        "word": "荷締め",
+        "kana": "にじめ",
+        "romaji": "nijime",
+        "id": "pengikatan muatan",
+        "en": "load securing",
+        "ja": "荷物が動かないよう固定すること",
+        "my": "ကုန်ပစ္စည်း မရွေ့အောင် ချည်နှောင်ခြင်း",
+        "th": "การรัดยึดสินค้า"
+      },
+      {
+        "word": "積荷目録",
+        "kana": "つみにもくろく",
+        "romaji": "tsumini mokuroku",
+        "id": "manifest kargo",
+        "en": "cargo manifest",
+        "ja": "積荷の内容を記載した一覧",
+        "my": "တင်ဆောင်သည့် ကုန်စည်စာရင်း",
+        "th": "บัญชีรายการสินค้าที่บรรทุก"
+      },
+      {
+        "word": "危険物",
+        "kana": "きけんぶつ",
+        "romaji": "kikenbutsu",
+        "id": "barang berbahaya",
+        "en": "dangerous goods",
+        "ja": "危険性のある物品",
+        "my": "အန္တရာယ်ရှိသော ပစ္စည်း",
+        "th": "วัตถุอันตราย"
+      },
+      {
+        "word": "貨物上屋",
+        "kana": "かもつうわや",
+        "romaji": "kamotsu uwaya",
+        "id": "gudang penanganan kargo",
+        "en": "cargo terminal warehouse",
+        "ja": "航空貨物を取り扱う建物",
+        "my": "လေကြောင်းကုန်စည် ကိုင်တွယ်သည့် သိုလှောင်ရုံ",
+        "th": "อาคารคลังสินค้าทางอากาศ"
+      },
+      {
+        "word": "搬送車",
+        "kana": "はんそうしゃ",
+        "romaji": "hansōsha",
+        "id": "kendaraan pengangkut",
+        "en": "transport vehicle",
+        "ja": "物品を運ぶ車両",
+        "my": "ပစ္စည်း သယ်ယူပို့ဆောင်သည့် ယာဉ်",
+        "th": "รถขนส่ง"
+      },
+      {
+        "word": "連結棒",
+        "kana": "れんけつぼう",
+        "romaji": "renketsubō",
+        "id": "batang penghubung",
+        "en": "connecting bar",
+        "ja": "二つのものをつなぐ棒",
+        "my": "ပစ္စည်းနှစ်ခုကို ဆက်သည့်တံ",
+        "th": "แท่งเชื่อมต่อ"
+      },
+      {
+        "word": "非常停止",
+        "kana": "ひじょうていし",
+        "romaji": "hijō teishi",
+        "id": "penghentian darurat",
+        "en": "emergency stop",
+        "ja": "緊急時に機器を止めること",
+        "my": "အရေးပေါ်စက် ရပ်တန့်ခြင်း",
+        "th": "การหยุดฉุกเฉิน"
+      },
+      {
+        "word": "作業灯",
+        "kana": "さぎょうとう",
+        "romaji": "sagyōtō",
+        "id": "lampu kerja",
+        "en": "work light",
+        "ja": "作業場所を照らす灯具",
+        "my": "အလုပ်နေရာကို လင်းစေသော မီး",
+        "th": "ไฟส่องงาน"
+      },
+      {
+        "word": "反射ベスト",
+        "kana": "はんしゃべすと",
+        "romaji": "hansha besuto",
+        "id": "rompi reflektif",
+        "en": "reflective vest",
+        "ja": "光を反射する作業用ベスト",
+        "my": "အလင်းပြန် အလုပ်ဝတ်အင်္ကျီ",
+        "th": "เสื้อกั๊กสะท้อนแสง"
+      },
+      {
+        "word": "防音保護具",
+        "kana": "ぼうおんほごぐ",
+        "romaji": "bōon hogogu",
+        "id": "pelindung pendengaran",
+        "en": "hearing protection",
+        "ja": "騒音から耳を守る保護具",
+        "my": "ဆူညံသံမှ နားကို ကာကွယ်သည့် ပစ္စည်း",
+        "th": "อุปกรณ์ป้องกันเสียง"
+      },
+      {
+        "word": "作業区域",
+        "kana": "さぎょうくいき",
+        "romaji": "sagyō kuiki",
+        "id": "area kerja",
+        "en": "work area",
+        "ja": "作業を行う範囲",
+        "my": "အလုပ်လုပ်သည့် နယ်ပယ်",
+        "th": "เขตปฏิบัติงาน"
+      },
+      {
+        "word": "格納",
+        "kana": "かくのう",
+        "romaji": "kakunō",
+        "id": "penyimpanan peralatan",
+        "en": "stowing equipment",
+        "ja": "機材などを所定の場所に収めること",
+        "my": "ကိရိယာများကို သတ်မှတ်နေရာတွင် သိမ်းဆည်းခြင်း",
+        "th": "การเก็บอุปกรณ์เข้าที่"
+      },
+      {
+        "word": "緩衝材",
+        "kana": "かんしょうざい",
+        "romaji": "kanshōzai",
+        "id": "bahan peredam benturan",
+        "en": "cushioning material",
+        "ja": "衝撃を和らげる材料",
+        "my": "ထိခိုက်မှု လျော့နည်းစေသည့် ပစ္စည်း",
+        "th": "วัสดุกันกระแทก"
+      },
+      {
+        "word": "保護キャップ",
+        "kana": "ほごきゃっぷ",
+        "romaji": "hogo kyappu",
+        "id": "tutup pelindung",
+        "en": "protective cap",
+        "ja": "部品の端や開口部を保護する覆い",
+        "my": "အစိတ်အပိုင်း အစွန်း သို့မဟုတ် အပေါက် ကာကွယ်သည့်အဖုံး",
+        "th": "ฝาครอบป้องกัน"
+      },
+      {
+        "word": "リベット",
+        "kana": "りべっと",
+        "romaji": "ribetto",
+        "id": "paku keling",
+        "en": "rivet",
+        "ja": "板などを接合する締結部品",
+        "my": "သတ္တုပြားများ ဆက်သည့် သံမှို",
+        "th": "หมุดย้ำ"
+      },
+      {
+        "word": "座金",
+        "kana": "ざがね",
+        "romaji": "zagane",
+        "id": "ring baut",
+        "en": "washer",
+        "ja": "ねじの下に入れる薄い板状の部品",
+        "my": "ဝက်အူအောက် ထည့်သည့် အပြားပါး",
+        "th": "แหวนรอง"
+      },
+      {
+        "word": "割ピン",
+        "kana": "わりぴん",
+        "romaji": "waripin",
+        "id": "pin belah",
+        "en": "split pin",
+        "ja": "抜け止めに使う割りのあるピン",
+        "my": "မကျွတ်စေရန် သုံးသော ခွဲတံ",
+        "th": "สลักผ่า"
+      },
+      {
+        "word": "シール材",
+        "kana": "しーるざい",
+        "romaji": "shīruzai",
+        "id": "bahan penyekat",
+        "en": "sealing material",
+        "ja": "すき間を塞ぐための材料",
+        "my": "အကွာအဝေး ပိတ်ဆို့သည့် ပစ္စည်း",
+        "th": "วัสดุซีล"
+      },
+      {
+        "word": "拡大鏡",
+        "kana": "かくだいきょう",
+        "romaji": "kakudaikyō",
+        "id": "kaca pembesar",
+        "en": "magnifying glass",
+        "ja": "物を拡大して見る道具",
+        "my": "အရာဝတ္ထုကို ချဲ့ကြည့်သည့် မှန်ဘီလူး",
+        "th": "แว่นขยาย"
+      },
+      {
+        "word": "測定値",
+        "kana": "そくていち",
+        "romaji": "sokuteichi",
+        "id": "nilai hasil pengukuran",
+        "en": "measured value",
+        "ja": "測定して得た数値",
+        "my": "တိုင်းတာရရှိသော တန်ဖိုး",
+        "th": "ค่าที่วัดได้"
+      },
+      {
+        "word": "許容値",
+        "kana": "きょようち",
+        "romaji": "kyoyōchi",
+        "id": "nilai batas yang diizinkan",
+        "en": "permissible value",
+        "ja": "許容される数値",
+        "my": "ခွင့်ပြုထားသော တန်ဖိုး",
+        "th": "ค่าที่อนุญาต"
+      },
+      {
+        "word": "交換部品",
+        "kana": "こうかんぶひん",
+        "romaji": "kōkan buhin",
+        "id": "suku cadang pengganti",
+        "en": "replacement part",
+        "ja": "取り替えるための部品",
+        "my": "အစားထိုး အစိတ်အပိုင်း",
+        "th": "ชิ้นส่วนสำหรับเปลี่ยน"
+      },
+      {
+        "word": "静電気",
+        "kana": "せいでんき",
+        "romaji": "seidenki",
+        "id": "listrik statis",
+        "en": "static electricity",
+        "ja": "物体にたまる電荷",
+        "my": "အရာဝတ္ထုတွင် စုနေသော လျှပ်စစ်ဓာတ်",
+        "th": "ไฟฟ้าสถิต"
+      }
+    ],
+    "titles": {
+      "id": "Penanganan bagasi dan pemeriksaan komponen",
+      "en": "Baggage handling and component inspection",
+      "ja": "手荷物取扱いと部品点検",
+      "my": "ခရီးဆောင်အိတ် ကိုင်တွယ်မှုနှင့် အစိတ်အပိုင်း စစ်ဆေးမှု",
+      "th": "การจัดการสัมภาระและตรวจชิ้นส่วน"
+    }
   }
 ]
