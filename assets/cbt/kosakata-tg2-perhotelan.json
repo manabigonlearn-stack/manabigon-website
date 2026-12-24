@@ -784,5 +784,267 @@
       "my": "တည်းခိုခန်းရောင်းချမှု၊ ဧည့်သည်ဝန်ဆောင်မှု၊ ကုန်ကျစရိတ်နှင့် ဝန်ထမ်းကြီးကြပ်မှု",
       "th": "การขายห้องพัก การบริการ ต้นทุน และการกำกับพนักงาน"
     }
+  },
+  {
+    "title": "Pelayanan tamu, pengelolaan reservasi dan operasional",
+    "cards": [
+      {
+        "word": "予約確認書",
+        "kana": "よやくかくにんしょ",
+        "romaji": "yoyaku kakuninsho",
+        "id": "konfirmasi reservasi tertulis",
+        "en": "reservation confirmation",
+        "ja": "予約内容を確認できる書面",
+        "my": "ကြိုတင်စာရင်း အချက်အလက် အတည်ပြုစာရွက်",
+        "th": "ใบยืนยันการจอง"
+      },
+      {
+        "word": "予約変更",
+        "kana": "よやくへんこう",
+        "romaji": "yoyaku henkō",
+        "id": "perubahan reservasi",
+        "en": "reservation modification",
+        "ja": "予約内容を変更すること",
+        "my": "ကြိုတင်စာရင်း အချက်အလက် ပြောင်းလဲခြင်း",
+        "th": "การแก้ไขการจอง"
+      },
+      {
+        "word": "予約番号",
+        "kana": "よやくばんごう",
+        "romaji": "yoyaku bangō",
+        "id": "nomor reservasi",
+        "en": "reservation number",
+        "ja": "予約を識別するための番号",
+        "my": "ကြိုတင်စာရင်းကို ခွဲခြားသိရှိရန် နံပါတ်",
+        "th": "หมายเลขการจอง"
+      },
+      {
+        "word": "預り金",
+        "kana": "あずかりきん",
+        "romaji": "azukarikin",
+        "id": "uang titipan atau deposit",
+        "en": "deposit held",
+        "ja": "後で精算や返還を行うため預かった金銭",
+        "my": "နောက်ပိုင်း ငွေရှင်းရန် သို့မဟုတ် ပြန်ပေးရန် လက်ခံသိမ်းထားသောငွေ",
+        "th": "เงินรับฝากหรือเงินมัดจำ"
+      },
+      {
+        "word": "返金処理",
+        "kana": "へんきんしょり",
+        "romaji": "henkin shori",
+        "id": "proses pengembalian dana",
+        "en": "refund processing",
+        "ja": "代金を返すための処理",
+        "my": "ပေးထားသောငွေ ပြန်အမ်းရန် ဆောင်ရွက်မှု",
+        "th": "การดำเนินการคืนเงิน"
+      },
+      {
+        "word": "領収書",
+        "kana": "りょうしゅうしょ",
+        "romaji": "ryōshūsho",
+        "id": "kuitansi",
+        "en": "receipt",
+        "ja": "金銭を受け取ったことを示す書類",
+        "my": "ငွေလက်ခံရရှိကြောင်း ဖော်ပြသည့်စာရွက်",
+        "th": "ใบเสร็จรับเงิน"
+      },
+      {
+        "word": "請求書",
+        "kana": "せいきゅうしょ",
+        "romaji": "seikyūsho",
+        "id": "tagihan",
+        "en": "invoice",
+        "ja": "代金の支払を求める書類",
+        "my": "ငွေပေးချေရန် တောင်းခံသည့်စာရွက်",
+        "th": "ใบแจ้งหนี้"
+      },
+      {
+        "word": "売掛金",
+        "kana": "うりかけきん",
+        "romaji": "urikakekin",
+        "id": "piutang usaha",
+        "en": "accounts receivable",
+        "ja": "サービスなどを提供済みで未回収の代金",
+        "my": "ဝန်ဆောင်မှု ပေးပြီး မရရှိသေးသော ငွေ",
+        "th": "ลูกหนี้การค้า"
+      },
+      {
+        "word": "現金過不足",
+        "kana": "げんきんかふそく",
+        "romaji": "genkin kafusoku",
+        "id": "selisih kas",
+        "en": "cash overage or shortage",
+        "ja": "現金の実際残高と記録額との差",
+        "my": "လက်တွေ့ငွေလက်ကျန်နှင့် မှတ်တမ်းတန်ဖိုး ကွာခြားမှု",
+        "th": "เงินสดเกินหรือขาด"
+      },
+      {
+        "word": "宿泊税",
+        "kana": "しゅくはくぜい",
+        "romaji": "shukuhakuzei",
+        "id": "pajak penginapan",
+        "en": "accommodation tax",
+        "ja": "一定の宿泊に課される地方税",
+        "my": "သတ်မှတ် တည်းခိုမှုအပေါ် ကောက်ခံသော ဒေသဆိုင်ရာအခွန်",
+        "th": "ภาษีที่พัก"
+      },
+      {
+        "word": "免税",
+        "kana": "めんぜい",
+        "romaji": "menzei",
+        "id": "pembebasan pajak",
+        "en": "tax exemption",
+        "ja": "課税を免除すること",
+        "my": "အခွန်ပေးဆောင်မှု ကင်းလွတ်ခြင်း",
+        "th": "การยกเว้นภาษี"
+      },
+      {
+        "word": "客室状態",
+        "kana": "きゃくしつじょうたい",
+        "romaji": "kyakushitsu jōtai",
+        "id": "status kondisi kamar",
+        "en": "room status",
+        "ja": "清掃済みか使用中かなど客室の状態",
+        "my": "အခန်း သန့်ရှင်းပြီး သို့မဟုတ် အသုံးပြုနေမှု စသည့် အခြေအနေ",
+        "th": "สถานะห้องพัก"
+      },
+      {
+        "word": "入室可否",
+        "kana": "にゅうしつかひ",
+        "romaji": "nyūshitsu kahi",
+        "id": "status boleh masuk kamar atau tidak",
+        "en": "room entry permission status",
+        "ja": "客室への入室が可能かどうか",
+        "my": "အခန်းသို့ ဝင်ရောက်နိုင်ခြင်း ရှိမရှိ",
+        "th": "สถานะอนุญาตเข้าห้อง"
+      },
+      {
+        "word": "設備点検",
+        "kana": "せつびてんけん",
+        "romaji": "setsubi tenken",
+        "id": "inspeksi fasilitas",
+        "en": "facility inspection",
+        "ja": "設備の状態や機能を確認すること",
+        "my": "တပ်ဆင်ပစ္စည်း အခြေအနေနှင့် လုပ်ဆောင်မှု စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบอุปกรณ์อาคาร"
+      },
+      {
+        "word": "バリアフリー",
+        "kana": "ばりあふりー",
+        "romaji": "baria furī",
+        "id": "akses tanpa hambatan",
+        "en": "barrier-free accessibility",
+        "ja": "高齢者や障害のある人などが利用しやすい状態",
+        "my": "သက်ကြီးရွယ်အိုနှင့် မသန်စွမ်းသူများ လွယ်ကူစွာ အသုံးပြုနိုင်မှု",
+        "th": "การเข้าถึงโดยไร้อุปสรรค"
+      },
+      {
+        "word": "合理的配慮",
+        "kana": "ごうりてきはいりょ",
+        "romaji": "gōriteki hairyo",
+        "id": "akomodasi yang layak",
+        "en": "reasonable accommodation",
+        "ja": "個別の困難を除くための必要かつ適切な対応",
+        "my": "တစ်ဦးချင်း အခက်အခဲ ဖယ်ရှားရန် လိုအပ်ပြီး သင့်တော်သော စီစဉ်ပေးမှု",
+        "th": "การอำนวยความสะดวกอย่างสมเหตุสมผล"
+      },
+      {
+        "word": "多言語対応",
+        "kana": "たげんごたいおう",
+        "romaji": "tagengo taiō",
+        "id": "layanan multibahasa",
+        "en": "multilingual support",
+        "ja": "複数の言語で対応できるようにすること",
+        "my": "ဘာသာစကား အများအပြားဖြင့် ဝန်ဆောင်မှုပေးနိုင်မှု",
+        "th": "การให้บริการหลายภาษา"
+      },
+      {
+        "word": "要望確認",
+        "kana": "ようぼうかくにん",
+        "romaji": "yōbō kakunin",
+        "id": "konfirmasi kebutuhan tamu",
+        "en": "request verification",
+        "ja": "利用者の希望を確認すること",
+        "my": "ဧည့်သည် လိုလားချက်ကို အတည်ပြုခြင်း",
+        "th": "การยืนยันความต้องการของแขก"
+      },
+      {
+        "word": "誤案内",
+        "kana": "ごあんない",
+        "romaji": "goannai",
+        "id": "pemberian informasi keliru",
+        "en": "incorrect guidance",
+        "ja": "誤った情報を案内すること",
+        "my": "မမှန်ကန်သော အချက်အလက် ပြောပြခြင်း",
+        "th": "การให้ข้อมูลแนะนำผิด"
+      },
+      {
+        "word": "二次対応",
+        "kana": "にじたいおう",
+        "romaji": "niji taiō",
+        "id": "penanganan tingkat kedua",
+        "en": "second-level response",
+        "ja": "最初の対応で解決できない事案に別の担当者などが対応すること",
+        "my": "ပထမအကြိမ် မဖြေရှင်းနိုင်သည့် ကိစ္စကို နောက်တစ်ဦးက ကိုင်တွယ်ခြင်း",
+        "th": "การดำเนินการระดับที่สอง"
+      },
+      {
+        "word": "食材受入",
+        "kana": "しょくざいうけいれ",
+        "romaji": "shokuzai ukeire",
+        "id": "penerimaan bahan makanan",
+        "en": "ingredient receiving",
+        "ja": "納品された食材を確認して受け取ること",
+        "my": "ပို့လာသော စားသောက်ကုန်ကြမ်းကို စစ်ဆေးလက်ခံခြင်း",
+        "th": "การตรวจรับวัตถุดิบอาหาร"
+      },
+      {
+        "word": "提供順序",
+        "kana": "ていきょうじゅんじょ",
+        "romaji": "teikyō junjo",
+        "id": "urutan penyajian",
+        "en": "service sequence",
+        "ja": "飲食物などを提供する順番",
+        "my": "အစားအစာနှင့် အချိုရည် စသည် ပေးသည့်အစဉ်",
+        "th": "ลำดับการเสิร์ฟ"
+      },
+      {
+        "word": "配膳計画",
+        "kana": "はいぜんけいかく",
+        "romaji": "haizen keikaku",
+        "id": "rencana pelayanan hidangan",
+        "en": "meal service plan",
+        "ja": "料理を席に運ぶ作業の計画",
+        "my": "ဟင်းပွဲများကို ဧည့်သည်နေရာသို့ ပို့ရန် အစီအစဉ်",
+        "th": "แผนการจัดเสิร์ฟอาหาร"
+      },
+      {
+        "word": "衛生不良",
+        "kana": "えいせいふりょう",
+        "romaji": "eisei furyō",
+        "id": "kondisi kebersihan tidak memadai",
+        "en": "poor hygiene",
+        "ja": "衛生状態が適切でないこと",
+        "my": "သန့်ရှင်းကျန်းမာရေး အခြေအနေ မသင့်တော်ခြင်း",
+        "th": "สภาพสุขอนามัยไม่เหมาะสม"
+      },
+      {
+        "word": "従業員評価",
+        "kana": "じゅうぎょういんひょうか",
+        "romaji": "jūgyōin hyōka",
+        "id": "evaluasi karyawan",
+        "en": "employee evaluation",
+        "ja": "従業員の業務能力や成果を評価すること",
+        "my": "ဝန်ထမ်း၏ လုပ်ငန်းစွမ်းရည်နှင့် ရလဒ် အကဲဖြတ်ခြင်း",
+        "th": "การประเมินพนักงาน"
+      }
+    ],
+    "titles": {
+      "id": "Pelayanan tamu, pengelolaan reservasi dan operasional",
+      "en": "Guest service, reservation and operations management",
+      "ja": "接客・予約・運営管理",
+      "my": "ဧည့်သည်ဝန်ဆောင်မှု၊ ကြိုတင်စာရင်းနှင့် လုပ်ငန်းစီမံမှု",
+      "th": "บริการแขก การจอง และการจัดการดำเนินงาน"
+    }
   }
 ]

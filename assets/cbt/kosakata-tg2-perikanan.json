@@ -784,5 +784,267 @@
       "my": "ငါးဖမ်းမှုစီမံခြင်း၊ မွေးမြူရေးထုတ်လုပ်နိုင်မှုနှင့် အရည်အသွေး",
       "th": "การจัดการผลจับ ผลิตภาพการเพาะเลี้ยง และคุณภาพ"
     }
+  },
+  {
+    "title": "Operasi penangkapan, lingkungan budidaya dan mutu",
+    "cards": [
+      {
+        "word": "操業区域",
+        "kana": "そうぎょうくいき",
+        "romaji": "sōgyō kuiki",
+        "id": "wilayah operasi penangkapan",
+        "en": "fishing operation area",
+        "ja": "漁業を行う区域",
+        "my": "ငါးဖမ်းလုပ်ငန်း လုပ်ဆောင်သော နယ်မြေ",
+        "th": "เขตทำการประมง"
+      },
+      {
+        "word": "許可漁業",
+        "kana": "きょかぎょぎょう",
+        "romaji": "kyoka gyogyō",
+        "id": "perikanan berizin",
+        "en": "licensed fishery",
+        "ja": "許可を受けて行う漁業",
+        "my": "ခွင့်ပြုချက်ရယူ၍ လုပ်ကိုင်သော ငါးဖမ်းလုပ်ငန်း",
+        "th": "การประมงที่ได้รับอนุญาต"
+      },
+      {
+        "word": "漁獲枠",
+        "kana": "ぎょかくわく",
+        "romaji": "gyokakuwaku",
+        "id": "kuota penangkapan",
+        "en": "catch quota",
+        "ja": "漁獲できる量の割当て",
+        "my": "ဖမ်းဆီးနိုင်သော ပမာဏ ခွဲတမ်း",
+        "th": "โควตาการจับสัตว์น้ำ"
+      },
+      {
+        "word": "放流",
+        "kana": "ほうりゅう",
+        "romaji": "hōryū",
+        "id": "pelepasan ikan ke perairan",
+        "en": "release into waters",
+        "ja": "魚介類を水域に放すこと",
+        "my": "ငါးနှင့် ရေနေသတ္တဝါများကို ရေထဲ လွှတ်ပေးခြင်း",
+        "th": "การปล่อยสัตว์น้ำ"
+      },
+      {
+        "word": "漁網補修",
+        "kana": "ぎょもうほしゅう",
+        "romaji": "gyomō hoshū",
+        "id": "perbaikan jaring ikan",
+        "en": "fishing net repair",
+        "ja": "破れた網などを直すこと",
+        "my": "ပျက်စီးသော ငါးဖမ်းပိုက် ပြုပြင်ခြင်း",
+        "th": "การซ่อมอวนประมง"
+      },
+      {
+        "word": "網糸",
+        "kana": "あみいと",
+        "romaji": "amiito",
+        "id": "benang jaring",
+        "en": "netting twine",
+        "ja": "網を作るための糸",
+        "my": "ပိုက်ကွန် ယက်ရန် အသုံးပြုသည့် ကြိုး",
+        "th": "ด้ายทำอวน"
+      },
+      {
+        "word": "浮標",
+        "kana": "ふひょう",
+        "romaji": "fuhyō",
+        "id": "pelampung penanda",
+        "en": "marker buoy",
+        "ja": "水面に浮かべて位置などを示すもの",
+        "my": "ရေမျက်နှာပြင်ပေါ် တည်နေရာ ပြသသည့် မျောပစ္စည်း",
+        "th": "ทุ่นหมายตำแหน่ง"
+      },
+      {
+        "word": "沈子",
+        "kana": "ちんし",
+        "romaji": "chinshi",
+        "id": "pemberat jaring",
+        "en": "net sinker",
+        "ja": "網などを沈めるための重り",
+        "my": "ပိုက်ကွန် ရေအောက်နစ်စေရန် တပ်သည့် အလေး",
+        "th": "ลูกถ่วงอวน"
+      },
+      {
+        "word": "索具",
+        "kana": "さくぐ",
+        "romaji": "sakugu",
+        "id": "perlengkapan tali-temali",
+        "en": "rigging gear",
+        "ja": "索やその付属機材",
+        "my": "ကြိုးများနှင့် ဆက်စပ်ကိရိယာများ",
+        "th": "อุปกรณ์เชือกและสลิง"
+      },
+      {
+        "word": "魚群探知機",
+        "kana": "ぎょぐんたんちき",
+        "romaji": "gyogun tanchiki",
+        "id": "alat pendeteksi kawanan ikan",
+        "en": "fish finder",
+        "ja": "水中の魚群などを探知する機器",
+        "my": "ရေအောက် ငါးအုပ် ရှာဖွေသိရှိသည့်စက်",
+        "th": "เครื่องตรวจหาฝูงปลา"
+      },
+      {
+        "word": "海図",
+        "kana": "かいず",
+        "romaji": "kaizu",
+        "id": "peta laut",
+        "en": "nautical chart",
+        "ja": "水深や航行上の情報を示す図",
+        "my": "ရေအနက်နှင့် သင်္ဘောသွားလာမှု အချက်အလက် ဖော်ပြသည့် မြေပုံ",
+        "th": "แผนที่เดินเรือ"
+      },
+      {
+        "word": "潮位",
+        "kana": "ちょうい",
+        "romaji": "chōi",
+        "id": "ketinggian pasang surut",
+        "en": "tide level",
+        "ja": "基準面から見た海面の高さ",
+        "my": "ကိုးကားမျက်နှာပြင်မှ ပင်လယ်ရေ အမြင့်",
+        "th": "ระดับน้ำทะเล"
+      },
+      {
+        "word": "避難港",
+        "kana": "ひなんこう",
+        "romaji": "hinankō",
+        "id": "pelabuhan perlindungan",
+        "en": "port of refuge",
+        "ja": "荒天などの際に船が避難する港",
+        "my": "ရာသီဥတုဆိုးချိန် သင်္ဘောများ ခိုလှုံရာဆိပ်ကမ်း",
+        "th": "ท่าเรือหลบภัย"
+      },
+      {
+        "word": "救命胴衣",
+        "kana": "きゅうめいどうい",
+        "romaji": "kyūmei dōi",
+        "id": "jaket keselamatan apung",
+        "en": "life jacket",
+        "ja": "水中で身体を浮かせる救命用の衣具",
+        "my": "ရေထဲတွင် ကိုယ်ခန္ဓာ မျောစေသော အသက်ကယ်အင်္ကျီ",
+        "th": "เสื้อชูชีพ"
+      },
+      {
+        "word": "保冷箱",
+        "kana": "ほれいばこ",
+        "romaji": "horeibako",
+        "id": "kotak berinsulasi dingin",
+        "en": "insulated cooling box",
+        "ja": "内部の低温を保ちやすい容器",
+        "my": "အတွင်းပိုင်း အပူချိန်နိမ့်စွာ ထိန်းထားနိုင်သော ဘူး",
+        "th": "กล่องเก็บความเย็น"
+      },
+      {
+        "word": "網替え",
+        "kana": "あみがえ",
+        "romaji": "amigae",
+        "id": "penggantian jaring keramba",
+        "en": "net replacement",
+        "ja": "養殖網を別の網と取り替えること",
+        "my": "မွေးမြူရေးပိုက်ကွန်ကို အခြားပိုက်ဖြင့် လဲခြင်း",
+        "th": "การเปลี่ยนอวนเลี้ยงสัตว์น้ำ"
+      },
+      {
+        "word": "潮通し",
+        "kana": "しおどおし",
+        "romaji": "shiodōshi",
+        "id": "kelancaran sirkulasi arus",
+        "en": "tidal water circulation",
+        "ja": "潮流が施設などの間を通る状態",
+        "my": "ဒီရေစီးကြောင်း မွေးမြူရေးစက်ကိရိယာကြား ဖြတ်သန်းမှု အခြေအနေ",
+        "th": "การไหลเวียนของกระแสน้ำ"
+      },
+      {
+        "word": "成層",
+        "kana": "せいそう",
+        "romaji": "seisō",
+        "id": "stratifikasi air",
+        "en": "water stratification",
+        "ja": "密度の異なる水が層を作ること",
+        "my": "သိပ်သည်းမှု ကွဲပြားသော ရေများ အလွှာဖွဲ့ခြင်း",
+        "th": "การแบ่งชั้นของน้ำ"
+      },
+      {
+        "word": "貧酸素水塊",
+        "kana": "ひんさんそすいかい",
+        "romaji": "hinsanso suikai",
+        "id": "massa air rendah oksigen",
+        "en": "hypoxic water mass",
+        "ja": "溶存酸素が少ない水のまとまり",
+        "my": "ပျော်ဝင်အောက်ဆီဂျင် နည်းပါးသော ရေထု",
+        "th": "มวลน้ำออกซิเจนต่ำ"
+      },
+      {
+        "word": "富栄養化",
+        "kana": "ふえいようか",
+        "romaji": "fueiyōka",
+        "id": "eutrofikasi",
+        "en": "eutrophication",
+        "ja": "水中の栄養塩が過剰に増えること",
+        "my": "ရေတွင် အာဟာရဆားများ လွန်ကဲစွာ တိုးလာခြင်း",
+        "th": "ภาวะสารอาหารในน้ำสูงเกิน"
+      },
+      {
+        "word": "飼料保管",
+        "kana": "しりょうほかん",
+        "romaji": "shiryō hokan",
+        "id": "penyimpanan pakan",
+        "en": "feed storage",
+        "ja": "品質を保つように餌を保管すること",
+        "my": "အရည်အသွေး ထိန်းထားရန် အစာ သိုလှောင်ခြင်း",
+        "th": "การเก็บรักษาอาหารสัตว์น้ำ"
+      },
+      {
+        "word": "給餌機",
+        "kana": "きゅうじき",
+        "romaji": "kyūjiki",
+        "id": "mesin pemberi pakan",
+        "en": "feed dispenser",
+        "ja": "養殖魚などに餌を供給する機械",
+        "my": "မွေးမြူငါးများကို အစာပေးသည့် စက်",
+        "th": "เครื่องให้อาหาร"
+      },
+      {
+        "word": "魚体測定",
+        "kana": "ぎょたいそくてい",
+        "romaji": "gyotai sokutei",
+        "id": "pengukuran tubuh ikan",
+        "en": "fish body measurement",
+        "ja": "魚の体長や体重などを測ること",
+        "my": "ငါး၏ အရှည်နှင့် အလေးချိန် တိုင်းတာခြင်း",
+        "th": "การวัดขนาดตัวปลา"
+      },
+      {
+        "word": "付着基質",
+        "kana": "ふちゃくきしつ",
+        "romaji": "fuchaku kishitsu",
+        "id": "substrat penempelan",
+        "en": "settlement substrate",
+        "ja": "貝類などが付着する土台となる物",
+        "my": "ခရု စသည်တို့ ကပ်တွယ်ရန် အခြေခံပစ္စည်း",
+        "th": "วัสดุรองรับการเกาะ"
+      },
+      {
+        "word": "殻長",
+        "kana": "かくちょう",
+        "romaji": "kakuchō",
+        "id": "panjang cangkang",
+        "en": "shell length",
+        "ja": "貝殻の長さを表す寸法",
+        "my": "ခရုခွံ အရှည်ကို ဖော်ပြသည့် အတိုင်းအတာ",
+        "th": "ความยาวเปลือกหอย"
+      }
+    ],
+    "titles": {
+      "id": "Operasi penangkapan, lingkungan budidaya dan mutu",
+      "en": "Fishing operations, culture environment and quality",
+      "ja": "漁業操業・養殖環境・品質管理",
+      "my": "ငါးဖမ်းလုပ်ငန်း၊ မွေးမြူရေး ပတ်ဝန်းကျင်နှင့် အရည်အသွေး",
+      "th": "การทำประมง สภาพแวดล้อมเพาะเลี้ยง และคุณภาพ"
+    }
   }
 ]

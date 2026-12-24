@@ -784,5 +784,267 @@
       "my": "လေဆိပ်မြေပြင်ဝန်ဆောင်မှုနှင့် အရပ်ဘက်လေယာဉ် ပြုပြင်ထိန်းသိမ်းရေးစီမံမှု",
       "th": "งานภาคพื้นสนามบินและการกำกับซ่อมบำรุงอากาศยานพลเรือน"
     }
+  },
+  {
+    "title": "Koordinasi layanan darat dan kendali mutu perawatan pesawat",
+    "cards": [
+      {
+        "word": "出発時刻",
+        "kana": "しゅっぱつじこく",
+        "romaji": "shuppatsu jikoku",
+        "id": "waktu keberangkatan",
+        "en": "departure time",
+        "ja": "航空機が出発する時刻",
+        "my": "လေယာဉ် ထွက်ခွာမည့် အချိန်",
+        "th": "เวลาออกเดินทาง"
+      },
+      {
+        "word": "到着時刻",
+        "kana": "とうちゃくじこく",
+        "romaji": "tōchaku jikoku",
+        "id": "waktu kedatangan",
+        "en": "arrival time",
+        "ja": "航空機が到着する時刻",
+        "my": "လေယာဉ် ဆိုက်ရောက်မည့် အချိန်",
+        "th": "เวลาถึง"
+      },
+      {
+        "word": "作業開始時刻",
+        "kana": "さぎょうかいしじこく",
+        "romaji": "sagyō kaishi jikoku",
+        "id": "waktu mulai pekerjaan",
+        "en": "work start time",
+        "ja": "作業を開始する時刻",
+        "my": "အလုပ်စတင်သည့် အချိန်",
+        "th": "เวลาเริ่มปฏิบัติงาน"
+      },
+      {
+        "word": "作業完了時刻",
+        "kana": "さぎょうかんりょうじこく",
+        "romaji": "sagyō kanryō jikoku",
+        "id": "waktu selesai pekerjaan",
+        "en": "work completion time",
+        "ja": "作業が完了した時刻",
+        "my": "အလုပ်ပြီးစီးသည့် အချိန်",
+        "th": "เวลาปฏิบัติงานเสร็จ"
+      },
+      {
+        "word": "作業進捗",
+        "kana": "さぎょうしんちょく",
+        "romaji": "sagyō shinchoku",
+        "id": "kemajuan pekerjaan",
+        "en": "work progress",
+        "ja": "作業がどの程度進んだかという状態",
+        "my": "အလုပ် တိုးတက်ပြီးစီးမှု အခြေအနေ",
+        "th": "ความคืบหน้าของงาน"
+      },
+      {
+        "word": "遅延原因",
+        "kana": "ちえんげんいん",
+        "romaji": "chien gen'in",
+        "id": "penyebab keterlambatan",
+        "en": "cause of delay",
+        "ja": "予定より遅れることになった原因",
+        "my": "အစီအစဉ်ထက် နောက်ကျရသည့် အကြောင်းရင်း",
+        "th": "สาเหตุของความล่าช้า"
+      },
+      {
+        "word": "運航情報",
+        "kana": "うんこうじょうほう",
+        "romaji": "unkō jōhō",
+        "id": "informasi penerbangan",
+        "en": "flight operations information",
+        "ja": "航空機の運航に関する情報",
+        "my": "လေယာဉ် ပြေးဆွဲမှု အချက်အလက်",
+        "th": "ข้อมูลการปฏิบัติการบิน"
+      },
+      {
+        "word": "欠航",
+        "kana": "けっこう",
+        "romaji": "kekkō",
+        "id": "penerbangan dibatalkan",
+        "en": "flight cancellation",
+        "ja": "予定されていた便が運航されないこと",
+        "my": "စီစဉ်ထားသည့် လေယာဉ်ခရီးစဉ် ပျက်ခြင်း",
+        "th": "การยกเลิกเที่ยวบิน"
+      },
+      {
+        "word": "代替便",
+        "kana": "だいたいびん",
+        "romaji": "daitaibin",
+        "id": "penerbangan pengganti",
+        "en": "alternative flight",
+        "ja": "予定便の代わりとして利用する便",
+        "my": "မူလ လေယာဉ်ခရီးစဉ်အစား အသုံးပြုမည့်ခရီးစဉ်",
+        "th": "เที่ยวบินทดแทน"
+      },
+      {
+        "word": "搭乗口変更",
+        "kana": "とうじょうぐちへんこう",
+        "romaji": "tōjōguchi henkō",
+        "id": "perubahan gerbang keberangkatan",
+        "en": "boarding gate change",
+        "ja": "搭乗に使用するゲートが変わること",
+        "my": "လေယာဉ်တက်သည့် ဂိတ် ပြောင်းလဲခြင်း",
+        "th": "การเปลี่ยนประตูขึ้นเครื่อง"
+      },
+      {
+        "word": "搭乗者数",
+        "kana": "とうじょうしゃすう",
+        "romaji": "tōjōsha sū",
+        "id": "jumlah orang yang naik pesawat",
+        "en": "number of boarded passengers",
+        "ja": "航空機に搭乗した人の数",
+        "my": "လေယာဉ်တက်ရောက်သည့် လူဦးရေ",
+        "th": "จำนวนผู้โดยสารที่ขึ้นเครื่อง"
+      },
+      {
+        "word": "手荷物未着",
+        "kana": "てにもつみちゃく",
+        "romaji": "tenimotsu michaku",
+        "id": "bagasi belum tiba",
+        "en": "delayed baggage",
+        "ja": "手荷物が予定の到着地に届いていない状態",
+        "my": "ခရီးဆောင်အိတ် သတ်မှတ်ဆိုက်ရောက်ရာသို့ မရောက်သေးခြင်း",
+        "th": "สัมภาระยังไม่ถึง"
+      },
+      {
+        "word": "貨物積付け",
+        "kana": "かもつつみつけ",
+        "romaji": "kamotsu tsumitsuke",
+        "id": "penataan muatan kargo",
+        "en": "cargo stowage",
+        "ja": "航空貨物を所定の位置に積むこと",
+        "my": "လေကြောင်းကုန်စည် သတ်မှတ်နေရာတွင် စီတင်ခြင်း",
+        "th": "การจัดวางสินค้าบรรทุก"
+      },
+      {
+        "word": "積荷目録",
+        "kana": "つみにもくろく",
+        "romaji": "tsumini mokuroku",
+        "id": "manifest kargo",
+        "en": "cargo manifest",
+        "ja": "積載貨物の内容を記載した一覧",
+        "my": "တင်ဆောင်သည့် ကုန်စည်စာရင်း",
+        "th": "บัญชีรายการสินค้าที่บรรทุก"
+      },
+      {
+        "word": "誘導合図",
+        "kana": "ゆうどうあいず",
+        "romaji": "yūdō aizu",
+        "id": "isyarat pengarahan",
+        "en": "guidance signal",
+        "ja": "車両や航空機を誘導する合図",
+        "my": "ယာဉ် သို့မဟုတ် လေယာဉ်ကို လမ်းညွှန်သည့် အချက်ပြ",
+        "th": "สัญญาณนำทาง"
+      },
+      {
+        "word": "手荷物仕分け",
+        "kana": "てにもつしわけ",
+        "romaji": "tenimotsu shiwake",
+        "id": "pemilahan bagasi",
+        "en": "baggage sorting",
+        "ja": "行先などに応じて手荷物を分けること",
+        "my": "ခရီးဆောင်အိတ်များကို သွားမည့်နေရာအလိုက် ခွဲခြားခြင်း",
+        "th": "การคัดแยกสัมภาระ"
+      },
+      {
+        "word": "作業中断",
+        "kana": "さぎょうちゅうだん",
+        "romaji": "sagyō chūdan",
+        "id": "penghentian sementara pekerjaan",
+        "en": "work interruption",
+        "ja": "作業を途中で一時的に止めること",
+        "my": "အလုပ်ကို ခေတ္တ ရပ်တန့်ခြင်း",
+        "th": "การหยุดงานชั่วคราว"
+      },
+      {
+        "word": "危険予知",
+        "kana": "きけんよち",
+        "romaji": "kiken yochi",
+        "id": "antisipasi bahaya",
+        "en": "hazard anticipation",
+        "ja": "作業に伴う危険を事前に予測すること",
+        "my": "အလုပ်နှင့်ဆက်စပ် အန္တရာယ်ကို ကြိုတင်ခန့်မှန်းခြင်း",
+        "th": "การคาดการณ์อันตราย"
+      },
+      {
+        "word": "作業実績",
+        "kana": "さぎょうじっせき",
+        "romaji": "sagyō jisseki",
+        "id": "realisasi pekerjaan",
+        "en": "actual work results",
+        "ja": "実際に行った作業の結果",
+        "my": "အမှန်တကယ် ဆောင်ရွက်ခဲ့သော အလုပ်ရလဒ်",
+        "th": "ผลการปฏิบัติงานจริง"
+      },
+      {
+        "word": "整備間隔",
+        "kana": "せいびかんかく",
+        "romaji": "seibi kankaku",
+        "id": "interval perawatan",
+        "en": "maintenance interval",
+        "ja": "整備を行う時期の間隔",
+        "my": "ပြုပြင်ထိန်းသိမ်းမှု အချိန်ကာလကြား အကွာအဝေး",
+        "th": "ช่วงระยะเวลาซ่อมบำรุง"
+      },
+      {
+        "word": "使用時間",
+        "kana": "しようじかん",
+        "romaji": "shiyō jikan",
+        "id": "jam penggunaan",
+        "en": "operating hours",
+        "ja": "部品などを使用した累計時間",
+        "my": "အစိတ်အပိုင်း စသည် အသုံးပြုခဲ့သည့် စုပေါင်းအချိန်",
+        "th": "ชั่วโมงการใช้งาน"
+      },
+      {
+        "word": "使用限界",
+        "kana": "しようげんかい",
+        "romaji": "shiyō genkai",
+        "id": "batas pemakaian komponen",
+        "en": "service limit",
+        "ja": "部品などを使用できる限界",
+        "my": "အစိတ်အပိုင်း စသည် အသုံးပြုနိုင်သည့် သတ်မှတ်ကန့်သတ်ချက်",
+        "th": "ขีดจำกัดการใช้งาน"
+      },
+      {
+        "word": "部品証明書",
+        "kana": "ぶひんしょうめいしょ",
+        "romaji": "buhin shōmeisho",
+        "id": "sertifikat komponen",
+        "en": "component certificate",
+        "ja": "部品の適合性などを証明する書類",
+        "my": "အစိတ်အပိုင်း ကိုက်ညီမှု စသည် သက်သေပြသည့်စာရွက်",
+        "th": "ใบรับรองชิ้นส่วน"
+      },
+      {
+        "word": "異常箇所",
+        "kana": "いじょうかしょ",
+        "romaji": "ijō kasho",
+        "id": "bagian yang bermasalah",
+        "en": "abnormal area",
+        "ja": "不具合や異常が確認された箇所",
+        "my": "ချို့ယွင်းမှု တွေ့ရှိသည့် နေရာ",
+        "th": "จุดผิดปกติ"
+      },
+      {
+        "word": "整備確認",
+        "kana": "せいびかくにん",
+        "romaji": "seibi kakunin",
+        "id": "verifikasi pekerjaan perawatan",
+        "en": "maintenance verification",
+        "ja": "実施した整備内容を確認すること",
+        "my": "ဆောင်ရွက်ခဲ့သော ပြုပြင်ထိန်းသိမ်းမှု အတည်ပြုခြင်း",
+        "th": "การตรวจยืนยันงานซ่อมบำรุง"
+      }
+    ],
+    "titles": {
+      "id": "Koordinasi layanan darat dan kendali mutu perawatan pesawat",
+      "en": "Ground service coordination and aircraft maintenance quality control",
+      "ja": "地上業務調整・航空機整備品質管理",
+      "my": "မြေပြင်ဝန်ဆောင်မှု ညှိနှိုင်းရေးနှင့် လေယာဉ်ပြုပြင်ထိန်းသိမ်းမှု အရည်အသွေး",
+      "th": "การประสานงานภาคพื้นและควบคุมคุณภาพซ่อมบำรุงอากาศยาน"
+    }
   }
 ]

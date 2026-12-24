@@ -784,5 +784,267 @@
       "my": "ကြမ်းခင်းပစ္စည်း၊ မျက်နှာပြင် အခြေအနေနှင့် လုပ်ငန်းဘေးကင်းရေး",
       "th": "วัสดุปูพื้น สภาพพื้นผิว และความปลอดภัยในการทำงาน"
     }
+  },
+  {
+    "title": "Pembersihan khusus, peralatan dan keselamatan",
+    "cards": [
+      {
+        "word": "床用ワックス",
+        "kana": "ゆかようわっくす",
+        "romaji": "yukayō wakkusu",
+        "id": "Lilin pelapis lantai",
+        "en": "Floor wax",
+        "ja": "床を保護しつやを出すための剤",
+        "my": "ကြမ်းပြင်ကာကွယ်၍ တောက်ပြောင်စေသော ဖယောင်းဆေး",
+        "th": "แว็กซ์เคลือบพื้น"
+      },
+      {
+        "word": "剥離剤",
+        "kana": "はくりざい",
+        "romaji": "hakurizai",
+        "id": "Bahan penghapus lapisan pelindung lantai",
+        "en": "Floor finish stripper",
+        "ja": "床の古い皮膜を取り除く剤",
+        "my": "ကြမ်းပြင်အပေါ်ယံ အဟောင်းဖယ်ရှားဆေး",
+        "th": "น้ำยาลอกเคลือบพื้น"
+      },
+      {
+        "word": "塗布",
+        "kana": "とふ",
+        "romaji": "tofu",
+        "id": "Pengolesan bahan",
+        "en": "Application of coating",
+        "ja": "液剤などを表面に塗ること",
+        "my": "မျက်နှာပြင်ပေါ် ဆေးလိမ်းခြင်း",
+        "th": "การทาสารเคลือบ"
+      },
+      {
+        "word": "皮膜",
+        "kana": "ひまく",
+        "romaji": "himaku",
+        "id": "Lapisan tipis pelindung",
+        "en": "Protective film",
+        "ja": "表面を覆う薄い膜",
+        "my": "မျက်နှာပြင်ကို ဖုံးအုပ်သော အလွှာပါး",
+        "th": "ฟิล์มบางเคลือบผิว"
+      },
+      {
+        "word": "汚水",
+        "kana": "おすい",
+        "romaji": "osui",
+        "id": "Air kotor",
+        "en": "Dirty wastewater",
+        "ja": "汚れを含んだ水",
+        "my": "အညစ်အကြေးပါသောရေ",
+        "th": "น้ำสกปรก"
+      },
+      {
+        "word": "回収タンク",
+        "kana": "かいしゅうたんく",
+        "romaji": "kaishū tanku",
+        "id": "Tangki penampung hasil penyedotan",
+        "en": "Recovery tank",
+        "ja": "機械で吸い取った汚水をためる容器",
+        "my": "စက်ဖြင့်စုပ်ယူသော ရေဆိုးစုကန်",
+        "th": "ถังเก็บน้ำเสียที่ดูดกลับ"
+      },
+      {
+        "word": "洗浄液",
+        "kana": "せんじょうえき",
+        "romaji": "senjō eki",
+        "id": "Larutan pembersih",
+        "en": "Cleaning solution",
+        "ja": "汚れを洗い落とすための液体",
+        "my": "အညစ်အကြေးဖယ်ရှားသည့် ဆေးရည်",
+        "th": "น้ำยาทำความสะอาด"
+      },
+      {
+        "word": "洗剤残留",
+        "kana": "せんざいざんりゅう",
+        "romaji": "senzai zanryū",
+        "id": "Residu deterjen",
+        "en": "Detergent residue",
+        "ja": "洗浄後に洗剤が残ること",
+        "my": "ဆေးကြောပြီးနောက် သန့်ရှင်းရေးဆေး ကျန်နေခြင်း",
+        "th": "สารทำความสะอาดตกค้าง"
+      },
+      {
+        "word": "すすぎ",
+        "kana": "すすぎ",
+        "romaji": "susugi",
+        "id": "Pembilasan",
+        "en": "Rinsing",
+        "ja": "水で洗剤などを洗い流すこと",
+        "my": "ရေဖြင့် ဆေးရည်ကို သန့်စင်ဆေးချခြင်း",
+        "th": "การล้างน้ำเพื่อชะสารตกค้าง"
+      },
+      {
+        "word": "ブラシ掛け",
+        "kana": "ぶらしかけ",
+        "romaji": "burashi kake",
+        "id": "Penyikatan",
+        "en": "Brushing",
+        "ja": "ブラシで汚れをこすり取る作業",
+        "my": "ဘရပ်ရှ်ဖြင့် ပွတ်တိုက်သန့်စင်ခြင်း",
+        "th": "การขัดด้วยแปรง"
+      },
+      {
+        "word": "カーペット洗浄機",
+        "kana": "かーぺっとせんじょうき",
+        "romaji": "kāpetto senjōki",
+        "id": "Mesin pencuci karpet",
+        "en": "Carpet cleaning machine",
+        "ja": "カーペットを洗浄する機械",
+        "my": "ကော်ဇောဆေးကြောစက်",
+        "th": "เครื่องซักทำความสะอาดพรม"
+      },
+      {
+        "word": "湿式掃除機",
+        "kana": "しっしきそうじき",
+        "romaji": "shisshiki sōjiki",
+        "id": "Penyedot debu untuk cairan",
+        "en": "Wet vacuum cleaner",
+        "ja": "水や汚水を吸引できる掃除機",
+        "my": "ရေ သို့မဟုတ် ရေဆိုး စုပ်နိုင်သောစက်",
+        "th": "เครื่องดูดน้ำ"
+      },
+      {
+        "word": "フィルター",
+        "kana": "ふぃるたー",
+        "romaji": "firutā",
+        "id": "Penyaring",
+        "en": "Filter",
+        "ja": "空気などから汚れを取り除く部品",
+        "my": "လေထဲရှိ အညစ်အကြေး စစ်ထုတ်သည့်အပိုပစ္စည်း",
+        "th": "ตัวกรอง"
+      },
+      {
+        "word": "ホース",
+        "kana": "ほーす",
+        "romaji": "hōsu",
+        "id": "Selang",
+        "en": "Hose",
+        "ja": "水などを通す柔軟な管",
+        "my": "ရေစီးဆင်းစေသော ပျော့ပျောင်းပိုက်",
+        "th": "สายยาง"
+      },
+      {
+        "word": "延長コード",
+        "kana": "えんちょうこーど",
+        "romaji": "enchō kōdo",
+        "id": "Kabel sambungan listrik",
+        "en": "Extension cord",
+        "ja": "電源を離れた場所まで延ばすコード",
+        "my": "လျှပ်စစ်မီးဆက်ကြိုး",
+        "th": "สายไฟต่อพ่วง"
+      },
+      {
+        "word": "漏電",
+        "kana": "ろうでん",
+        "romaji": "rōden",
+        "id": "Kebocoran arus listrik",
+        "en": "Electrical leakage",
+        "ja": "本来の回路以外に電流が流れること",
+        "my": "လျှပ်စစ်ယိုစိမ့်မှု",
+        "th": "ไฟฟ้ารั่ว"
+      },
+      {
+        "word": "脚立",
+        "kana": "きゃたつ",
+        "romaji": "kyatatsu",
+        "id": "Tangga lipat berdiri",
+        "en": "Stepladder",
+        "ja": "自立する折りたたみ式のはしご",
+        "my": "ခြေထောက်ပါ ခေါက်လှေကား",
+        "th": "บันไดพับแบบตั้งได้"
+      },
+      {
+        "word": "転落",
+        "kana": "てんらく",
+        "romaji": "tenraku",
+        "id": "Jatuh dari ketinggian",
+        "en": "Fall from height",
+        "ja": "高い場所から落ちること",
+        "my": "အမြင့်မှ ပြုတ်ကျခြင်း",
+        "th": "การตกจากที่สูง"
+      },
+      {
+        "word": "床の養生",
+        "kana": "ゆかのようじょう",
+        "romaji": "yuka no yōjō",
+        "id": "Pelindungan lantai sementara",
+        "en": "Temporary floor protection",
+        "ja": "作業による汚れや傷から床を守ること",
+        "my": "အလုပ်လုပ်စဉ် ကြမ်းပြင်မညစ်ပတ် မပျက်စီးအောင် ကာကွယ်ခြင်း",
+        "th": "การป้องกันพื้นชั่วคราวระหว่างงาน"
+      },
+      {
+        "word": "清掃用カート",
+        "kana": "せいそうようかーと",
+        "romaji": "seisōyō kāto",
+        "id": "Troli peralatan kebersihan",
+        "en": "Cleaning trolley",
+        "ja": "清掃用具を運ぶ台車",
+        "my": "သန့်ရှင်းရေးပစ္စည်း သယ်လှည်း",
+        "th": "รถเข็นอุปกรณ์ทำความสะอาด"
+      },
+      {
+        "word": "小便器",
+        "kana": "しょうべんき",
+        "romaji": "shōbenki",
+        "id": "Urinoar",
+        "en": "Urinal",
+        "ja": "主に立って排尿するための便器",
+        "my": "အမျိုးသား ဆီးသွားရန် အသုံးပြုသော အိမ်သာခွက်",
+        "th": "โถปัสสาวะชาย"
+      },
+      {
+        "word": "ドアノブ",
+        "kana": "どあのぶ",
+        "romaji": "doa nobu",
+        "id": "Kenop pintu",
+        "en": "Doorknob",
+        "ja": "ドアを開閉するためのつまみ",
+        "my": "တံခါးဖွင့်ပိတ်ရန် လက်ကိုင်",
+        "th": "ลูกบิดประตู"
+      },
+      {
+        "word": "通路確保",
+        "kana": "つうろかくほ",
+        "romaji": "tsūro kakuho",
+        "id": "Menjaga jalur tetap terbuka",
+        "en": "Keeping passageways clear",
+        "ja": "人が安全に通れる場所を保つこと",
+        "my": "လုံခြုံစွာ ဖြတ်သန်းနိုင်ရန် လမ်းကြောင်းရှင်းထားခြင်း",
+        "th": "การรักษาทางเดินให้โล่ง"
+      },
+      {
+        "word": "飛散",
+        "kana": "ひさん",
+        "romaji": "hisan",
+        "id": "Percikan yang menyebar",
+        "en": "Splashing or scattering",
+        "ja": "液体や粒が周囲へ飛び散ること",
+        "my": "အရည် သို့မဟုတ် အမှုန်များ စင်ထွက်ပျံ့နှံ့ခြင်း",
+        "th": "การกระเด็นหรือฟุ้งกระจาย"
+      },
+      {
+        "word": "作業点検表",
+        "kana": "さぎょうてんけんひょう",
+        "romaji": "sagyō tenkenhyō",
+        "id": "Daftar pemeriksaan kerja",
+        "en": "Work inspection checklist",
+        "ja": "作業の確認項目をまとめた表",
+        "my": "လုပ်ငန်းစစ်ဆေးချက်များ စာရင်း",
+        "th": "แบบรายการตรวจสอบงาน"
+      }
+    ],
+    "titles": {
+      "id": "Pembersihan khusus, peralatan dan keselamatan",
+      "en": "Specialized cleaning, equipment and safety",
+      "ja": "特殊清掃・機材・安全",
+      "my": "အထူးသန့်ရှင်းရေး၊ စက်ကိရိယာနှင့် ဘေးကင်းရေး",
+      "th": "การทำความสะอาดเฉพาะทาง อุปกรณ์ และความปลอดภัย"
+    }
   }
 ]

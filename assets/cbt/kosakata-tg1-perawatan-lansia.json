@@ -784,5 +784,267 @@
       "my": "အထောက်အကူပြုပစ္စည်း၊ ကိုယ်ဟန်အနေအထား၊ အစားအစာနှင့် ကိုယ်ရေးကိစ္စ စောင့်ရှောက်မှု",
       "th": "อุปกรณ์ช่วยเหลือ ท่าทาง การรับประทานอาหาร และการดูแลส่วนบุคคล"
     }
+  },
+  {
+    "title": "Kondisi tubuh, komunikasi dan dukungan hidup",
+    "cards": [
+      {
+        "word": "脈拍",
+        "kana": "みゃくはく",
+        "romaji": "myakuhaku",
+        "id": "Denyut nadi",
+        "en": "Pulse",
+        "ja": "動脈の拍動",
+        "my": "သွေးခုန်နှုန်း",
+        "th": "ชีพจร"
+      },
+      {
+        "word": "血圧",
+        "kana": "けつあつ",
+        "romaji": "ketsuatsu",
+        "id": "Tekanan darah",
+        "en": "Blood pressure",
+        "ja": "血液が血管の壁を押す圧力",
+        "my": "သွေးပေါင်ချိန်",
+        "th": "ความดันโลหิต"
+      },
+      {
+        "word": "呼吸",
+        "kana": "こきゅう",
+        "romaji": "kokyū",
+        "id": "Pernapasan",
+        "en": "Respiration",
+        "ja": "息を吸ったり吐いたりすること",
+        "my": "အသက်ရှူခြင်း",
+        "th": "การหายใจ"
+      },
+      {
+        "word": "顔色",
+        "kana": "かおいろ",
+        "romaji": "kaoiro",
+        "id": "Warna kulit wajah",
+        "en": "Facial complexion",
+        "ja": "顔の皮膚の色つや",
+        "my": "မျက်နှာအရောင်အဆင်း",
+        "th": "สีหน้าผิวพรรณ"
+      },
+      {
+        "word": "浮腫",
+        "kana": "ふしゅ",
+        "romaji": "fushu",
+        "id": "Edema atau pembengkakan cairan",
+        "en": "Edema",
+        "ja": "組織に水分がたまって腫れる状態",
+        "my": "တစ်ရှူးထဲ အရည်စု၍ ရောင်ရမ်းခြင်း",
+        "th": "ภาวะบวมน้ำ"
+      },
+      {
+        "word": "発赤",
+        "kana": "ほっせき",
+        "romaji": "hosseki",
+        "id": "Kemerahan pada kulit",
+        "en": "Skin redness",
+        "ja": "皮膚が赤くなる状態",
+        "my": "အရေပြား နီရဲခြင်း",
+        "th": "ผิวหนังแดง"
+      },
+      {
+        "word": "疼痛",
+        "kana": "とうつう",
+        "romaji": "tōtsū",
+        "id": "Nyeri",
+        "en": "Pain",
+        "ja": "身体に感じる痛み",
+        "my": "ကိုယ်ခန္ဓာ နာကျင်မှု",
+        "th": "อาการปวด"
+      },
+      {
+        "word": "意識",
+        "kana": "いしき",
+        "romaji": "ishiki",
+        "id": "Kesadaran",
+        "en": "Consciousness",
+        "ja": "自分や周囲の状況を認識する状態",
+        "my": "သတိရှိမှု",
+        "th": "ความรู้สึกตัว"
+      },
+      {
+        "word": "睡眠",
+        "kana": "すいみん",
+        "romaji": "suimin",
+        "id": "Tidur",
+        "en": "Sleep",
+        "ja": "眠ること",
+        "my": "အိပ်စက်ခြင်း",
+        "th": "การนอนหลับ"
+      },
+      {
+        "word": "夜間覚醒",
+        "kana": "やかんかくせい",
+        "romaji": "yakan kakusei",
+        "id": "Terbangun pada malam hari",
+        "en": "Nighttime awakening",
+        "ja": "夜間に眠りから覚めること",
+        "my": "ညဘက် အိပ်ရာမှနိုးခြင်း",
+        "th": "การตื่นระหว่างกลางคืน"
+      },
+      {
+        "word": "失禁",
+        "kana": "しっきん",
+        "romaji": "shikkin",
+        "id": "Inkontinensia",
+        "en": "Incontinence",
+        "ja": "尿や便を意図せず漏らすこと",
+        "my": "ဆီး သို့မဟုတ် ဝမ်း မထိန်းနိုင်ခြင်း",
+        "th": "ภาวะกลั้นปัสสาวะหรืออุจจาระไม่ได้"
+      },
+      {
+        "word": "便座",
+        "kana": "べんざ",
+        "romaji": "benza",
+        "id": "Dudukan toilet",
+        "en": "Toilet seat",
+        "ja": "便器に座る部分",
+        "my": "အိမ်သာထိုင်ခုံ",
+        "th": "ฝารองนั่งชักโครก"
+      },
+      {
+        "word": "ポータブルトイレ",
+        "kana": "ぽーたぶるといれ",
+        "romaji": "pōtaburu toire",
+        "id": "Toilet portabel",
+        "en": "Portable commode",
+        "ja": "持ち運びできる便器",
+        "my": "ရွှေ့ပြောင်းနိုင်သော အိမ်သာထိုင်ခုံ",
+        "th": "เก้าอี้นั่งขับถ่ายแบบเคลื่อนย้ายได้"
+      },
+      {
+        "word": "浴槽",
+        "kana": "よくそう",
+        "romaji": "yokusō",
+        "id": "Bak mandi",
+        "en": "Bathtub",
+        "ja": "湯をためて入浴する容器",
+        "my": "ရေချိုးကန်",
+        "th": "อ่างอาบน้ำ"
+      },
+      {
+        "word": "シャワーチェア",
+        "kana": "しゃわーちぇあ",
+        "romaji": "shawā chea",
+        "id": "Kursi mandi",
+        "en": "Shower chair",
+        "ja": "洗身時に座るための椅子",
+        "my": "ရေချိုးနေစဉ် ထိုင်သည့်ကုလားထိုင်",
+        "th": "เก้าอี้อาบน้ำ"
+      },
+      {
+        "word": "洗髪",
+        "kana": "せんぱつ",
+        "romaji": "senpatsu",
+        "id": "Mencuci rambut",
+        "en": "Hair washing",
+        "ja": "髪や頭皮を洗うこと",
+        "my": "ဆံပင်နှင့် ဦးရေပြား ဆေးကြောခြင်း",
+        "th": "การสระผม"
+      },
+      {
+        "word": "洗顔",
+        "kana": "せんがん",
+        "romaji": "sengan",
+        "id": "Mencuci wajah",
+        "en": "Face washing",
+        "ja": "顔を洗うこと",
+        "my": "မျက်နှာသစ်ခြင်း",
+        "th": "การล้างหน้า"
+      },
+      {
+        "word": "整容",
+        "kana": "せいよう",
+        "romaji": "seiyō",
+        "id": "Merapikan penampilan diri",
+        "en": "Personal grooming",
+        "ja": "髪や身だしなみを整えること",
+        "my": "ဆံပင်နှင့် ကိုယ်ပိုင်အသွင်အပြင် သပ်ရပ်စေခြင်း",
+        "th": "การดูแลความเรียบร้อยของรูปลักษณ์"
+      },
+      {
+        "word": "難聴",
+        "kana": "なんちょう",
+        "romaji": "nanchō",
+        "id": "Gangguan pendengaran",
+        "en": "Hearing impairment",
+        "ja": "音や声が聞こえにくい状態",
+        "my": "အကြားအာရုံ ချို့ယွင်းခြင်း",
+        "th": "ภาวะบกพร่องทางการได้ยิน"
+      },
+      {
+        "word": "補聴器",
+        "kana": "ほちょうき",
+        "romaji": "hochōki",
+        "id": "Alat bantu dengar",
+        "en": "Hearing aid",
+        "ja": "聞こえを補助する機器",
+        "my": "နားကြားကိရိယာ",
+        "th": "เครื่องช่วยฟัง"
+      },
+      {
+        "word": "失語症",
+        "kana": "しつごしょう",
+        "romaji": "shitsugoshō",
+        "id": "Afasia",
+        "en": "Aphasia",
+        "ja": "脳の損傷などで言語の理解や表現が難しい状態",
+        "my": "ဦးနှောက်ထိခိုက်မှုကြောင့် ဘာသာစကား နားလည်ခြင်း သို့မဟုတ် ဖော်ပြခြင်း ခက်ခဲမှု",
+        "th": "ภาวะเสียความสามารถทางภาษา"
+      },
+      {
+        "word": "筆談",
+        "kana": "ひつだん",
+        "romaji": "hitsudan",
+        "id": "Komunikasi melalui tulisan",
+        "en": "Written communication",
+        "ja": "文字を書いて意思を伝え合うこと",
+        "my": "စာရေး၍ ဆက်သွယ်ခြင်း",
+        "th": "การสื่อสารด้วยการเขียน"
+      },
+      {
+        "word": "同意",
+        "kana": "どうい",
+        "romaji": "dōi",
+        "id": "Persetujuan",
+        "en": "Consent",
+        "ja": "内容を理解し承諾すること",
+        "my": "သဘောတူညီခြင်း",
+        "th": "ความยินยอม"
+      },
+      {
+        "word": "プライバシー",
+        "kana": "ぷらいばしー",
+        "romaji": "puraibashī",
+        "id": "Privasi",
+        "en": "Privacy",
+        "ja": "個人の生活や情報を守ることに関わる権利",
+        "my": "ကိုယ်ရေးကိုယ်တာ လုံခြုံခွင့်",
+        "th": "สิทธิความเป็นส่วนตัว"
+      },
+      {
+        "word": "介護記録",
+        "kana": "かいごきろく",
+        "romaji": "kaigo kiroku",
+        "id": "Catatan perawatan",
+        "en": "Care records",
+        "ja": "利用者の状態や介護内容を記したもの",
+        "my": "ပြုစုစောင့်ရှောက်မှု မှတ်တမ်း",
+        "th": "บันทึกการดูแล"
+      }
+    ],
+    "titles": {
+      "id": "Kondisi tubuh, komunikasi dan dukungan hidup",
+      "en": "Physical condition, communication and daily support",
+      "ja": "身体の状態・意思疎通・生活支援",
+      "my": "ကိုယ်ခန္ဓာအခြေအနေ၊ ဆက်သွယ်မှုနှင့် နေ့စဉ်ဘဝအကူအညီ",
+      "th": "สภาพร่างกาย การสื่อสาร และการช่วยเหลือชีวิตประจำวัน"
+    }
   }
 ]

@@ -784,5 +784,267 @@
       "my": "ပြုပြင်ထိန်းသိမ်းရေးအစီအစဉ်၊ လျှပ်စစ်စနစ်နှင့် လုပ်ငန်းစီမံမှု",
       "th": "การวางแผนซ่อมบำรุง ระบบไฟฟ้า และการกำกับงาน"
     }
+  },
+  {
+    "title": "Pengujian, diagnosis sistem dan pengelolaan bengkel",
+    "cards": [
+      {
+        "word": "保安基準",
+        "kana": "ほあんきじゅん",
+        "romaji": "hoan kijun",
+        "id": "standar keselamatan kendaraan",
+        "en": "vehicle safety standards",
+        "ja": "車両の安全性などに関する技術基準",
+        "my": "ယာဉ်ဘေးကင်းရေးဆိုင်ရာ နည်းပညာစံ",
+        "th": "มาตรฐานความปลอดภัยของยานยนต์"
+      },
+      {
+        "word": "車検証",
+        "kana": "しゃけんしょう",
+        "romaji": "shakenshō",
+        "id": "sertifikat inspeksi kendaraan",
+        "en": "vehicle inspection certificate",
+        "ja": "自動車検査証の略称",
+        "my": "ယာဉ်စစ်ဆေးမှု သက်သေခံစာရွက်",
+        "th": "ใบรับรองการตรวจสภาพรถ"
+      },
+      {
+        "word": "整備要領書",
+        "kana": "せいびようりょうしょ",
+        "romaji": "seibi yōryōsho",
+        "id": "manual prosedur servis",
+        "en": "service procedure manual",
+        "ja": "整備の方法や手順を示した資料",
+        "my": "ယာဉ် ပြုပြင်ထိန်းသိမ်းနည်းလမ်းနှင့် အဆင့်များ ဖော်ပြသည့်စာအုပ်",
+        "th": "คู่มือขั้นตอนซ่อมบำรุง"
+      },
+      {
+        "word": "点検項目",
+        "kana": "てんけんこうもく",
+        "romaji": "tenken kōmoku",
+        "id": "butir pemeriksaan",
+        "en": "inspection item",
+        "ja": "点検する対象や内容の項目",
+        "my": "စစ်ဆေးရမည့် အရာနှင့် အကြောင်းအရာများ",
+        "th": "รายการตรวจสอบ"
+      },
+      {
+        "word": "整備主任者",
+        "kana": "せいびしゅにんしゃ",
+        "romaji": "seibi shuninsha",
+        "id": "penanggung jawab teknis servis",
+        "en": "maintenance supervisor",
+        "ja": "整備作業の管理などを担う者",
+        "my": "ယာဉ်ပြုပြင်ရေးလုပ်ငန်း စီမံမှု တာဝန်ယူသူ",
+        "th": "ผู้ควบคุมงานซ่อมบำรุง"
+      },
+      {
+        "word": "検査機器",
+        "kana": "けんさきき",
+        "romaji": "kensa kiki",
+        "id": "peralatan inspeksi",
+        "en": "inspection equipment",
+        "ja": "車両などの検査を行う機器",
+        "my": "ယာဉ် စသည် စစ်ဆေးသည့် ကိရိယာ",
+        "th": "อุปกรณ์ตรวจสภาพ"
+      },
+      {
+        "word": "ブレーキテスター",
+        "kana": "ぶれーきてすたー",
+        "romaji": "burēki tesutā",
+        "id": "alat uji rem",
+        "en": "brake tester",
+        "ja": "制動力などを測定する試験機",
+        "my": "ဘရိတ်ဖမ်းအား စသည် တိုင်းသည့်စက်",
+        "th": "เครื่องทดสอบเบรก"
+      },
+      {
+        "word": "サイドスリップ",
+        "kana": "さいどすりっぷ",
+        "romaji": "saido surippu",
+        "id": "simpangan lateral roda",
+        "en": "side slip",
+        "ja": "車輪が転がる際の横方向へのずれ",
+        "my": "ဘီး လှိမ့်ချိန် ဘေးတိုက် လွဲခြင်း",
+        "th": "การเบี่ยงออกด้านข้างของล้อ"
+      },
+      {
+        "word": "前照灯光度",
+        "kana": "ぜんしょうとうこうど",
+        "romaji": "zenshōtō kōdo",
+        "id": "intensitas cahaya lampu depan",
+        "en": "headlamp luminous intensity",
+        "ja": "前照灯の光の強さ",
+        "my": "ရှေ့မီး အလင်းအား",
+        "th": "ความเข้มแสงไฟหน้า"
+      },
+      {
+        "word": "光軸",
+        "kana": "こうじく",
+        "romaji": "kōjiku",
+        "id": "sumbu sorot lampu",
+        "en": "optical axis",
+        "ja": "光が進む中心の方向",
+        "my": "အလင်း ထွက်သည့် ဗဟိုဦးတည်ချက်",
+        "th": "แนวแกนแสง"
+      },
+      {
+        "word": "スピードメーターテスター",
+        "kana": "すぴーどめーたーてすたー",
+        "romaji": "supīdomētā tesutā",
+        "id": "alat uji speedometer",
+        "en": "speedometer tester",
+        "ja": "速度計の指示値を検査する装置",
+        "my": "အမြန်နှုန်းပြကိရိယာ ပြတန်ဖိုး စစ်သည့် စက်",
+        "th": "เครื่องทดสอบมาตรวัดความเร็ว"
+      },
+      {
+        "word": "排気分析計",
+        "kana": "はいきぶんせきけい",
+        "romaji": "haiki bunsekikei",
+        "id": "alat analisis gas buang",
+        "en": "exhaust gas analyzer",
+        "ja": "排気ガス中の成分を測る機器",
+        "my": "အိတ်ဇောဓာတ်ငွေ့တွင်း ပါဝင်ဓာတ်များ တိုင်းသည့်စက်",
+        "th": "เครื่องวิเคราะห์ไอเสีย"
+      },
+      {
+        "word": "真空計",
+        "kana": "しんくうけい",
+        "romaji": "shinkūkei",
+        "id": "pengukur tekanan vakum",
+        "en": "vacuum gauge",
+        "ja": "大気圧より低い圧力を測る計器",
+        "my": "လေထုဖိအားထက် နိမ့်သော ဖိအားတိုင်းသည့်စက်",
+        "th": "มาตรวัดสุญญากาศ"
+      },
+      {
+        "word": "燃圧",
+        "kana": "ねんあつ",
+        "romaji": "nen'atsu",
+        "id": "tekanan bahan bakar",
+        "en": "fuel pressure",
+        "ja": "燃料系統内部の圧力",
+        "my": "လောင်စာစနစ် အတွင်း ဖိအား",
+        "th": "แรงดันเชื้อเพลิง"
+      },
+      {
+        "word": "油温",
+        "kana": "ゆおん",
+        "romaji": "yuon",
+        "id": "suhu oli",
+        "en": "oil temperature",
+        "ja": "潤滑油などの温度",
+        "my": "ချောဆီ စသည်တို့၏ အပူချိန်",
+        "th": "อุณหภูมิน้ำมัน"
+      },
+      {
+        "word": "冷却系統",
+        "kana": "れいきゃくけいとう",
+        "romaji": "reikyaku keitō",
+        "id": "sistem pendingin",
+        "en": "cooling system",
+        "ja": "機器などの温度上昇を抑える系統",
+        "my": "စက် အပူချိန်မြင့်တက်မှု ထိန်းသည့်စနစ်",
+        "th": "ระบบระบายความร้อน"
+      },
+      {
+        "word": "潤滑系統",
+        "kana": "じゅんかつけいとう",
+        "romaji": "junkatsu keitō",
+        "id": "sistem pelumasan",
+        "en": "lubrication system",
+        "ja": "摩擦を減らす潤滑油などを供給する系統",
+        "my": "ပွတ်တိုက်မှု လျှော့ရန် ချောဆီပေးသည့်စနစ်",
+        "th": "ระบบหล่อลื่น"
+      },
+      {
+        "word": "燃料供給系統",
+        "kana": "ねんりょうきょうきゅうけいとう",
+        "romaji": "nenryō kyōkyū keitō",
+        "id": "sistem suplai bahan bakar",
+        "en": "fuel supply system",
+        "ja": "エンジンに燃料を送る系統",
+        "my": "အင်ဂျင်သို့ လောင်စာပို့သည့်စနစ်",
+        "th": "ระบบจ่ายเชื้อเพลิง"
+      },
+      {
+        "word": "排気再循環",
+        "kana": "はいきさいじゅんかん",
+        "romaji": "haiki saijunkan",
+        "id": "resirkulasi gas buang",
+        "en": "exhaust gas recirculation",
+        "ja": "排気ガスの一部を吸気側に戻すこと",
+        "my": "အိတ်ဇောဓာတ်ငွေ့ အချို့ကို လေဝင်ဘက် ပြန်ပို့ခြင်း",
+        "th": "การหมุนเวียนไอเสียกลับ"
+      },
+      {
+        "word": "電動パワーステアリング",
+        "kana": "でんどうぱわーすてありんぐ",
+        "romaji": "dendō pawā sutearingu",
+        "id": "power steering elektrik",
+        "en": "electric power steering",
+        "ja": "電動機で操舵を補助する装置",
+        "my": "မော်တာဖြင့် စတီယာရင် လှည့်အား ကူညီပေးသည့်စက်",
+        "th": "พวงมาลัยเพาเวอร์ไฟฟ้า"
+      },
+      {
+        "word": "制動倍力装置",
+        "kana": "せいどうばいりょくそうち",
+        "romaji": "seidō bairyoku sōchi",
+        "id": "penguat gaya rem",
+        "en": "brake booster",
+        "ja": "ブレーキ操作の力を補助する装置",
+        "my": "ဘရိတ်နှိပ်အား ကူညီတိုးပေးသည့် ကိရိယာ",
+        "th": "อุปกรณ์ช่วยผ่อนแรงเบรก"
+      },
+      {
+        "word": "アンチロックブレーキ",
+        "kana": "あんちろっくぶれーき",
+        "romaji": "anchi rokku burēki",
+        "id": "rem anti-penguncian",
+        "en": "anti-lock braking system",
+        "ja": "制動時の車輪のロックを防ぐ仕組み",
+        "my": "ဘရိတ်ဖမ်းချိန် ဘီး မပိတ်မိအောင် ကာကွယ်သည့်စနစ်",
+        "th": "ระบบเบรกป้องกันล้อล็อก"
+      },
+      {
+        "word": "車輪速センサー",
+        "kana": "しゃりんそくせんさー",
+        "romaji": "sharinsoku sensā",
+        "id": "sensor kecepatan roda",
+        "en": "wheel speed sensor",
+        "ja": "車輪の回転速度を検出する部品",
+        "my": "ဘီးလည်နှုန်းကို သိရှိသည့် အာရုံခံကိရိယာ",
+        "th": "เซ็นเซอร์ความเร็วล้อ"
+      },
+      {
+        "word": "部品適合",
+        "kana": "ぶひんてきごう",
+        "romaji": "buhin tekigō",
+        "id": "kesesuaian suku cadang",
+        "en": "part compatibility",
+        "ja": "部品が対象の車両や仕様に合っていること",
+        "my": "အစိတ်အပိုင်းသည် သတ်မှတ်ယာဉ်နှင့် အမျိုးအစား ကိုက်ညီခြင်း",
+        "th": "ความเข้ากันได้ของอะไหล่"
+      },
+      {
+        "word": "作業確認者",
+        "kana": "さぎょうかくにんしゃ",
+        "romaji": "sagyō kakuninsha",
+        "id": "petugas pemeriksa pekerjaan",
+        "en": "work verifier",
+        "ja": "実施した作業を確認する担当者",
+        "my": "ဆောင်ရွက်ပြီး အလုပ်ကို အတည်ပြုစစ်ဆေးသူ",
+        "th": "ผู้ตรวจยืนยันงาน"
+      }
+    ],
+    "titles": {
+      "id": "Pengujian, diagnosis sistem dan pengelolaan bengkel",
+      "en": "Testing, system diagnosis and workshop management",
+      "ja": "試験・装置診断・整備工場管理",
+      "my": "စမ်းသပ်မှု၊ စနစ်ချို့ယွင်းချက် ရှာဖွေမှုနှင့် ပြုပြင်ရုံ စီမံမှု",
+      "th": "การทดสอบ วินิจฉัยระบบ และจัดการอู่ซ่อม"
+    }
   }
 ]

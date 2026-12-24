@@ -784,5 +784,267 @@
       "my": "ခရီးသည် ကြိုပို့ခြင်း၊ လမ်းကြောင်း၊ ယာဉ်စီးခနှင့် ဘေးကင်းသောဝန်ဆောင်မှု",
       "th": "การรับส่งผู้โดยสาร เส้นทาง ค่าโดยสาร และบริการที่ปลอดภัย"
     }
+  },
+  {
+    "title": "Pelayanan, perjalanan, pembayaran dan keselamatan taksi",
+    "cards": [
+      {
+        "word": "乗車人数",
+        "kana": "じょうしゃにんずう",
+        "romaji": "jōsha ninzū",
+        "id": "Jumlah penumpang yang naik",
+        "en": "Number of boarding passengers",
+        "ja": "車両に乗る客の人数",
+        "my": "ယာဉ်တက်စီးသည့် ခရီးသည်အရေအတွက်",
+        "th": "จำนวนผู้โดยสารที่ขึ้นรถ"
+      },
+      {
+        "word": "乗車定員",
+        "kana": "じょうしゃていいん",
+        "romaji": "jōsha teiin",
+        "id": "Kapasitas maksimum orang termasuk pengemudi",
+        "en": "Seating capacity including driver",
+        "ja": "車両に乗ることができる最大の人数",
+        "my": "ယာဉ်ပေါ် တက်စီးနိုင်သည့် အများဆုံး လူဦးရေ",
+        "th": "จำนวนคนสูงสุดที่รถรองรับ รวมคนขับ"
+      },
+      {
+        "word": "待ち合わせ場所",
+        "kana": "まちあわせばしょ",
+        "romaji": "machiawase basho",
+        "id": "Lokasi bertemu pelanggan",
+        "en": "Meeting point",
+        "ja": "客と待ち合わせる場所",
+        "my": "ဖောက်သည်နှင့် ဆုံတွေ့ရန် သတ်မှတ်ထားသော နေရာ",
+        "th": "จุดนัดพบ"
+      },
+      {
+        "word": "乗車口",
+        "kana": "じょうしゃぐち",
+        "romaji": "jōshaguchi",
+        "id": "Pintu untuk naik kendaraan",
+        "en": "Boarding door",
+        "ja": "客が車両に乗り込む入口",
+        "my": "ခရီးသည် ယာဉ်ထဲ တက်ဝင်သည့် တံခါး",
+        "th": "ประตูสำหรับขึ้นรถ"
+      },
+      {
+        "word": "空車表示灯",
+        "kana": "くうしゃひょうじとう",
+        "romaji": "kūsha hyōjitō",
+        "id": "Lampu penanda taksi tersedia",
+        "en": "Vacant taxi indicator light",
+        "ja": "空車であることを知らせる表示灯",
+        "my": "တက္ကစီတွင် ခရီးသည် မရှိကြောင်း ပြသသည့် မီး",
+        "th": "ไฟแสดงสถานะรถว่าง"
+      },
+      {
+        "word": "希望経路",
+        "kana": "きぼうけいろ",
+        "romaji": "kibō keiro",
+        "id": "Rute yang diminta penumpang",
+        "en": "Passenger's preferred route",
+        "ja": "乗客が希望する走行経路",
+        "my": "ခရီးသည် အလိုရှိသော သွားရာလမ်းကြောင်း",
+        "th": "เส้นทางที่ผู้โดยสารต้องการ"
+      },
+      {
+        "word": "目的地変更",
+        "kana": "もくてきちへんこう",
+        "romaji": "mokutekichi henkō",
+        "id": "Perubahan tempat tujuan",
+        "en": "Destination change",
+        "ja": "目的地を別の場所に変更すること",
+        "my": "ခရီးဆုံးနေရာကို အခြားနေရာသို့ ပြောင်းလဲခြင်း",
+        "th": "การเปลี่ยนจุดหมาย"
+      },
+      {
+        "word": "通行止め",
+        "kana": "つうこうどめ",
+        "romaji": "tsūkōdome",
+        "id": "Penutupan jalur lalu lintas",
+        "en": "Road closure",
+        "ja": "道路の通行ができなくなること",
+        "my": "လမ်းဖြတ်သန်းခွင့် မရှိတော့ခြင်း",
+        "th": "การปิดเส้นทางจราจร"
+      },
+      {
+        "word": "車線",
+        "kana": "しゃせん",
+        "romaji": "shasen",
+        "id": "Lajur jalan kendaraan",
+        "en": "Traffic lane",
+        "ja": "道路上で車が走行する帯状の部分",
+        "my": "ယာဉ်မောင်းနှင်ရန် လမ်းပေါ် သတ်မှတ်ထားသည့် အကွက်",
+        "th": "ช่องจราจร"
+      },
+      {
+        "word": "踏切",
+        "kana": "ふみきり",
+        "romaji": "fumikiri",
+        "id": "Perlintasan sebidang kereta api",
+        "en": "Railroad level crossing",
+        "ja": "道路と鉄道の線路が同じ高さで交わる場所",
+        "my": "လမ်းနှင့် မီးရထားသံလမ်း အမြင့်တူ၍ ဆုံသောနေရာ",
+        "th": "ทางตัดผ่านทางรถไฟระดับเดียวกัน"
+      },
+      {
+        "word": "駐停車禁止",
+        "kana": "ちゅうていしゃきんし",
+        "romaji": "chūteisha kinshi",
+        "id": "Larangan parkir dan berhenti",
+        "en": "No parking or stopping",
+        "ja": "駐車も停車も禁止されていること",
+        "my": "ယာဉ်ရပ်နားခြင်းနှင့် ခေတ္တရပ်ခြင်းကို တားမြစ်ထားခြင်း",
+        "th": "ห้ามจอดหรือหยุดรถ"
+      },
+      {
+        "word": "歩行者",
+        "kana": "ほこうしゃ",
+        "romaji": "hokōsha",
+        "id": "Pejalan kaki",
+        "en": "Pedestrian",
+        "ja": "歩いて通行する人",
+        "my": "ခြေလျင်သွားလာသူ",
+        "th": "คนเดินเท้า"
+      },
+      {
+        "word": "左折",
+        "kana": "させつ",
+        "romaji": "sasetsu",
+        "id": "Belok kiri",
+        "en": "Left turn",
+        "ja": "車両が左へ曲がること",
+        "my": "ယာဉ်ကို ဘယ်ဘက်သို့ ကွေ့ခြင်း",
+        "th": "การเลี้ยวซ้าย"
+      },
+      {
+        "word": "右折",
+        "kana": "うせつ",
+        "romaji": "usetsu",
+        "id": "Belok kanan",
+        "en": "Right turn",
+        "ja": "車両が右へ曲がること",
+        "my": "ယာဉ်ကို ညာဘက်သို့ ကွေ့ခြင်း",
+        "th": "การเลี้ยวขวา"
+      },
+      {
+        "word": "有料駐車場",
+        "kana": "ゆうりょうちゅうしゃじょう",
+        "romaji": "yūryō chūshajō",
+        "id": "Tempat parkir berbayar",
+        "en": "Paid parking lot",
+        "ja": "利用に料金が必要な駐車場",
+        "my": "အသုံးပြုရန် အခကြေးငွေ လိုအပ်သော ကားရပ်နားရာ",
+        "th": "ที่จอดรถแบบเสียค่าบริการ"
+      },
+      {
+        "word": "障害者割引",
+        "kana": "しょうがいしゃわりびき",
+        "romaji": "shōgaisha waribiki",
+        "id": "Potongan tarif bagi penyandang disabilitas sesuai ketentuan",
+        "en": "Disability fare discount",
+        "ja": "条件を満たす障害のある利用者への割引",
+        "my": "သတ်မှတ်ချက်နှင့် ကိုက်ညီသည့် မသန်စွမ်း အသုံးပြုသူအတွက် လျှော့ဈေး",
+        "th": "ส่วนลดค่าโดยสารสำหรับผู้พิการตามเงื่อนไข"
+      },
+      {
+        "word": "クレジットカード",
+        "kana": "くれじっとかーど",
+        "romaji": "kurejitto kādo",
+        "id": "Kartu kredit",
+        "en": "Credit card",
+        "ja": "信用を利用して代金を支払うカード",
+        "my": "အကြွေးဝယ်ယူမှုဖြင့် ငွေပေးချေသည့် ကတ်",
+        "th": "บัตรเครดิต"
+      },
+      {
+        "word": "支払方法",
+        "kana": "しはらいほうほう",
+        "romaji": "shiharai hōhō",
+        "id": "Metode pembayaran",
+        "en": "Payment method",
+        "ja": "代金を支払う方法",
+        "my": "ငွေပေးချေသည့် နည်းလမ်း",
+        "th": "วิธีการชำระเงิน"
+      },
+      {
+        "word": "利用明細",
+        "kana": "りようめいさい",
+        "romaji": "riyō meisai",
+        "id": "Rincian penggunaan layanan",
+        "en": "Usage statement",
+        "ja": "利用内容や料金の内訳を示すもの",
+        "my": "အသုံးပြုမှုနှင့် ကုန်ကျစရိတ် အသေးစိတ် ဖော်ပြချက်",
+        "th": "รายละเอียดการใช้บริการ"
+      },
+      {
+        "word": "荷物積込み",
+        "kana": "にもつつみこみ",
+        "romaji": "nimotsu tsumikomi",
+        "id": "Pemuatan bagasi penumpang",
+        "en": "Loading passenger luggage",
+        "ja": "客の荷物を車両に積み入れること",
+        "my": "ခရီးသည်၏ အထုပ်အပိုးကို ယာဉ်ထဲ ထည့်တင်ခြင်း",
+        "th": "การนำสัมภาระผู้โดยสารขึ้นรถ"
+      },
+      {
+        "word": "後部座席",
+        "kana": "こうぶざせき",
+        "romaji": "kōbu zaseki",
+        "id": "Kursi penumpang belakang",
+        "en": "Rear passenger seat",
+        "ja": "車内の後ろ側の座席",
+        "my": "ယာဉ်အတွင်း နောက်ဘက်ထိုင်ခုံ",
+        "th": "เบาะนั่งด้านหลัง"
+      },
+      {
+        "word": "車両番号",
+        "kana": "しゃりょうばんごう",
+        "romaji": "sharyō bangō",
+        "id": "Nomor identifikasi kendaraan",
+        "en": "Vehicle identification code",
+        "ja": "車両を区別するための番号",
+        "my": "ယာဉ်တစ်စီးချင်း ခွဲခြားရန် သတ်မှတ်နံပါတ်",
+        "th": "หมายเลขระบุรถ"
+      },
+      {
+        "word": "忘れ物確認",
+        "kana": "わすれものかくにん",
+        "romaji": "wasuremono kakunin",
+        "id": "Pemeriksaan barang tertinggal",
+        "en": "Lost item check",
+        "ja": "客が車内に荷物を残していないか確認すること",
+        "my": "ခရီးသည်က ယာဉ်တွင်း ပစ္စည်းကျန်ခဲ့ခြင်း ရှိမရှိ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบสัมภาระที่อาจลืมไว้"
+      },
+      {
+        "word": "急病人対応",
+        "kana": "きゅうびょうにんたいおう",
+        "romaji": "kyūbyōnin taiō",
+        "id": "Penanganan penumpang yang mendadak sakit",
+        "en": "Response to sudden illness",
+        "ja": "急に体調が悪くなった人に対応すること",
+        "my": "ရုတ်တရက် နေမကောင်းဖြစ်သူကို တုံ့ပြန်ကူညီခြင်း",
+        "th": "การรับมือผู้ที่เจ็บป่วยกะทันหัน"
+      },
+      {
+        "word": "安全運転",
+        "kana": "あんぜんうんてん",
+        "romaji": "anzen unten",
+        "id": "Mengemudi dengan mengutamakan keselamatan",
+        "en": "Safe driving",
+        "ja": "事故を防ぐよう安全を優先した運転",
+        "my": "ယာဉ်မတော်တဆမှု ကာကွယ်ရန် လုံခြုံရေးကို ဦးစားပေးမောင်းနှင်ခြင်း",
+        "th": "การขับขี่โดยให้ความสำคัญกับความปลอดภัย"
+      }
+    ],
+    "titles": {
+      "id": "Pelayanan, perjalanan, pembayaran dan keselamatan taksi",
+      "en": "Taxi service, travel, payment and safety",
+      "ja": "接客・走行・会計・安全",
+      "my": "တက္ကစီဝန်ဆောင်မှု၊ ခရီးသွားလာမှု၊ ငွေရှင်းမှုနှင့် လုံခြုံမှု",
+      "th": "การบริการ การเดินทาง การชำระเงิน และความปลอดภัยของแท็กซี่"
+    }
   }
 ]

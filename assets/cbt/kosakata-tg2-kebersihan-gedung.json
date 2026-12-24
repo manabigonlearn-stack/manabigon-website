@@ -784,5 +784,267 @@
       "my": "စာချုပ်၊ ကုန်ကျစရိတ်၊ သန့်စင်ဆေးနှင့် အရည်အသွေးအကဲဖြတ်မှု",
       "th": "สัญญา ต้นทุน น้ำยาทำความสะอาด และการประเมินคุณภาพ"
     }
+  },
+  {
+    "title": "Pengawasan layanan, inspeksi dan keselamatan",
+    "cards": [
+      {
+        "word": "発注者",
+        "kana": "はっちゅうしゃ",
+        "romaji": "hatchūsha",
+        "id": "pihak pemberi pekerjaan",
+        "en": "client ordering entity",
+        "ja": "業務を発注する者",
+        "my": "လုပ်ငန်း အပ်နှံသူ",
+        "th": "ผู้ว่าจ้าง"
+      },
+      {
+        "word": "受託者",
+        "kana": "じゅたくしゃ",
+        "romaji": "jutakusha",
+        "id": "pihak penerima kontrak layanan",
+        "en": "service contractor",
+        "ja": "業務を委託されて行う者",
+        "my": "လုပ်ငန်းအပ်နှံမှု လက်ခံဆောင်ရွက်သူ",
+        "th": "ผู้รับจ้าง"
+      },
+      {
+        "word": "現場会議",
+        "kana": "げんばかいぎ",
+        "romaji": "genba kaigi",
+        "id": "rapat koordinasi lapangan",
+        "en": "site meeting",
+        "ja": "現場業務について関係者で話し合う会議",
+        "my": "လုပ်ငန်းခွင်ကိစ္စများကို သက်ဆိုင်သူများ ဆွေးနွေးသော အစည်းအဝေး",
+        "th": "การประชุมหน้างาน"
+      },
+      {
+        "word": "欠員",
+        "kana": "けついん",
+        "romaji": "ketsuin",
+        "id": "kekurangan petugas",
+        "en": "staff vacancy",
+        "ja": "予定した人員が欠けていること",
+        "my": "သတ်မှတ်ထားသော ဝန်ထမ်း လစ်လပ်ခြင်း",
+        "th": "อัตรากำลังขาด"
+      },
+      {
+        "word": "代替要員",
+        "kana": "だいたいよういん",
+        "romaji": "daitai yōin",
+        "id": "petugas pengganti",
+        "en": "replacement staff",
+        "ja": "欠員などに代わって作業する人員",
+        "my": "လစ်လပ်သူနေရာ အစားထိုးအလုပ်လုပ်သူ",
+        "th": "พนักงานทดแทน"
+      },
+      {
+        "word": "稼働人員",
+        "kana": "かどうじんいん",
+        "romaji": "kadō jin'in",
+        "id": "jumlah petugas yang bertugas",
+        "en": "staff actually on duty",
+        "ja": "実際に作業を行っている人員",
+        "my": "အမှန်တကယ် အလုပ်လုပ်နေသော ဝန်ထမ်းများ",
+        "th": "จำนวนพนักงานปฏิบัติงานจริง"
+      },
+      {
+        "word": "習熟度",
+        "kana": "しゅうじゅくど",
+        "romaji": "shūjukudo",
+        "id": "tingkat penguasaan keterampilan",
+        "en": "proficiency level",
+        "ja": "作業などにどの程度習熟しているか",
+        "my": "လုပ်ငန်း ကျွမ်းကျင်မှု အတိုင်းအတာ",
+        "th": "ระดับความชำนาญ"
+      },
+      {
+        "word": "点検実施率",
+        "kana": "てんけんじっしりつ",
+        "romaji": "tenken jisshiritsu",
+        "id": "tingkat pelaksanaan inspeksi",
+        "en": "inspection completion rate",
+        "ja": "予定した点検のうち実施した割合",
+        "my": "သတ်မှတ်စစ်ဆေးမှုများထဲမှ လုပ်ဆောင်ပြီး အချိုး",
+        "th": "อัตราการตรวจสอบที่ดำเนินการ"
+      },
+      {
+        "word": "手直し",
+        "kana": "てなおし",
+        "romaji": "tenaoshi",
+        "id": "pengerjaan ulang",
+        "en": "rework",
+        "ja": "不十分な作業をやり直すこと",
+        "my": "မပြည့်စုံသော အလုပ်ကို ပြန်လုပ်ခြင်း",
+        "th": "การแก้งาน"
+      },
+      {
+        "word": "作業完了確認",
+        "kana": "さぎょうかんりょうかくにん",
+        "romaji": "sagyō kanryō kakunin",
+        "id": "konfirmasi penyelesaian pekerjaan",
+        "en": "work completion verification",
+        "ja": "予定した作業の完了を確かめること",
+        "my": "သတ်မှတ်အလုပ် ပြီးစီးမှု အတည်ပြုခြင်း",
+        "th": "การยืนยันงานแล้วเสร็จ"
+      },
+      {
+        "word": "作業区画",
+        "kana": "さぎょうくかく",
+        "romaji": "sagyō kukaku",
+        "id": "zona kerja",
+        "en": "work zone",
+        "ja": "作業を行うため区切った範囲",
+        "my": "အလုပ်လုပ်ရန် သတ်မှတ်ထားသော အကန့်",
+        "th": "เขตปฏิบัติงาน"
+      },
+      {
+        "word": "通行規制",
+        "kana": "つうこうきせい",
+        "romaji": "tsūkō kisei",
+        "id": "pembatasan lalu lintas pengguna gedung",
+        "en": "access restriction",
+        "ja": "人などの通行を制限すること",
+        "my": "လူများ သွားလာမှု ကန့်သတ်ခြင်း",
+        "th": "การจำกัดการสัญจร"
+      },
+      {
+        "word": "掲示板",
+        "kana": "けいじばん",
+        "romaji": "keijiban",
+        "id": "papan pengumuman",
+        "en": "notice board",
+        "ja": "連絡事項などを掲示する板",
+        "my": "အသိပေးချက်များ ကပ်ထားသည့်ဘုတ်",
+        "th": "กระดานประกาศ"
+      },
+      {
+        "word": "漏電",
+        "kana": "ろうでん",
+        "romaji": "rōden",
+        "id": "kebocoran arus listrik",
+        "en": "electrical leakage",
+        "ja": "電流が本来の回路以外に流れること",
+        "my": "လျှပ်စစ်စီးကြောင်း မူလပတ်လမ်း အပြင်သို့ ယိုစီးခြင်း",
+        "th": "ไฟฟ้ารั่ว"
+      },
+      {
+        "word": "保護接地",
+        "kana": "ほごせっち",
+        "romaji": "hogo setchi",
+        "id": "pembumian pelindung",
+        "en": "protective grounding",
+        "ja": "感電防止のため機器を接地すること",
+        "my": "လျှပ်စစ်ရှော့ခ် ကာကွယ်ရန် စက်ကို မြေချိတ်ခြင်း",
+        "th": "การต่อลงดินเพื่อป้องกัน"
+      },
+      {
+        "word": "電源コード",
+        "kana": "でんげんこーど",
+        "romaji": "dengen kōdo",
+        "id": "kabel daya",
+        "en": "power cord",
+        "ja": "機器に電力を供給するコード",
+        "my": "စက်သို့ လျှပ်စစ်ပို့ပေးသည့် ကြိုး",
+        "th": "สายไฟ"
+      },
+      {
+        "word": "漏電遮断器",
+        "kana": "ろうでんしゃだんき",
+        "romaji": "rōden shadanki",
+        "id": "pemutus arus bocor",
+        "en": "earth leakage circuit breaker",
+        "ja": "漏電を検知して電路を遮断する装置",
+        "my": "လျှပ်စစ်ယိုစိမ့်မှုကို သိရှိပြီး ပတ်လမ်းဖြတ်သည့် ကိရိယာ",
+        "th": "เครื่องตัดไฟรั่ว"
+      },
+      {
+        "word": "洗剤残留",
+        "kana": "せんざいざんりゅう",
+        "romaji": "senzai zanryū",
+        "id": "residu bahan pembersih",
+        "en": "cleaning agent residue",
+        "ja": "洗浄後に洗剤が残っていること",
+        "my": "သန့်ရှင်းပြီးနောက် ဆပ်ပြာ ကျန်နေခြင်း",
+        "th": "น้ำยาทำความสะอาดตกค้าง"
+      },
+      {
+        "word": "泡立ち",
+        "kana": "あわだち",
+        "romaji": "awadachi",
+        "id": "pembentukan busa",
+        "en": "foaming",
+        "ja": "洗浄液などに泡が生じること",
+        "my": "သန့်စင်ရည်တွင် အမြှုပ် ဖြစ်ပေါ်ခြင်း",
+        "th": "การเกิดฟอง"
+      },
+      {
+        "word": "研磨剤",
+        "kana": "けんまざい",
+        "romaji": "kenmazai",
+        "id": "bahan abrasif",
+        "en": "abrasive agent",
+        "ja": "表面を磨くために使う材料",
+        "my": "မျက်နှာပြင် တိုက်ချောရန် သုံးသည့် ပစ္စည်း",
+        "th": "สารขัด"
+      },
+      {
+        "word": "耐薬品性",
+        "kana": "たいやくひんせい",
+        "romaji": "taiyakuhinsei",
+        "id": "ketahanan terhadap bahan kimia",
+        "en": "chemical resistance",
+        "ja": "薬品による劣化への耐えやすさ",
+        "my": "ဓာတုပစ္စည်းကြောင့် ပျက်စီးမှုကို ခံနိုင်ရည်",
+        "th": "ความทนทานต่อสารเคมี"
+      },
+      {
+        "word": "小分け容器",
+        "kana": "こわけようき",
+        "romaji": "kowake yōki",
+        "id": "wadah pembagian cairan",
+        "en": "secondary dispensing container",
+        "ja": "薬剤などを少量ずつ分けて入れる容器",
+        "my": "ဆေးရည် စသည်ကို နည်းနည်းစီ ခွဲထည့်သည့် ဘူး",
+        "th": "ภาชนะแบ่งบรรจุ"
+      },
+      {
+        "word": "換気",
+        "kana": "かんき",
+        "romaji": "kanki",
+        "id": "ventilasi",
+        "en": "ventilation",
+        "ja": "室内の空気を外気と入れ替えること",
+        "my": "အခန်းတွင်းလေကို ပြင်ပလေနှင့် လဲလှယ်ခြင်း",
+        "th": "การระบายอากาศ"
+      },
+      {
+        "word": "始業時刻",
+        "kana": "しぎょうじこく",
+        "romaji": "shigyō jikoku",
+        "id": "waktu mulai bekerja",
+        "en": "work start time",
+        "ja": "業務を開始する時刻",
+        "my": "အလုပ်စတင်သည့် အချိန်",
+        "th": "เวลาเริ่มงาน"
+      },
+      {
+        "word": "緊急対応",
+        "kana": "きんきゅうたいおう",
+        "romaji": "kinkyū taiō",
+        "id": "respons keadaan darurat",
+        "en": "emergency response",
+        "ja": "緊急事態に必要な対応を行うこと",
+        "my": "အရေးပေါ် အခြေအနေကို လိုအပ်သလို တုံ့ပြန်ခြင်း",
+        "th": "การรับมือเหตุฉุกเฉิน"
+      }
+    ],
+    "titles": {
+      "id": "Pengawasan layanan, inspeksi dan keselamatan",
+      "en": "Service supervision, inspection and safety",
+      "ja": "業務監督・検査・安全",
+      "my": "ဝန်ဆောင်မှု ကြီးကြပ်ခြင်း၊ စစ်ဆေးခြင်းနှင့် ဘေးကင်းရေး",
+      "th": "การกำกับงาน ตรวจสอบ และความปลอดภัย"
+    }
   }
 ]

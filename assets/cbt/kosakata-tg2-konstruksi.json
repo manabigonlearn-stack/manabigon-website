@@ -784,5 +784,267 @@
       "my": "လုပ်သားကြီးကြပ်မှု၊ ကုန်ကျစရိတ်၊ အရည်အသွေးနှင့် ဘေးကင်းရေး",
       "th": "การกำกับงาน ต้นทุน คุณภาพ และความปลอดภัย"
     }
+  },
+  {
+    "title": "Manajemen konstruksi, mutu dan koordinasi lapangan",
+    "cards": [
+      {
+        "word": "施工条件",
+        "kana": "せこうじょうけん",
+        "romaji": "sekō jōken",
+        "id": "kondisi pelaksanaan konstruksi",
+        "en": "construction conditions",
+        "ja": "施工に影響する現場や契約などの条件",
+        "my": "ဆောက်လုပ်မှုအပေါ် သက်ရောက်သည့် လုပ်ငန်းခွင်နှင့် စာချုပ် အခြေအနေများ",
+        "th": "เงื่อนไขการก่อสร้าง"
+      },
+      {
+        "word": "着工",
+        "kana": "ちゃっこう",
+        "romaji": "chakkō",
+        "id": "dimulainya pekerjaan konstruksi",
+        "en": "start of construction",
+        "ja": "工事を開始すること",
+        "my": "ဆောက်လုပ်ရေး စတင်ခြင်း",
+        "th": "การเริ่มก่อสร้าง"
+      },
+      {
+        "word": "竣工",
+        "kana": "しゅんこう",
+        "romaji": "shunkō",
+        "id": "penyelesaian konstruksi",
+        "en": "construction completion",
+        "ja": "工事が完成すること",
+        "my": "ဆောက်လုပ်ရေး ပြီးစီးခြင်း",
+        "th": "การก่อสร้างแล้วเสร็จ"
+      },
+      {
+        "word": "先行作業",
+        "kana": "せんこうさぎょう",
+        "romaji": "senkō sagyō",
+        "id": "pekerjaan pendahulu",
+        "en": "preceding work",
+        "ja": "後続の作業に先立って行う作業",
+        "my": "နောက်ဆက်တွဲ အလုပ်မတိုင်မီ လုပ်ဆောင်ရသောအလုပ်",
+        "th": "งานที่ต้องทำก่อน"
+      },
+      {
+        "word": "後続作業",
+        "kana": "こうぞくさぎょう",
+        "romaji": "kōzoku sagyō",
+        "id": "pekerjaan lanjutan",
+        "en": "subsequent work",
+        "ja": "先行する作業の後に行う作業",
+        "my": "ရှေ့အလုပ်ပြီးနောက် လုပ်ဆောင်ရသောအလုပ်",
+        "th": "งานถัดไป"
+      },
+      {
+        "word": "工程短縮",
+        "kana": "こうていたんしゅく",
+        "romaji": "kōtei tanshuku",
+        "id": "pemendekan durasi proses",
+        "en": "schedule compression",
+        "ja": "工程にかかる期間を短くすること",
+        "my": "လုပ်ငန်းစဉ် ကြာချိန်ကို လျှော့ချခြင်း",
+        "th": "การย่นระยะเวลากระบวนงาน"
+      },
+      {
+        "word": "資材調達",
+        "kana": "しざいちょうたつ",
+        "romaji": "shizai chōtatsu",
+        "id": "pengadaan material",
+        "en": "material procurement",
+        "ja": "必要な資材を手配すること",
+        "my": "လိုအပ်သော ပစ္စည်းများ ရရှိအောင်စီစဉ်ခြင်း",
+        "th": "การจัดหาวัสดุ"
+      },
+      {
+        "word": "資材置場",
+        "kana": "しざいおきば",
+        "romaji": "shizai okiba",
+        "id": "area penempatan material",
+        "en": "material storage area",
+        "ja": "資材を置いておく場所",
+        "my": "လုပ်ငန်းသုံး ပစ္စည်းများ ထားရာနေရာ",
+        "th": "พื้นที่จัดเก็บวัสดุ"
+      },
+      {
+        "word": "重機",
+        "kana": "じゅうき",
+        "romaji": "jūki",
+        "id": "alat berat",
+        "en": "heavy machinery",
+        "ja": "建設などに用いる大型機械",
+        "my": "ဆောက်လုပ်ရေး စသည်တို့ သုံးသည့် အကြီးစားစက်",
+        "th": "เครื่องจักรกลหนัก"
+      },
+      {
+        "word": "資機材",
+        "kana": "しきざい",
+        "romaji": "shikizai",
+        "id": "material dan peralatan",
+        "en": "materials and equipment",
+        "ja": "作業に必要な資材や機器",
+        "my": "အလုပ်အတွက် လိုအပ်သည့် ပစ္စည်းနှင့် စက်ကိရိယာ",
+        "th": "วัสดุและอุปกรณ์"
+      },
+      {
+        "word": "仮設計画",
+        "kana": "かせつけいかく",
+        "romaji": "kasetsu keikaku",
+        "id": "rencana fasilitas sementara",
+        "en": "temporary works plan",
+        "ja": "工事中に用いる仮設設備などの計画",
+        "my": "ဆောက်လုပ်စဉ် အသုံးပြုမည့် ယာယီတပ်ဆင်မှု အစီအစဉ်",
+        "th": "แผนสิ่งก่อสร้างชั่วคราว"
+      },
+      {
+        "word": "作業区画",
+        "kana": "さぎょうくかく",
+        "romaji": "sagyō kukaku",
+        "id": "zona pekerjaan",
+        "en": "work zone",
+        "ja": "作業を行うよう区切った範囲",
+        "my": "အလုပ်လုပ်ရန် ခွဲသတ်မှတ်ထားသော နယ်ပယ်",
+        "th": "เขตปฏิบัติงาน"
+      },
+      {
+        "word": "開口部",
+        "kana": "かいこうぶ",
+        "romaji": "kaikōbu",
+        "id": "bukaan",
+        "en": "opening",
+        "ja": "床や壁などに設けられた開いた部分",
+        "my": "ကြမ်းပြင် သို့မဟုတ် နံရံရှိ အပေါက်",
+        "th": "ช่องเปิด"
+      },
+      {
+        "word": "仮囲い",
+        "kana": "かりがこい",
+        "romaji": "karigakoi",
+        "id": "pagar sementara proyek",
+        "en": "temporary site fencing",
+        "ja": "工事区域の周囲に設ける仮の囲い",
+        "my": "ဆောက်လုပ်ရေးဧရိယာ တစ်ဝိုက် ယာယီကာရံ",
+        "th": "รั้วชั่วคราวรอบพื้นที่ก่อสร้าง"
+      },
+      {
+        "word": "保護棚",
+        "kana": "ほごだな",
+        "romaji": "hogodana",
+        "id": "kanopi pelindung jatuhan",
+        "en": "protective overhead platform",
+        "ja": "落下物から下方を保護するための棚状設備",
+        "my": "အပေါ်မှ ပစ္စည်းကျခြင်းမှ အောက်ဘက်ကို ကာကွယ်သည့် စင်ပုံစံ",
+        "th": "แผงกันของตกเหนือศีรษะ"
+      },
+      {
+        "word": "高所作業車",
+        "kana": "こうしょさぎょうしゃ",
+        "romaji": "kōsho sagyōsha",
+        "id": "kendaraan platform kerja tinggi",
+        "en": "aerial work platform vehicle",
+        "ja": "高い位置で作業するための昇降設備を持つ車両",
+        "my": "မြင့်သောနေရာ အလုပ်လုပ်ရန် မြှင့်တင်စက်ပါသော ယာဉ်",
+        "th": "รถกระเช้าทำงานที่สูง"
+      },
+      {
+        "word": "指差呼称",
+        "kana": "しさこしょう",
+        "romaji": "shisa koshō",
+        "id": "konfirmasi dengan menunjuk dan menyebut",
+        "en": "pointing and calling",
+        "ja": "対象を指差して声に出し確認すること",
+        "my": "အရာကို လက်ညှိုးထိုး၍ အသံထွက် အတည်ပြုခြင်း",
+        "th": "การชี้นิ้วและขานยืนยัน"
+      },
+      {
+        "word": "立会い",
+        "kana": "たちあい",
+        "romaji": "tachiai",
+        "id": "kehadiran saat pemeriksaan",
+        "en": "witnessing an inspection",
+        "ja": "検査などにその場で同席すること",
+        "my": "စစ်ဆေးရာတွင် ကိုယ်တိုင် ရှိနေခြင်း",
+        "th": "การเข้าร่วมเป็นพยานตรวจงาน"
+      },
+      {
+        "word": "試験成績書",
+        "kana": "しけんせいせきしょ",
+        "romaji": "shiken seisekisho",
+        "id": "laporan hasil pengujian",
+        "en": "test result report",
+        "ja": "試験の結果を記載した書類",
+        "my": "စမ်းသပ်မှု ရလဒ် မှတ်တမ်းစာရွက်",
+        "th": "รายงานผลการทดสอบ"
+      },
+      {
+        "word": "材料証明書",
+        "kana": "ざいりょうしょうめいしょ",
+        "romaji": "zairyō shōmeisho",
+        "id": "sertifikat material",
+        "en": "material certificate",
+        "ja": "材料の品質や規格などを証明する書類",
+        "my": "ပစ္စည်း အရည်အသွေးနှင့် စံကို အတည်ပြုသည့် စာရွက်",
+        "th": "ใบรับรองวัสดุ"
+      },
+      {
+        "word": "図面照合",
+        "kana": "ずめんしょうごう",
+        "romaji": "zumen shōgō",
+        "id": "pencocokan dengan gambar kerja",
+        "en": "drawing verification",
+        "ja": "図面と現物や他の資料を照らし合わせること",
+        "my": "ပုံစံစာရွက်နှင့် ပစ္စည်း သို့မဟုတ် အခြားစာရွက်များ တိုက်ဆိုင်စစ်ခြင်း",
+        "th": "การตรวจเทียบกับแบบ"
+      },
+      {
+        "word": "納まり",
+        "kana": "おさまり",
+        "romaji": "osamari",
+        "id": "detail pertemuan komponen",
+        "en": "construction detailing and fit",
+        "ja": "部材同士の取合いや仕上がりの状態",
+        "my": "အစိတ်အပိုင်းများ ဆက်စပ်ကိုက်ညီမှုနှင့် အချောသတ်အခြေအနေ",
+        "th": "รายละเอียดการต่อประกอบ"
+      },
+      {
+        "word": "施工順序",
+        "kana": "せこうじゅんじょ",
+        "romaji": "sekō junjo",
+        "id": "urutan pelaksanaan",
+        "en": "construction sequence",
+        "ja": "施工を行う順番",
+        "my": "ဆောက်လုပ်ရေး အစဉ်အဆက်",
+        "th": "ลำดับการก่อสร้าง"
+      },
+      {
+        "word": "変更指示",
+        "kana": "へんこうしじ",
+        "romaji": "henkō shiji",
+        "id": "instruksi perubahan",
+        "en": "change instruction",
+        "ja": "予定や内容を変更する指示",
+        "my": "အစီအစဉ် သို့မဟုတ် အကြောင်းအရာ ပြောင်းရန် ညွှန်ကြားချက်",
+        "th": "คำสั่งเปลี่ยนแปลง"
+      },
+      {
+        "word": "確認事項",
+        "kana": "かくにんじこう",
+        "romaji": "kakunin jikō",
+        "id": "hal yang perlu dikonfirmasi",
+        "en": "items to verify",
+        "ja": "確認が必要な項目",
+        "my": "စစ်ဆေးအတည်ပြုရန် လိုအပ်သော အချက်များ",
+        "th": "รายการที่ต้องยืนยัน"
+      }
+    ],
+    "titles": {
+      "id": "Manajemen konstruksi, mutu dan koordinasi lapangan",
+      "en": "Construction management, quality and site coordination",
+      "ja": "施工管理・品質・現場調整",
+      "my": "ဆောက်လုပ်ရေး စီမံမှု၊ အရည်အသွေးနှင့် လုပ်ငန်းခွင် ညှိနှိုင်းမှု",
+      "th": "การจัดการก่อสร้าง คุณภาพ และประสานงานหน้างาน"
+    }
   }
 ]

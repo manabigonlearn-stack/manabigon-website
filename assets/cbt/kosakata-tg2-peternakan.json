@@ -784,5 +784,267 @@
       "my": "အာဟာရ၊ ထုတ်လုပ်နိုင်မှု၊ မွေးမြူရေးသန့်ရှင်းရေးနှင့် လုပ်ငန်းစီမံမှု",
       "th": "โภชนาการ ผลิตภาพ ชีวอนามัย และการกำกับงาน"
     }
+  },
+  {
+    "title": "Kesehatan ternak, nutrisi dan manajemen produksi",
+    "cards": [
+      {
+        "word": "家畜伝染病",
+        "kana": "かちくでんせんびょう",
+        "romaji": "kachiku densenbyō",
+        "id": "penyakit menular ternak",
+        "en": "contagious livestock disease",
+        "ja": "家畜間に広がる感染症",
+        "my": "မွေးမြူရေးတိရစ္ဆာန်များကြား ကူးစက်ရောဂါ",
+        "th": "โรคติดต่อในปศุสัตว์"
+      },
+      {
+        "word": "ワクチン接種",
+        "kana": "わくちんせっしゅ",
+        "romaji": "wakuchin sesshu",
+        "id": "vaksinasi",
+        "en": "vaccination",
+        "ja": "感染予防などのためワクチンを投与すること",
+        "my": "ကူးစက်ရောဂါ ကာကွယ်ရန် ကာကွယ်ဆေးပေးခြင်း",
+        "th": "การฉีดวัคซีน"
+      },
+      {
+        "word": "獣医師",
+        "kana": "じゅういし",
+        "romaji": "jūishi",
+        "id": "dokter hewan",
+        "en": "veterinarian",
+        "ja": "動物の診療などを行う専門家",
+        "my": "တိရစ္ဆာန်များကို ကုသသည့် ဆရာဝန်",
+        "th": "สัตวแพทย์"
+      },
+      {
+        "word": "休薬期間",
+        "kana": "きゅうやくきかん",
+        "romaji": "kyūyaku kikan",
+        "id": "masa henti obat",
+        "en": "drug withdrawal period",
+        "ja": "薬剤投与後に食用出荷等を控える期間",
+        "my": "ဆေးပေးပြီးနောက် စားသုံးရန် ထုတ်ပို့ခြင်း ရှောင်ရမည့်ကာလ",
+        "th": "ระยะหยุดยา"
+      },
+      {
+        "word": "体温測定",
+        "kana": "たいおんそくてい",
+        "romaji": "taion sokutei",
+        "id": "pengukuran suhu tubuh",
+        "en": "body temperature measurement",
+        "ja": "動物の体温を測ること",
+        "my": "တိရစ္ဆာန် ကိုယ်အပူချိန် တိုင်းခြင်း",
+        "th": "การวัดอุณหภูมิร่างกายสัตว์"
+      },
+      {
+        "word": "跛行",
+        "kana": "はこう",
+        "romaji": "hakō",
+        "id": "kepincangan",
+        "en": "lameness",
+        "ja": "足などの異常により歩き方が不自然になること",
+        "my": "ခြေထောက် ပြဿနာကြောင့် လမ်းလျှောက်ပုံ မမှန်ခြင်း",
+        "th": "อาการเดินกะเผลก"
+      },
+      {
+        "word": "削蹄",
+        "kana": "さくてい",
+        "romaji": "sakutei",
+        "id": "pemangkasan kuku ternak",
+        "en": "hoof trimming",
+        "ja": "家畜のひづめを適切な形に削ること",
+        "my": "တိရစ္ဆာန် ခွာကို သင့်တော်သည့် ပုံသဏ္ဌာန် ဖြတ်ညှိခြင်း",
+        "th": "การแต่งกีบ"
+      },
+      {
+        "word": "寄生虫",
+        "kana": "きせいちゅう",
+        "romaji": "kiseichū",
+        "id": "parasit",
+        "en": "parasite",
+        "ja": "動物の体内や体表に寄生する生物",
+        "my": "တိရစ္ဆာန် ကိုယ်တွင်း သို့မဟုတ် ကိုယ်ပြင်တွင် ကပ်ပါးနေသော သက်ရှိ",
+        "th": "ปรสิต"
+      },
+      {
+        "word": "下痢",
+        "kana": "げり",
+        "romaji": "geri",
+        "id": "diare",
+        "en": "diarrhea",
+        "ja": "水分の多い便を排出する症状",
+        "my": "ရေပါဝင်မှုများသော မစင်သွားသည့် လက္ခဏာ",
+        "th": "อาการท้องเสีย"
+      },
+      {
+        "word": "脱水症",
+        "kana": "だっすいしょう",
+        "romaji": "dassuishō",
+        "id": "dehidrasi",
+        "en": "dehydration",
+        "ja": "体内の水分が不足した状態",
+        "my": "ခန္ဓာကိုယ်တွင် ရေဓာတ် ချို့တဲ့ခြင်း",
+        "th": "ภาวะขาดน้ำ"
+      },
+      {
+        "word": "食欲低下",
+        "kana": "しょくよくていか",
+        "romaji": "shokuyoku teika",
+        "id": "penurunan nafsu makan",
+        "en": "decreased appetite",
+        "ja": "餌を食べる意欲が低下すること",
+        "my": "အစာစားချင်စိတ် လျော့နည်းခြင်း",
+        "th": "ความอยากอาหารลดลง"
+      },
+      {
+        "word": "飼料添加物",
+        "kana": "しりょうてんかぶつ",
+        "romaji": "shiryō tenkabutsu",
+        "id": "bahan tambahan pakan",
+        "en": "feed additive",
+        "ja": "飼料に添加する一定の成分",
+        "my": "တိရစ္ဆာန်အစာတွင် ထည့်ပေါင်းသည့် ပစ္စည်း",
+        "th": "วัตถุเจือปนอาหารสัตว์"
+      },
+      {
+        "word": "飼料変敗",
+        "kana": "しりょうへんぱい",
+        "romaji": "shiryō henpai",
+        "id": "kerusakan mutu pakan",
+        "en": "feed spoilage",
+        "ja": "飼料の品質が微生物などにより悪化すること",
+        "my": "ပိုးမွှား စသည်တို့ကြောင့် တိရစ္ဆာန်အစာ အရည်အသွေး ကျဆင်းခြင်း",
+        "th": "การเสื่อมเสียของอาหารสัตว์"
+      },
+      {
+        "word": "繊維質",
+        "kana": "せんいしつ",
+        "romaji": "sen'ishitsu",
+        "id": "serat pakan",
+        "en": "dietary fiber",
+        "ja": "飼料中の繊維性の成分",
+        "my": "တိရစ္ဆာန်အစာအတွင်း အမျှင်ဓာတ်",
+        "th": "ใยอาหาร"
+      },
+      {
+        "word": "鉱塩",
+        "kana": "こうえん",
+        "romaji": "kōen",
+        "id": "blok garam mineral",
+        "en": "mineral salt block",
+        "ja": "家畜のミネラル補給に用いる固形の塩など",
+        "my": "တိရစ္ဆာန် သတ္တုဓာတ် ဖြည့်ရန် သုံးသည့် ဆားတုံး",
+        "th": "ก้อนแร่ธาตุและเกลือสำหรับสัตว์"
+      },
+      {
+        "word": "給餌量",
+        "kana": "きゅうじりょう",
+        "romaji": "kyūjiryō",
+        "id": "jumlah pakan yang diberikan",
+        "en": "feed allowance",
+        "ja": "家畜に与える餌の量",
+        "my": "တိရစ္ဆာန်ကို ပေးသည့် အစာပမာဏ",
+        "th": "ปริมาณอาหารที่ให้สัตว์"
+      },
+      {
+        "word": "選び食い",
+        "kana": "えらびぐい",
+        "romaji": "erabigui",
+        "id": "perilaku memilih komponen pakan",
+        "en": "selective feeding",
+        "ja": "混合飼料の中から好むものを選んで食べること",
+        "my": "ရောစပ်အစာမှ ကြိုက်နှစ်သက်သည့် အစိတ်အပိုင်းကို ရွေးစားခြင်း",
+        "th": "การเลือกกินส่วนที่ชอบในอาหารผสม"
+      },
+      {
+        "word": "分娩房",
+        "kana": "ぶんべんぼう",
+        "romaji": "bunbenbō",
+        "id": "kandang melahirkan",
+        "en": "birthing pen",
+        "ja": "家畜が分娩するための区画",
+        "my": "တိရစ္ဆာန် မွေးဖွားရန် သီးခြားအကန့်",
+        "th": "คอกคลอด"
+      },
+      {
+        "word": "胎盤",
+        "kana": "たいばん",
+        "romaji": "taiban",
+        "id": "plasenta",
+        "en": "placenta",
+        "ja": "母体と胎児の間で物質交換を行う器官",
+        "my": "မိခင်နှင့် သန္ဓေသားကြား ဓာတ်ပစ္စည်း ဖလှယ်သည့် အချင်း",
+        "th": "รก"
+      },
+      {
+        "word": "哺乳瓶",
+        "kana": "ほにゅうびん",
+        "romaji": "honyūbin",
+        "id": "botol susu anak ternak",
+        "en": "feeding bottle",
+        "ja": "幼い家畜に乳を飲ませる容器",
+        "my": "တိရစ္ဆာန်ငယ်ကို နို့တိုက်သည့် ဘူး",
+        "th": "ขวดนม"
+      },
+      {
+        "word": "搾乳機",
+        "kana": "さくにゅうき",
+        "romaji": "sakunyūki",
+        "id": "mesin pemerahan susu",
+        "en": "milking machine",
+        "ja": "家畜の乳を搾る機械",
+        "my": "တိရစ္ဆာန် နို့ညှစ်စက်",
+        "th": "เครื่องรีดนม"
+      },
+      {
+        "word": "乳頭",
+        "kana": "にゅうとう",
+        "romaji": "nyūtō",
+        "id": "puting susu",
+        "en": "teat",
+        "ja": "乳が出る乳房の突起部分",
+        "my": "နို့ထွက်သည့် နို့သီးခေါင်း",
+        "th": "หัวนมสัตว์"
+      },
+      {
+        "word": "バルククーラー",
+        "kana": "ばるくくーらー",
+        "romaji": "baruku kūrā",
+        "id": "tangki pendingin susu",
+        "en": "bulk milk cooler",
+        "ja": "搾った生乳を冷却して貯蔵する設備",
+        "my": "ညှစ်ထားသော နို့ကို အအေးပေး သိုထားသည့်စက်",
+        "th": "ถังทำความเย็นน้ำนม"
+      },
+      {
+        "word": "選卵",
+        "kana": "せんらん",
+        "romaji": "senran",
+        "id": "sortasi telur",
+        "en": "egg grading",
+        "ja": "卵を品質や大きさなどで選別すること",
+        "my": "ဥများကို အရည်အသွေးနှင့် အရွယ်အစားအလိုက် ခွဲခြားခြင်း",
+        "th": "การคัดไข่"
+      },
+      {
+        "word": "飼育環境",
+        "kana": "しいくかんきょう",
+        "romaji": "shiiku kankyō",
+        "id": "lingkungan pemeliharaan",
+        "en": "rearing environment",
+        "ja": "家畜が生活する周囲の条件",
+        "my": "တိရစ္ဆာန် နေထိုင်ရာ ပတ်ဝန်းကျင် အခြေအနေ",
+        "th": "สภาพแวดล้อมการเลี้ยงสัตว์"
+      }
+    ],
+    "titles": {
+      "id": "Kesehatan ternak, nutrisi dan manajemen produksi",
+      "en": "Livestock health, nutrition and production management",
+      "ja": "家畜の健康・栄養・生産管理",
+      "my": "မွေးမြူရေးတိရစ္ဆာန် ကျန်းမာရေး၊ အာဟာရနှင့် ထုတ်လုပ်မှုစီမံခန့်ခွဲမှု",
+      "th": "สุขภาพสัตว์ โภชนาการ และการจัดการการผลิต"
+    }
   }
 ]

@@ -784,5 +784,267 @@
       "my": "သတ္တုပြုပြင်မှု၊ မျက်နှာပြင်ပြုပြင်မှု၊ လျှပ်စစ်အီလက်ထရွန်းနစ်နှင့် ထုတ်လုပ်မှုစီမံခြင်း",
       "th": "การแปรรูปโลหะ การปรับสภาพผิว ไฟฟ้าอิเล็กทรอนิกส์ และการจัดการการผลิต"
     }
+  },
+  {
+    "title": "Kontrol mutu, pengukuran dan produksi",
+    "cards": [
+      {
+        "word": "規格値",
+        "kana": "きかくち",
+        "romaji": "kikakuchi",
+        "id": "nilai standar spesifikasi",
+        "en": "specification value",
+        "ja": "規格で定められた数値",
+        "my": "သတ်မှတ်စံတွင် ဖော်ပြထားသည့် တန်ဖိုး",
+        "th": "ค่าตามมาตรฐาน"
+      },
+      {
+        "word": "規格上限",
+        "kana": "きかくじょうげん",
+        "romaji": "kikaku jōgen",
+        "id": "batas atas spesifikasi",
+        "en": "upper specification limit",
+        "ja": "規格上で許容される上限の値",
+        "my": "စံတွင် ခွင့်ပြုထားသည့် အမြင့်ဆုံးတန်ဖိုး",
+        "th": "ขีดจำกัดบนตามสเปก"
+      },
+      {
+        "word": "規格下限",
+        "kana": "きかくかげん",
+        "romaji": "kikaku kagen",
+        "id": "batas bawah spesifikasi",
+        "en": "lower specification limit",
+        "ja": "規格上で許容される下限の値",
+        "my": "စံတွင် ခွင့်ပြုထားသည့် အနိမ့်ဆုံးတန်ဖိုး",
+        "th": "ขีดจำกัดล่างตามสเปก"
+      },
+      {
+        "word": "測定誤差",
+        "kana": "そくていごさ",
+        "romaji": "sokutei gosa",
+        "id": "kesalahan pengukuran",
+        "en": "measurement error",
+        "ja": "測定値と参照値との差",
+        "my": "တိုင်းတာတန်ဖိုးနှင့် ကိုးကားတန်ဖိုး ခြားနားမှု",
+        "th": "ความคลาดเคลื่อนของการวัด"
+      },
+      {
+        "word": "校正",
+        "kana": "こうせい",
+        "romaji": "kōsei",
+        "id": "kalibrasi",
+        "en": "calibration",
+        "ja": "測定器の指示値と標準の関係を調べること",
+        "my": "တိုင်းကိရိယာ ပြသတန်ဖိုးနှင့် စံတန်ဖိုး ဆက်စပ်မှု စစ်ဆေးခြင်း",
+        "th": "การสอบเทียบ"
+      },
+      {
+        "word": "分解能",
+        "kana": "ぶんかいのう",
+        "romaji": "bunkainō",
+        "id": "resolusi alat ukur",
+        "en": "measurement resolution",
+        "ja": "測定器が識別できる変化の最小の程度",
+        "my": "တိုင်းကိရိယာ ခွဲခြားသိနိုင်သည့် အသေးငယ်ဆုံး ပြောင်းလဲမှု",
+        "th": "ความละเอียดของเครื่องวัด"
+      },
+      {
+        "word": "直角度",
+        "kana": "ちょっかくど",
+        "romaji": "chokkakudo",
+        "id": "kesikuan",
+        "en": "perpendicularity",
+        "ja": "基準に対する直角からのずれを管理する特性",
+        "my": "ကိုးကားမျက်နှာပြင်နှင့် ထောင့်မှန်မှ လွဲမှု အရည်အသွေး",
+        "th": "ความตั้งฉาก"
+      },
+      {
+        "word": "同軸度",
+        "kana": "どうじくど",
+        "romaji": "dōjikudo",
+        "id": "kesesumbuan",
+        "en": "coaxiality",
+        "ja": "軸の中心が基準軸と一致する程度",
+        "my": "ဝင်ရိုး ဗဟိုနှင့် ကိုးကားဝင်ရိုး တစ်ထပ်တည်းဖြစ်မှု အတိုင်းအတာ",
+        "th": "ความร่วมแกน"
+      },
+      {
+        "word": "硬さ試験",
+        "kana": "かたさしけん",
+        "romaji": "katasa shiken",
+        "id": "uji kekerasan",
+        "en": "hardness test",
+        "ja": "材料の変形への抵抗などを測る試験",
+        "my": "ပစ္စည်း ပုံပျက်မှုကို ခုခံနိုင်မှု တိုင်းတာသည့် စမ်းသပ်မှု",
+        "th": "การทดสอบความแข็ง"
+      },
+      {
+        "word": "引張試験",
+        "kana": "ひっぱりしけん",
+        "romaji": "hippari shiken",
+        "id": "uji tarik",
+        "en": "tensile test",
+        "ja": "材料に引張力を加えて性質を調べる試験",
+        "my": "ပစ္စည်းကို ဆွဲအားပေး၍ ဂုဏ်သတ္တိ စစ်သည့် စမ်းသပ်မှု",
+        "th": "การทดสอบแรงดึง"
+      },
+      {
+        "word": "欠陥検出",
+        "kana": "けっかんけんしゅつ",
+        "romaji": "kekkan kenshutsu",
+        "id": "pendeteksian cacat",
+        "en": "defect detection",
+        "ja": "製品や材料の欠陥を見つけること",
+        "my": "ထုတ်ကုန် သို့မဟုတ် ပစ္စည်း၏ ချို့ယွင်းချက် ရှာဖွေခြင်း",
+        "th": "การตรวจหาตำหนิ"
+      },
+      {
+        "word": "抜取検査",
+        "kana": "ぬきとりけんさ",
+        "romaji": "nukitori kensa",
+        "id": "inspeksi sampling",
+        "en": "sampling inspection",
+        "ja": "一部の試料を選んで検査すること",
+        "my": "နမူနာအချို့ကို ရွေး၍ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบแบบสุ่มตัวอย่าง"
+      },
+      {
+        "word": "全数検査",
+        "kana": "ぜんすうけんさ",
+        "romaji": "zensū kensa",
+        "id": "inspeksi seluruh unit",
+        "en": "100% inspection",
+        "ja": "対象となる製品をすべて検査すること",
+        "my": "သတ်မှတ်ထုတ်ကုန် အားလုံးကို စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบทุกชิ้น"
+      },
+      {
+        "word": "層別",
+        "kana": "そうべつ",
+        "romaji": "sōbetsu",
+        "id": "stratifikasi data",
+        "en": "data stratification",
+        "ja": "データを条件や特性ごとに分けること",
+        "my": "အချက်အလက်များကို အခြေအနေ သို့မဟုတ် ဂုဏ်သတ္တိအလိုက် ခွဲခြားခြင်း",
+        "th": "การจำแนกชั้นข้อมูล"
+      },
+      {
+        "word": "散布図",
+        "kana": "さんぷず",
+        "romaji": "sanpuzu",
+        "id": "diagram pencar",
+        "en": "scatter plot",
+        "ja": "二つの変数の関係を点で示す図",
+        "my": "ကိန်းရှင်နှစ်ခု ဆက်စပ်မှုကို အမှတ်များဖြင့် ပြသသည့် ပုံ",
+        "th": "แผนภาพการกระจาย"
+      },
+      {
+        "word": "パレート図",
+        "kana": "ぱれーとず",
+        "romaji": "parēto zu",
+        "id": "diagram Pareto",
+        "en": "Pareto chart",
+        "ja": "項目を大きい順に並べ累積比率を示す図",
+        "my": "အမျိုးအစားများကို အကြီးမှအသေးစီပြီး စုပေါင်းအချိုးပြသည့် ပုံ",
+        "th": "แผนภูมิพาเรโต"
+      },
+      {
+        "word": "特性要因図",
+        "kana": "とくせいよういんず",
+        "romaji": "tokusei yōinzu",
+        "id": "diagram sebab-akibat",
+        "en": "cause-and-effect diagram",
+        "ja": "結果と原因候補の関係を整理する図",
+        "my": "ရလဒ်နှင့် ဖြစ်နိုင်သော အကြောင်းရင်းများ ဆက်စပ်မှု စီစဉ်ပြသည့်ပုံ",
+        "th": "แผนผังเหตุและผล"
+      },
+      {
+        "word": "ロット追跡",
+        "kana": "ろっとついせき",
+        "romaji": "rotto tsuiseki",
+        "id": "pelacakan lot",
+        "en": "lot traceability",
+        "ja": "製品のロットを記録により追跡すること",
+        "my": "မှတ်တမ်းဖြင့် ထုတ်ကုန် အသုတ်ကို ခြေရာခံခြင်း",
+        "th": "การติดตามล็อตสินค้า"
+      },
+      {
+        "word": "異常処置",
+        "kana": "いじょうしょち",
+        "romaji": "ijō shochi",
+        "id": "penanganan kondisi abnormal",
+        "en": "abnormality response",
+        "ja": "異常発生時に必要な対応を行うこと",
+        "my": "ပုံမှန်မဟုတ်မှု ဖြစ်ပေါ်ချိန် လိုအပ်သော တုံ့ပြန်မှု ဆောင်ရွက်ခြင်း",
+        "th": "การจัดการเมื่อเกิดความผิดปกติ"
+      },
+      {
+        "word": "手直し",
+        "kana": "てなおし",
+        "romaji": "tenaoshi",
+        "id": "pengerjaan ulang",
+        "en": "rework",
+        "ja": "製品を修正して要求を満たすようにすること",
+        "my": "ထုတ်ကုန်ကို လိုအပ်ချက် ပြည့်မီအောင် ပြန်ပြင်ခြင်း",
+        "th": "การแก้ไขชิ้นงาน"
+      },
+      {
+        "word": "廃却",
+        "kana": "はいきゃく",
+        "romaji": "haikyaku",
+        "id": "pembuangan barang tidak layak",
+        "en": "scrapping",
+        "ja": "不要または使用不能な品物を処分すること",
+        "my": "မလိုအပ်သော သို့မဟုတ် အသုံးမပြုနိုင်သော ပစ္စည်း စွန့်ပစ်ခြင်း",
+        "th": "การคัดทิ้ง"
+      },
+      {
+        "word": "負荷計画",
+        "kana": "ふかけいかく",
+        "romaji": "fuka keikaku",
+        "id": "perencanaan beban produksi",
+        "en": "capacity loading plan",
+        "ja": "人や設備に割り当てる作業量の計画",
+        "my": "လူနှင့် စက်ပစ္စည်းများအား ခွဲပေးမည့် အလုပ်ပမာဏ အစီအစဉ်",
+        "th": "แผนการจัดภาระงาน"
+      },
+      {
+        "word": "能力調整",
+        "kana": "のうりょくちょうせい",
+        "romaji": "nōryoku chōsei",
+        "id": "penyesuaian kapasitas produksi",
+        "en": "production capacity adjustment",
+        "ja": "作業負荷と生産能力の均衡を調整すること",
+        "my": "အလုပ်ဝန်နှင့် ထုတ်လုပ်နိုင်စွမ်း ညီမျှအောင် ချိန်ညှိခြင်း",
+        "th": "การปรับกำลังการผลิต"
+      },
+      {
+        "word": "稼働損失",
+        "kana": "かどうそんしつ",
+        "romaji": "kadō sonshitsu",
+        "id": "kerugian akibat kehilangan waktu operasi",
+        "en": "operating time loss",
+        "ja": "設備が稼働できないことなどによる損失",
+        "my": "စက်မလည်ပတ်နိုင်ခြင်း စသည်တို့ကြောင့် ဆုံးရှုံးမှု",
+        "th": "ความสูญเสียเวลาการเดินเครื่อง"
+      },
+      {
+        "word": "保全計画",
+        "kana": "ほぜんけいかく",
+        "romaji": "hozen keikaku",
+        "id": "rencana pemeliharaan",
+        "en": "maintenance plan",
+        "ja": "設備の保全作業の内容や時期を定める計画",
+        "my": "စက်ပစ္စည်း ထိန်းသိမ်းမှု အလုပ်အမျိုးအစားနှင့် အချိန် သတ်မှတ်သည့် အစီအစဉ်",
+        "th": "แผนการบำรุงรักษา"
+      }
+    ],
+    "titles": {
+      "id": "Kontrol mutu, pengukuran dan produksi",
+      "en": "Quality control, metrology and production",
+      "ja": "品質管理・測定・生産",
+      "my": "အရည်အသွေးထိန်းချုပ်မှု၊ တိုင်းတာမှုနှင့် ထုတ်လုပ်ရေး",
+      "th": "การควบคุมคุณภาพ การวัด และการผลิต"
+    }
   }
 ]

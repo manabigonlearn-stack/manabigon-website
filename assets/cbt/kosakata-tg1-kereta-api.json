@@ -784,5 +784,267 @@
       "my": "ဘူတာဝန်ဆောင်မှု၊ ရထားတွဲ၊ ရထားလမ်းနှင့် သန့်ရှင်းရေး",
       "th": "งานสถานี รถไฟ ทางรถไฟ และการทำความสะอาด"
     }
+  },
+  {
+    "title": "Pelayanan stasiun, perawatan jalur dan kelistrikan",
+    "cards": [
+      {
+        "word": "時刻表",
+        "kana": "じこくひょう",
+        "romaji": "jikokuhyō",
+        "id": "jadwal perjalanan",
+        "en": "timetable",
+        "ja": "列車の時刻を示す表",
+        "my": "ရထားအချိန် ဇယား",
+        "th": "ตารางเวลาเดินรถ"
+      },
+      {
+        "word": "行先表示",
+        "kana": "いきさきひょうじ",
+        "romaji": "ikisaki hyōji",
+        "id": "indikator tujuan",
+        "en": "destination display",
+        "ja": "列車などの行先を示す表示",
+        "my": "ရထား သွားမည့်နေရာ ပြသချက်",
+        "th": "ป้ายแสดงปลายทาง"
+      },
+      {
+        "word": "始発",
+        "kana": "しはつ",
+        "romaji": "shihatsu",
+        "id": "keberangkatan pertama",
+        "en": "first departure",
+        "ja": "その日の最初の列車などの発車",
+        "my": "တစ်နေ့တာ ပထမဆုံး ရထားထွက်ခြင်း",
+        "th": "เที่ยวแรก"
+      },
+      {
+        "word": "通過列車",
+        "kana": "つうかれっしゃ",
+        "romaji": "tsūka ressha",
+        "id": "kereta yang melintas tanpa berhenti",
+        "en": "non-stopping train",
+        "ja": "駅に停車せず通り過ぎる列車",
+        "my": "ဘူတာတွင် မရပ်ဘဲ ဖြတ်သန်းသည့် ရထား",
+        "th": "รถไฟที่วิ่งผ่านไม่จอด"
+      },
+      {
+        "word": "列車番号",
+        "kana": "れっしゃばんごう",
+        "romaji": "ressha bangō",
+        "id": "nomor perjalanan kereta",
+        "en": "train service number",
+        "ja": "運行する列車を識別する番号",
+        "my": "ရထားခရီးစဉ် ခွဲခြားသည့် နံပါတ်",
+        "th": "หมายเลขขบวนรถ"
+      },
+      {
+        "word": "運行再開",
+        "kana": "うんこうさいかい",
+        "romaji": "unkō saikai",
+        "id": "pengoperasian kembali",
+        "en": "resumption of service",
+        "ja": "中断した運行を再び始めること",
+        "my": "ရပ်နားထားသော ရထားပြေးဆွဲမှု ပြန်စခြင်း",
+        "th": "การกลับมาเดินรถ"
+      },
+      {
+        "word": "振替輸送",
+        "kana": "ふりかえゆそう",
+        "romaji": "furikae yusō",
+        "id": "layanan angkutan pengganti",
+        "en": "alternative transport arrangement",
+        "ja": "運行障害時に別の交通手段を利用できるようにすること",
+        "my": "ပြေးဆွဲမှု အခက်အခဲရှိချိန် အခြားသယ်ယူပို့ဆောင်ရေး အသုံးပြုနိုင်အောင် စီစဉ်ခြင်း",
+        "th": "การจัดการเดินทางทดแทน"
+      },
+      {
+        "word": "駅務室",
+        "kana": "えきむしつ",
+        "romaji": "ekimushitsu",
+        "id": "ruang petugas stasiun",
+        "en": "station office",
+        "ja": "駅の業務を行う部屋",
+        "my": "ဘူတာ လုပ်ငန်းလုပ်သည့် အခန်း",
+        "th": "ห้องปฏิบัติการสถานี"
+      },
+      {
+        "word": "非常通報装置",
+        "kana": "ひじょうつうほうそうち",
+        "romaji": "hijō tsūhō sōchi",
+        "id": "perangkat pelaporan darurat",
+        "en": "emergency reporting device",
+        "ja": "緊急事態を知らせる装置",
+        "my": "အရေးပေါ်အခြေအနေ အသိပေးသည့်ကိရိယာ",
+        "th": "อุปกรณ์แจ้งเหตุฉุกเฉิน"
+      },
+      {
+        "word": "連絡通路",
+        "kana": "れんらくつうろ",
+        "romaji": "renraku tsūro",
+        "id": "koridor penghubung",
+        "en": "connecting passage",
+        "ja": "施設やホームなどを結ぶ通路",
+        "my": "အဆောက်အအုံများ သို့မဟုတ် ပလက်ဖောင်းများကို ဆက်သည့်လမ်း",
+        "th": "ทางเดินเชื่อม"
+      },
+      {
+        "word": "点検車",
+        "kana": "てんけんしゃ",
+        "romaji": "tenkensha",
+        "id": "kendaraan inspeksi",
+        "en": "inspection vehicle",
+        "ja": "設備を調べるための車両",
+        "my": "ပစ္စည်း ကိရိယာ စစ်ဆေးသည့်ယာဉ်",
+        "th": "รถตรวจสอบ"
+      },
+      {
+        "word": "軌道変位",
+        "kana": "きどうへんい",
+        "romaji": "kidō hen'i",
+        "id": "penyimpangan geometri jalur",
+        "en": "track geometry deviation",
+        "ja": "軌道の位置や形状の基準からのずれ",
+        "my": "ရထားလမ်း နေရာ သို့မဟုတ် ပုံသဏ္ဌာန် စံမှ လွဲခြင်း",
+        "th": "ความคลาดเคลื่อนทางเรขาคณิตของราง"
+      },
+      {
+        "word": "つき固め",
+        "kana": "つきかため",
+        "romaji": "tsukikatame",
+        "id": "pemadatan ballast",
+        "en": "ballast tamping",
+        "ja": "まくらぎの下の砕石を締め固めること",
+        "my": "ဇလီဖားတုံးအောက် ကျောက်စရစ်များ သိပ်သည်းအောင် ဖိခြင်း",
+        "th": "การอัดหินโรยทาง"
+      },
+      {
+        "word": "継目板",
+        "kana": "つぎめばん",
+        "romaji": "tsugimeban",
+        "id": "pelat sambung rel",
+        "en": "rail joint bar",
+        "ja": "レールの継目をつなぐ板",
+        "my": "ရထားသံလမ်း အဆက်ကို ဆက်သည့် သတ္တုပြား",
+        "th": "แผ่นประกับราง"
+      },
+      {
+        "word": "犬くぎ",
+        "kana": "いぬくぎ",
+        "romaji": "inukugi",
+        "id": "paku penambat rel",
+        "en": "rail spike",
+        "ja": "レールをまくらぎに固定するくぎ",
+        "my": "ရထားသံလမ်းကို ဇလီဖားတုံးတွင် ချိတ်တပ်သည့် သံမှို",
+        "th": "ตะปูยึดราง"
+      },
+      {
+        "word": "排水溝",
+        "kana": "はいすいこう",
+        "romaji": "haisuikō",
+        "id": "saluran drainase",
+        "en": "drainage ditch",
+        "ja": "水を排出するための溝",
+        "my": "ရေစီးထုတ်ရန် မြောင်း",
+        "th": "ร่องระบายน้ำ"
+      },
+      {
+        "word": "軌道回路",
+        "kana": "きどうかいろ",
+        "romaji": "kidō kairo",
+        "id": "sirkuit rel",
+        "en": "track circuit",
+        "ja": "レールを利用して列車の在線などを検知する回路",
+        "my": "ရထားသံလမ်းဖြင့် ရထား ရှိမရှိ စစ်သည့် လျှပ်စစ်ပတ်လမ်း",
+        "th": "วงจรรางตรวจจับรถไฟ"
+      },
+      {
+        "word": "碍子",
+        "kana": "がいし",
+        "romaji": "gaishi",
+        "id": "isolator listrik",
+        "en": "electrical insulator",
+        "ja": "電線などを支持し電気を絶縁する部品",
+        "my": "လျှပ်စစ်ကြိုးကို ထောက်ပြီး လျှပ်ကာပေးသည့် အစိတ်အပိုင်း",
+        "th": "ลูกถ้วยฉนวน"
+      },
+      {
+        "word": "遮断器",
+        "kana": "しゃだんき",
+        "romaji": "shadanki",
+        "id": "pemutus sirkuit",
+        "en": "circuit breaker",
+        "ja": "電流を遮断する機器",
+        "my": "လျှပ်စီးကြောင်း ဖြတ်တောက်သည့်ကိရိယာ",
+        "th": "เครื่องตัดวงจร"
+      },
+      {
+        "word": "断線",
+        "kana": "だんせん",
+        "romaji": "dansen",
+        "id": "kabel terputus",
+        "en": "wire break",
+        "ja": "電線が切れること",
+        "my": "လျှပ်စစ်ကြိုး ပြတ်ခြင်း",
+        "th": "สายไฟขาด"
+      },
+      {
+        "word": "接触不良",
+        "kana": "せっしょくふりょう",
+        "romaji": "sesshoku furyō",
+        "id": "kontak listrik buruk",
+        "en": "poor electrical contact",
+        "ja": "電気的な接触が不十分な状態",
+        "my": "လျှပ်စစ် အဆက်အသွယ် မကောင်းသည့်အခြေအနေ",
+        "th": "การสัมผัสทางไฟฟ้าไม่ดี"
+      },
+      {
+        "word": "帰線",
+        "kana": "きせん",
+        "romaji": "kisen",
+        "id": "jalur arus balik",
+        "en": "return conductor",
+        "ja": "電流が電源に戻る経路",
+        "my": "လျှပ်စီးကြောင်း အရင်းအမြစ်သို့ ပြန်စီးသည့်လမ်း",
+        "th": "ตัวนำกระแสกลับ"
+      },
+      {
+        "word": "ケーブルラック",
+        "kana": "けーぶるらっく",
+        "romaji": "kēburu rakku",
+        "id": "rak penyangga kabel",
+        "en": "cable rack",
+        "ja": "ケーブルを支持するための棚状の構造",
+        "my": "လျှပ်စစ်ကြိုးများကို ထောက်ပံ့ရန် စင်ပုံ အဆောက်အအုံ",
+        "th": "รางรองรับสายเคเบิล"
+      },
+      {
+        "word": "手ブレーキ",
+        "kana": "てぶれーき",
+        "romaji": "teburēki",
+        "id": "rem tangan",
+        "en": "hand brake",
+        "ja": "手動操作で車両を制動する装置",
+        "my": "လက်ဖြင့် ယာဉ်ကို ဘရိတ်ဖမ်းသည့်ကိရိယာ",
+        "th": "เบรกมือ"
+      },
+      {
+        "word": "清掃区域",
+        "kana": "せいそうくいき",
+        "romaji": "seisō kuiki",
+        "id": "zona pembersihan",
+        "en": "cleaning area",
+        "ja": "清掃を行う範囲",
+        "my": "သန့်ရှင်းရေး လုပ်သည့် နယ်ပယ်",
+        "th": "พื้นที่ทำความสะอาด"
+      }
+    ],
+    "titles": {
+      "id": "Pelayanan stasiun, perawatan jalur dan kelistrikan",
+      "en": "Station service, track and electrical maintenance",
+      "ja": "駅業務・軌道・電気設備整備",
+      "my": "ဘူတာဝန်ဆောင်မှု၊ ရထားလမ်းနှင့် လျှပ်စစ်ပစ္စည်း ထိန်းသိမ်းမှု",
+      "th": "บริการสถานีและบำรุงรักษารางและไฟฟ้า"
+    }
   }
 ]

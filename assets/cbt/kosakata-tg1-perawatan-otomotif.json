@@ -784,5 +784,267 @@
       "my": "အင်ဂျင်၊ စွမ်းအားပို့လွှတ်မှု၊ ဘရိတ်နှင့် လျှပ်စစ်အစိတ်အပိုင်းများ",
       "th": "เครื่องยนต์ ระบบส่งกำลัง เบรก และชิ้นส่วนไฟฟ้า"
     }
+  },
+  {
+    "title": "Diagnostik dasar dan sistem kendaraan",
+    "cards": [
+      {
+        "word": "故障診断",
+        "kana": "こしょうしんだん",
+        "romaji": "koshō shindan",
+        "id": "diagnosis kerusakan",
+        "en": "fault diagnosis",
+        "ja": "故障の原因や箇所を調べること",
+        "my": "ချို့ယွင်းချက် အကြောင်းရင်းနှင့် နေရာ ရှာဖွေခြင်း",
+        "th": "การวินิจฉัยข้อขัดข้อง"
+      },
+      {
+        "word": "診断機",
+        "kana": "しんだんき",
+        "romaji": "shindanki",
+        "id": "alat diagnostik",
+        "en": "diagnostic scanner",
+        "ja": "車両の故障情報などを調べる機器",
+        "my": "ယာဉ် ချို့ယွင်းမှု အချက်အလက် စစ်သည့်ကိရိယာ",
+        "th": "เครื่องวินิจฉัยรถยนต์"
+      },
+      {
+        "word": "故障コード",
+        "kana": "こしょうこーど",
+        "romaji": "koshō kōdo",
+        "id": "kode gangguan",
+        "en": "fault code",
+        "ja": "異常の内容を示す符号",
+        "my": "ချို့ယွင်းမှုကို ဖော်ပြသည့် ကုဒ်",
+        "th": "รหัสข้อขัดข้อง"
+      },
+      {
+        "word": "圧縮圧力",
+        "kana": "あっしゅくあつりょく",
+        "romaji": "asshuku atsuryoku",
+        "id": "tekanan kompresi silinder",
+        "en": "cylinder compression pressure",
+        "ja": "シリンダー内で圧縮された気体の圧力",
+        "my": "ဆလင်ဒါအတွင်း ဖိသိပ်ထားသည့် ဓာတ်ငွေ့ဖိအား",
+        "th": "แรงดันกำลังอัดในกระบอกสูบ"
+      },
+      {
+        "word": "排気ガス",
+        "kana": "はいきがす",
+        "romaji": "haiki gasu",
+        "id": "gas buang",
+        "en": "exhaust gas",
+        "ja": "燃焼後に排出されるガス",
+        "my": "လောင်ကျွမ်းပြီးနောက် ထွက်လာသော ဓာတ်ငွေ့",
+        "th": "ไอเสีย"
+      },
+      {
+        "word": "酸素センサー",
+        "kana": "さんそせんさー",
+        "romaji": "sanso sensā",
+        "id": "sensor oksigen",
+        "en": "oxygen sensor",
+        "ja": "排気中の酸素を検出する部品",
+        "my": "အိတ်ဇောထဲရှိ အောက်ဆီဂျင် စစ်သည့် အာရုံခံကိရိယာ",
+        "th": "เซ็นเซอร์ออกซิเจน"
+      },
+      {
+        "word": "スロットル",
+        "kana": "すろっとる",
+        "romaji": "surottoru",
+        "id": "katup pengatur udara masuk",
+        "en": "throttle",
+        "ja": "吸入空気量などを調整する装置",
+        "my": "ဝင်လာသော လေပမာဏကို ထိန်းညှိသည့် ကိရိယာ",
+        "th": "ลิ้นปีกผีเสื้อ"
+      },
+      {
+        "word": "スパークプラグレンチ",
+        "kana": "すぱーくぷらぐれんち",
+        "romaji": "supāku puragu renchi",
+        "id": "kunci busi",
+        "en": "spark plug wrench",
+        "ja": "点火プラグを脱着する工具",
+        "my": "မီးပွားပလပ် ဖြုတ်တပ်သည့် ကိရိယာ",
+        "th": "ประแจถอดหัวเทียน"
+      },
+      {
+        "word": "アイドリング",
+        "kana": "あいどりんぐ",
+        "romaji": "aidoringu",
+        "id": "putaran mesin tanpa beban (idle)",
+        "en": "idling",
+        "ja": "エンジンが無負荷で低速回転している状態",
+        "my": "ဝန်မတင်ဘဲ အင်ဂျင် အရှိန်နိမ့် လည်နေခြင်း",
+        "th": "การเดินเบา"
+      },
+      {
+        "word": "オイルパン",
+        "kana": "おいるぱん",
+        "romaji": "oirupan",
+        "id": "bak oli",
+        "en": "oil pan",
+        "ja": "エンジン下部でオイルをためる容器",
+        "my": "အင်ဂျင်အောက်တွင် ဆီစုထားသည့်ခွက်",
+        "th": "อ่างน้ำมันเครื่อง"
+      },
+      {
+        "word": "タイミングチェーン",
+        "kana": "たいみんぐちぇーん",
+        "romaji": "taimingu chēn",
+        "id": "rantai timing",
+        "en": "timing chain",
+        "ja": "クランク軸とカム軸の回転を同期させるチェーン",
+        "my": "ခရန့်ရှပ်နှင့် ကမ်ရှပ် လည်ပတ်မှုကို ညီစေသည့် ချိန်းကြိုး",
+        "th": "โซ่ราวลิ้น"
+      },
+      {
+        "word": "ドレンプラグ",
+        "kana": "どれんぷらぐ",
+        "romaji": "doren puragu",
+        "id": "baut pembuangan cairan",
+        "en": "drain plug",
+        "ja": "液体を抜く穴を塞ぐ栓",
+        "my": "အရည်ထုတ်ပေါက်ကို ပိတ်သည့် ဆို့",
+        "th": "ปลั๊กถ่ายของเหลว"
+      },
+      {
+        "word": "リザーバータンク",
+        "kana": "りざーばーたんく",
+        "romaji": "rizābā tanku",
+        "id": "tabung cadangan cairan",
+        "en": "reservoir tank",
+        "ja": "作動液などを蓄えておく容器",
+        "my": "စနစ်သုံး အရည်များ သိုထားသည့် ဘူး",
+        "th": "ถังพักของเหลว"
+      },
+      {
+        "word": "ブレーキホース",
+        "kana": "ぶれーきほーす",
+        "romaji": "burēki hōsu",
+        "id": "selang rem",
+        "en": "brake hose",
+        "ja": "ブレーキ液を通す柔軟な管",
+        "my": "ဘရိတ်ဆီ ဖြတ်သန်းသည့် ပျော့ပြောင်းပိုက်",
+        "th": "สายอ่อนเบรก"
+      },
+      {
+        "word": "マスターシリンダー",
+        "kana": "ますたーしりんだー",
+        "romaji": "masutā shirindā",
+        "id": "silinder utama rem",
+        "en": "brake master cylinder",
+        "ja": "ペダルの力を液圧に変える装置",
+        "my": "ဘရိတ်ခြေနင်းအားကို အရည်ဖိအားအဖြစ် ပြောင်းသည့်ကိရိယာ",
+        "th": "แม่ปั๊มเบรก"
+      },
+      {
+        "word": "キャリパー",
+        "kana": "きゃりぱー",
+        "romaji": "kyaripā",
+        "id": "kaliper rem",
+        "en": "brake caliper",
+        "ja": "パッドをディスクに押し付ける装置",
+        "my": "ဘရိတ်ပတ်ကို ဒစ်ပြားပေါ် ဖိပေးသည့်ကိရိယာ",
+        "th": "คาลิเปอร์เบรก"
+      },
+      {
+        "word": "タイロッド",
+        "kana": "たいろっど",
+        "romaji": "tairoddo",
+        "id": "batang penghubung kemudi",
+        "en": "tie rod",
+        "ja": "操舵力を車輪側に伝える棒",
+        "my": "စတီယာရင် အားကို ဘီးဘက်ပို့သည့်တံ",
+        "th": "คันชักพวงมาลัย"
+      },
+      {
+        "word": "ボールジョイント",
+        "kana": "ぼーるじょいんと",
+        "romaji": "bōru jointo",
+        "id": "sambungan bola",
+        "en": "ball joint",
+        "ja": "複数方向に動く球状の継手",
+        "my": "ဘက်စုံလှုပ်ရှားနိုင်သည့် ဘောလုံးပုံ အဆက်",
+        "th": "ลูกหมาก"
+      },
+      {
+        "word": "ホイールベアリング",
+        "kana": "ほいーるべありんぐ",
+        "romaji": "hoīru bearingu",
+        "id": "bantalan roda",
+        "en": "wheel bearing",
+        "ja": "車輪の回転を支える軸受",
+        "my": "ဘီးလည်ပတ်မှုကို ထောက်ပံ့သော ဘယ်ယာရင်",
+        "th": "ลูกปืนล้อ"
+      },
+      {
+        "word": "アライメント",
+        "kana": "あらいめんと",
+        "romaji": "araimento",
+        "id": "keselarasan sudut roda",
+        "en": "wheel alignment",
+        "ja": "車輪の取付角度の状態",
+        "my": "ဘီး တပ်ဆင်ထောင့်များ၏ အခြေအနေ",
+        "th": "ศูนย์ล้อ"
+      },
+      {
+        "word": "バランスウェイト",
+        "kana": "ばらんすうぇいと",
+        "romaji": "baransu weito",
+        "id": "pemberat penyeimbang roda",
+        "en": "wheel balance weight",
+        "ja": "車輪の回転バランスを調整する重り",
+        "my": "ဘီးလည်မှု ညီစေရန် တပ်သည့် အလေး",
+        "th": "ตุ้มถ่วงล้อ"
+      },
+      {
+        "word": "バッテリー液",
+        "kana": "ばってりーえき",
+        "romaji": "batterī eki",
+        "id": "elektrolit aki",
+        "en": "battery electrolyte",
+        "ja": "鉛蓄電池に用いる電解液",
+        "my": "ခဲ ဘက်ထရီတွင် အသုံးပြုသော လျှပ်စစ်ဓာတ်ကူး အရည်",
+        "th": "น้ำกรดแบตเตอรี่"
+      },
+      {
+        "word": "接地線",
+        "kana": "せっちせん",
+        "romaji": "setchisen",
+        "id": "kabel massa",
+        "en": "ground wire",
+        "ja": "電気回路を車体などの基準電位につなぐ線",
+        "my": "လျှပ်စစ်ပတ်လမ်းကို ယာဉ်ကိုယ်ထည် စသည့် အခြေခံဗို့အားနှင့် ဆက်သည့်ကြိုး",
+        "th": "สายกราวด์"
+      },
+      {
+        "word": "リレー",
+        "kana": "りれー",
+        "romaji": "rirē",
+        "id": "relai",
+        "en": "relay",
+        "ja": "電気信号で回路を切り替える部品",
+        "my": "လျှပ်စစ်အချက်ပြဖြင့် ပတ်လမ်းပြောင်းသည့်ကိရိယာ",
+        "th": "รีเลย์"
+      },
+      {
+        "word": "テスター",
+        "kana": "てすたー",
+        "romaji": "tesutā",
+        "id": "multimeter",
+        "en": "multimeter",
+        "ja": "電圧や抵抗などを測る計器",
+        "my": "ဗို့အား၊ ခုခံမှု စသည်တိုင်းသည့်ကိရိယာ",
+        "th": "มัลติมิเตอร์"
+      }
+    ],
+    "titles": {
+      "id": "Diagnostik dasar dan sistem kendaraan",
+      "en": "Basic diagnostics and vehicle systems",
+      "ja": "基本診断と車両装置",
+      "my": "အခြေခံ ချို့ယွင်းချက် စစ်ဆေးမှုနှင့် ယာဉ်စနစ်များ",
+      "th": "การวินิจฉัยพื้นฐานและระบบรถยนต์"
+    }
   }
 ]

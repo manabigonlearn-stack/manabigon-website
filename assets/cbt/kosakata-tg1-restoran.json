@@ -784,5 +784,267 @@
       "my": "ဖောက်သည်ဝန်ဆောင်မှု၊ အစားအစာကုန်ကြမ်းနှင့် သန့်ရှင်းရေး",
       "th": "การบริการลูกค้า วัตถุดิบอาหาร และสุขอนามัย"
     }
+  },
+  {
+    "title": "Layanan pelanggan, dapur dan sanitasi",
+    "cards": [
+      {
+        "word": "順番待ち",
+        "kana": "じゅんばんまち",
+        "romaji": "junban machi",
+        "id": "Menunggu giliran",
+        "en": "Waiting in line",
+        "ja": "自分の順番が来るまで待つこと",
+        "my": "မိမိအလှည့်ရောက်သည်အထိ စောင့်ဆိုင်းခြင်း",
+        "th": "การรอคิว"
+      },
+      {
+        "word": "人数",
+        "kana": "にんずう",
+        "romaji": "ninzū",
+        "id": "Jumlah orang",
+        "en": "Number of guests",
+        "ja": "客などの人の数",
+        "my": "ဧည့်သည်လူဦးရေ",
+        "th": "จำนวนคน"
+      },
+      {
+        "word": "席番号",
+        "kana": "せきばんごう",
+        "romaji": "seki bangō",
+        "id": "Nomor meja atau tempat duduk",
+        "en": "Seat or table number",
+        "ja": "席を区別するための番号",
+        "my": "ထိုင်ခုံ သို့မဟုတ် စားပွဲ ခွဲခြားသည့်နံပါတ်",
+        "th": "หมายเลขที่นั่งหรือโต๊ะ"
+      },
+      {
+        "word": "提供時間",
+        "kana": "ていきょうじかん",
+        "romaji": "teikyō jikan",
+        "id": "Waktu penyajian",
+        "en": "Serving time",
+        "ja": "料理を客に出すまでの時間",
+        "my": "ဟင်းပွဲကို ဧည့်သည်ထံ ပေးပို့ရန်ကြာချိန်",
+        "th": "เวลาที่ใช้เสิร์ฟอาหาร"
+      },
+      {
+        "word": "取り消し",
+        "kana": "とりけし",
+        "romaji": "torikeshi",
+        "id": "Pembatalan",
+        "en": "Cancellation",
+        "ja": "注文などを無効にすること",
+        "my": "မှာယူမှုကို ပယ်ဖျက်ခြင်း",
+        "th": "การยกเลิก"
+      },
+      {
+        "word": "呼び出しベル",
+        "kana": "よびだしべる",
+        "romaji": "yobidashi beru",
+        "id": "Bel panggil staf",
+        "en": "Call bell",
+        "ja": "店員を呼ぶためのベル",
+        "my": "ဝန်ထမ်းကို ခေါ်သည့်ခေါင်းလောင်း",
+        "th": "กริ่งเรียกพนักงาน"
+      },
+      {
+        "word": "現金",
+        "kana": "げんきん",
+        "romaji": "genkin",
+        "id": "Uang tunai",
+        "en": "Cash",
+        "ja": "紙幣や硬貨",
+        "my": "စက္ကူငွေနှင့် ဒင်္ဂါးငွေ",
+        "th": "เงินสด"
+      },
+      {
+        "word": "電子決済",
+        "kana": "でんしけっさい",
+        "romaji": "denshi kessai",
+        "id": "Pembayaran elektronik",
+        "en": "Electronic payment",
+        "ja": "電子的な方法で代金を支払うこと",
+        "my": "အီလက်ထရွန်းနစ်နည်းဖြင့် ငွေပေးချေခြင်း",
+        "th": "การชำระเงินอิเล็กทรอนิกส์"
+      },
+      {
+        "word": "レジ締め",
+        "kana": "れじじめ",
+        "romaji": "reji jime",
+        "id": "Penutupan kasir",
+        "en": "Cash register closing",
+        "ja": "営業終了時などにレジの売上金額を確認すること",
+        "my": "ဆိုင်ပိတ်ချိန် ငွေစာရင်းကို စစ်ဆေးအတည်ပြုခြင်း",
+        "th": "การปิดยอดเครื่องคิดเงิน"
+      },
+      {
+        "word": "サービス料",
+        "kana": "さーびすりょう",
+        "romaji": "sābisu ryō",
+        "id": "Biaya layanan",
+        "en": "Service charge",
+        "ja": "飲食代などと別に加算されるサービスの料金",
+        "my": "စားသောက်ကုန်ဖိုးအပြင် ထပ်ပေါင်းဝန်ဆောင်ခ",
+        "th": "ค่าบริการ"
+      },
+      {
+        "word": "食べ残し",
+        "kana": "たべのこし",
+        "romaji": "tabenokoshi",
+        "id": "Sisa makanan pelanggan",
+        "en": "Leftover food",
+        "ja": "客が食べ切らずに残した料理",
+        "my": "ဧည့်သည် စားမကုန်၍ ကျန်သောအစားအစာ",
+        "th": "อาหารที่ลูกค้ารับประทานเหลือ"
+      },
+      {
+        "word": "湯煎",
+        "kana": "ゆせん",
+        "romaji": "yusen",
+        "id": "Pemanasan dengan rendaman air panas",
+        "en": "Water-bath heating",
+        "ja": "容器ごと湯につけて間接的に温める方法",
+        "my": "ဘူးတစ်ခုလုံး ရေနွေးထဲစိမ်၍ သွယ်ဝိုက်အပူပေးခြင်း",
+        "th": "การอุ่นด้วยอ่างน้ำร้อน"
+      },
+      {
+        "word": "水切り",
+        "kana": "みずきり",
+        "romaji": "mizukiri",
+        "id": "Penirisan air",
+        "en": "Draining",
+        "ja": "食材などに付いた余分な水を除くこと",
+        "my": "အစားအစာပေါ်မှ ပိုနေသောရေ စစ်ထုတ်ခြင်း",
+        "th": "การสะเด็ดน้ำ"
+      },
+      {
+        "word": "皮むき",
+        "kana": "かわむき",
+        "romaji": "kawamuki",
+        "id": "Pengupasan kulit",
+        "en": "Peeling",
+        "ja": "野菜や果物などの皮を取り除くこと",
+        "my": "ဟင်းသီးဟင်းရွက်နှင့် သစ်သီး အခွံခွာခြင်း",
+        "th": "การปอกเปลือก"
+      },
+      {
+        "word": "すりおろし",
+        "kana": "すりおろし",
+        "romaji": "surioroshi",
+        "id": "Pemarutan",
+        "en": "Grating",
+        "ja": "食材をおろし器などで細かくすること",
+        "my": "အစားအစာကို ခြစ်ကိရိယာဖြင့် သေးငယ်စေခြင်း",
+        "th": "การขูดอาหาร"
+      },
+      {
+        "word": "小分け",
+        "kana": "こわけ",
+        "romaji": "kowake",
+        "id": "Pembagian bahan menjadi porsi kecil",
+        "en": "Portioning",
+        "ja": "食材などを少量ずつ分けること",
+        "my": "အစားအစာကို အနည်းငယ်စီ ခွဲဝေခြင်း",
+        "th": "การแบ่งเป็นส่วนย่อย"
+      },
+      {
+        "word": "下味",
+        "kana": "したあじ",
+        "romaji": "shitaaji",
+        "id": "Bumbu dasar sebelum pengolahan",
+        "en": "Pre-seasoning",
+        "ja": "加熱などの前に食材に付ける味",
+        "my": "မချက်ပြုတ်မီ အစားအစာကို အရသာထည့်ထားခြင်း",
+        "th": "การปรุงรสเบื้องต้น"
+      },
+      {
+        "word": "煮汁",
+        "kana": "にじる",
+        "romaji": "nijiru",
+        "id": "Kuah hasil rebusan",
+        "en": "Cooking broth",
+        "ja": "食材を煮たときの汁",
+        "my": "အစားအစာပြုတ်ရာမှ ရရှိသောအရည်",
+        "th": "น้ำต้มอาหาร"
+      },
+      {
+        "word": "油温",
+        "kana": "ゆおん",
+        "romaji": "yuon",
+        "id": "Suhu minyak",
+        "en": "Oil temperature",
+        "ja": "調理油の温度",
+        "my": "ချက်ပြုတ်ဆီ၏ အပူချိန်",
+        "th": "อุณหภูมิน้ำมัน"
+      },
+      {
+        "word": "油切り",
+        "kana": "あぶらきり",
+        "romaji": "aburakiri",
+        "id": "Penirisan minyak",
+        "en": "Oil draining",
+        "ja": "揚げ物などの余分な油を除くこと",
+        "my": "ကြော်ထားသော အစားအစာမှ ပိုနေသောဆီ စစ်ထုတ်ခြင်း",
+        "th": "การสะเด็ดน้ำมัน"
+      },
+      {
+        "word": "生焼け",
+        "kana": "なまやけ",
+        "romaji": "namayake",
+        "id": "Belum matang sempurna",
+        "en": "Undercooked",
+        "ja": "中まで十分に加熱されていない状態",
+        "my": "အတွင်းပိုင်းအထိ အပူမလုံလောက်၍ မကျက်သေးသောအခြေအနေ",
+        "th": "อาหารที่ยังสุกไม่ทั่วถึง"
+      },
+      {
+        "word": "洗い場",
+        "kana": "あらいば",
+        "romaji": "araiba",
+        "id": "Area pencucian",
+        "en": "Washing area",
+        "ja": "食器や調理用具を洗う場所",
+        "my": "ပန်းကန်နှင့် ချက်ပြုတ်ကိရိယာ ဆေးကြောရာနေရာ",
+        "th": "พื้นที่ล้างภาชนะ"
+      },
+      {
+        "word": "調理用手袋",
+        "kana": "ちょうりようてぶくろ",
+        "romaji": "chōriyō tebukuro",
+        "id": "Sarung tangan untuk pengolahan makanan",
+        "en": "Food preparation gloves",
+        "ja": "調理作業に使う手袋",
+        "my": "အစားအစာပြင်ဆင်ရာတွင် အသုံးပြုသော လက်အိတ်",
+        "th": "ถุงมือสำหรับเตรียมอาหาร"
+      },
+      {
+        "word": "先入れ先出し",
+        "kana": "さきいれさきだし",
+        "romaji": "sakiire sakidashi",
+        "id": "Masuk pertama keluar pertama",
+        "en": "First in, first out",
+        "ja": "先に入れた食材を先に使用すること",
+        "my": "အရင်သိုလှောင်သော အစားအစာကို အရင်အသုံးပြုခြင်း",
+        "th": "เข้าก่อนออกก่อน"
+      },
+      {
+        "word": "排水口",
+        "kana": "はいすいこう",
+        "romaji": "haisuikō",
+        "id": "Lubang pembuangan air",
+        "en": "Drain opening",
+        "ja": "水を排出するための口",
+        "my": "ရေစွန့်ထုတ်ရာ အပေါက်",
+        "th": "ช่องระบายน้ำ"
+      }
+    ],
+    "titles": {
+      "id": "Layanan pelanggan, dapur dan sanitasi",
+      "en": "Customer service, kitchen and hygiene",
+      "ja": "接客・調理・衛生",
+      "my": "ဧည့်သည်ဝန်ဆောင်မှု၊ ချက်ပြုတ်မှုနှင့် သန့်ရှင်းရေး",
+      "th": "การบริการลูกค้า ครัว และสุขอนามัย"
+    }
   }
 ]

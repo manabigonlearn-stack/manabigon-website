@@ -784,5 +784,267 @@
       "my": "သင်္ဘောကိုယ်ထည်၊ စက်ပစ္စည်း၊ လျှပ်စစ်စနစ်နှင့် လုပ်ငန်းညှိနှိုင်းမှု",
       "th": "ตัวเรือ เครื่องจักร ระบบไฟฟ้า และการประสานงาน"
     }
+  },
+  {
+    "title": "Inspeksi pengelasan, pengecatan dan manajemen galangan",
+    "cards": [
+      {
+        "word": "建造工程",
+        "kana": "けんぞうこうてい",
+        "romaji": "kenzō kōtei",
+        "id": "tahapan pembangunan kapal",
+        "en": "shipbuilding process",
+        "ja": "船舶を建造する作業の流れ",
+        "my": "သင်္ဘော တည်ဆောက်ရေး လုပ်ငန်းစဉ်",
+        "th": "ขั้นตอนการต่อเรือ"
+      },
+      {
+        "word": "船殻",
+        "kana": "せんこく",
+        "romaji": "senkoku",
+        "id": "struktur lambung kapal",
+        "en": "ship hull structure",
+        "ja": "船体の主要な骨組みや外板などの構造",
+        "my": "သင်္ဘော အဓိက ဘောင်နှင့် အပြင်သတ္တုပြားများ တည်ဆောက်ပုံ",
+        "th": "โครงสร้างตัวเรือ"
+      },
+      {
+        "word": "ロンジ材",
+        "kana": "ろんじざい",
+        "romaji": "ronjizai",
+        "id": "penguat memanjang lambung",
+        "en": "longitudinal stiffener",
+        "ja": "船体の長手方向に配置する補強部材",
+        "my": "သင်္ဘော အလျားလိုက် တပ်ထားသော အားဖြည့်အစိတ်အပိုင်း",
+        "th": "เหล็กเสริมตามยาวเรือ"
+      },
+      {
+        "word": "トランス材",
+        "kana": "とらんすざい",
+        "romaji": "toransuzai",
+        "id": "penguat melintang lambung",
+        "en": "transverse structural member",
+        "ja": "船体の横方向に配置する部材",
+        "my": "သင်္ဘော အနံဘက် ဖြတ်လျက် တပ်ဆင်သည့် အစိတ်အပိုင်း",
+        "th": "โครงสร้างเสริมตามขวางเรือ"
+      },
+      {
+        "word": "組立精度",
+        "kana": "くみたてせいど",
+        "romaji": "kumitate seido",
+        "id": "akurasi perakitan",
+        "en": "assembly accuracy",
+        "ja": "組立後の寸法や形状の正確さ",
+        "my": "တပ်ဆင်ပြီး အရွယ်အစားနှင့် ပုံသဏ္ဌာန် တိကျမှု",
+        "th": "ความแม่นยำในการประกอบ"
+      },
+      {
+        "word": "開先角度",
+        "kana": "かいさきかくど",
+        "romaji": "kaisaki kakudo",
+        "id": "sudut kampuh las",
+        "en": "groove angle",
+        "ja": "溶接用の開先が作る角度",
+        "my": "ဂဟေဆော်ရန် ဖြတ်ထားသော အနားထောင့်",
+        "th": "มุมร่องเชื่อม"
+      },
+      {
+        "word": "ルート面",
+        "kana": "るーとめん",
+        "romaji": "rūto men",
+        "id": "bidang akar kampuh",
+        "en": "root face",
+        "ja": "開先の底部に残した面",
+        "my": "ဂဟေဆော် အစွန်းဖြတ် အောက်ဘက် ချန်ထားသည့် မျက်နှာပြင်",
+        "th": "ผิวรากรอยต่อเชื่อม"
+      },
+      {
+        "word": "溶接姿勢",
+        "kana": "ようせつしせい",
+        "romaji": "yōsetsu shisei",
+        "id": "posisi pengelasan",
+        "en": "welding position",
+        "ja": "溶接継手の向きに応じた溶接の位置",
+        "my": "ဂဟေဆော်အဆက် ဦးတည်ချက်အလိုက် ဆော်သည့် အနေအထား",
+        "th": "ท่าเชื่อม"
+      },
+      {
+        "word": "予熱",
+        "kana": "よねつ",
+        "romaji": "yonetsu",
+        "id": "pemanasan awal",
+        "en": "preheating",
+        "ja": "溶接などを行う前に材料を加熱すること",
+        "my": "ဂဟေဆော်ခြင်း စသည်မတိုင်မီ ပစ္စည်းကို ကြိုတင်အပူပေးခြင်း",
+        "th": "การอุ่นชิ้นงานก่อนเชื่อม"
+      },
+      {
+        "word": "パス間温度",
+        "kana": "ぱすかんおんど",
+        "romaji": "pasukan ondo",
+        "id": "suhu antarjalur las",
+        "en": "interpass temperature",
+        "ja": "次の溶接パスを行う前の温度",
+        "my": "နောက်တစ်ကြောင်း ဂဟေမဆော်မီ အပူချိန်",
+        "th": "อุณหภูมิระหว่างแนวเชื่อม"
+      },
+      {
+        "word": "溶接電流",
+        "kana": "ようせつでんりゅう",
+        "romaji": "yōsetsu denryū",
+        "id": "arus pengelasan",
+        "en": "welding current",
+        "ja": "溶接時に流れる電流",
+        "my": "ဂဟေဆော်ချိန် စီးသည့် လျှပ်စီးကြောင်း",
+        "th": "กระแสเชื่อม"
+      },
+      {
+        "word": "溶接速度",
+        "kana": "ようせつそくど",
+        "romaji": "yōsetsu sokudo",
+        "id": "kecepatan pengelasan",
+        "en": "welding travel speed",
+        "ja": "溶接を進める速さ",
+        "my": "ဂဟေဆော် ရှေ့ဆက်သည့် အမြန်နှုန်း",
+        "th": "ความเร็วในการเดินแนวเชื่อม"
+      },
+      {
+        "word": "余盛",
+        "kana": "よもり",
+        "romaji": "yomori",
+        "id": "tonjolan logam las di atas permukaan",
+        "en": "weld reinforcement",
+        "ja": "母材表面より盛り上がった溶接金属",
+        "my": "မူလသတ္တု မျက်နှာပြင်ထက် မြင့်နေသော ဂဟေသတ္တု",
+        "th": "เนื้อเชื่อมนูนเหนือผิว"
+      },
+      {
+        "word": "浸透探傷試験",
+        "kana": "しんとうたんしょうしけん",
+        "romaji": "shintō tanshō shiken",
+        "id": "uji penetran cair",
+        "en": "liquid penetrant testing",
+        "ja": "浸透液により表面に開く欠陥を調べる試験",
+        "my": "စိမ့်ဝင်ရည်ဖြင့် မျက်နှာပြင်ပေါ် ပွင့်နေသော ချို့ယွင်းချက် စစ်ဆေးခြင်း",
+        "th": "การทดสอบสารแทรกซึม"
+      },
+      {
+        "word": "磁粉探傷試験",
+        "kana": "じふんたんしょうしけん",
+        "romaji": "jifun tanshō shiken",
+        "id": "uji partikel magnetik",
+        "en": "magnetic particle testing",
+        "ja": "磁粉を用いて強磁性材料の欠陥を調べる試験",
+        "my": "သံလိုက်မှုန့်ဖြင့် သံလိုက်ဆွဲနိုင်သောပစ္စည်း၏ ချို့ယွင်းချက် စစ်ဆေးခြင်း",
+        "th": "การทดสอบด้วยอนุภาคแม่เหล็ก"
+      },
+      {
+        "word": "超音波探傷試験",
+        "kana": "ちょうおんぱたんしょうしけん",
+        "romaji": "chōonpa tanshō shiken",
+        "id": "uji ultrasonik",
+        "en": "ultrasonic testing",
+        "ja": "超音波を用いて材料内などの欠陥を調べる試験",
+        "my": "အာထရာဆောင်းဖြင့် ပစ္စည်းအတွင်း ချို့ယွင်းချက် စစ်ဆေးခြင်း",
+        "th": "การทดสอบด้วยคลื่นเสียงความถี่สูง"
+      },
+      {
+        "word": "溶接補修",
+        "kana": "ようせつほしゅう",
+        "romaji": "yōsetsu hoshū",
+        "id": "perbaikan sambungan las",
+        "en": "weld repair",
+        "ja": "溶接部分の欠陥などを修正すること",
+        "my": "ဂဟေဆော်နေရာရှိ ချို့ယွင်းချက် ပြုပြင်ခြင်း",
+        "th": "การซ่อมแนวเชื่อม"
+      },
+      {
+        "word": "塩分付着",
+        "kana": "えんぶんふちゃく",
+        "romaji": "enbun fuchaku",
+        "id": "kontaminasi garam pada permukaan",
+        "en": "surface salt contamination",
+        "ja": "表面に塩分が付着している状態",
+        "my": "မျက်နှာပြင်တွင် ဆားဓာတ် ကပ်နေခြင်း",
+        "th": "การปนเปื้อนเกลือบนพื้นผิว"
+      },
+      {
+        "word": "相対湿度",
+        "kana": "そうたいしつど",
+        "romaji": "sōtai shitsudo",
+        "id": "kelembapan relatif",
+        "en": "relative humidity",
+        "ja": "空気中の水蒸気量の飽和に対する割合",
+        "my": "လေထဲရှိ ရေငွေ့ပမာဏ၏ ပြည့်ဝနိုင်မှုနှင့် အချိုး",
+        "th": "ความชื้นสัมพัทธ์"
+      },
+      {
+        "word": "塗装環境",
+        "kana": "とそうかんきょう",
+        "romaji": "tosō kankyō",
+        "id": "kondisi lingkungan pengecatan",
+        "en": "coating environment",
+        "ja": "塗装時の気温や湿度などの条件",
+        "my": "ဆေးသုတ်ချိန် အပူချိန်နှင့် စိုထိုင်းမှု စသည့်အခြေအနေ",
+        "th": "สภาพแวดล้อมการพ่นหรือทาสี"
+      },
+      {
+        "word": "可使時間",
+        "kana": "かしじかん",
+        "romaji": "kashi jikan",
+        "id": "masa pakai setelah pencampuran",
+        "en": "pot life",
+        "ja": "混合した塗料などが使用可能な時間",
+        "my": "ရောစပ်ပြီးသော ဆေးကို အသုံးပြုနိုင်သည့် အချိန်",
+        "th": "อายุการใช้งานหลังผสม"
+      },
+      {
+        "word": "塗装むら",
+        "kana": "とそうむら",
+        "romaji": "tosō mura",
+        "id": "ketidakrataan lapisan cat",
+        "en": "uneven coating",
+        "ja": "塗装の色や厚さが均一でない状態",
+        "my": "ဆေးအရောင် သို့မဟုတ် အထူ ညီညာမှု မရှိခြင်း",
+        "th": "สีเคลือบไม่สม่ำเสมอ"
+      },
+      {
+        "word": "塗膜膨れ",
+        "kana": "とまくふくれ",
+        "romaji": "tomaku fukure",
+        "id": "gelembung pada lapisan cat",
+        "en": "coating blistering",
+        "ja": "塗膜が局所的にふくらむ欠陥",
+        "my": "ဆေးလွှာ အချို့ ဖောင်းတက်သည့် ချို့ယွင်းချက်",
+        "th": "ฟิล์มสีพอง"
+      },
+      {
+        "word": "ガス検知器",
+        "kana": "がすけんちき",
+        "romaji": "gasu kenchiki",
+        "id": "detektor gas",
+        "en": "gas detector",
+        "ja": "特定のガスの存在や濃度を検知する機器",
+        "my": "သတ်မှတ်ဓာတ်ငွေ့ ရှိမှု သို့မဟုတ် ပါဝင်မှု တိုင်းသည့်စက်",
+        "th": "เครื่องตรวจจับก๊าซ"
+      },
+      {
+        "word": "作業責任者",
+        "kana": "さぎょうせきにんしゃ",
+        "romaji": "sagyō sekininsha",
+        "id": "penanggung jawab pekerjaan",
+        "en": "person responsible for work",
+        "ja": "作業の実施や安全について責任を持つ者",
+        "my": "လုပ်ငန်းဆောင်ရွက်မှုနှင့် ဘေးကင်းရေး တာဝန်ရှိသူ",
+        "th": "ผู้รับผิดชอบงาน"
+      }
+    ],
+    "titles": {
+      "id": "Inspeksi pengelasan, pengecatan dan manajemen galangan",
+      "en": "Welding inspection, coating and shipyard management",
+      "ja": "溶接検査・塗装・造船現場管理",
+      "my": "ဂဟေဆော်မှု စစ်ဆေးရေး၊ ဆေးသုတ်ခြင်းနှင့် သင်္ဘောကျင်း စီမံမှု",
+      "th": "การตรวจงานเชื่อม งานสี และจัดการอู่ต่อเรือ"
+    }
   }
 ]

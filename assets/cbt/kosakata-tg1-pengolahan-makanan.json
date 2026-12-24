@@ -784,5 +784,267 @@
       "my": "ထုတ်လုပ်မှုလုပ်ငန်းစဉ်၊ ထုပ်ပိုးခြင်း၊ အရည်အသွေးစစ်ဆေးမှုနှင့် အစားအစာဘေးကင်းရေး",
       "th": "กระบวนการผลิต การบรรจุ การตรวจคุณภาพ และความปลอดภัยอาหาร"
     }
+  },
+  {
+    "title": "Peralatan, pengendalian mutu dan keselamatan",
+    "cards": [
+      {
+        "word": "受入検査",
+        "kana": "うけいれけんさ",
+        "romaji": "ukeire kensa",
+        "id": "Pemeriksaan penerimaan bahan",
+        "en": "Incoming inspection",
+        "ja": "入荷した材料が基準を満たすか調べること",
+        "my": "လက်ခံရရှိသော ကုန်ကြမ်းကို စစ်ဆေးခြင်း",
+        "th": "การตรวจรับวัตถุดิบ"
+      },
+      {
+        "word": "賞味期限印字",
+        "kana": "しょうみきげんいんじ",
+        "romaji": "shōmi kigen inji",
+        "id": "Pencetakan tanggal baik dikonsumsi",
+        "en": "Best-before date printing",
+        "ja": "賞味期限の日付を製品に印刷すること",
+        "my": "အကောင်းဆုံးစားသုံးရမည့်ရက်ကို ပုံနှိပ်ခြင်း",
+        "th": "การพิมพ์วันที่ควรบริโภคก่อน"
+      },
+      {
+        "word": "加熱不足",
+        "kana": "かねつぶそく",
+        "romaji": "kanetsu busoku",
+        "id": "Pemanasan tidak memadai",
+        "en": "Insufficient heating",
+        "ja": "必要な熱が十分に加わっていない状態",
+        "my": "အပူပေးမှု မလုံလောက်ခြင်း",
+        "th": "การให้ความร้อนไม่เพียงพอ"
+      },
+      {
+        "word": "急速冷凍",
+        "kana": "きゅうそくれいとう",
+        "romaji": "kyūsoku reitō",
+        "id": "Pembekuan cepat",
+        "en": "Rapid freezing",
+        "ja": "短時間で食品を凍らせること",
+        "my": "အစားအစာကို အမြန်အေးခဲစေခြင်း",
+        "th": "การแช่แข็งอย่างรวดเร็ว"
+      },
+      {
+        "word": "殺菌",
+        "kana": "さっきん",
+        "romaji": "sakkin",
+        "id": "Pembunuhan mikroorganisme",
+        "en": "Microbial killing",
+        "ja": "微生物を殺すこと",
+        "my": "အဏုဇီဝပိုးများကို သတ်ခြင်း",
+        "th": "การฆ่าเชื้อ"
+      },
+      {
+        "word": "乾燥工程",
+        "kana": "かんそうこうてい",
+        "romaji": "kansō kōtei",
+        "id": "Tahap pengeringan",
+        "en": "Drying process",
+        "ja": "製品の水分を減らす工程",
+        "my": "ထုတ်ကုန်၏ ရေဓာတ်ကို လျှော့ချသည့်အဆင့်",
+        "th": "ขั้นตอนการทำแห้ง"
+      },
+      {
+        "word": "ろ過",
+        "kana": "ろか",
+        "romaji": "roka",
+        "id": "Penyaringan",
+        "en": "Filtration",
+        "ja": "液体などをフィルターに通すこと",
+        "my": "စစ်ထုတ်ခြင်း",
+        "th": "การกรอง"
+      },
+      {
+        "word": "異臭",
+        "kana": "いしゅう",
+        "romaji": "ishū",
+        "id": "Bau tidak normal",
+        "en": "Abnormal odor",
+        "ja": "通常とは異なるにおい",
+        "my": "ပုံမှန်မဟုတ်သော အနံ့",
+        "th": "กลิ่นผิดปกติ"
+      },
+      {
+        "word": "漏れ",
+        "kana": "もれ",
+        "romaji": "more",
+        "id": "Kebocoran",
+        "en": "Leakage",
+        "ja": "容器などから中身が外へ出ること",
+        "my": "ယိုစိမ့်ခြင်း",
+        "th": "การรั่วไหล"
+      },
+      {
+        "word": "重量不足",
+        "kana": "じゅうりょうぶそく",
+        "romaji": "jūryō busoku",
+        "id": "Berat kurang dari ketentuan",
+        "en": "Underweight",
+        "ja": "規定の重量に達していないこと",
+        "my": "သတ်မှတ်အလေးချိန် မပြည့်မီခြင်း",
+        "th": "น้ำหนักต่ำกว่าเกณฑ์"
+      },
+      {
+        "word": "ベルトコンベヤー",
+        "kana": "べるとこんべやー",
+        "romaji": "beruto konbeyā",
+        "id": "Konveyor sabuk",
+        "en": "Belt conveyor",
+        "ja": "ベルトで物を運ぶ装置",
+        "my": "ခါးပတ်ဖြင့် ပစ္စည်းသယ်စက်",
+        "th": "สายพานลำเลียง"
+      },
+      {
+        "word": "充填機",
+        "kana": "じゅうてんき",
+        "romaji": "jūtenki",
+        "id": "Mesin pengisian",
+        "en": "Filling machine",
+        "ja": "容器に食品を入れる機械",
+        "my": "ဘူးထဲသို့ အစားအစာဖြည့်စက်",
+        "th": "เครื่องบรรจุ"
+      },
+      {
+        "word": "ふるい",
+        "kana": "ふるい",
+        "romaji": "furui",
+        "id": "Ayakan",
+        "en": "Sieve",
+        "ja": "粒の大きさなどで材料を分ける道具",
+        "my": "အရွယ်အစားအလိုက် ဆန်ခါချသည့်ကိရိယာ",
+        "th": "ตะแกรงร่อน"
+      },
+      {
+        "word": "冷蔵庫",
+        "kana": "れいぞうこ",
+        "romaji": "reizōko",
+        "id": "Lemari pendingin",
+        "en": "Refrigerator",
+        "ja": "食品を低温で保つ機器",
+        "my": "ရေခဲသေတ္တာ",
+        "th": "ตู้เย็น"
+      },
+      {
+        "word": "作業台",
+        "kana": "さぎょうだい",
+        "romaji": "sagyōdai",
+        "id": "Meja kerja",
+        "en": "Worktable",
+        "ja": "加工などの作業をする台",
+        "my": "အလုပ်လုပ်သည့် စားပွဲ",
+        "th": "โต๊ะปฏิบัติงาน"
+      },
+      {
+        "word": "刃物",
+        "kana": "はもの",
+        "romaji": "hamono",
+        "id": "Peralatan bermata tajam",
+        "en": "Bladed tool",
+        "ja": "切るための刃が付いた道具",
+        "my": "ဓားသွားပါသော ကိရိယာ",
+        "th": "เครื่องมือมีคม"
+      },
+      {
+        "word": "非常停止",
+        "kana": "ひじょうていし",
+        "romaji": "hijō teishi",
+        "id": "Penghentian darurat",
+        "en": "Emergency stop",
+        "ja": "危険時に機械の運転を止めること",
+        "my": "အရေးပေါ် စက်ရပ်တန့်ခြင်း",
+        "th": "การหยุดฉุกเฉิน"
+      },
+      {
+        "word": "巻き込まれ",
+        "kana": "まきこまれ",
+        "romaji": "makikomare",
+        "id": "Tersangkut dan tertarik mesin",
+        "en": "Machine entanglement",
+        "ja": "回転部などに身体や衣服が引き込まれること",
+        "my": "စက်လည်ပတ်သည့်အစိတ်အပိုင်းတွင် ကိုယ်ခန္ဓာ သို့မဟုတ် အဝတ်ညပ်ဆွဲခံရခြင်း",
+        "th": "การถูกส่วนหมุนของเครื่องจักรดึงเข้าไป"
+      },
+      {
+        "word": "やけど",
+        "kana": "やけど",
+        "romaji": "yakedo",
+        "id": "Luka bakar",
+        "en": "Burn injury",
+        "ja": "熱などで皮膚を傷めること",
+        "my": "မီးလောင်ဒဏ်ရာ",
+        "th": "แผลไหม้"
+      },
+      {
+        "word": "滑り止め",
+        "kana": "すべりどめ",
+        "romaji": "suberidome",
+        "id": "Pencegah terpeleset",
+        "en": "Anti-slip measure",
+        "ja": "滑りにくくするためのもの",
+        "my": "ချော်လဲမှု ကာကွယ်ပစ္စည်း",
+        "th": "อุปกรณ์กันลื่น"
+      },
+      {
+        "word": "安全靴",
+        "kana": "あんぜんぐつ",
+        "romaji": "anzengutsu",
+        "id": "Sepatu keselamatan",
+        "en": "Safety shoes",
+        "ja": "足を危険から守る靴",
+        "my": "ဘေးကင်းရေး ဖိနပ်",
+        "th": "รองเท้านิรภัย"
+      },
+      {
+        "word": "耳栓",
+        "kana": "みみせん",
+        "romaji": "mimisen",
+        "id": "Penyumbat telinga",
+        "en": "Earplugs",
+        "ja": "騒音などから耳を守る道具",
+        "my": "နားအတွင်းထည့်သည့် ဆူညံသံကာပစ္စည်း",
+        "th": "ที่อุดหู"
+      },
+      {
+        "word": "指差し確認",
+        "kana": "ゆびさしかくにん",
+        "romaji": "yubisashi kakunin",
+        "id": "Pemeriksaan dengan menunjuk",
+        "en": "Pointing check",
+        "ja": "対象を指差して確認すること",
+        "my": "လက်ညှိုးထိုး၍ စစ်ဆေးအတည်ပြုခြင်း",
+        "th": "การชี้นิ้วตรวจสอบ"
+      },
+      {
+        "word": "回収",
+        "kana": "かいしゅう",
+        "romaji": "kaishū",
+        "id": "Penarikan kembali produk",
+        "en": "Product recall",
+        "ja": "出荷した製品を取り戻すこと",
+        "my": "ဖြန့်ချိပြီးထုတ်ကုန် ပြန်လည်သိမ်းယူခြင်း",
+        "th": "การเรียกคืนผลิตภัณฑ์"
+      },
+      {
+        "word": "是正措置",
+        "kana": "ぜせいそち",
+        "romaji": "zesei sochi",
+        "id": "Tindakan korektif",
+        "en": "Corrective action",
+        "ja": "問題を正すために行う対応",
+        "my": "ပြဿနာပြင်ဆင်ရန် ဆောင်ရွက်မှု",
+        "th": "มาตรการแก้ไข"
+      }
+    ],
+    "titles": {
+      "id": "Peralatan, pengendalian mutu dan keselamatan",
+      "en": "Equipment, quality control and safety",
+      "ja": "設備・品質管理・安全",
+      "my": "စက်ကိရိယာ၊ အရည်အသွေးထိန်းချုပ်မှုနှင့် ဘေးကင်းရေး",
+      "th": "อุปกรณ์ การควบคุมคุณภาพ และความปลอดภัย"
+    }
   }
 ]
