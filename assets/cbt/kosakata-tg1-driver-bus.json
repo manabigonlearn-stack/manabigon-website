@@ -1046,5 +1046,267 @@
       "my": "ခရီးသည်ဝန်ဆောင်မှု၊ ယာဉ်တွင်းပစ္စည်းနှင့် လုံခြုံစွာသွားလာမှု",
       "th": "การบริการผู้โดยสาร อุปกรณ์บนรถ และความปลอดภัยในการเดินทาง"
     }
+  },
+  {
+    "title": "Pelayanan penumpang, pengoperasian dan inspeksi bus",
+    "cards": [
+      {
+        "word": "運賃改定",
+        "kana": "うんちんかいてい",
+        "romaji": "unchin kaitei",
+        "id": "Perubahan tarif",
+        "en": "Fare revision",
+        "ja": "乗車料金を改めること",
+        "my": "ယာဉ်စီးခနှုန်း ပြင်ဆင်ခြင်း",
+        "th": "การปรับอัตราค่าโดยสาร"
+      },
+      {
+        "word": "均一運賃",
+        "kana": "きんいつうんちん",
+        "romaji": "kinitsu unchin",
+        "id": "Tarif seragam",
+        "en": "Flat fare",
+        "ja": "区間にかかわらず同じ料金となる運賃方式",
+        "my": "ခရီးအပိုင်းမရွေး တူညီသော ယာဉ်စီးခ",
+        "th": "ค่าโดยสารอัตราเดียว"
+      },
+      {
+        "word": "区間運賃",
+        "kana": "くかんうんちん",
+        "romaji": "kukan unchin",
+        "id": "Tarif berdasarkan segmen perjalanan",
+        "en": "Section-based fare",
+        "ja": "乗車区間に応じて決まる運賃",
+        "my": "ခရီးအပိုင်းအလိုက် သတ်မှတ်ယာဉ်စီးခ",
+        "th": "ค่าโดยสารตามช่วงระยะทาง"
+      },
+      {
+        "word": "乗車証明書",
+        "kana": "じょうしゃしょうめいしょ",
+        "romaji": "jousha shoumeisho",
+        "id": "Bukti perjalanan bus",
+        "en": "Proof of boarding",
+        "ja": "乗車した事実などを証明する書類",
+        "my": "ယာဉ်စီးခဲ့ကြောင်း ထောက်ခံစာ",
+        "th": "หนังสือรับรองการโดยสาร"
+      },
+      {
+        "word": "乗車券売場",
+        "kana": "じょうしゃけんうりば",
+        "romaji": "joushaken uriba",
+        "id": "Loket penjualan tiket",
+        "en": "Ticket office",
+        "ja": "乗車券を販売する場所",
+        "my": "ယာဉ်စီးလက်မှတ် အရောင်းနေရာ",
+        "th": "จุดจำหน่ายตั๋วโดยสาร"
+      },
+      {
+        "word": "降車停留所",
+        "kana": "こうしゃていりゅうじょ",
+        "romaji": "kousha teiryuujo",
+        "id": "Halte tujuan turun",
+        "en": "Alighting stop",
+        "ja": "乗客が降りる停留所",
+        "my": "ခရီးသည်ဆင်းမည့် မှတ်တိုင်",
+        "th": "ป้ายที่ผู้โดยสารลง"
+      },
+      {
+        "word": "通過",
+        "kana": "つうか",
+        "romaji": "tsuuka",
+        "id": "Melewati tanpa berhenti",
+        "en": "Passing through",
+        "ja": "ある場所を通り過ぎること",
+        "my": "နေရာတစ်ခုကို ဖြတ်သန်းသွားခြင်း",
+        "th": "การผ่านจุดหนึ่งไป"
+      },
+      {
+        "word": "乗車拒否",
+        "kana": "じょうしゃきょひ",
+        "romaji": "jousha kyohi",
+        "id": "Penolakan mengangkut penumpang",
+        "en": "Refusal of boarding",
+        "ja": "乗客を乗せることを拒むこと",
+        "my": "ခရီးသည်တင်ဆောင်ရန် ငြင်းဆိုခြင်း",
+        "th": "การปฏิเสธรับผู้โดยสาร"
+      },
+      {
+        "word": "車内清掃",
+        "kana": "しゃないせいそう",
+        "romaji": "shanai seisou",
+        "id": "Pembersihan bagian dalam bus",
+        "en": "Interior cleaning",
+        "ja": "バスの車内をきれいにすること",
+        "my": "ဘတ်စ်ကားအတွင်း သန့်ရှင်းရေး",
+        "th": "การทำความสะอาดภายในรถ"
+      },
+      {
+        "word": "窓側",
+        "kana": "まどがわ",
+        "romaji": "madogawa",
+        "id": "Sisi jendela",
+        "en": "Window side",
+        "ja": "窓に近い側",
+        "my": "ပြတင်းပေါက်ဘက်",
+        "th": "ฝั่งหน้าต่าง"
+      },
+      {
+        "word": "通路側",
+        "kana": "つうろがわ",
+        "romaji": "tsuurogawa",
+        "id": "Sisi lorong",
+        "en": "Aisle side",
+        "ja": "通路に近い側",
+        "my": "လမ်းလျှောက်စင်္ကြံဘက်",
+        "th": "ฝั่งทางเดิน"
+      },
+      {
+        "word": "補助席",
+        "kana": "ほじょせき",
+        "romaji": "hojoseki",
+        "id": "Kursi tambahan",
+        "en": "Auxiliary seat",
+        "ja": "通常の座席に加えて使う座席",
+        "my": "အပိုထိုင်ခုံ",
+        "th": "ที่นั่งเสริม"
+      },
+      {
+        "word": "車いす固定装置",
+        "kana": "くるまいすこていそうち",
+        "romaji": "kurumaisu kotei souchi",
+        "id": "Pengaman kursi roda",
+        "en": "Wheelchair securement device",
+        "ja": "車いすが動かないよう固定する装置",
+        "my": "ဘီးတပ်ကုလားထိုင် မရွေ့စေရန် ချည်နှောင်ကိရိယာ",
+        "th": "อุปกรณ์ยึดรถเข็น"
+      },
+      {
+        "word": "ニーリング装置",
+        "kana": "にーりんぐそうち",
+        "romaji": "niiringu souchi",
+        "id": "Sistem penurun ketinggian bus",
+        "en": "Kneeling system",
+        "ja": "乗降しやすくするために車体を下げる装置",
+        "my": "တက်ဆင်းလွယ်ရန် ယာဉ်ကို နိမ့်ချပေးသည့်စနစ်",
+        "th": "ระบบลดระดับตัวรถเพื่อขึ้นลงง่าย"
+      },
+      {
+        "word": "低床バス",
+        "kana": "ていしょうばす",
+        "romaji": "teishou basu",
+        "id": "Bus lantai rendah",
+        "en": "Low-floor bus",
+        "ja": "床面の高さを低くしたバス",
+        "my": "ကြမ်းပြင်နိမ့် ဘတ်စ်ကား",
+        "th": "รถบัสพื้นต่ำ"
+      },
+      {
+        "word": "乗務交代",
+        "kana": "じょうむこうたい",
+        "romaji": "joumu koutai",
+        "id": "Pergantian petugas pengemudi",
+        "en": "Driver duty handover",
+        "ja": "乗務を別の乗務員に交代すること",
+        "my": "ယာဉ်မောင်းတာဝန် လွှဲပြောင်းခြင်း",
+        "th": "การเปลี่ยนเวรพนักงานขับรถ"
+      },
+      {
+        "word": "運行ダイヤ",
+        "kana": "うんこうだいや",
+        "romaji": "unkou daiya",
+        "id": "Jadwal operasi perjalanan",
+        "en": "Operating timetable",
+        "ja": "各便の運行時刻などを定めた計画",
+        "my": "ယာဉ်ပြေးဆွဲချိန်များ သတ်မှတ်ထားသည့်အစီအစဉ်",
+        "th": "ตารางการเดินรถ"
+      },
+      {
+        "word": "停車位置",
+        "kana": "ていしゃいち",
+        "romaji": "teisha ichi",
+        "id": "Posisi berhenti kendaraan",
+        "en": "Stopping position",
+        "ja": "バスなどを止める位置",
+        "my": "ယာဉ်ရပ်ရမည့်နေရာ",
+        "th": "ตำแหน่งหยุดรถ"
+      },
+      {
+        "word": "車止め",
+        "kana": "くるまどめ",
+        "romaji": "kurumadome",
+        "id": "Penghalang penahan kendaraan",
+        "en": "Vehicle stop block",
+        "ja": "車両が所定の位置を越えて進むのを防ぐ設備",
+        "my": "ယာဉ်ကျော်လွန်မသွားရန် တားတုံး",
+        "th": "อุปกรณ์กั้นหยุดรถ"
+      },
+      {
+        "word": "空気ブレーキ",
+        "kana": "くうきぶれーき",
+        "romaji": "kuuki bureeki",
+        "id": "Rem angin",
+        "en": "Air brake",
+        "ja": "圧縮空気を利用して働くブレーキ",
+        "my": "လေဖိအားသုံး ဘရိတ်",
+        "th": "ระบบเบรกลม"
+      },
+      {
+        "word": "空気圧力計",
+        "kana": "くうきあつりょくけい",
+        "romaji": "kuuki atsuryokukei",
+        "id": "Pengukur tekanan udara",
+        "en": "Air pressure gauge",
+        "ja": "圧縮空気の圧力を測る計器",
+        "my": "လေဖိအားတိုင်းမီတာ",
+        "th": "มาตรวัดแรงดันลม"
+      },
+      {
+        "word": "方向指示器",
+        "kana": "ほうこうしじき",
+        "romaji": "houkou shijiki",
+        "id": "Lampu sein",
+        "en": "Turn indicator",
+        "ja": "進む方向を周囲に示す灯火",
+        "my": "ကွေ့မည့်ဘက် အချက်ပြမီး",
+        "th": "ไฟเลี้ยว"
+      },
+      {
+        "word": "後退灯",
+        "kana": "こうたいとう",
+        "romaji": "koutaitou",
+        "id": "Lampu mundur",
+        "en": "Reversing light",
+        "ja": "車両の後退を示す灯火",
+        "my": "နောက်ဆုတ်အချက်ပြမီး",
+        "th": "ไฟถอยหลัง"
+      },
+      {
+        "word": "消火器",
+        "kana": "しょうかき",
+        "romaji": "shoukaki",
+        "id": "Alat pemadam api",
+        "en": "Fire extinguisher",
+        "ja": "初期の火災を消すための器具",
+        "my": "မီးသတ်ဆေးဘူး",
+        "th": "ถังดับเพลิง"
+      },
+      {
+        "word": "救急箱",
+        "kana": "きゅうきゅうばこ",
+        "romaji": "kyuukyuubako",
+        "id": "Kotak P3K",
+        "en": "First-aid kit",
+        "ja": "応急手当に使う用品を入れた箱",
+        "my": "ရှေးဦးသူနာပြု သေတ္တာ",
+        "th": "กล่องปฐมพยาบาล"
+      }
+    ],
+    "titles": {
+      "id": "Pelayanan penumpang, pengoperasian dan inspeksi bus",
+      "en": "Passenger service, operation and bus checks",
+      "ja": "乗客対応・バス運行・車両点検",
+      "my": "ခရီးသည်ဝန်ဆောင်မှု၊ ဘတ်စ်ကားလည်ပတ်မှုနှင့် ယာဉ်စစ်ဆေးရေး",
+      "th": "การบริการผู้โดยสาร การเดินรถ และการตรวจรถบัส"
+    }
   }
 ]

@@ -1046,5 +1046,267 @@
       "my": "အရည်အသွေးထိန်းချုပ်မှု၊ တိုင်းတာမှုနှင့် ထုတ်လုပ်ရေး",
       "th": "การควบคุมคุณภาพ การวัด และการผลิต"
     }
+  },
+  {
+    "title": "Pengendalian mutu, teknologi proses dan manajemen produksi",
+    "cards": [
+      {
+        "word": "工程内検査",
+        "kana": "こうていないけんさ",
+        "romaji": "kouteinai kensa",
+        "id": "Inspeksi dalam proses",
+        "en": "In-process inspection",
+        "ja": "製造工程の途中で品質を確認する検査",
+        "my": "ထုတ်လုပ်မှုအတွင်း အရည်အသွေးစစ်ဆေးခြင်း",
+        "th": "การตรวจสอบระหว่างกระบวนการผลิต"
+      },
+      {
+        "word": "初品検査",
+        "kana": "しょひんけんさ",
+        "romaji": "shohin kensa",
+        "id": "Inspeksi produk pertama",
+        "en": "First-piece inspection",
+        "ja": "加工開始後の最初の製品などを検査すること",
+        "my": "ထုတ်လုပ်စတင်ပြီး ပထမထွက်ကုန် စစ်ဆေးခြင်း",
+        "th": "การตรวจชิ้นงานแรก"
+      },
+      {
+        "word": "測定環境",
+        "kana": "そくていかんきょう",
+        "romaji": "sokutei kankyou",
+        "id": "Lingkungan pengukuran",
+        "en": "Measurement environment",
+        "ja": "測定結果に影響する温度や湿度などの環境条件",
+        "my": "တိုင်းတာရလဒ်ကို သက်ရောက်သည့် အပူချိန်နှင့် စိုထိုင်းမှုအခြေအနေ",
+        "th": "สภาพแวดล้อมที่มีผลต่อการวัด เช่น อุณหภูมิและความชื้น"
+      },
+      {
+        "word": "測定不確かさ",
+        "kana": "そくていふたしかさ",
+        "romaji": "sokutei futashikasa",
+        "id": "Ketidakpastian pengukuran",
+        "en": "Measurement uncertainty",
+        "ja": "測定結果に付随する値のばらつきの程度を示す量",
+        "my": "တိုင်းတာရလဒ်နှင့် ဆက်စပ်တန်ဖိုးကွဲလွဲမှုကို ဖော်ပြသည့်ပမာဏ",
+        "th": "ความไม่แน่นอนของการวัด"
+      },
+      {
+        "word": "ゲージ",
+        "kana": "げーじ",
+        "romaji": "geeji",
+        "id": "Alat ukur pembanding",
+        "en": "Gauge",
+        "ja": "寸法や形状などを確認するための測定器具",
+        "my": "အတိုင်းအတာနှင့် ပုံသဏ္ဌာန် စစ်ဆေးသည့်ကိရိယာ",
+        "th": "เกจตรวจสอบขนาดหรือรูปร่าง"
+      },
+      {
+        "word": "抜き取り数",
+        "kana": "ぬきとりすう",
+        "romaji": "nukitori suu",
+        "id": "Jumlah sampel yang diambil",
+        "en": "Sample size",
+        "ja": "検査などで抜き取る試料の個数",
+        "my": "စစ်ဆေးရန် ရွေးယူသော နမူနာအရေအတွက်",
+        "th": "จำนวนตัวอย่างที่สุ่มตรวจ"
+      },
+      {
+        "word": "外れ値",
+        "kana": "はずれち",
+        "romaji": "hazurechi",
+        "id": "Nilai pencilan",
+        "en": "Outlier",
+        "ja": "ほかの測定値から大きく離れた値",
+        "my": "အခြားတိုင်းတာတန်ဖိုးများနှင့် အလွန်ကွာသောတန်ဖိုး",
+        "th": "ค่าผิดกลุ่มอย่างมาก"
+      },
+      {
+        "word": "標準偏差",
+        "kana": "ひょうじゅんへんさ",
+        "romaji": "hyoujun hensa",
+        "id": "Simpangan baku",
+        "en": "Standard deviation",
+        "ja": "データのばらつきの大きさを示す指標",
+        "my": "ဒေတာကွဲလွဲမှုပမာဏကို ဖော်ပြသည့်ညွှန်းကိန်း",
+        "th": "ส่วนเบี่ยงเบนมาตรฐาน"
+      },
+      {
+        "word": "管理限界",
+        "kana": "かんりげんかい",
+        "romaji": "kanri genkai",
+        "id": "Batas kendali proses",
+        "en": "Control limits",
+        "ja": "管理図で工程状態を判断するための限界値",
+        "my": "ထိန်းချုပ်ဇယားတွင် လုပ်ငန်းစဉ်အခြေအနေ ဆုံးဖြတ်ရန် အကန့်အသတ်တန်ဖိုး",
+        "th": "ขีดจำกัดควบคุมในแผนภูมิควบคุม"
+      },
+      {
+        "word": "工程異常",
+        "kana": "こうていいじょう",
+        "romaji": "koutei ijou",
+        "id": "Penyimpangan proses",
+        "en": "Process abnormality",
+        "ja": "工程の状態が通常と異なること",
+        "my": "ထုတ်လုပ်မှုလုပ်ငန်းစဉ် အခြေအနေ ပုံမှန်နှင့်ကွာခြားခြင်း",
+        "th": "ความผิดปกติของกระบวนการ"
+      },
+      {
+        "word": "加工条件",
+        "kana": "かこうじょうけん",
+        "romaji": "kakou jouken",
+        "id": "Parameter pemrosesan",
+        "en": "Machining conditions",
+        "ja": "加工時に設定する速度や温度などの条件",
+        "my": "ပြုပြင်ထုတ်လုပ်ရာတွင် သတ်မှတ်သော အမြန်နှုန်း၊ အပူချိန် စသည့်အခြေအနေ",
+        "th": "เงื่อนไขการแปรรูป เช่น ความเร็วและอุณหภูมิ"
+      },
+      {
+        "word": "切削抵抗",
+        "kana": "せっさくていこう",
+        "romaji": "sessaku teikou",
+        "id": "Gaya tahan pemotongan",
+        "en": "Cutting resistance",
+        "ja": "切削時に工具に作用する抵抗力",
+        "my": "သတ္တုဖြတ်ရာတွင် ကိရိယာပေါ် သက်ရောက်သည့် ခုခံအား",
+        "th": "แรงต้านการตัด"
+      },
+      {
+        "word": "切削油剤",
+        "kana": "せっさくゆざい",
+        "romaji": "sessaku yuzai",
+        "id": "Fluida pemotongan",
+        "en": "Cutting fluid",
+        "ja": "切削時の潤滑や冷却に使用する油剤など",
+        "my": "ဖြတ်တောက်ရာတွင် ချောဆီနှင့် အအေးခံအဖြစ် သုံးသောအရည်",
+        "th": "น้ำมันหรือของเหลวหล่อเย็นสำหรับงานตัด"
+      },
+      {
+        "word": "加工代",
+        "kana": "かこうしろ",
+        "romaji": "kakoushiro",
+        "id": "Allowance pemesinan",
+        "en": "Machining allowance",
+        "ja": "仕上げ加工などで除去するために残した材料の量",
+        "my": "အပြီးသတ်ဖြတ်ဖယ်ရန် ချန်ထားသော ပစ္စည်းပမာဏ",
+        "th": "เนื้อเผื่อสำหรับการแปรรูป"
+      },
+      {
+        "word": "焼なまし",
+        "kana": "やきなまし",
+        "romaji": "yakinamashi",
+        "id": "Annealing atau pelunakan termal",
+        "en": "Annealing",
+        "ja": "加熱と冷却で材料を軟化させたり性質を整えたりする熱処理",
+        "my": "အပူပေးအအေးခံ၍ ပစ္စည်းပျော့စေ သို့မဟုတ် ဂုဏ်သတ္တိညှိသည့် လုပ်ငန်း",
+        "th": "การอบอ่อนเพื่อปรับสมบัติวัสดุ"
+      },
+      {
+        "word": "浸炭",
+        "kana": "しんたん",
+        "romaji": "shintan",
+        "id": "Karburisasi",
+        "en": "Carburizing",
+        "ja": "鋼の表面に炭素を浸透させる熱処理",
+        "my": "သံမဏိမျက်နှာပြင်သို့ ကာဗွန်စိမ့်ဝင်စေသည့် အပူကုသမှု",
+        "th": "การเพิ่มคาร์บอนที่ผิวเหล็ก"
+      },
+      {
+        "word": "鋳巣",
+        "kana": "いす",
+        "romaji": "isu",
+        "id": "Rongga cacat pengecoran",
+        "en": "Casting porosity or cavity",
+        "ja": "鋳物の内部などにできる空洞",
+        "my": "သွန်းလုပ်သတ္တုအတွင်း ဖြစ်ပေါ်သည့် လေဟာနယ်အပေါက်",
+        "th": "โพรงในชิ้นงานหล่อ"
+      },
+      {
+        "word": "ばり",
+        "kana": "ばり",
+        "romaji": "bari",
+        "id": "Tonjolan tajam sisapemesinan",
+        "en": "Burr",
+        "ja": "加工後に端などに残る不要な突起",
+        "my": "ပြုပြင်ပြီး အစွန်းတွင်ကျန်သော မလိုအပ်သည့်အတက်",
+        "th": "ครีบคมที่เหลือบนขอบชิ้นงาน"
+      },
+      {
+        "word": "金型摩耗",
+        "kana": "かながたまもう",
+        "romaji": "kanagata mamou",
+        "id": "Keausan cetakan",
+        "en": "Die or mould wear",
+        "ja": "金型の表面などがすり減ること",
+        "my": "ပုံသွင်းမှိုမျက်နှာပြင် ပွန်းစားခြင်း",
+        "th": "การสึกหรอของแม่พิมพ์"
+      },
+      {
+        "word": "接触抵抗",
+        "kana": "せっしょくていこう",
+        "romaji": "sesshoku teikou",
+        "id": "Resistansi kontak",
+        "en": "Contact resistance",
+        "ja": "導体の接触部分に生じる電気抵抗",
+        "my": "လျှပ်ကူးပစ္စည်းထိစပ်နေရာတွင် ဖြစ်သော လျှပ်စစ်ခုခံမှု",
+        "th": "ความต้านทานที่จุดสัมผัสไฟฟ้า"
+      },
+      {
+        "word": "はんだ濡れ性",
+        "kana": "はんだぬれせい",
+        "romaji": "handa nuresei",
+        "id": "Kemampuan solder membasahi permukaan",
+        "en": "Solder wettability",
+        "ja": "溶けたはんだが接合面に広がる性質",
+        "my": "အရည်ပျော်ဂဟေသည် ဆက်စပ်မျက်နှာပြင်ပေါ် ပျံ့နှံ့နိုင်သည့်ဂုဏ်သတ္တိ",
+        "th": "ความสามารถที่ตะกั่วบัดกรีหลอมเหลวแผ่บนผิว"
+      },
+      {
+        "word": "納期管理",
+        "kana": "のうきかんり",
+        "romaji": "nouki kanri",
+        "id": "Pengendalian tenggat pengiriman",
+        "en": "Delivery schedule management",
+        "ja": "製品を定められた期日までに納めるための管理",
+        "my": "ထုတ်ကုန်သတ်မှတ်ရက်မီ ပေးပို့ရန် စီမံခြင်း",
+        "th": "การจัดการกำหนดส่งมอบ"
+      },
+      {
+        "word": "生産平準化",
+        "kana": "せいさんへいじゅんか",
+        "romaji": "seisan heijunka",
+        "id": "Perataan produksi",
+        "en": "Production levelling",
+        "ja": "生産量や品種の変動を抑えて作業負荷を均すこと",
+        "my": "ထုတ်လုပ်မှုပမာဏနှင့် အမျိုးအစား ပြောင်းလဲမှုကို လျှော့၍ အလုပ်ဝန်မျှတစေခြင်း",
+        "th": "การปรับปริมาณและชนิดการผลิตให้สม่ำเสมอ"
+      },
+      {
+        "word": "ボトルネック",
+        "kana": "ぼとるねっく",
+        "romaji": "botorunekku",
+        "id": "Titik hambatan kapasitas",
+        "en": "Bottleneck",
+        "ja": "工程全体の能力を制限している部分",
+        "my": "လုပ်ငန်းစဉ်၏ စုစုပေါင်းစွမ်းရည်ကို ကန့်သတ်နေသောအပိုင်း",
+        "th": "คอขวดที่จำกัดกำลังการผลิต"
+      },
+      {
+        "word": "在庫回転率",
+        "kana": "ざいこかいてんりつ",
+        "romaji": "zaiko kaitenritsu",
+        "id": "Tingkat perputaran persediaan",
+        "en": "Inventory turnover ratio",
+        "ja": "一定期間に在庫がどの程度入れ替わったかを示す指標",
+        "my": "သတ်မှတ်ကာလအတွင်း ကုန်လက်ကျန် ပြောင်းလဲလည်ပတ်မှုနှုန်း",
+        "th": "อัตราการหมุนเวียนสินค้าคงคลัง"
+      }
+    ],
+    "titles": {
+      "id": "Pengendalian mutu, teknologi proses dan manajemen produksi",
+      "en": "Quality control, process technology and production management",
+      "ja": "品質管理・加工技術・生産管理",
+      "my": "အရည်အသွေးထိန်းချုပ်မှု၊ ထုတ်လုပ်မှုနည်းပညာနှင့် စီမံမှု",
+      "th": "การควบคุมคุณภาพ เทคโนโลยีการผลิต และการจัดการผลิต"
+    }
   }
 ]

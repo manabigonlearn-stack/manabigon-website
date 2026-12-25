@@ -1046,5 +1046,267 @@
       "my": "ကိရိယာများနှင့် သင်္ဘော အစိတ်အပိုင်းများ",
       "th": "เครื่องมือและชิ้นส่วนเรือ"
     }
+  },
+  {
+    "title": "Struktur kapal, perakitan dan pemeriksaan komponen",
+    "cards": [
+      {
+        "word": "二重底",
+        "kana": "にじゅうぞこ",
+        "romaji": "nijuuzoko",
+        "id": "Dasar kapal ganda",
+        "en": "Double bottom",
+        "ja": "船底を二重に構成した構造",
+        "my": "အလွှာနှစ်ထပ် သင်္ဘောအောက်ခြေဖွဲ့စည်းပုံ",
+        "th": "โครงสร้างท้องเรือสองชั้น"
+      },
+      {
+        "word": "縦通材",
+        "kana": "じゅうつうざい",
+        "romaji": "juutsuu zai",
+        "id": "Penguat memanjang kapal",
+        "en": "Longitudinal member",
+        "ja": "船の長さ方向に連続する構造部材",
+        "my": "သင်္ဘောအရှည်ဘက် ဆက်တိုက်တည်ရှိသည့် အထောက်အစိတ်အပိုင်း",
+        "th": "ชิ้นส่วนโครงสร้างตามยาวเรือ"
+      },
+      {
+        "word": "デッキビーム",
+        "kana": "でっきびーむ",
+        "romaji": "dekki biimu",
+        "id": "Balok penyangga geladak",
+        "en": "Deck beam",
+        "ja": "甲板を支える横方向などの梁",
+        "my": "သင်္ဘောကုန်းပတ် ထောက်တန်း",
+        "th": "คานรองรับดาดฟ้า"
+      },
+      {
+        "word": "船倉",
+        "kana": "せんそう",
+        "romaji": "sensou",
+        "id": "Ruang muatan kapal",
+        "en": "Cargo hold",
+        "ja": "貨物を収納する船内の区画",
+        "my": "ကုန်ပစ္စည်းသိုလှောင်ရာ သင်္ဘောအတွင်းခန်း",
+        "th": "ระวางบรรทุกสินค้าภายในเรือ"
+      },
+      {
+        "word": "溶接ワイヤ",
+        "kana": "ようせつわいや",
+        "romaji": "yousetsu waiya",
+        "id": "Kawat las",
+        "en": "Welding wire",
+        "ja": "溶接に使用する線状の材料",
+        "my": "ဂဟေဆော်ရာတွင် သုံးသည့်ဝါယာကြိုး",
+        "th": "ลวดเชื่อม"
+      },
+      {
+        "word": "裏当て材",
+        "kana": "うらあてざい",
+        "romaji": "uraate zai",
+        "id": "Bahan penyangga las",
+        "en": "Weld backing material",
+        "ja": "溶接部の裏側を支える材料",
+        "my": "ဂဟေအဆစ်နောက်ဘက် ခံထားသည့်ပစ္စည်း",
+        "th": "วัสดุรองหลังแนวเชื่อม"
+      },
+      {
+        "word": "仮組立",
+        "kana": "かりくみたて",
+        "romaji": "kari kumitate",
+        "id": "Perakitan sementara",
+        "en": "Trial assembly",
+        "ja": "本組立前に部材を仮に組み合わせること",
+        "my": "အပြီးတပ်ဆင်မီ ယာယီတပ်ဆင်ခြင်း",
+        "th": "การประกอบชั่วคราว"
+      },
+      {
+        "word": "組立精度",
+        "kana": "くみたてせいど",
+        "romaji": "kumitate seido",
+        "id": "Ketelitian perakitan",
+        "en": "Assembly accuracy",
+        "ja": "組立後の位置や寸法が指定値に合う程度",
+        "my": "တပ်ဆင်ပြီး နေရာနှင့် အတိုင်းအတာ တိကျမှု",
+        "th": "ความแม่นยำในการประกอบ"
+      },
+      {
+        "word": "変形",
+        "kana": "へんけい",
+        "romaji": "henkei",
+        "id": "Perubahan bentuk",
+        "en": "Deformation",
+        "ja": "材料や部材の形が変わること",
+        "my": "ပစ္စည်းနှင့် အစိတ်အပိုင်း ပုံသဏ္ဌာန်ပြောင်းခြင်း",
+        "th": "การเสียรูป"
+      },
+      {
+        "word": "寸法公差",
+        "kana": "すんぽうこうさ",
+        "romaji": "sunpou kousa",
+        "id": "Toleransi dimensi",
+        "en": "Dimensional tolerance",
+        "ja": "設計寸法に対して認められる変動の幅",
+        "my": "ဒီဇိုင်းအတိုင်းအတာမှ ခွင့်ပြုကွာခြားမှု",
+        "th": "ความคลาดเคลื่อนของขนาดที่ยอมรับได้"
+      },
+      {
+        "word": "ピット",
+        "kana": "ぴっと",
+        "romaji": "pitto",
+        "id": "Lubang kecil pada permukaan las",
+        "en": "Surface weld pit",
+        "ja": "溶接表面に開いた小さなくぼみ",
+        "my": "ဂဟေဆက်မျက်နှာပြင်ပေါ်ရှိ ချိုင့်ငယ်",
+        "th": "รูพรุนบนผิวแนวเชื่อม"
+      },
+      {
+        "word": "割れ",
+        "kana": "われ",
+        "romaji": "ware",
+        "id": "Retak",
+        "en": "Crack",
+        "ja": "材料や溶接部に生じた亀裂",
+        "my": "ပစ္စည်း သို့မဟုတ် ဂဟေဆက်နေရာ အက်ကွဲမှု",
+        "th": "รอยแตกร้าว"
+      },
+      {
+        "word": "溶込み",
+        "kana": "とけこみ",
+        "romaji": "tokekomi",
+        "id": "Penetrasi las",
+        "en": "Weld penetration",
+        "ja": "溶接で母材が溶け込んだ深さや範囲",
+        "my": "ဂဟေဆော်ရာတွင် မူလသတ္တု အရည်ပျော်ဝင်သည့်အတိုင်းအတာ",
+        "th": "การหลอมลึกของแนวเชื่อม"
+      },
+      {
+        "word": "開先角度",
+        "kana": "かいさきかくど",
+        "romaji": "kaisaki kakudo",
+        "id": "Sudut kampuh las",
+        "en": "Weld groove angle",
+        "ja": "溶接するために設けた開先の角度",
+        "my": "ဂဟေဆက်ရန် ပြင်ဆင်ထားသော အစွန်းထောင့်",
+        "th": "มุมร่องเชื่อม"
+      },
+      {
+        "word": "腐食",
+        "kana": "ふしょく",
+        "romaji": "fushoku",
+        "id": "Korosi",
+        "en": "Corrosion",
+        "ja": "金属などが環境との反応により劣化すること",
+        "my": "သတ္တုသည် ပတ်ဝန်းကျင်နှင့် တုံ့ပြန်၍ ယိုယွင်းလာခြင်း",
+        "th": "การเสื่อมสภาพของโลหะจากปฏิกิริยากับสิ่งแวดล้อม"
+      },
+      {
+        "word": "乾燥時間",
+        "kana": "かんそうじかん",
+        "romaji": "kansou jikan",
+        "id": "Waktu pengeringan cat",
+        "en": "Paint drying time",
+        "ja": "塗膜が所定の乾燥状態になるまでの時間",
+        "my": "ဆေးအလွှာ သတ်မှတ်အခြောက်အခြေအနေ ရောက်ရန်ကြာချိန်",
+        "th": "เวลาที่ชั้นสีแห้งถึงสภาพที่กำหนด"
+      },
+      {
+        "word": "マスキング",
+        "kana": "ますきんぐ",
+        "romaji": "masukingu",
+        "id": "Penutupan area yang tidak dicat",
+        "en": "Paint masking",
+        "ja": "塗装しない箇所などを覆って保護すること",
+        "my": "ဆေးမသုတ်ရမည့်နေရာများကို ဖုံးကာကွယ်ခြင်း",
+        "th": "การปิดบังส่วนที่ไม่ต้องทาสี"
+      },
+      {
+        "word": "塗りむら",
+        "kana": "ぬりむら",
+        "romaji": "nurimura",
+        "id": "Lapisan cat tidak merata",
+        "en": "Uneven coating",
+        "ja": "塗膜の色や厚さが不均一な状態",
+        "my": "ဆေးအလွှာ အရောင်နှင့် အထူမညီခြင်း",
+        "th": "ผิวสีเคลือบไม่สม่ำเสมอ"
+      },
+      {
+        "word": "弁座",
+        "kana": "べんざ",
+        "romaji": "benza",
+        "id": "Dudukan katup",
+        "en": "Valve seat",
+        "ja": "弁が接触して流体の通過を止める部分",
+        "my": "ဗားလ်ထိစပ်၍ အရည်စီးဆင်းမှု ပိတ်ပေးသည့်အပိုင်း",
+        "th": "บ่าวาล์ว"
+      },
+      {
+        "word": "配管継手",
+        "kana": "はいかんつぎて",
+        "romaji": "haikan tsugite",
+        "id": "Sambungan pipa",
+        "en": "Pipe fitting",
+        "ja": "管同士を接続するための部品",
+        "my": "ပိုက်များ ဆက်ရန် အစိတ်အပိုင်း",
+        "th": "ข้อต่อท่อ"
+      },
+      {
+        "word": "圧力試験",
+        "kana": "あつりょくしけん",
+        "romaji": "atsuryoku shiken",
+        "id": "Uji tekanan",
+        "en": "Pressure test",
+        "ja": "圧力を加えて設備などの健全性を確認する試験",
+        "my": "ဖိအားဖြင့် စက်ပစ္စည်းကြံ့ခိုင်မှု စစ်ဆေးခြင်း",
+        "th": "การทดสอบแรงดัน"
+      },
+      {
+        "word": "漏電",
+        "kana": "ろうでん",
+        "romaji": "rouden",
+        "id": "Kebocoran arus listrik",
+        "en": "Electrical leakage",
+        "ja": "電流が本来の経路以外に流れること",
+        "my": "လျှပ်စစ်ဓာတ်အား လမ်းကြောင်းပြင်ပ ယိုစိမ့်ခြင်း",
+        "th": "กระแสไฟฟ้ารั่ว"
+      },
+      {
+        "word": "配線端末",
+        "kana": "はいせんたんまつ",
+        "romaji": "haisen tanmatsu",
+        "id": "Ujung pengawatan",
+        "en": "Wire termination",
+        "ja": "配線の端にある接続部分",
+        "my": "လျှပ်စစ်ကြိုးအဆုံး ဆက်သွယ်သည့်အပိုင်း",
+        "th": "ส่วนปลายสายไฟสำหรับต่อวงจร"
+      },
+      {
+        "word": "船内照明",
+        "kana": "せんないしょうめい",
+        "romaji": "sennai shoumei",
+        "id": "Penerangan dalam kapal",
+        "en": "Shipboard lighting",
+        "ja": "船内を照らす設備",
+        "my": "သင်္ဘောအတွင်း မီးအလင်းရောင်စနစ်",
+        "th": "ระบบไฟส่องสว่างภายในเรือ"
+      },
+      {
+        "word": "作業許可",
+        "kana": "さぎょうきょか",
+        "romaji": "sagyou kyoka",
+        "id": "Izin kerja",
+        "en": "Work authorization",
+        "ja": "定められた作業を行うことへの許可",
+        "my": "သတ်မှတ်အလုပ် လုပ်ဆောင်ရန် ခွင့်ပြုချက်",
+        "th": "การอนุญาตให้ปฏิบัติงาน"
+      }
+    ],
+    "titles": {
+      "id": "Struktur kapal, perakitan dan pemeriksaan komponen",
+      "en": "Ship structure, assembly and component inspection",
+      "ja": "船体構造・組立・部品検査",
+      "my": "သင်္ဘောဖွဲ့စည်းပုံ၊ တပ်ဆင်မှုနှင့် အစိတ်အပိုင်းစစ်ဆေးမှု",
+      "th": "โครงสร้างเรือ การประกอบ และการตรวจชิ้นส่วน"
+    }
   }
 ]

@@ -1046,5 +1046,267 @@
       "my": "ငါးဖမ်းကိရိယာ၊ ငါးဖမ်းရရှိမှုကိုင်တွယ်ခြင်းနှင့် မွေးမြူရေး",
       "th": "อุปกรณ์ การจัดการสัตว์น้ำที่จับได้ และการเพาะเลี้ยง"
     }
+  },
+  {
+    "title": "Peralatan kapal, hasil tangkap dan pemeliharaan budidaya",
+    "cards": [
+      {
+        "word": "船体",
+        "kana": "せんたい",
+        "romaji": "sentai",
+        "id": "Lambung dan struktur kapal",
+        "en": "Vessel hull",
+        "ja": "船の構造をなす本体",
+        "my": "သင်္ဘောကိုယ်ထည်",
+        "th": "ตัวเรือ"
+      },
+      {
+        "word": "機関室",
+        "kana": "きかんしつ",
+        "romaji": "kikanshitsu",
+        "id": "Ruang mesin kapal",
+        "en": "Engine room",
+        "ja": "船の主機などを設置した部屋",
+        "my": "သင်္ဘောစက်ခန်း",
+        "th": "ห้องเครื่องเรือ"
+      },
+      {
+        "word": "舵",
+        "kana": "かじ",
+        "romaji": "kaji",
+        "id": "Kemudi kapal",
+        "en": "Rudder",
+        "ja": "船の進む方向を変える装置",
+        "my": "သင်္ဘောတက်မ",
+        "th": "หางเสือ"
+      },
+      {
+        "word": "信号灯",
+        "kana": "しんごうとう",
+        "romaji": "shingoutou",
+        "id": "Lampu sinyal",
+        "en": "Signal light",
+        "ja": "光で信号を示す灯火",
+        "my": "အချက်ပြမီး",
+        "th": "ไฟสัญญาณ"
+      },
+      {
+        "word": "航海灯",
+        "kana": "こうかいとう",
+        "romaji": "koukaitou",
+        "id": "Lampu navigasi kapal",
+        "en": "Navigation light",
+        "ja": "船の位置や動きなどを示す灯火",
+        "my": "သင်္ဘောလမ်းညွှန်မီး",
+        "th": "ไฟเดินเรือ"
+      },
+      {
+        "word": "無線機",
+        "kana": "むせんき",
+        "romaji": "musenki",
+        "id": "Radio komunikasi",
+        "en": "Radio transceiver",
+        "ja": "電波によって通信する機器",
+        "my": "ကြိုးမဲ့ဆက်သွယ်စက်",
+        "th": "วิทยุสื่อสาร"
+      },
+      {
+        "word": "救命浮環",
+        "kana": "きゅうめいふかん",
+        "romaji": "kyuumei fukan",
+        "id": "Pelampung cincin penyelamat",
+        "en": "Lifebuoy",
+        "ja": "水中の人を浮かせて救助する輪状の器具",
+        "my": "အသက်ကယ်ရေပေါ်ကွင်း",
+        "th": "ห่วงชูชีพ"
+      },
+      {
+        "word": "排水ポンプ",
+        "kana": "はいすいぽんぷ",
+        "romaji": "haisui ponpu",
+        "id": "Pompa pembuangan air",
+        "en": "Drainage pump",
+        "ja": "たまった水を排出するポンプ",
+        "my": "ရေထုတ်ပန့်",
+        "th": "ปั๊มระบายน้ำ"
+      },
+      {
+        "word": "防舷材",
+        "kana": "ぼうげんざい",
+        "romaji": "bougenzai",
+        "id": "Fender pelindung kapal",
+        "en": "Marine fender",
+        "ja": "接岸などの衝撃から船体を守る物",
+        "my": "သင်္ဘောထိခိုက်မှု ကာကွယ်ခံတုံး",
+        "th": "ยางกันกระแทกเรือ"
+      },
+      {
+        "word": "結索",
+        "kana": "けっさく",
+        "romaji": "kessaku",
+        "id": "Pengikatan tali dengan simpul",
+        "en": "Rope knotting",
+        "ja": "ロープなどを結ぶこと",
+        "my": "ကြိုးထုံးချည်ခြင်း",
+        "th": "การผูกเชือก"
+      },
+      {
+        "word": "網の破れ",
+        "kana": "あみのやぶれ",
+        "romaji": "ami no yabure",
+        "id": "Robekan pada jaring",
+        "en": "Net tear",
+        "ja": "網の一部が切れて穴が開いた状態",
+        "my": "ပိုက်ကွန်စုတ်ပြဲခြင်း",
+        "th": "รอยขาดของอวน"
+      },
+      {
+        "word": "集魚灯",
+        "kana": "しゅうぎょとう",
+        "romaji": "shuugyotou",
+        "id": "Lampu pemikat ikan",
+        "en": "Fish-attracting light",
+        "ja": "光で魚などを集める灯具",
+        "my": "ငါးစုဝေးစေသည့်မီး",
+        "th": "ไฟล่อปลา"
+      },
+      {
+        "word": "混獲",
+        "kana": "こんかく",
+        "romaji": "konkaku",
+        "id": "Tangkapan sampingan",
+        "en": "Bycatch",
+        "ja": "目的としない生物なども一緒に捕獲すること",
+        "my": "ရည်ရွယ်မထားသော ရေသတ္တဝါ ပါဝင်ဖမ်းမိခြင်း",
+        "th": "สัตว์น้ำที่จับติดมาโดยไม่ใช่เป้าหมาย"
+      },
+      {
+        "word": "漁期",
+        "kana": "ぎょき",
+        "romaji": "gyoki",
+        "id": "Musim penangkapan ikan",
+        "en": "Fishing season",
+        "ja": "漁を行う時期",
+        "my": "ငါးဖမ်းရာသီ",
+        "th": "ฤดูทำประมง"
+      },
+      {
+        "word": "禁漁",
+        "kana": "きんりょう",
+        "romaji": "kinryou",
+        "id": "Larangan penangkapan ikan",
+        "en": "Fishing prohibition",
+        "ja": "漁獲を禁止すること",
+        "my": "ငါးဖမ်းခြင်း တားမြစ်မှု",
+        "th": "การห้ามทำประมง"
+      },
+      {
+        "word": "体長",
+        "kana": "たいちょう",
+        "romaji": "taichou",
+        "id": "Panjang tubuh",
+        "en": "Body length",
+        "ja": "魚などの体の長さ",
+        "my": "ကိုယ်ထည်အရှည်",
+        "th": "ความยาวลำตัว"
+      },
+      {
+        "word": "魚体",
+        "kana": "ぎょたい",
+        "romaji": "gyotai",
+        "id": "Tubuh ikan",
+        "en": "Fish body",
+        "ja": "魚の体そのもの",
+        "my": "ငါး၏ ကိုယ်ထည်",
+        "th": "ตัวปลา"
+      },
+      {
+        "word": "内臓",
+        "kana": "ないぞう",
+        "romaji": "naizou",
+        "id": "Organ dalam",
+        "en": "Internal organs",
+        "ja": "体内にある器官",
+        "my": "အတွင်းအင်္ဂါများ",
+        "th": "อวัยวะภายใน"
+      },
+      {
+        "word": "鱗",
+        "kana": "うろこ",
+        "romaji": "uroko",
+        "id": "Sisik ikan",
+        "en": "Fish scale",
+        "ja": "魚などの体表を覆う小さな板状のもの",
+        "my": "ငါးအကြေးခွံ",
+        "th": "เกล็ดปลา"
+      },
+      {
+        "word": "えら",
+        "kana": "えら",
+        "romaji": "era",
+        "id": "Insang",
+        "en": "Gills",
+        "ja": "魚などが水中で呼吸するための器官",
+        "my": "ငါးပါးဟက်",
+        "th": "เหงือกปลา"
+      },
+      {
+        "word": "網交換",
+        "kana": "あみこうかん",
+        "romaji": "ami koukan",
+        "id": "Penggantian jaring",
+        "en": "Net replacement",
+        "ja": "使用中の網を別の網に取り替えること",
+        "my": "ပိုက်ကွန်လဲလှယ်ခြင်း",
+        "th": "การเปลี่ยนอวน"
+      },
+      {
+        "word": "消毒槽",
+        "kana": "しょうどくそう",
+        "romaji": "shoudokusou",
+        "id": "Bak disinfeksi",
+        "en": "Disinfection tank",
+        "ja": "器具などを消毒するための槽",
+        "my": "ပိုးသတ်ကန်",
+        "th": "ถังฆ่าเชื้อ"
+      },
+      {
+        "word": "排せつ物",
+        "kana": "はいせつぶつ",
+        "romaji": "haisetsubutsu",
+        "id": "Kotoran hasil ekskresi",
+        "en": "Excreta",
+        "ja": "生物の体外に排出される不要物",
+        "my": "စွန့်ထုတ်အညစ်အကြေး",
+        "th": "สิ่งขับถ่าย"
+      },
+      {
+        "word": "濁度",
+        "kana": "だくど",
+        "romaji": "dakudo",
+        "id": "Tingkat kekeruhan air",
+        "en": "Turbidity",
+        "ja": "水の濁りの程度",
+        "my": "ရေနောက်ကျိမှုအဆင့်",
+        "th": "ความขุ่นของน้ำ"
+      },
+      {
+        "word": "水流",
+        "kana": "すいりゅう",
+        "romaji": "suiryuu",
+        "id": "Aliran air",
+        "en": "Water flow",
+        "ja": "水が流れる動き",
+        "my": "ရေစီးဆင်းမှု",
+        "th": "การไหลของน้ำ"
+      }
+    ],
+    "titles": {
+      "id": "Peralatan kapal, hasil tangkap dan pemeliharaan budidaya",
+      "en": "Vessel equipment, catch and aquaculture maintenance",
+      "ja": "船の設備・漁獲物・養殖管理",
+      "my": "သင်္ဘောကိရိယာ၊ ငါးဖမ်းရရှိမှုနှင့် မွေးမြူရေးစီမံမှု",
+      "th": "อุปกรณ์เรือ ผลจับ และการดูแลเพาะเลี้ยง"
+    }
   }
 ]

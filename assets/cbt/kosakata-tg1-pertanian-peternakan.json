@@ -1046,5 +1046,267 @@
       "my": "သီးနှံနှင့် မွေးမြူရေးတိရစ္ဆာန် ပြုစုမှု၊ စက်ကိရိယာ",
       "th": "การดูแลพืชและปศุสัตว์ และอุปกรณ์"
     }
+  },
+  {
+    "title": "Teknik tanaman, kesehatan ternak dan pakan",
+    "cards": [
+      {
+        "word": "種苗",
+        "kana": "しゅびょう",
+        "romaji": "shubyou",
+        "id": "benih dan bibit",
+        "en": "seeds and seedlings",
+        "ja": "栽培に使う種や苗",
+        "my": "စိုက်ပျိုးရန် မျိုးစေ့နှင့်ပျိုးပင်",
+        "th": "เมล็ดพันธุ์และต้นกล้า"
+      },
+      {
+        "word": "発根",
+        "kana": "はっこん",
+        "romaji": "hakkon",
+        "id": "pembentukan akar",
+        "en": "root formation",
+        "ja": "植物から根が出ること",
+        "my": "အပင်မှ အမြစ်ထွက်ခြင်း",
+        "th": "การออกราก"
+      },
+      {
+        "word": "本葉",
+        "kana": "ほんば",
+        "romaji": "honba",
+        "id": "daun sejati",
+        "en": "true leaf",
+        "ja": "子葉の後に出る葉",
+        "my": "မျိုးရွက်ပြီးနောက် ထွက်သည့် အရွက်အစစ်",
+        "th": "ใบจริง"
+      },
+      {
+        "word": "子葉",
+        "kana": "しよう",
+        "romaji": "shiyou",
+        "id": "kotiledon atau daun lembaga",
+        "en": "cotyledon",
+        "ja": "発芽したときに最初に現れる葉",
+        "my": "အစေ့ပေါက်သောအခါ ပထမဆုံးပေါ်လာသည့် မျိုးရွက်",
+        "th": "ใบเลี้ยง"
+      },
+      {
+        "word": "苗床",
+        "kana": "なえどこ",
+        "romaji": "naedoko",
+        "id": "bedeng pembibitan",
+        "en": "seedbed",
+        "ja": "苗を育てる場所",
+        "my": "ပျိုးပင်များ ပျိုးထောင်ရာနေရာ",
+        "th": "แปลงเพาะกล้า"
+      },
+      {
+        "word": "挿し木",
+        "kana": "さしき",
+        "romaji": "sashiki",
+        "id": "stek batang",
+        "en": "cutting propagation",
+        "ja": "枝や茎を土などに挿して根を出させる方法",
+        "my": "အကိုင်း သို့မဟုတ် ပင်စည်ကို မြေတွင်စိုက်၍ အမြစ်ထွက်စေသည့်နည်း",
+        "th": "การปักชำ"
+      },
+      {
+        "word": "接ぎ木",
+        "kana": "つぎき",
+        "romaji": "tsugiki",
+        "id": "sambung tanaman",
+        "en": "grafting",
+        "ja": "別の植物の茎や枝をつなげて育てる方法",
+        "my": "အပင်၏ ပင်စည် သို့မဟုတ် အကိုင်းကို ဆက်စိုက်သည့်နည်း",
+        "th": "การเสียบยอด"
+      },
+      {
+        "word": "通気性",
+        "kana": "つうきせい",
+        "romaji": "tsuukisei",
+        "id": "kemampuan meloloskan udara",
+        "en": "air permeability",
+        "ja": "空気が通りやすい性質",
+        "my": "လေဝင်လေထွက် လွယ်ကူသည့်ဂုဏ်သတ္တိ",
+        "th": "ความสามารถในการระบายอากาศ"
+      },
+      {
+        "word": "保水性",
+        "kana": "ほすいせい",
+        "romaji": "hosuisei",
+        "id": "daya menahan air",
+        "en": "water retention",
+        "ja": "水分を保持する性質",
+        "my": "ရေဓာတ်ကို ထိန်းထားနိုင်သည့် ဂုဏ်သတ္တိ",
+        "th": "ความสามารถในการอุ้มน้ำ"
+      },
+      {
+        "word": "窒素",
+        "kana": "ちっそ",
+        "romaji": "chisso",
+        "id": "nitrogen",
+        "en": "nitrogen",
+        "ja": "植物の生育に必要な主要養分の一つ",
+        "my": "အပင်ကြီးထွားရန် လိုအပ်သည့် အဓိကဓာတ်တစ်မျိုး",
+        "th": "ไนโตรเจน"
+      },
+      {
+        "word": "リン酸",
+        "kana": "リンさん",
+        "romaji": "rin san",
+        "id": "fosfat (unsur hara tanaman)",
+        "en": "phosphate nutrient",
+        "ja": "植物の根や花などの生育に関わる主要養分",
+        "my": "အမြစ်နှင့်ပန်း ကြီးထွားမှုဆိုင်ရာ အဓိကဖော့စဖိတ်ဓာတ်",
+        "th": "ธาตุอาหารฟอสเฟต"
+      },
+      {
+        "word": "カリウム",
+        "kana": "カリウム",
+        "romaji": "kariumu",
+        "id": "kalium",
+        "en": "potassium",
+        "ja": "植物の水分調節などに関わる主要養分",
+        "my": "အပင်ရေဓာတ်ထိန်းညှိမှုဆိုင်ရာ ပိုတက်စီယမ်ဓာတ်",
+        "th": "โพแทสเซียม"
+      },
+      {
+        "word": "日照",
+        "kana": "にっしょう",
+        "romaji": "nisshou",
+        "id": "paparan sinar matahari",
+        "en": "sunlight exposure",
+        "ja": "太陽の光が当たること",
+        "my": "နေရောင်ရရှိမှု",
+        "th": "การได้รับแสงแดด"
+      },
+      {
+        "word": "遮光",
+        "kana": "しゃこう",
+        "romaji": "shakou",
+        "id": "peneduhan cahaya",
+        "en": "shading",
+        "ja": "光が当たる量を減らすこと",
+        "my": "အလင်းရောင်ကျရောက်မှုကို လျှော့ချခြင်း",
+        "th": "การพรางแสง"
+      },
+      {
+        "word": "牧場",
+        "kana": "ぼくじょう",
+        "romaji": "bokujou",
+        "id": "peternakan atau padang ternak",
+        "en": "livestock farm",
+        "ja": "家畜を飼育するための場所",
+        "my": "မွေးမြူရေးခြံ",
+        "th": "ฟาร์มเลี้ยงสัตว์"
+      },
+      {
+        "word": "放牧",
+        "kana": "ほうぼく",
+        "romaji": "houboku",
+        "id": "penggembalaan",
+        "en": "grazing",
+        "ja": "家畜を草地などに放して飼うこと",
+        "my": "တိရစ္ဆာန်များကို မြက်ခင်းတွင် လွှတ်၍ မွေးမြူခြင်း",
+        "th": "การปล่อยสัตว์แทะเล็มหญ้า"
+      },
+      {
+        "word": "群飼",
+        "kana": "ぐんし",
+        "romaji": "gunshi",
+        "id": "pemeliharaan ternak berkelompok",
+        "en": "group housing",
+        "ja": "複数の家畜を一緒に飼うこと",
+        "my": "တိရစ္ဆာန်အများကို အတူမွေးမြူခြင်း",
+        "th": "การเลี้ยงสัตว์เป็นกลุ่ม"
+      },
+      {
+        "word": "家畜用体重計",
+        "kana": "かちくようたいじゅうけい",
+        "romaji": "kachikuyou taijuukei",
+        "id": "timbangan ternak",
+        "en": "livestock scale",
+        "ja": "家畜の体重を測る器具",
+        "my": "မွေးမြူရေးတိရစ္ဆာန် အလေးချိန်တိုင်းစက်",
+        "th": "เครื่องชั่งน้ำหนักปศุสัตว์"
+      },
+      {
+        "word": "サイレージ",
+        "kana": "サイレージ",
+        "romaji": "saireeji",
+        "id": "pakan hijauan fermentasi",
+        "en": "silage",
+        "ja": "牧草などを発酵させて保存した飼料",
+        "my": "မြက်စသည်ကို အချဉ်ဖောက်သိုလှောင်ထားသော တိရစ္ဆာန်အစာ",
+        "th": "อาหารสัตว์หมัก"
+      },
+      {
+        "word": "乾草",
+        "kana": "かんそう",
+        "romaji": "kansou",
+        "id": "rumput kering",
+        "en": "hay",
+        "ja": "牧草などを乾燥させた飼料",
+        "my": "ခြောက်အောင်လုပ်ထားသော မြက်အစာ",
+        "th": "หญ้าแห้ง"
+      },
+      {
+        "word": "飲水量",
+        "kana": "いんすいりょう",
+        "romaji": "insuiryou",
+        "id": "jumlah air minum",
+        "en": "water intake",
+        "ja": "家畜が飲んだ水の量",
+        "my": "တိရစ္ဆာန် သောက်သုံးသည့်ရေပမာဏ",
+        "th": "ปริมาณน้ำที่สัตว์ดื่ม"
+      },
+      {
+        "word": "飼料残量",
+        "kana": "しりょうざんりょう",
+        "romaji": "shiryou zanryou",
+        "id": "sisa pakan",
+        "en": "feed remaining",
+        "ja": "給餌後に残っている飼料の量",
+        "my": "အစာကျွေးပြီးနောက် ကျန်နေသည့်ပမာဏ",
+        "th": "ปริมาณอาหารสัตว์ที่เหลือ"
+      },
+      {
+        "word": "分娩房",
+        "kana": "ぶんべんぼう",
+        "romaji": "bunbenbou",
+        "id": "kandang khusus melahirkan",
+        "en": "birthing pen",
+        "ja": "家畜が分娩するための区画",
+        "my": "တိရစ္ဆာန်မွေးဖွားရန် သီးသန့်အကန့်",
+        "th": "คอกคลอด"
+      },
+      {
+        "word": "獣医師",
+        "kana": "じゅういし",
+        "romaji": "juuishi",
+        "id": "dokter hewan",
+        "en": "veterinarian",
+        "ja": "動物の診療を行う専門家",
+        "my": "တိရစ္ဆာန်ဆရာဝန်",
+        "th": "สัตวแพทย์"
+      },
+      {
+        "word": "ワクチン",
+        "kana": "ワクチン",
+        "romaji": "wakuchin",
+        "id": "vaksin",
+        "en": "vaccine",
+        "ja": "感染症予防のために使う製剤",
+        "my": "ကူးစက်ရောဂါ ကာကွယ်ဆေး",
+        "th": "วัคซีน"
+      }
+    ],
+    "titles": {
+      "id": "Teknik tanaman, kesehatan ternak dan pakan",
+      "en": "Crop techniques, animal health and feed",
+      "ja": "栽培技術・家畜の健康・飼料",
+      "my": "စိုက်ပျိုးနည်း၊ မွေးမြူရေးတိရစ္ဆာန်ကျန်းမာရေးနှင့် အစာ",
+      "th": "เทคนิคการเพาะปลูก สุขภาพสัตว์และอาหารสัตว์"
+    }
   }
 ]

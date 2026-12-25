@@ -1046,5 +1046,267 @@
       "my": "ခရီးဆောင်အိတ် ကိုင်တွယ်မှုနှင့် အစိတ်အပိုင်း စစ်ဆေးမှု",
       "th": "การจัดการสัมภาระและตรวจชิ้นส่วน"
     }
+  },
+  {
+    "title": "Kegiatan apron, bagasi dan inspeksi perawatan pesawat",
+    "cards": [
+      {
+        "word": "エプロン",
+        "kana": "えぷろん",
+        "romaji": "epuron",
+        "id": "Apron tempat pesawat parkir",
+        "en": "Aircraft apron",
+        "ja": "航空機の駐機や地上作業を行う区域",
+        "my": "လေယာဉ်ရပ်နား၍ မြေပြင်လုပ်ငန်းလုပ်သည့်နေရာ",
+        "th": "ลานจอดและปฏิบัติงานภาคพื้นเครื่องบิน"
+      },
+      {
+        "word": "機首",
+        "kana": "きしゅ",
+        "romaji": "kishu",
+        "id": "Hidung pesawat",
+        "en": "Aircraft nose",
+        "ja": "航空機の胴体の前端部分",
+        "my": "လေယာဉ်ကိုယ်ထည် ရှေ့ဆုံးပိုင်း",
+        "th": "ส่วนหัวเครื่องบิน"
+      },
+      {
+        "word": "停止位置",
+        "kana": "ていしいち",
+        "romaji": "teishi ichi",
+        "id": "Titik berhenti",
+        "en": "Stopping position",
+        "ja": "航空機や車両が停止する所定の位置",
+        "my": "လေယာဉ် သို့မဟုတ် ယာဉ် ရပ်ရမည့်နေရာ",
+        "th": "ตำแหน่งหยุดที่กำหนด"
+      },
+      {
+        "word": "翼端",
+        "kana": "よくたん",
+        "romaji": "yokutan",
+        "id": "Ujung sayap pesawat",
+        "en": "Wingtip",
+        "ja": "航空機の翼の先端部分",
+        "my": "လေယာဉ်တောင်ပံ အဆုံးပိုင်း",
+        "th": "ปลายปีกเครื่องบิน"
+      },
+      {
+        "word": "航空機用階段",
+        "kana": "こうくうきようかいだん",
+        "romaji": "koukuuki you kaidan",
+        "id": "Tangga penumpang pesawat",
+        "en": "Aircraft passenger stairs",
+        "ja": "航空機への乗降に用いる階段",
+        "my": "လေယာဉ်တက်ဆင်းရန် လှေကား",
+        "th": "บันไดขึ้นลงเครื่องบิน"
+      },
+      {
+        "word": "ドーリー",
+        "kana": "どーりー",
+        "romaji": "doorii",
+        "id": "Dolly untuk muatan pesawat",
+        "en": "Cargo dolly",
+        "ja": "航空貨物用パレットやコンテナを運ぶ台車",
+        "my": "လေကြောင်းကုန်တင်ပလက်နှင့် ကွန်တိန်နာသယ်လှည်း",
+        "th": "รถลากพาเลทหรือตู้สินค้า"
+      },
+      {
+        "word": "ハイリフトローダー",
+        "kana": "はいりふとろーだー",
+        "romaji": "hairifuto roodaa",
+        "id": "Loader pengangkat kargo tinggi",
+        "en": "High-lift cargo loader",
+        "ja": "航空機の貨物口へ貨物を上げ下げする機材",
+        "my": "လေယာဉ်ကုန်တင်ပေါက်အထိ ကုန်ပစ္စည်းတင်ချကိရိယာ",
+        "th": "รถยกสินค้าไปยังประตูห้องบรรทุกเครื่องบิน"
+      },
+      {
+        "word": "搬送経路",
+        "kana": "はんそうけいろ",
+        "romaji": "hansou keiro",
+        "id": "Jalur pemindahan muatan",
+        "en": "Transport route",
+        "ja": "物品を運ぶ際に通る経路",
+        "my": "ပစ္စည်းသယ်ယူရာ လမ်းကြောင်း",
+        "th": "เส้นทางลำเลียง"
+      },
+      {
+        "word": "到着手荷物",
+        "kana": "とうちゃくてにもつ",
+        "romaji": "touchaku tenimotsu",
+        "id": "Bagasi kedatangan",
+        "en": "Arriving baggage",
+        "ja": "到着便から取り卸す旅客の手荷物",
+        "my": "ရောက်ရှိလေယာဉ်မှ ထုတ်ယူသော ခရီးသည်အထုပ်အပိုး",
+        "th": "สัมภาระของเที่ยวบินขาเข้า"
+      },
+      {
+        "word": "手荷物引渡し",
+        "kana": "てにもつひきわたし",
+        "romaji": "tenimotsu hikiwatashi",
+        "id": "Penyerahan bagasi",
+        "en": "Baggage delivery",
+        "ja": "到着した手荷物を旅客へ返すこと",
+        "my": "ရောက်ရှိလာသော အထုပ်အပိုး ခရီးသည်ထံ ပြန်အပ်ခြင်း",
+        "th": "การส่งมอบสัมภาระคืนผู้โดยสาร"
+      },
+      {
+        "word": "手荷物受取所",
+        "kana": "てにもつうけとりじょ",
+        "romaji": "tenimotsu uketorijo",
+        "id": "Area pengambilan bagasi",
+        "en": "Baggage claim area",
+        "ja": "旅客が預けた手荷物を受け取る場所",
+        "my": "ခရီးသည်အထုပ်အပိုး ပြန်ယူရာနေရာ",
+        "th": "จุดรับสัมภาระ"
+      },
+      {
+        "word": "仕分け先",
+        "kana": "しわけさき",
+        "romaji": "shiwakesaki",
+        "id": "Tujuan hasil penyortiran",
+        "en": "Sorting destination",
+        "ja": "仕分けた荷物を送る先",
+        "my": "ခွဲခြားပြီး အထုပ်များ ပို့ရမည့်နေရာ",
+        "th": "ปลายทางการคัดแยก"
+      },
+      {
+        "word": "破損報告",
+        "kana": "はそんほうこく",
+        "romaji": "hason houkoku",
+        "id": "Laporan kerusakan",
+        "en": "Damage report",
+        "ja": "手荷物や機材などの損傷を報告すること",
+        "my": "အထုပ်အပိုး သို့မဟုတ် ကိရိယာ ပျက်စီးမှုတင်ပြခြင်း",
+        "th": "การรายงานความเสียหาย"
+      },
+      {
+        "word": "便名",
+        "kana": "びんめい",
+        "romaji": "binmei",
+        "id": "Nomor atau nama penerbangan",
+        "en": "Flight designator",
+        "ja": "航空便を識別する名称や番号",
+        "my": "လေယာဉ်ခရီးစဉ် သတ်မှတ်အမှတ်",
+        "th": "รหัสหรือหมายเลขเที่ยวบิน"
+      },
+      {
+        "word": "欠航",
+        "kana": "けっこう",
+        "romaji": "kekkou",
+        "id": "Penerbangan dibatalkan",
+        "en": "Flight cancellation",
+        "ja": "予定していた航空便の運航を取りやめること",
+        "my": "စီစဉ်ထားသော လေယာဉ်ခရီးစဉ် ဖျက်သိမ်းခြင်း",
+        "th": "การยกเลิกเที่ยวบิน"
+      },
+      {
+        "word": "機内備品",
+        "kana": "きないびひん",
+        "romaji": "kinai bihin",
+        "id": "Perlengkapan dalam pesawat",
+        "en": "Onboard equipment",
+        "ja": "機内で使用する備品",
+        "my": "လေယာဉ်အတွင်း အသုံးပြုသည့်ပစ္စည်းများ",
+        "th": "อุปกรณ์ภายในเครื่องบิน"
+      },
+      {
+        "word": "工具箱",
+        "kana": "こうぐばこ",
+        "romaji": "kougubako",
+        "id": "Kotak perkakas",
+        "en": "Toolbox",
+        "ja": "工具を収納する箱",
+        "my": "ကိရိယာထည့်သေတ္တာ",
+        "th": "กล่องเครื่องมือ"
+      },
+      {
+        "word": "トルクレンチ",
+        "kana": "とるくれんち",
+        "romaji": "toruku renchi",
+        "id": "Kunci torsi",
+        "en": "Torque wrench",
+        "ja": "締付けトルクを管理する工具",
+        "my": "တင်းကျပ်အား တိုင်းထိန်းသည့် လိမ်ကိရိယာ",
+        "th": "ประแจวัดแรงบิด"
+      },
+      {
+        "word": "テスター",
+        "kana": "てすたー",
+        "romaji": "tesutaa",
+        "id": "Alat ukur listrik",
+        "en": "Electrical tester",
+        "ja": "電圧や抵抗などを測る計器",
+        "my": "ဗို့အားနှင့် ခုခံအား စသည်တို့ တိုင်းသည့်ကိရိယာ",
+        "th": "เครื่องทดสอบไฟฟ้า"
+      },
+      {
+        "word": "導通",
+        "kana": "どうつう",
+        "romaji": "doutsuu",
+        "id": "Kontinuitas listrik",
+        "en": "Electrical continuity",
+        "ja": "電気が流れる経路がつながっていること",
+        "my": "လျှပ်စစ်စီးဆင်းရာလမ်းကြောင်း ဆက်နေခြင်း",
+        "th": "ความต่อเนื่องทางไฟฟ้า"
+      },
+      {
+        "word": "配線",
+        "kana": "はいせん",
+        "romaji": "haisen",
+        "id": "Pengawatan",
+        "en": "Electrical wiring",
+        "ja": "電気回路をつなぐ電線など",
+        "my": "လျှပ်စစ်ပတ်လမ်းဆက်သွယ်ကြိုးများ",
+        "th": "การเดินสายไฟ"
+      },
+      {
+        "word": "端子",
+        "kana": "たんし",
+        "romaji": "tanshi",
+        "id": "Terminal listrik",
+        "en": "Electrical terminal",
+        "ja": "電線や回路を接続する部分",
+        "my": "လျှပ်စစ်ကြိုး ဆက်သွယ်ရာအဆုံးစ",
+        "th": "ขั้วต่อไฟฟ้า"
+      },
+      {
+        "word": "潤滑",
+        "kana": "じゅんかつ",
+        "romaji": "junkatsu",
+        "id": "Pelumasan",
+        "en": "Lubrication",
+        "ja": "部品の摩擦を減らして動きを滑らかにすること",
+        "my": "အစိတ်အပိုင်း ပွတ်တိုက်မှုလျှော့၍ ချောမွေ့စေခြင်း",
+        "th": "การหล่อลื่น"
+      },
+      {
+        "word": "変形",
+        "kana": "へんけい",
+        "romaji": "henkei",
+        "id": "Perubahan bentuk",
+        "en": "Deformation",
+        "ja": "部品などの形が変わること",
+        "my": "အစိတ်အပိုင်း ပုံသဏ္ဌာန် ပြောင်းခြင်း",
+        "th": "การเสียรูป"
+      },
+      {
+        "word": "整備手順書",
+        "kana": "せいびてじゅんしょ",
+        "romaji": "seibi tejunsho",
+        "id": "Dokumen prosedur pemeliharaan",
+        "en": "Maintenance procedure document",
+        "ja": "整備作業の順序や方法を記載した文書",
+        "my": "ထိန်းသိမ်းပြုပြင်မှု အစီအစဉ် ရေးထားသောစာရွက်စာတမ်း",
+        "th": "เอกสารขั้นตอนการซ่อมบำรุง"
+      }
+    ],
+    "titles": {
+      "id": "Kegiatan apron, bagasi dan inspeksi perawatan pesawat",
+      "en": "Apron operations, baggage and aircraft maintenance checks",
+      "ja": "エプロン作業・手荷物・航空機整備点検",
+      "my": "လေဆိပ်ရပ်နားကွင်း လုပ်ငန်း၊ အထုပ်အပိုးနှင့် လေယာဉ်ထိန်းသိမ်းစစ်ဆေးရေး",
+      "th": "งานลานจอด การจัดการสัมภาระ และการตรวจซ่อมเครื่องบิน"
+    }
   }
 ]

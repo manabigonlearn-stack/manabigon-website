@@ -1046,5 +1046,267 @@
       "my": "ဘေးကင်းစွာ ယာဉ်မောင်းခြင်းနှင့် ကုန်စည်စီမံမှု",
       "th": "ความปลอดภัยในการขับขี่และการจัดการสินค้า"
     }
+  },
+  {
+    "title": "Pengiriman, pemeriksaan kendaraan dan keselamatan jalan",
+    "cards": [
+      {
+        "word": "受取拒否",
+        "kana": "うけとりきょひ",
+        "romaji": "uketori kyohi",
+        "id": "Penolakan penerimaan barang",
+        "en": "Refusal of delivery",
+        "ja": "届けた荷物の受け取りを断られること",
+        "my": "ပေးပို့သောကုန်ပစ္စည်း လက်ခံရန်ငြင်းဆိုခြင်း",
+        "th": "การปฏิเสธรับสินค้า"
+      },
+      {
+        "word": "積み残し",
+        "kana": "つみのこし",
+        "romaji": "tsuminokoshi",
+        "id": "Barang yang belum terangkut",
+        "en": "Cargo left behind",
+        "ja": "積む予定なのに残った貨物",
+        "my": "တင်ရန်ကျန်ရှိသော ကုန်ပစ္စည်း",
+        "th": "สินค้าที่ตกค้างยังไม่ได้บรรทุก"
+      },
+      {
+        "word": "誤配送",
+        "kana": "ごはいそう",
+        "romaji": "gohaisou",
+        "id": "Kesalahan pengiriman",
+        "en": "Misdirected delivery",
+        "ja": "誤った場所や相手に荷物を届けること",
+        "my": "ကုန်ပစ္စည်း မှားယွင်းပေးပို့ခြင်း",
+        "th": "การส่งสินค้าผิดที่หรือผิดคน"
+      },
+      {
+        "word": "数量確認",
+        "kana": "すうりょうかくにん",
+        "romaji": "suuryou kakunin",
+        "id": "Pemeriksaan jumlah barang",
+        "en": "Quantity verification",
+        "ja": "荷物の数が正しいか確認すること",
+        "my": "ကုန်ပစ္စည်းအရေအတွက် စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบจำนวนสินค้า"
+      },
+      {
+        "word": "天地無用",
+        "kana": "てんちむよう",
+        "romaji": "tenchi muyou",
+        "id": "Jangan membalik barang",
+        "en": "This side up",
+        "ja": "荷物の上下を逆にしてはいけないことを示す表示",
+        "my": "ကုန်ထုပ်ကို ပြောင်းပြန်မလှန်ရန် အမှတ်အသား",
+        "th": "เครื่องหมายห้ามกลับด้านสินค้า"
+      },
+      {
+        "word": "荷締機",
+        "kana": "にしめき",
+        "romaji": "nishimeki",
+        "id": "Alat pengencang muatan",
+        "en": "Cargo tensioner",
+        "ja": "荷物を固定する器具を締め付ける機械や道具",
+        "my": "ကုန်ချည်ကြိုး တင်းကျပ်စေသည့်ကိရိယာ",
+        "th": "เครื่องรัดสินค้า"
+      },
+      {
+        "word": "あおり",
+        "kana": "あおり",
+        "romaji": "aori",
+        "id": "Panel samping bak truk",
+        "en": "Truck bed side gate",
+        "ja": "荷台に付いた開閉可能な側板",
+        "my": "ကုန်တင်ခုံ ဘေးဖွင့်ပိတ်ပြား",
+        "th": "แผงข้างกระบะรถบรรทุก"
+      },
+      {
+        "word": "幌",
+        "kana": "ほろ",
+        "romaji": "horo",
+        "id": "Terpal penutup bak",
+        "en": "Cargo cover",
+        "ja": "荷台などを覆う布製のカバー",
+        "my": "ကုန်တင်ခုံဖုံးအုပ်သည့် မိုးကာစ",
+        "th": "ผ้าใบคลุมกระบะ"
+      },
+      {
+        "word": "テールゲートリフター",
+        "kana": "てーるげーとりふたー",
+        "romaji": "teeru geeto rifutaa",
+        "id": "Lift pengangkat ke bak truk",
+        "en": "Truck loading lift",
+        "ja": "荷物を荷台の高さまで上げ下げする装置",
+        "my": "ကုန်တင်ခုံအမြင့်အထိ တင်ချကိရိယာ",
+        "th": "ลิฟต์ยกสินค้าขึ้นลงกระบะ"
+      },
+      {
+        "word": "軸重",
+        "kana": "じくじゅう",
+        "romaji": "jikujuu",
+        "id": "Beban per sumbu",
+        "en": "Axle load",
+        "ja": "一つの車軸を通して路面にかかる荷重",
+        "my": "ယာဉ်ဘီးဝင်ရိုးတစ်ခုအပေါ်သက်ရောက်သော ဝန်",
+        "th": "น้ำหนักลงเพลา"
+      },
+      {
+        "word": "車検証",
+        "kana": "しゃけんしょう",
+        "romaji": "shakenshou",
+        "id": "Sertifikat pemeriksaan kendaraan",
+        "en": "Vehicle inspection certificate",
+        "ja": "自動車検査証の略称",
+        "my": "ယာဉ်စစ်ဆေးလက်မှတ်",
+        "th": "ใบรับรองการตรวจสภาพรถ"
+      },
+      {
+        "word": "ブレーキ液",
+        "kana": "ぶれーきえき",
+        "romaji": "bureeki eki",
+        "id": "Minyak rem",
+        "en": "Brake fluid",
+        "ja": "油圧式ブレーキの力を伝える液体",
+        "my": "ဘရိတ်ဆီ",
+        "th": "น้ำมันเบรก"
+      },
+      {
+        "word": "エンジンオイル",
+        "kana": "えんじんおいる",
+        "romaji": "enjin oiru",
+        "id": "Oli mesin",
+        "en": "Engine oil",
+        "ja": "エンジン内部を潤滑する油",
+        "my": "အင်ဂျင်ဝိုင်",
+        "th": "น้ำมันเครื่อง"
+      },
+      {
+        "word": "ベルトの緩み",
+        "kana": "べるとのゆるみ",
+        "romaji": "beruto no yurumi",
+        "id": "Kekenduran sabuk mesin",
+        "en": "Drive belt looseness",
+        "ja": "駆動用ベルトの張りが不足している状態",
+        "my": "စက်မောင်းခါးပတ် လျော့ရဲခြင်း",
+        "th": "สายพานหย่อน"
+      },
+      {
+        "word": "ホイールナット",
+        "kana": "ほいーるなっと",
+        "romaji": "hoiiru natto",
+        "id": "Mur roda",
+        "en": "Wheel nut",
+        "ja": "車輪を固定するナット",
+        "my": "ဘီးတပ်နတ်ခေါင်း",
+        "th": "น็อตล้อ"
+      },
+      {
+        "word": "ワイパー",
+        "kana": "わいぱー",
+        "romaji": "waipaa",
+        "id": "Wiper kaca",
+        "en": "Windscreen wiper",
+        "ja": "窓ガラスの雨滴などを拭き取る装置",
+        "my": "ကားမှန်သုတ်တံ",
+        "th": "ที่ปัดน้ำฝน"
+      },
+      {
+        "word": "前照灯",
+        "kana": "ぜんしょうとう",
+        "romaji": "zenshoutou",
+        "id": "Lampu depan",
+        "en": "Headlight",
+        "ja": "車両前方を照らす灯火",
+        "my": "ရှေ့မီးကြီး",
+        "th": "ไฟหน้า"
+      },
+      {
+        "word": "非常点滅表示灯",
+        "kana": "ひじょうてんめつひょうじとう",
+        "romaji": "hijou tenmetsu hyoujitou",
+        "id": "Lampu hazard",
+        "en": "Hazard warning lights",
+        "ja": "非常時などに左右の方向指示器を同時に点滅させる灯火",
+        "my": "အရေးပေါ်အချက်ပြ မီးမှိတ်များ",
+        "th": "ไฟฉุกเฉิน"
+      },
+      {
+        "word": "積雪",
+        "kana": "せきせつ",
+        "romaji": "sekisetsu",
+        "id": "Salju yang menumpuk",
+        "en": "Accumulated snow",
+        "ja": "地面などに積もった雪",
+        "my": "စုပုံနေသော နှင်း",
+        "th": "หิมะที่สะสม"
+      },
+      {
+        "word": "視界不良",
+        "kana": "しかいふりょう",
+        "romaji": "shikai furyou",
+        "id": "Jarak pandang buruk",
+        "en": "Poor visibility",
+        "ja": "周囲が見えにくい状態",
+        "my": "မြင်ကွင်းမရှင်းလင်းမှု",
+        "th": "ทัศนวิสัยไม่ดี"
+      },
+      {
+        "word": "路面標示",
+        "kana": "ろめんひょうじ",
+        "romaji": "romen hyouji",
+        "id": "Marka permukaan jalan",
+        "en": "Road marking",
+        "ja": "道路の表面に描かれた線や記号",
+        "my": "လမ်းမျက်နှာပြင် အမှတ်အသား",
+        "th": "เครื่องหมายบนผิวทาง"
+      },
+      {
+        "word": "中央分離帯",
+        "kana": "ちゅうおうぶんりたい",
+        "romaji": "chuuou bunritai",
+        "id": "Median pemisah jalan",
+        "en": "Central median",
+        "ja": "道路の対向する交通を分ける帯状部分",
+        "my": "လမ်းအလယ် ယာဉ်ကြောခွဲအပိုင်း",
+        "th": "เกาะกลางถนน"
+      },
+      {
+        "word": "緊急車両",
+        "kana": "きんきゅうしゃりょう",
+        "romaji": "kinkyuu sharyou",
+        "id": "Kendaraan darurat",
+        "en": "Emergency vehicle",
+        "ja": "救急車や消防車などの緊急走行を行う車両",
+        "my": "အရေးပေါ်ယာဉ်",
+        "th": "รถฉุกเฉิน"
+      },
+      {
+        "word": "交通事故",
+        "kana": "こうつうじこ",
+        "romaji": "koutsuu jiko",
+        "id": "Kecelakaan lalu lintas",
+        "en": "Traffic accident",
+        "ja": "道路交通で起こる事故",
+        "my": "ယာဉ်မတော်တဆမှု",
+        "th": "อุบัติเหตุจราจร"
+      },
+      {
+        "word": "停止表示器材",
+        "kana": "ていしひょうじきざい",
+        "romaji": "teishi hyouji kizai",
+        "id": "Alat tanda kendaraan berhenti",
+        "en": "Warning triangle or stopping indicator",
+        "ja": "故障などで停止したことを後続車に示す器材",
+        "my": "ရပ်ထားသောယာဉ်အတွက် သတိပေးကိရိယာ",
+        "th": "อุปกรณ์เตือนรถที่หยุดจอด"
+      }
+    ],
+    "titles": {
+      "id": "Pengiriman, pemeriksaan kendaraan dan keselamatan jalan",
+      "en": "Delivery, vehicle checks and road safety",
+      "ja": "配送・車両点検・道路安全",
+      "my": "ကုန်ပို့ခြင်း၊ ယာဉ်စစ်ဆေးခြင်းနှင့် လမ်းအန္တရာယ်ကင်းရှင်းရေး",
+      "th": "การส่งสินค้า การตรวจรถ และความปลอดภัยทางถนน"
+    }
   }
 ]

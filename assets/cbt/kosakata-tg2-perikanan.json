@@ -1046,5 +1046,267 @@
       "my": "ငါးဖမ်းလုပ်ငန်း၊ မွေးမြူရေး ပတ်ဝန်းကျင်နှင့် အရည်အသွေး",
       "th": "การทำประมง สภาพแวดล้อมเพาะเลี้ยง และคุณภาพ"
     }
+  },
+  {
+    "title": "Pengelolaan hasil tangkap, produktivitas budidaya dan keselamatan kerja",
+    "cards": [
+      {
+        "word": "漁獲物組成",
+        "kana": "ぎょかくぶつそせい",
+        "romaji": "gyokakubutsu sosei",
+        "id": "Komposisi hasil tangkap",
+        "en": "Catch composition",
+        "ja": "漁獲物に含まれる魚種などの構成",
+        "my": "ဖမ်းမိသော ရေထွက်ကုန်အမျိုးအစားများ ပါဝင်မှု",
+        "th": "องค์ประกอบชนิดสัตว์น้ำที่จับได้"
+      },
+      {
+        "word": "漁獲対象種",
+        "kana": "ぎょかくたいしょうしゅ",
+        "romaji": "gyokaku taishoushu",
+        "id": "Spesies target tangkapan",
+        "en": "Target species",
+        "ja": "漁獲の主な対象となる水産生物の種類",
+        "my": "အဓိကဖမ်းယူရန် ရည်ရွယ်သော ရေသတ္တဝါအမျိုးအစား",
+        "th": "ชนิดสัตว์น้ำเป้าหมายหลักในการจับ"
+      },
+      {
+        "word": "未成魚",
+        "kana": "みせいぎょ",
+        "romaji": "miseigyo",
+        "id": "Ikan belum dewasa",
+        "en": "Immature fish",
+        "ja": "成熟する前の魚",
+        "my": "အရွယ်မရောက်သေးသောငါး",
+        "th": "ปลาที่ยังไม่โตเต็มวัย"
+      },
+      {
+        "word": "産卵場",
+        "kana": "さんらんば",
+        "romaji": "sanranba",
+        "id": "Daerah pemijahan",
+        "en": "Spawning ground",
+        "ja": "魚などが産卵する場所",
+        "my": "ငါးစသည် ဥချသည့်နေရာ",
+        "th": "แหล่งวางไข่"
+      },
+      {
+        "word": "資源回復",
+        "kana": "しげんかいふく",
+        "romaji": "shigen kaifuku",
+        "id": "Pemulihan sumber daya ikan",
+        "en": "Fish stock recovery",
+        "ja": "減少した水産資源の量などが回復すること",
+        "my": "လျော့နည်းသွားသော ရေထွက်သယံဇာတ ပြန်လည်တိုးတက်ခြင်း",
+        "th": "การฟื้นตัวของทรัพยากรสัตว์น้ำ"
+      },
+      {
+        "word": "漁獲報告",
+        "kana": "ぎょかくほうこく",
+        "romaji": "gyokaku houkoku",
+        "id": "Laporan hasil tangkapan",
+        "en": "Catch report",
+        "ja": "漁獲の量や魚種などを報告すること",
+        "my": "ဖမ်းမိသည့်ပမာဏနှင့် အမျိုးအစား တင်ပြခြင်း",
+        "th": "การรายงานชนิดและปริมาณสัตว์น้ำที่จับได้"
+      },
+      {
+        "word": "出漁判断",
+        "kana": "しゅつりょうはんだん",
+        "romaji": "shutsuryou handan",
+        "id": "Keputusan berangkat melaut",
+        "en": "Decision to go fishing",
+        "ja": "海況や安全などを考慮して出漁するか決めること",
+        "my": "ပင်လယ်အခြေအနေနှင့် ဘေးကင်းမှုကို သုံးသပ်၍ ငါးဖမ်းထွက်မည်ကို ဆုံးဖြတ်ခြင်း",
+        "th": "การตัดสินใจออกเรือโดยพิจารณาสภาพทะเลและความปลอดภัย"
+      },
+      {
+        "word": "航行警報",
+        "kana": "こうこうけいほう",
+        "romaji": "koukou keihou",
+        "id": "Peringatan navigasi",
+        "en": "Navigational warning",
+        "ja": "船舶の安全な航行に関わる警報",
+        "my": "သင်္ဘောလုံခြုံစွာ သွားလာရေးဆိုင်ရာ သတိပေးချက်",
+        "th": "คำเตือนด้านการเดินเรือ"
+      },
+      {
+        "word": "救命浮環",
+        "kana": "きゅうめいふかん",
+        "romaji": "kyuumei fukan",
+        "id": "Pelampung cincin penyelamat",
+        "en": "Lifebuoy",
+        "ja": "水中の人を救助するための輪状の浮き具",
+        "my": "ရေထဲရှိသူကို ကယ်ဆယ်ရန် အသက်ကယ်ကွင်း",
+        "th": "ห่วงชูชีพ"
+      },
+      {
+        "word": "船体点検",
+        "kana": "せんたいてんけん",
+        "romaji": "sentai tenken",
+        "id": "Inspeksi lambung kapal",
+        "en": "Hull inspection",
+        "ja": "船体の損傷や状態などを確認する点検",
+        "my": "သင်္ဘောကိုယ်ထည် ပျက်စီးမှုနှင့် အခြေအနေစစ်ဆေးခြင်း",
+        "th": "การตรวจสภาพตัวเรือ"
+      },
+      {
+        "word": "係留設備",
+        "kana": "けいりゅうせつび",
+        "romaji": "keiryuu setsubi",
+        "id": "Fasilitas tambat kapal",
+        "en": "Mooring facilities",
+        "ja": "船などを決められた場所につなぎ留める設備",
+        "my": "သင်္ဘောကို သတ်မှတ်နေရာတွင် ချည်နှောင်ထားနိုင်သည့်စက်ကိရိယာ",
+        "th": "อุปกรณ์และสถานที่ผูกเรือ"
+      },
+      {
+        "word": "温度履歴",
+        "kana": "おんどりれき",
+        "romaji": "ondo rireki",
+        "id": "Riwayat suhu",
+        "en": "Temperature history",
+        "ja": "保管や輸送中の温度変化の記録",
+        "my": "သိုလှောင်သယ်ယူစဉ် အပူချိန်ပြောင်းလဲမှု မှတ်တမ်း",
+        "th": "ประวัติอุณหภูมิระหว่างเก็บและขนส่ง"
+      },
+      {
+        "word": "品質劣化",
+        "kana": "ひんしつれっか",
+        "romaji": "hinshitsu rekka",
+        "id": "Penurunan mutu",
+        "en": "Quality deterioration",
+        "ja": "水産物などの品質が低下すること",
+        "my": "ရေထွက်ကုန်စသည် အရည်အသွေးကျဆင်းခြင်း",
+        "th": "การเสื่อมคุณภาพ"
+      },
+      {
+        "word": "歩留まり",
+        "kana": "ぶどまり",
+        "romaji": "budomari",
+        "id": "Rendemen hasil produksi",
+        "en": "Processing yield",
+        "ja": "原料などに対して得られた有効な製品の割合",
+        "my": "မူလကုန်ကြမ်းမှ ရရှိသော အသုံးဝင်ထွက်ကုန်အချိုး",
+        "th": "อัตราผลผลิตที่ได้ต่อวัตถุดิบ"
+      },
+      {
+        "word": "飼育成績",
+        "kana": "しいくせいせき",
+        "romaji": "shiiku seiseki",
+        "id": "Kinerja pembesaran",
+        "en": "Rearing performance",
+        "ja": "成長や生残など飼育の成果を示す数値や記録",
+        "my": "ကြီးထွားမှုနှင့် ရှင်သန်မှု စသည့် မွေးမြူရလဒ် ကိန်းဂဏန်းမှတ်တမ်း",
+        "th": "ผลการเลี้ยง เช่น การเติบโตและการรอดชีวิต"
+      },
+      {
+        "word": "給餌間隔",
+        "kana": "きゅうじかんかく",
+        "romaji": "kyuuji kankaku",
+        "id": "Jeda antar pemberian pakan",
+        "en": "Feeding interval",
+        "ja": "一回の給餌から次の給餌までの時間",
+        "my": "အစာတစ်ခါကျွေးပြီး နောက်တစ်ခါထိ အချိန်ကွာဟမှု",
+        "th": "ระยะห่างเวลาระหว่างให้อาหาร"
+      },
+      {
+        "word": "飼料粒径",
+        "kana": "しりょうりゅうけい",
+        "romaji": "shiryou ryuukei",
+        "id": "Diameter butiran pakan",
+        "en": "Feed pellet diameter",
+        "ja": "粒状の飼料の粒の大きさ",
+        "my": "အစာအမှုန်တစ်ခုချင်း၏ အချင်း",
+        "th": "เส้นผ่านศูนย์กลางเม็ดอาหาร"
+      },
+      {
+        "word": "飼育水",
+        "kana": "しいくすい",
+        "romaji": "shiikusui",
+        "id": "Air pemeliharaan budidaya",
+        "en": "Culture water",
+        "ja": "水産動植物を飼育するための水",
+        "my": "ရေထွက်သတ္တဝါနှင့်အပင်များ မွေးရန်အသုံးပြုသည့်ရေ",
+        "th": "น้ำที่ใช้เลี้ยงสัตว์น้ำและพืชน้ำ"
+      },
+      {
+        "word": "アンモニア態窒素",
+        "kana": "あんもにあたいちっそ",
+        "romaji": "anmonia tai chisso",
+        "id": "Nitrogen amonia",
+        "en": "Ammonia nitrogen",
+        "ja": "水中のアンモニアやアンモニウムに含まれる窒素",
+        "my": "ရေထဲရှိ အမိုးနီးယားနှင့် အမိုးနီယမ်တွင် ပါဝင်သော နိုက်ထရိုဂျင်",
+        "th": "ไนโตรเจนในรูปแอมโมเนียและแอมโมเนียม"
+      },
+      {
+        "word": "亜硝酸態窒素",
+        "kana": "あしょうさんたいちっそ",
+        "romaji": "ashousan tai chisso",
+        "id": "Nitrogen nitrit",
+        "en": "Nitrite nitrogen",
+        "ja": "水中の亜硝酸イオンに含まれる窒素",
+        "my": "ရေထဲရှိ နိုက်ထရိုက်အိုင်ယွန်တွင် ပါဝင်သော နိုက်ထရိုဂျင်",
+        "th": "ไนโตรเจนในรูปไนไตรต์"
+      },
+      {
+        "word": "水質測定記録",
+        "kana": "すいしつそくていきろく",
+        "romaji": "suishitsu sokutei kiroku",
+        "id": "Catatan pengukuran kualitas air",
+        "en": "Water quality measurement log",
+        "ja": "水質の測定結果を記録したもの",
+        "my": "ရေအရည်အသွေးတိုင်းတာရလဒ် မှတ်တမ်း",
+        "th": "บันทึกผลการวัดคุณภาพน้ำ"
+      },
+      {
+        "word": "曝気装置",
+        "kana": "ばっきそうち",
+        "romaji": "bakki souchi",
+        "id": "Peralatan aerasi",
+        "en": "Aeration equipment",
+        "ja": "水に空気などを送り込む装置",
+        "my": "ရေထဲလေ ပို့သွင်းသည့်ကိရိယာ",
+        "th": "อุปกรณ์เติมอากาศในน้ำ"
+      },
+      {
+        "word": "循環水槽",
+        "kana": "じゅんかんすいそう",
+        "romaji": "junkan suisou",
+        "id": "Tangki sistem resirkulasi",
+        "en": "Recirculating tank",
+        "ja": "飼育水を循環させて使用する水槽",
+        "my": "မွေးမြူရေကို လည်ပတ်ပြန်သုံးသည့်ကန်",
+        "th": "ถังเลี้ยงที่หมุนเวียนน้ำ"
+      },
+      {
+        "word": "隔離飼育",
+        "kana": "かくりしいく",
+        "romaji": "kakuri shiiku",
+        "id": "Pemeliharaan terpisah",
+        "en": "Isolation rearing",
+        "ja": "疾病対策などのため個体や群を分けて飼育すること",
+        "my": "ရောဂါကာကွယ်ရေးအတွက် အကောင် သို့မဟုတ် အုပ်စုခွဲမွေးခြင်း",
+        "th": "การเลี้ยงแยกเพื่อควบคุมโรค"
+      },
+      {
+        "word": "出荷判定",
+        "kana": "しゅっかはんてい",
+        "romaji": "shukka hantei",
+        "id": "Penetapan kelayakan pengiriman",
+        "en": "Shipping approval decision",
+        "ja": "品質などを確認して出荷の可否を判断すること",
+        "my": "အရည်အသွေးစစ်ဆေး၍ ပို့ရန်သင့်မသင့် ဆုံးဖြတ်ခြင်း",
+        "th": "การตัดสินความพร้อมส่งสินค้าหลังตรวจคุณภาพ"
+      }
+    ],
+    "titles": {
+      "id": "Pengelolaan hasil tangkap, produktivitas budidaya dan keselamatan kerja",
+      "en": "Catch management, aquaculture productivity and occupational safety",
+      "ja": "漁獲管理・養殖生産性・作業安全",
+      "my": "ငါးဖမ်းရရှိမှု စီမံခြင်း၊ မွေးမြူရေးထုတ်လုပ်နိုင်စွမ်းနှင့် အလုပ်ဘေးကင်းရေး",
+      "th": "การจัดการผลจับ ผลผลิตเพาะเลี้ยง และความปลอดภัย"
+    }
   }
 ]

@@ -1046,5 +1046,267 @@
       "my": "မြေပြင်ဝန်ဆောင်မှု ညှိနှိုင်းရေးနှင့် လေယာဉ်ပြုပြင်ထိန်းသိမ်းမှု အရည်အသွေး",
       "th": "การประสานงานภาคพื้นและควบคุมคุณภาพซ่อมบำรุงอากาศยาน"
     }
+  },
+  {
+    "title": "Koordinasi operasi darat, manajemen mutu dan pengendalian perawatan pesawat",
+    "cards": [
+      {
+        "word": "到着予定時刻",
+        "kana": "とうちゃくよていじこく",
+        "romaji": "touchaku yotei jikoku",
+        "id": "Perkiraan waktu kedatangan",
+        "en": "Estimated arrival time",
+        "ja": "航空機が到着する予定の時刻",
+        "my": "လေယာဉ်ရောက်ရှိမည့် ခန့်မှန်းအချိန်",
+        "th": "เวลาที่คาดว่าจะถึง"
+      },
+      {
+        "word": "出発準備",
+        "kana": "しゅっぱつじゅんび",
+        "romaji": "shuppatsu junbi",
+        "id": "Persiapan keberangkatan",
+        "en": "Departure preparation",
+        "ja": "航空機の出発に向けて必要な準備を行うこと",
+        "my": "လေယာဉ်ထွက်ခွာရန် လိုအပ်သောပြင်ဆင်မှုများ ဆောင်ရွက်ခြင်း",
+        "th": "การเตรียมความพร้อมก่อนออกเดินทาง"
+      },
+      {
+        "word": "作業所要時間",
+        "kana": "さぎょうしょようじかん",
+        "romaji": "sagyou shoyou jikan",
+        "id": "Waktu yang diperlukan untuk pekerjaan",
+        "en": "Required task duration",
+        "ja": "作業を完了するまでに必要な時間",
+        "my": "အလုပ်ပြီးမြောက်ရန် လိုအပ်သည့်အချိန်",
+        "th": "ระยะเวลาที่จำเป็นต่อการทำงาน"
+      },
+      {
+        "word": "欠員対応",
+        "kana": "けついんたいおう",
+        "romaji": "ketsuin taiou",
+        "id": "Penanganan kekurangan personel",
+        "en": "Staff shortage response",
+        "ja": "予定の要員が不足したときに対応すること",
+        "my": "စီစဉ်ထားသော လုပ်သားမလုံလောက်ချိန် တုံ့ပြန်ဆောင်ရွက်ခြင်း",
+        "th": "การจัดการเมื่อกำลังคนไม่ครบตามแผน"
+      },
+      {
+        "word": "車両運用計画",
+        "kana": "しゃりょううんようけいかく",
+        "romaji": "sharyou unyou keikaku",
+        "id": "Rencana penggunaan kendaraan operasional",
+        "en": "Ground vehicle allocation plan",
+        "ja": "地上作業車両の使用予定を定めた計画",
+        "my": "မြေပြင်လုပ်ငန်းသုံးယာဉ်များ အစီအစဉ်ချ အသုံးပြုရန် သတ်မှတ်ခြင်း",
+        "th": "แผนการใช้รถปฏิบัติงานภาคพื้น"
+      },
+      {
+        "word": "機材稼働状況",
+        "kana": "きざいかどうじょうきょう",
+        "romaji": "kizai kadou joukyou",
+        "id": "Status operasional peralatan",
+        "en": "Equipment operating status",
+        "ja": "作業機材の稼働や使用可能な状態",
+        "my": "လုပ်ငန်းသုံးစက်ကိရိယာ လည်ပတ်မှုနှင့် အသုံးပြုနိုင်သည့်အခြေအနေ",
+        "th": "สถานะการทำงานและความพร้อมของอุปกรณ์"
+      },
+      {
+        "word": "作業完了報告",
+        "kana": "さぎょうかんりょうほうこく",
+        "romaji": "sagyou kanryou houkoku",
+        "id": "Laporan pekerjaan selesai",
+        "en": "Task completion report",
+        "ja": "担当作業が完了したことを報告すること",
+        "my": "တာဝန်ယူထားသောအလုပ် ပြီးမြောက်ကြောင်း တင်ပြခြင်း",
+        "th": "การรายงานว่างานที่รับผิดชอบเสร็จแล้ว"
+      },
+      {
+        "word": "手荷物個数",
+        "kana": "てにもつこすう",
+        "romaji": "tenimotsu kosuu",
+        "id": "Jumlah bagasi",
+        "en": "Baggage piece count",
+        "ja": "取り扱う手荷物の個数",
+        "my": "ကိုင်တွယ်ရမည့် အထုပ်အပိုးအရေအတွက်",
+        "th": "จำนวนชิ้นสัมภาระ"
+      },
+      {
+        "word": "手荷物誤搭載",
+        "kana": "てにもつごとうさい",
+        "romaji": "tenimotsu gotousai",
+        "id": "Kesalahan pemuatan bagasi",
+        "en": "Baggage misloading",
+        "ja": "手荷物を誤った航空機などに搭載すること",
+        "my": "အထုပ်အပိုးကို မှားယွင်းသောလေယာဉ်ပေါ် တင်မိခြင်း",
+        "th": "การบรรทุกสัมภาระขึ้นผิดเครื่อง"
+      },
+      {
+        "word": "貨物受託",
+        "kana": "かもつじゅたく",
+        "romaji": "kamotsu jutaku",
+        "id": "Penerimaan kargo untuk pengangkutan",
+        "en": "Cargo acceptance",
+        "ja": "輸送する貨物を受け付けること",
+        "my": "သယ်ယူရန် ကုန်ပစ္စည်းလက်ခံခြင်း",
+        "th": "การรับสินค้าเพื่อขนส่งทางอากาศ"
+      },
+      {
+        "word": "貨物積載制限",
+        "kana": "かもつせきさいせいげん",
+        "romaji": "kamotsu sekisai seigen",
+        "id": "Batas pemuatan kargo",
+        "en": "Cargo loading limits",
+        "ja": "航空機や機材などに積載できる貨物の制限",
+        "my": "လေယာဉ်နှင့် ကိရိယာပေါ် တင်နိုင်သောကုန်ပစ္စည်း ကန့်သတ်မှု",
+        "th": "ข้อจำกัดการบรรทุกสินค้า"
+      },
+      {
+        "word": "重量表示",
+        "kana": "じゅうりょうひょうじ",
+        "romaji": "juuryou hyouji",
+        "id": "Penandaan berat",
+        "en": "Weight marking",
+        "ja": "貨物や機材などの重量を示す表示",
+        "my": "ကုန်ပစ္စည်းနှင့် ကိရိယာအလေးချိန် ပြသည့်အမှတ်အသား",
+        "th": "ป้ายแสดงน้ำหนักสินค้าและอุปกรณ์"
+      },
+      {
+        "word": "連絡責任者",
+        "kana": "れんらくせきにんしゃ",
+        "romaji": "renraku sekininsha",
+        "id": "Penanggung jawab komunikasi",
+        "en": "Communication coordinator",
+        "ja": "関係部署などとの連絡を担当し責任を持つ者",
+        "my": "သက်ဆိုင်ရာဌာနများ ဆက်သွယ်ညှိနှိုင်းရေး တာဝန်ခံ",
+        "th": "ผู้รับผิดชอบการประสานงานสื่อสาร"
+      },
+      {
+        "word": "ヒヤリハット",
+        "kana": "ひやりはっと",
+        "romaji": "hiyari hatto",
+        "id": "Kejadian nyaris celaka",
+        "en": "Near miss",
+        "ja": "事故には至らなかったが危険を感じた事象",
+        "my": "မတော်တဆမှုမဖြစ်သော်လည်း ဖြစ်လုနီးပါး အန္တရာယ်ရှိဖြစ်ရပ်",
+        "th": "เหตุการณ์เกือบเกิดอุบัติเหตุ"
+      },
+      {
+        "word": "リスク評価",
+        "kana": "りすくひょうか",
+        "romaji": "risuku hyouka",
+        "id": "Penilaian risiko",
+        "en": "Risk evaluation",
+        "ja": "危険の発生可能性や影響を評価すること",
+        "my": "အန္တရာယ်ဖြစ်နိုင်ခြေနှင့် သက်ရောက်မှု အကဲဖြတ်ခြင်း",
+        "th": "การประเมินโอกาสเกิดและผลกระทบของความเสี่ยง"
+      },
+      {
+        "word": "安全監査",
+        "kana": "あんぜんかんさ",
+        "romaji": "anzen kansa",
+        "id": "Audit keselamatan",
+        "en": "Safety audit",
+        "ja": "安全管理の実施状況などを点検し評価すること",
+        "my": "ဘေးကင်းရေး စီမံဆောင်ရွက်မှုအခြေအနေ စစ်ဆေးအကဲဖြတ်ခြင်း",
+        "th": "การตรวจประเมินการดำเนินงานด้านความปลอดภัย"
+      },
+      {
+        "word": "整備指示",
+        "kana": "せいびしじ",
+        "romaji": "seibi shiji",
+        "id": "Instruksi pekerjaan perawatan",
+        "en": "Maintenance instruction",
+        "ja": "整備作業の内容などを担当者に指示すること",
+        "my": "ထိန်းသိမ်းပြုပြင်မှုအကြောင်းအရာ တာဝန်ခံကို ညွှန်ကြားခြင်း",
+        "th": "คำสั่งงานซ่อมบำรุงแก่ผู้รับผิดชอบ"
+      },
+      {
+        "word": "整備工数",
+        "kana": "せいびこうすう",
+        "romaji": "seibi kousuu",
+        "id": "Jam-orang perawatan",
+        "en": "Maintenance labour hours",
+        "ja": "整備に要する人員と時間を表す作業量",
+        "my": "ပြုပြင်ထိန်းသိမ်းမှုအတွက် လူနှင့်အချိန်အရ လုပ်အားပမာဏ",
+        "th": "ปริมาณแรงงานตามคนและเวลาที่ใช้ซ่อมบำรุง"
+      },
+      {
+        "word": "点検項目",
+        "kana": "てんけんこうもく",
+        "romaji": "tenken koumoku",
+        "id": "Butir pemeriksaan",
+        "en": "Inspection item",
+        "ja": "点検で確認する対象や内容",
+        "my": "စစ်ဆေးရာတွင် အတည်ပြုမည့် အကြောင်းအရာ",
+        "th": "รายการที่ต้องตรวจสอบ"
+      },
+      {
+        "word": "整備上の不適合",
+        "kana": "せいびじょうのふてきごう",
+        "romaji": "seibijou no futekigou",
+        "id": "Ketidaksesuaian dalam pemeliharaan",
+        "en": "Maintenance nonconformity",
+        "ja": "整備の要求事項に適合していない状態",
+        "my": "ပြုပြင်ထိန်းသိမ်းမှုလိုအပ်ချက်နှင့် မကိုက်ညီသောအခြေအနေ",
+        "th": "ความไม่สอดคล้องกับข้อกำหนดซ่อมบำรุง"
+      },
+      {
+        "word": "部品追跡",
+        "kana": "ぶひんついせき",
+        "romaji": "buhin tsuiseki",
+        "id": "Ketertelusuran suku cadang",
+        "en": "Part traceability",
+        "ja": "部品の識別情報から来歴などを追えること",
+        "my": "အစိတ်အပိုင်းအမှတ်အသားမှ သမိုင်းမှတ်တမ်း ခြေရာခံနိုင်ခြင်း",
+        "th": "การติดตามย้อนกลับประวัติชิ้นส่วน"
+      },
+      {
+        "word": "保管条件",
+        "kana": "ほかんじょうけん",
+        "romaji": "hokan jouken",
+        "id": "Ketentuan penyimpanan",
+        "en": "Storage conditions",
+        "ja": "部品などの保管時に守る温度や湿度などの条件",
+        "my": "အစိတ်အပိုင်းသိုလှောင်ရာတွင် လိုက်နာရမည့် အပူချိန်နှင့် စိုထိုင်းမှုအခြေအနေ",
+        "th": "เงื่อนไขการเก็บรักษาชิ้นส่วน"
+      },
+      {
+        "word": "使用可否",
+        "kana": "しようかひ",
+        "romaji": "shiyou kahi",
+        "id": "Kelayakan penggunaan",
+        "en": "Use eligibility",
+        "ja": "部品や機材などを使用してよいかどうか",
+        "my": "အစိတ်အပိုင်းနှင့် ကိရိယာကို သုံးရန် သင့်မသင့်",
+        "th": "ความสามารถในการอนุญาตให้ใช้ชิ้นส่วนหรืออุปกรณ์"
+      },
+      {
+        "word": "工具紛失",
+        "kana": "こうぐふんしつ",
+        "romaji": "kougu funshitsu",
+        "id": "Kehilangan perkakas",
+        "en": "Tool loss",
+        "ja": "管理している工具が行方不明になること",
+        "my": "စီမံထိန်းချုပ်ထားသော ကိရိယာ ပျောက်ဆုံးခြင်း",
+        "th": "การสูญหายของเครื่องมือ"
+      },
+      {
+        "word": "独立検査",
+        "kana": "どくりつけんさ",
+        "romaji": "dokuritsu kensa",
+        "id": "Inspeksi independen",
+        "en": "Independent inspection",
+        "ja": "作業を行った者とは別の適切な者が確認する検査",
+        "my": "အလုပ်လုပ်ခဲ့သူနှင့် ကွဲပြားသော သင့်လျော်သူက စစ်ဆေးခြင်း",
+        "th": "การตรวจโดยบุคคลที่เหมาะสมซึ่งไม่ใช่ผู้ทำงานเดิม"
+      }
+    ],
+    "titles": {
+      "id": "Koordinasi operasi darat, manajemen mutu dan pengendalian perawatan pesawat",
+      "en": "Ground operations coordination, quality management and aircraft maintenance control",
+      "ja": "地上作業調整・品質管理・航空機整備管理",
+      "my": "မြေပြင်လုပ်ငန်းညှိနှိုင်းမှု၊ အရည်အသွေးစီမံမှုနှင့် လေယာဉ်ထိန်းသိမ်းမှုထိန်းချုပ်ခြင်း",
+      "th": "การประสานงานภาคพื้น การจัดการคุณภาพ และควบคุมซ่อมบำรุงอากาศยาน"
+    }
   }
 ]

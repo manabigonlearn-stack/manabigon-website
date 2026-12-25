@@ -1046,5 +1046,267 @@
       "my": "ဧည့်သည်ဝန်ဆောင်မှု၊ ချက်ပြုတ်မှုနှင့် သန့်ရှင်းရေး",
       "th": "การบริการลูกค้า ครัว และสุขอนามัย"
     }
+  },
+  {
+    "title": "Pelayanan meja dan persiapan masakan",
+    "cards": [
+      {
+        "word": "予約席",
+        "kana": "よやくせき",
+        "romaji": "yoyakuseki",
+        "id": "Meja yang telah dipesan",
+        "en": "Reserved table",
+        "ja": "予約したお客様のために確保した席",
+        "my": "ကြိုတင်မှာယူထားသော စားပွဲနေရာ",
+        "th": "โต๊ะที่จองไว้"
+      },
+      {
+        "word": "お待たせしました",
+        "kana": "おまたせしました",
+        "romaji": "omatase shimashita",
+        "id": "Maaf telah membuat Anda menunggu",
+        "en": "Sorry to have kept you waiting",
+        "ja": "待っていたお客様にかける丁寧な言葉",
+        "my": "စောင့်ဆိုင်းစေခဲ့သည့်အတွက် တောင်းပန်စကား",
+        "th": "ขออภัยที่ให้รอ"
+      },
+      {
+        "word": "敬語",
+        "kana": "けいご",
+        "romaji": "keigo",
+        "id": "Bahasa hormat",
+        "en": "Honorific language",
+        "ja": "相手に敬意を示す言葉遣い",
+        "my": "ရိုသေသည့် စကားအသုံးအနှုန်း",
+        "th": "ภาษาสุภาพแบบยกย่อง"
+      },
+      {
+        "word": "復唱",
+        "kana": "ふくしょう",
+        "romaji": "fukushou",
+        "id": "Mengulangi pesanan secara lisan",
+        "en": "Repeating an order aloud",
+        "ja": "聞いた注文などを声に出して繰り返すこと",
+        "my": "မှာယူချက်ကို အသံဖြင့် ပြန်ဆိုခြင်း",
+        "th": "การทวนรายการสั่งอาหาร"
+      },
+      {
+        "word": "先払い",
+        "kana": "さきばらい",
+        "romaji": "sakibarai",
+        "id": "Pembayaran di muka",
+        "en": "Advance payment",
+        "ja": "商品やサービスを受ける前に代金を払うこと",
+        "my": "ကြိုတင်ငွေပေးချေခြင်း",
+        "th": "การชำระเงินล่วงหน้า"
+      },
+      {
+        "word": "割引券",
+        "kana": "わりびきけん",
+        "romaji": "waribikiken",
+        "id": "Kupon diskon",
+        "en": "Discount coupon",
+        "ja": "代金を安くするために使う券",
+        "my": "လျှော့ဈေးကူပွန်",
+        "th": "คูปองส่วนลด"
+      },
+      {
+        "word": "個室",
+        "kana": "こしつ",
+        "romaji": "koshitsu",
+        "id": "Ruang makan privat",
+        "en": "Private dining room",
+        "ja": "他の席と区切られた部屋",
+        "my": "သီးသန့်စားခန်း",
+        "th": "ห้องรับประทานอาหารส่วนตัว"
+      },
+      {
+        "word": "取り箸",
+        "kana": "とりばし",
+        "romaji": "toribashi",
+        "id": "Sumpit untuk mengambil hidangan bersama",
+        "en": "Serving chopsticks",
+        "ja": "大皿から料理を取り分ける専用の箸",
+        "my": "ဟင်းပွဲမှ ခွဲယူရန် တူ",
+        "th": "ตะเกียบสำหรับคีบอาหารกลาง"
+      },
+      {
+        "word": "食前",
+        "kana": "しょくぜん",
+        "romaji": "shokuzen",
+        "id": "Sebelum makan",
+        "en": "Before a meal",
+        "ja": "食事をする前",
+        "my": "အစာမစားမီ",
+        "th": "ก่อนอาหาร"
+      },
+      {
+        "word": "食後",
+        "kana": "しょくご",
+        "romaji": "shokugo",
+        "id": "Setelah makan",
+        "en": "After a meal",
+        "ja": "食事が終わった後",
+        "my": "အစာစားပြီးနောက်",
+        "th": "หลังอาหาร"
+      },
+      {
+        "word": "付け合わせ",
+        "kana": "つけあわせ",
+        "romaji": "tsukeawase",
+        "id": "Hidangan pendamping",
+        "en": "Accompaniment",
+        "ja": "主な料理に添える食品",
+        "my": "အဓိကဟင်းနှင့် တွဲဖက်ဟင်း",
+        "th": "เครื่องเคียง"
+      },
+      {
+        "word": "だし",
+        "kana": "だし",
+        "romaji": "dashi",
+        "id": "Kaldu dasar Jepang",
+        "en": "Japanese cooking stock",
+        "ja": "昆布やかつお節などから取るうま味のある汁",
+        "my": "ဂျပန်ဟင်းရည်အခြေခံ",
+        "th": "น้ำซุปดาชิ"
+      },
+      {
+        "word": "汁物",
+        "kana": "しるもの",
+        "romaji": "shirumono",
+        "id": "Hidangan berkuah",
+        "en": "Soup dish",
+        "ja": "汁を主とする料理",
+        "my": "ဟင်းရည်အမျိုးအစား",
+        "th": "อาหารประเภทซุป"
+      },
+      {
+        "word": "薄切り",
+        "kana": "うすぎり",
+        "romaji": "usugiri",
+        "id": "Iris tipis",
+        "en": "Thin slicing",
+        "ja": "食材を薄く切ること",
+        "my": "ပါးပါးလှီးခြင်း",
+        "th": "การหั่นบาง"
+      },
+      {
+        "word": "みじん切り",
+        "kana": "みじんぎり",
+        "romaji": "mijingiri",
+        "id": "Cincang halus",
+        "en": "Fine chopping",
+        "ja": "食材を細かい粒状に切ること",
+        "my": "နုပ်နုပ်စဉ်းခြင်း",
+        "th": "การสับละเอียด"
+      },
+      {
+        "word": "千切り",
+        "kana": "せんぎり",
+        "romaji": "sengiri",
+        "id": "Iris korek api halus",
+        "en": "Julienne cutting",
+        "ja": "食材を細い線状に切ること",
+        "my": "အမျှင်ရှည်ပါးပါးလှီးခြင်း",
+        "th": "การหั่นเป็นเส้นเล็ก"
+      },
+      {
+        "word": "あく抜き",
+        "kana": "あくぬき",
+        "romaji": "akunuki",
+        "id": "Menghilangkan rasa sepat atau getir",
+        "en": "Removal of bitterness or astringency",
+        "ja": "食材のあくや苦味を取り除く下処理",
+        "my": "အစားအစာ၏ ဖန်ခါးမှုကို ဖယ်ရှားခြင်း",
+        "th": "การกำจัดรสฝาดหรือขม"
+      },
+      {
+        "word": "味見",
+        "kana": "あじみ",
+        "romaji": "ajimi",
+        "id": "Mencicipi rasa",
+        "en": "Tasting for seasoning",
+        "ja": "料理の味を確認すること",
+        "my": "ဟင်းအရသာ မြည်းကြည့်ခြင်း",
+        "th": "การชิมรส"
+      },
+      {
+        "word": "焦げ",
+        "kana": "こげ",
+        "romaji": "koge",
+        "id": "Bagian gosong",
+        "en": "Burnt portion",
+        "ja": "加熱しすぎて黒くなった部分",
+        "my": "မီးကျွမ်းသွားသော အပိုင်း",
+        "th": "ส่วนที่ไหม้"
+      },
+      {
+        "word": "保温",
+        "kana": "ほおん",
+        "romaji": "hoon",
+        "id": "Menjaga makanan tetap hangat",
+        "en": "Keeping food warm",
+        "ja": "食品などの温度を保つこと",
+        "my": "အစားအစာအပူချိန် ထိန်းထားခြင်း",
+        "th": "การรักษาความร้อน"
+      },
+      {
+        "word": "使い捨て",
+        "kana": "つかいすて",
+        "romaji": "tsukaisute",
+        "id": "Sekali pakai",
+        "en": "Single-use",
+        "ja": "一度使って捨てること",
+        "my": "တစ်ခါသုံးပြီး စွန့်ပစ်ခြင်း",
+        "th": "ใช้ครั้งเดียวทิ้ง"
+      },
+      {
+        "word": "汚染区域",
+        "kana": "おせんくいき",
+        "romaji": "osen kuiki",
+        "id": "Area terkontaminasi",
+        "en": "Contaminated area",
+        "ja": "汚染のおそれがある作業区域",
+        "my": "ညစ်ညမ်းနိုင်သည့် လုပ်ငန်းဧရိယာ",
+        "th": "พื้นที่เสี่ยงปนเปื้อน"
+      },
+      {
+        "word": "清潔区域",
+        "kana": "せいけつくいき",
+        "romaji": "seiketsu kuiki",
+        "id": "Area bersih",
+        "en": "Clean area",
+        "ja": "衛生的に管理する作業区域",
+        "my": "သန့်ရှင်းမှု ထိန်းချုပ်သည့်ဧရိယာ",
+        "th": "พื้นที่ควบคุมความสะอาด"
+      },
+      {
+        "word": "温度管理",
+        "kana": "おんどかんり",
+        "romaji": "ondo kanri",
+        "id": "Pengendalian suhu",
+        "en": "Temperature control",
+        "ja": "食品の保管や調理時の温度を管理すること",
+        "my": "အစားအစာအပူချိန် စီမံထိန်းချုပ်ခြင်း",
+        "th": "การควบคุมอุณหภูมิอาหาร"
+      },
+      {
+        "word": "体調不良",
+        "kana": "たいちょうふりょう",
+        "romaji": "taichou furyou",
+        "id": "Kondisi tubuh tidak sehat",
+        "en": "Feeling unwell",
+        "ja": "健康状態が良くないこと",
+        "my": "နေမကောင်းဖြစ်ခြင်း",
+        "th": "อาการไม่สบาย"
+      }
+    ],
+    "titles": {
+      "id": "Pelayanan meja dan persiapan masakan",
+      "en": "Table service and food preparation",
+      "ja": "テーブルサービス・調理準備",
+      "my": "စားပွဲဝန်ဆောင်မှုနှင့် ချက်ပြုတ်ပြင်ဆင်ခြင်း",
+      "th": "การบริการโต๊ะและการเตรียมอาหาร"
+    }
   }
 ]

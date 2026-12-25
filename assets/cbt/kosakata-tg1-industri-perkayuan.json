@@ -1046,5 +1046,267 @@
       "my": "သစ်သားကုန်ကြမ်း၊ ပြုပြင်ထုတ်လုပ်ခြင်း၊ စစ်ဆေးခြင်းနှင့် လုပ်ငန်းခွင်",
       "th": "วัสดุไม้ การแปรรูป การตรวจสอบ และสภาพแวดล้อมการทำงาน"
     }
+  },
+  {
+    "title": "Pengolahan kayu, mesin dan mutu hasil",
+    "cards": [
+      {
+        "word": "玉切り",
+        "kana": "たまぎり",
+        "romaji": "tamagiri",
+        "id": "Pemotongan batang menjadi gelondongan",
+        "en": "Crosscutting logs",
+        "ja": "長い原木を所定の長さに切ること",
+        "my": "သစ်လုံးရှည်ကို သတ်မှတ်အရှည်ဖြင့် ဖြတ်ခြင်း",
+        "th": "การตัดท่อนไม้ตามความยาว"
+      },
+      {
+        "word": "末口",
+        "kana": "すえくち",
+        "romaji": "suekuchi",
+        "id": "Ujung kecil gelondongan",
+        "en": "Small end of a log",
+        "ja": "原木の先端側の切り口",
+        "my": "သစ်လုံးထိပ်ဘက် ဖြတ်မျက်နှာပြင်",
+        "th": "หน้าตัดด้านปลายเล็กของท่อนไม้"
+      },
+      {
+        "word": "元口",
+        "kana": "もとくち",
+        "romaji": "motokuchi",
+        "id": "Ujung pangkal gelondongan",
+        "en": "Butt end of a log",
+        "ja": "原木の根元側の切り口",
+        "my": "သစ်လုံးအရင်းဘက် ဖြတ်မျက်နှာပြင်",
+        "th": "หน้าตัดด้านโคนของท่อนไม้"
+      },
+      {
+        "word": "直径",
+        "kana": "ちょっけい",
+        "romaji": "chokkei",
+        "id": "Diameter",
+        "en": "Diameter",
+        "ja": "円形断面の中心を通る幅",
+        "my": "စက်ဝိုင်းဗဟိုဖြတ်အချင်း",
+        "th": "เส้นผ่านศูนย์กลาง"
+      },
+      {
+        "word": "材積",
+        "kana": "ざいせき",
+        "romaji": "zaiseki",
+        "id": "Volume kayu",
+        "en": "Timber volume",
+        "ja": "木材の体積",
+        "my": "သစ်သားထုထည်",
+        "th": "ปริมาตรไม้"
+      },
+      {
+        "word": "排出コンベヤ",
+        "kana": "はいしゅつこんべや",
+        "romaji": "haishutsu konbeya",
+        "id": "Konveyor keluaran",
+        "en": "Discharge conveyor",
+        "ja": "加工後の材料を運び出す装置",
+        "my": "ပြုပြင်ပြီးပစ္စည်းကို သယ်ထုတ်သည့်စက်",
+        "th": "สายพานลำเลียงออก"
+      },
+      {
+        "word": "製材機",
+        "kana": "せいざいき",
+        "romaji": "seizaiki",
+        "id": "Mesin penggergajian kayu",
+        "en": "Sawmill machine",
+        "ja": "原木などを挽いて木材に加工する機械",
+        "my": "သစ်လုံးကို သစ်ခွဲသည့်စက်",
+        "th": "เครื่องเลื่อยแปรรูปไม้"
+      },
+      {
+        "word": "送材車",
+        "kana": "そうざいしゃ",
+        "romaji": "souzaisha",
+        "id": "Kereta pengumpan kayu",
+        "en": "Log carriage",
+        "ja": "製材機へ材料を送る台車",
+        "my": "သစ်ခွဲစက်သို့ သစ်လုံးပို့သည့် တွန်းလှည်း",
+        "th": "รถเข็นป้อนท่อนไม้"
+      },
+      {
+        "word": "自動送り",
+        "kana": "じどうおくり",
+        "romaji": "jidou okuri",
+        "id": "Pengumpanan otomatis",
+        "en": "Automatic feed",
+        "ja": "材料を機械へ自動で送ること",
+        "my": "စက်သို့ ပစ္စည်းအလိုအလျောက် ပို့ခြင်း",
+        "th": "ระบบป้อนชิ้นงานอัตโนมัติ"
+      },
+      {
+        "word": "横切り",
+        "kana": "よこぎり",
+        "romaji": "yokogiri",
+        "id": "Pemotongan melintang serat",
+        "en": "Crosscutting across grain",
+        "ja": "木材を繊維方向と交差する向きに切ること",
+        "my": "သစ်သားမျှင်ကို ကန့်လန့်ဖြတ်ခြင်း",
+        "th": "การตัดขวางเสี้ยนไม้"
+      },
+      {
+        "word": "縦挽き",
+        "kana": "たてびき",
+        "romaji": "tatebiki",
+        "id": "Penggergajian searah serat",
+        "en": "Rip cutting",
+        "ja": "木材を繊維方向に沿って挽くこと",
+        "my": "သစ်သားမျှင်အတိုင်း လွှဖြတ်ခြင်း",
+        "th": "การเลื่อยตามแนวเสี้ยนไม้"
+      },
+      {
+        "word": "刃研ぎ",
+        "kana": "はとぎ",
+        "romaji": "hatogi",
+        "id": "Pengasahan mata pisau",
+        "en": "Blade sharpening",
+        "ja": "刃物を研いで切れ味を整えること",
+        "my": "ဓားသွားသွေးခြင်း",
+        "th": "การลับคมใบมีด"
+      },
+      {
+        "word": "鋸刃",
+        "kana": "のこば",
+        "romaji": "nokoba",
+        "id": "Mata gergaji",
+        "en": "Saw blade",
+        "ja": "のこの切断に用いる刃",
+        "my": "လွှသွား",
+        "th": "ใบเลื่อย"
+      },
+      {
+        "word": "切れ味",
+        "kana": "きれあじ",
+        "romaji": "kireaji",
+        "id": "Ketajaman alat potong",
+        "en": "Cutting sharpness",
+        "ja": "刃物の切れやすさ",
+        "my": "ဓား၏ ဖြတ်တောက်နိုင်စွမ်း",
+        "th": "ความคมของใบมีด"
+      },
+      {
+        "word": "木ねじ",
+        "kana": "もくねじ",
+        "romaji": "mokuneji",
+        "id": "Sekrup kayu",
+        "en": "Wood screw",
+        "ja": "木材を固定するためのねじ",
+        "my": "သစ်သားတပ်ဆင်ရန် ဝက်အူ",
+        "th": "สกรูไม้"
+      },
+      {
+        "word": "ダボ",
+        "kana": "だぼ",
+        "romaji": "dabo",
+        "id": "Pasak kayu",
+        "en": "Wooden dowel",
+        "ja": "木材の接合に使う小さな棒状の部品（ここでは木製のもの）",
+        "my": "သစ်သားဆက်ရာတွင် သုံးသည့် သစ်သားချောင်း",
+        "th": "เดือยไม้"
+      },
+      {
+        "word": "穴あけ",
+        "kana": "あなあけ",
+        "romaji": "anaake",
+        "id": "Pengeboran lubang",
+        "en": "Hole drilling",
+        "ja": "材料に穴を加工すること",
+        "my": "ပစ္စည်းပေါ် အပေါက်ဖောက်ခြင်း",
+        "th": "การเจาะรู"
+      },
+      {
+        "word": "溝加工",
+        "kana": "みぞかこう",
+        "romaji": "mizo kakou",
+        "id": "Pembuatan alur",
+        "en": "Groove machining",
+        "ja": "木材などに溝を作る加工",
+        "my": "သစ်သားပေါ် ချိုင့်ကြောင်းဖော်ခြင်း",
+        "th": "การเซาะร่อง"
+      },
+      {
+        "word": "表面粗さ",
+        "kana": "ひょうめんあらさ",
+        "romaji": "hyoumen arasa",
+        "id": "Kekasaran permukaan",
+        "en": "Surface roughness",
+        "ja": "材料表面の細かい凹凸の程度",
+        "my": "မျက်နှာပြင် ကြမ်းတမ်းမှုအဆင့်",
+        "th": "ความขรุขระของพื้นผิว"
+      },
+      {
+        "word": "欠点",
+        "kana": "けってん",
+        "romaji": "ketten",
+        "id": "Cacat kayu",
+        "en": "Wood defect",
+        "ja": "製品の品質に影響する望ましくない部分",
+        "my": "သစ်သားအရည်အသွေး ထိခိုက်စေသောအပြစ်အနာ",
+        "th": "ตำหนิของไม้"
+      },
+      {
+        "word": "丸身",
+        "kana": "まるみ",
+        "romaji": "marumi",
+        "id": "Tepi kayu yang masih membulat",
+        "en": "Wane",
+        "ja": "製材した木材の角に原木の丸い面が残った部分",
+        "my": "သစ်ခွဲပြီး ထောင့်တွင် မူလသစ်လုံးအဝိုင်းမျက်နှာပြင်ကျန်နေမှု",
+        "th": "ขอบไม้แปรรูปที่ยังเหลือผิวโค้งของท่อนเดิม"
+      },
+      {
+        "word": "かび",
+        "kana": "かび",
+        "romaji": "kabi",
+        "id": "Jamur kapang",
+        "en": "Mould",
+        "ja": "木材などの表面に生じることがある菌類",
+        "my": "မျက်နှာပြင်ပေါ် ပေါက်နိုင်သော မှို",
+        "th": "เชื้อรา"
+      },
+      {
+        "word": "防虫処理",
+        "kana": "ぼうちゅうしょり",
+        "romaji": "bouchuu shori",
+        "id": "Perlakuan antiserangga",
+        "en": "Insect prevention treatment",
+        "ja": "木材を虫の被害から守る処理",
+        "my": "သစ်သားကို ပိုးမွှားအန္တရာယ်မှ ကာကွယ်ခြင်း",
+        "th": "การป้องกันแมลงทำลายไม้"
+      },
+      {
+        "word": "塗装",
+        "kana": "とそう",
+        "romaji": "tosou",
+        "id": "Pelapisan cat",
+        "en": "Coating or painting",
+        "ja": "表面に塗料を塗る加工",
+        "my": "မျက်နှာပြင်ကို ဆေးသုတ်ခြင်း",
+        "th": "การทาสีหรือเคลือบผิว"
+      },
+      {
+        "word": "塗料",
+        "kana": "とりょう",
+        "romaji": "toryou",
+        "id": "Bahan pelapis atau cat",
+        "en": "Coating material",
+        "ja": "表面の保護や装飾に用いる材料",
+        "my": "ကာကွယ်ရန် သို့မဟုတ် အလှဆင်ရန် ဆေး",
+        "th": "วัสดุเคลือบผิว"
+      }
+    ],
+    "titles": {
+      "id": "Pengolahan kayu, mesin dan mutu hasil",
+      "en": "Wood processing, machinery and product quality",
+      "ja": "木材加工・機械・製品品質",
+      "my": "သစ်သားပြုပြင်ထုတ်လုပ်မှု၊ စက်ကိရိယာနှင့် အရည်အသွေး",
+      "th": "การแปรรูปไม้ เครื่องจักร และคุณภาพผลิตภัณฑ์"
+    }
   }
 ]

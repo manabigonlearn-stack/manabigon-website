@@ -1046,5 +1046,267 @@
       "my": "အဝတ်လျှော်ခြင်းနှင့် အထည်စစ်ဆေးမှု (အထွေထွေလုပ်ငန်းဝေါဟာရ)",
       "th": "การซักและตรวจสิ่งทอ (คำศัพท์งานทั่วไป)"
     }
+  },
+  {
+    "title": "Kosakata kerja umum: penyortiran, pencucian dan penyelesaian linen",
+    "cards": [
+      {
+        "word": "館内着",
+        "kana": "かんないぎ",
+        "romaji": "kannaigi",
+        "id": "Pakaian untuk dipakai di dalam fasilitas",
+        "en": "In-house garment",
+        "ja": "施設内で着用する衣服",
+        "my": "အဆောက်အအုံအတွင်း ဝတ်ရန် အဝတ်အစား",
+        "th": "ชุดสำหรับสวมใส่ภายในสถานที่"
+      },
+      {
+        "word": "ドローシーツ",
+        "kana": "どろーしーつ",
+        "romaji": "doroo shiitsu",
+        "id": "Seprai tambahan untuk ranjang pasien",
+        "en": "Draw sheet",
+        "ja": "寝具の上に敷いて使う補助的なシーツ",
+        "my": "လူနာအိပ်ရာပေါ် ထပ်ခင်းသည့် အခင်းငယ်",
+        "th": "ผ้าปูเสริมบนเตียงผู้ป่วย"
+      },
+      {
+        "word": "足拭きマット",
+        "kana": "あしふきまっと",
+        "romaji": "ashifuki matto",
+        "id": "Keset pengering kaki",
+        "en": "Bath mat",
+        "ja": "足の水分や汚れを拭くためのマット",
+        "my": "ခြေထောက်ရေနှင့် အညစ်အကြေးသုတ်ရန် အခင်း",
+        "th": "พรมเช็ดเท้า"
+      },
+      {
+        "word": "エプロン",
+        "kana": "えぷろん",
+        "romaji": "epuron",
+        "id": "Celemek",
+        "en": "Apron",
+        "ja": "衣服の前面などを保護するために着ける物",
+        "my": "အဝတ်အစားရှေ့ကို ကာကွယ်ရန် ဝတ်သည့်ခါးစည်း",
+        "th": "ผ้ากันเปื้อน"
+      },
+      {
+        "word": "麻",
+        "kana": "あさ",
+        "romaji": "asa",
+        "id": "Serat batang seperti linen dan rami",
+        "en": "Bast fibre such as flax or ramie",
+        "ja": "亜麻や苧麻などの植物から得られる繊維",
+        "my": "လင်နင်နှင့် အလားတူ အပင်ပင်စည်မှရသော အမျှင်",
+        "th": "เส้นใยจากต้นแฟลกซ์หรือป่าน"
+      },
+      {
+        "word": "繊維くず",
+        "kana": "せんいくず",
+        "romaji": "seni kuzu",
+        "id": "Serat sisa",
+        "en": "Fibre waste",
+        "ja": "加工や洗濯で出る細かな繊維",
+        "my": "လျှော်ဖွပ်ပြုပြင်မှုမှ ထွက်လာသော အမျှင်စများ",
+        "th": "เศษเส้นใย"
+      },
+      {
+        "word": "伸縮性",
+        "kana": "しんしゅくせい",
+        "romaji": "shinshukusei",
+        "id": "Elastisitas kain",
+        "en": "Fabric stretchability",
+        "ja": "生地などが伸びたり縮んだりする性質",
+        "my": "အထည်ဆန့်နိုင်ကျုံ့နိုင်သော ဂုဏ်သတ္တိ",
+        "th": "ความยืดหดของเนื้อผ้า"
+      },
+      {
+        "word": "汚れの程度",
+        "kana": "よごれのていど",
+        "romaji": "yogore no teido",
+        "id": "Tingkat kekotoran",
+        "en": "Degree of soiling",
+        "ja": "洗濯物がどの程度汚れているか",
+        "my": "လျှော်ဖွပ်မည့်အဝတ် ညစ်ပတ်မှုအဆင့်",
+        "th": "ระดับความสกปรกของผ้า"
+      },
+      {
+        "word": "油汚れ",
+        "kana": "あぶらよごれ",
+        "romaji": "abura yogore",
+        "id": "Noda minyak",
+        "en": "Oil stain",
+        "ja": "油が付着して生じた汚れ",
+        "my": "ဆီကပ်၍ ဖြစ်သော အစွန်းအထင်း",
+        "th": "คราบน้ำมัน"
+      },
+      {
+        "word": "血液汚れ",
+        "kana": "けつえきよごれ",
+        "romaji": "ketsueki yogore",
+        "id": "Noda darah",
+        "en": "Blood stain",
+        "ja": "血液が付着した汚れ",
+        "my": "သွေးကပ်နေသည့် အစွန်းအထင်း",
+        "th": "คราบเลือด"
+      },
+      {
+        "word": "色物",
+        "kana": "いろもの",
+        "romaji": "iromono",
+        "id": "Pakaian atau kain berwarna",
+        "en": "Coloured laundry",
+        "ja": "白色以外の色が付いた洗濯物",
+        "my": "အဖြူမဟုတ်သော အရောင်ပါ လျှော်ဖွပ်စရာ",
+        "th": "ผ้าซักที่มีสี"
+      },
+      {
+        "word": "白物",
+        "kana": "しろもの",
+        "romaji": "shiromono",
+        "id": "Pakaian atau kain putih",
+        "en": "White laundry",
+        "ja": "主に白色の洗濯物",
+        "my": "အဓိက အဖြူရောင်ရှိ လျှော်ဖွပ်စရာ",
+        "th": "ผ้าซักสีขาว"
+      },
+      {
+        "word": "予洗い",
+        "kana": "よあらい",
+        "romaji": "yoarai",
+        "id": "Pencucian awal",
+        "en": "Prewash",
+        "ja": "本洗い前に汚れを落とすために洗うこと",
+        "my": "အဓိကလျှော်ဖွပ်မှုမတိုင်မီ အညစ်အကြေးလျှော်ဖယ်ခြင်း",
+        "th": "การซักเบื้องต้นก่อนซักหลัก"
+      },
+      {
+        "word": "洗剤供給装置",
+        "kana": "せんざいきょうきゅうそうち",
+        "romaji": "senzai kyoukyuu souchi",
+        "id": "Alat penyuplai deterjen",
+        "en": "Detergent dispenser",
+        "ja": "洗濯機などへ洗剤を供給する装置",
+        "my": "လျှော်စက်ထဲ ဆပ်ပြာရည် ပို့ပေးသည့်ကိရိယာ",
+        "th": "อุปกรณ์จ่ายสารซักฟอก"
+      },
+      {
+        "word": "漂白剤",
+        "kana": "ひょうはくざい",
+        "romaji": "hyouhakuzai",
+        "id": "Bahan pemutih",
+        "en": "Bleaching agent",
+        "ja": "色素や汚れなどを分解して白くする薬剤",
+        "my": "အရောင်နှင့် အစွန်းအထင်းများ ဖယ်ရှားရန် ချွတ်ဆေး",
+        "th": "สารฟอกขาว"
+      },
+      {
+        "word": "酵素剤",
+        "kana": "こうそざい",
+        "romaji": "kousozai",
+        "id": "Bahan enzim pencuci",
+        "en": "Enzyme laundry agent",
+        "ja": "汚れの分解を助ける酵素を含む薬剤",
+        "my": "အညစ်အကြေး ချေဖျက်မှုကူညီသော အင်ဇိုင်းဆေး",
+        "th": "สารเอนไซม์ช่วยขจัดคราบ"
+      },
+      {
+        "word": "洗濯時間",
+        "kana": "せんたくじかん",
+        "romaji": "sentaku jikan",
+        "id": "Waktu pencucian",
+        "en": "Washing time",
+        "ja": "洗濯工程にかかる時間",
+        "my": "လျှော်ဖွပ်မှုလုပ်ငန်းစဉ် ကြာချိန်",
+        "th": "ระยะเวลาการซัก"
+      },
+      {
+        "word": "ドラム",
+        "kana": "どらむ",
+        "romaji": "doramu",
+        "id": "Tabung putar mesin laundry",
+        "en": "Laundry drum",
+        "ja": "洗濯機や乾燥機の回転する槽",
+        "my": "လျှော်စက် သို့မဟုတ် အခြောက်ခံစက် လည်ပတ်ကန်",
+        "th": "ถังหมุนของเครื่องซักหรืออบผ้า"
+      },
+      {
+        "word": "乾燥温度",
+        "kana": "かんそうおんど",
+        "romaji": "kansou ondo",
+        "id": "Suhu pengeringan",
+        "en": "Drying temperature",
+        "ja": "乾燥するときに管理する温度",
+        "my": "အခြောက်ခံရာတွင် ထိန်းသိမ်းသည့် အပူချိန်",
+        "th": "อุณหภูมิการอบแห้ง"
+      },
+      {
+        "word": "品種別",
+        "kana": "ひんしゅべつ",
+        "romaji": "hinshubetsu",
+        "id": "Menurut jenis produk",
+        "en": "By product type",
+        "ja": "品物の種類ごとに分けること",
+        "my": "ပစ္စည်းအမျိုးအစားအလိုက် ခွဲခြားခြင်း",
+        "th": "แยกตามประเภทสินค้า"
+      },
+      {
+        "word": "アイロン台",
+        "kana": "あいろんだい",
+        "romaji": "airondai",
+        "id": "Meja setrika",
+        "en": "Ironing board",
+        "ja": "アイロンをかける際に使う台",
+        "my": "မီးပူတိုက်ရန် အသုံးပြုသည့် ခုံ",
+        "th": "โต๊ะรีดผ้า"
+      },
+      {
+        "word": "投入機",
+        "kana": "とうにゅうき",
+        "romaji": "tounyuuki",
+        "id": "Mesin pengumpan linen",
+        "en": "Linen feeding machine",
+        "ja": "リネンを仕上げ機などへ送り込む機械",
+        "my": "ပိတ်စများကို အပြီးသတ်စက်ထဲ ပို့ပေးသည့်စက်",
+        "th": "เครื่องป้อนผ้าเข้าสู่เครื่องตกแต่งผ้า"
+      },
+      {
+        "word": "再仕上げ",
+        "kana": "さいしあげ",
+        "romaji": "saishiage",
+        "id": "Penyelesaian ulang",
+        "en": "Refinishing",
+        "ja": "仕上がりを改善するために再び仕上げること",
+        "my": "အပြီးသတ်အရည်အသွေး တိုးတက်ရန် ထပ်မံလုပ်ဆောင်ခြင်း",
+        "th": "การตกแต่งผ้าซ้ำเพื่อปรับคุณภาพ"
+      },
+      {
+        "word": "納品票",
+        "kana": "のうひんひょう",
+        "romaji": "nouhin hyou",
+        "id": "Bukti penyerahan linen",
+        "en": "Delivery slip",
+        "ja": "納品した品名や数量などを記した伝票",
+        "my": "ပို့ပေးသော အထည်အမည်နှင့် အရေအတွက် မှတ်တမ်းစာရွက်",
+        "th": "ใบส่งมอบผ้าที่ระบุรายการและจำนวน"
+      },
+      {
+        "word": "欠品報告",
+        "kana": "けっぴんほうこく",
+        "romaji": "keppin houkoku",
+        "id": "Laporan kekurangan barang",
+        "en": "Shortage report",
+        "ja": "必要な品物が不足していることの報告",
+        "my": "လိုအပ်သောပစ္စည်း မလုံလောက်ကြောင်း တင်ပြခြင်း",
+        "th": "รายงานสินค้าขาด"
+      }
+    ],
+    "titles": {
+      "id": "Kosakata kerja umum: penyortiran, pencucian dan penyelesaian linen",
+      "en": "General workplace vocabulary: laundry sorting, washing and finishing",
+      "ja": "一般職場用語：リネンの選別・洗濯・仕上げ",
+      "my": "အထွေထွေလုပ်ငန်းဝေါဟာရ — ပိတ်စရွေးချယ်ခြင်း၊ လျှော်ဖွပ်ခြင်းနှင့် အပြီးသတ်ခြင်း",
+      "th": "คำศัพท์งานทั่วไป: การคัดแยก ซัก และตกแต่งผ้าลินิน"
+    }
   }
 ]

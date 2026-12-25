@@ -1046,5 +1046,267 @@
       "my": "တက္ကစီဝန်ဆောင်မှု၊ ခရီးသွားလာမှု၊ ငွေရှင်းမှုနှင့် လုံခြုံမှု",
       "th": "การบริการ การเดินทาง การชำระเงิน และความปลอดภัยของแท็กซี่"
     }
+  },
+  {
+    "title": "Komunikasi, perjalanan dan pemeriksaan taksi",
+    "cards": [
+      {
+        "word": "釣銭不足",
+        "kana": "つりせんぶそく",
+        "romaji": "tsurisen busoku",
+        "id": "Kekurangan uang kembalian",
+        "en": "Insufficient change",
+        "ja": "釣銭として用意した現金が足りないこと",
+        "my": "ပြန်အမ်းငွေအဖြစ် ပြင်ဆင်ထားသော ငွေ မလုံလောက်ခြင်း",
+        "th": "เงินทอนที่เตรียมไว้ไม่เพียงพอ"
+      },
+      {
+        "word": "回送",
+        "kana": "かいそう",
+        "romaji": "kaisou",
+        "id": "Perjalanan tanpa melayani penumpang",
+        "en": "Out-of-service movement",
+        "ja": "営業の乗客を乗せずに車両を移動させること",
+        "my": "ခရီးသည်မတင်ဘဲ ယာဉ်ရွှေ့ပြောင်းခြင်း",
+        "th": "การเคลื่อนรถโดยไม่รับผู้โดยสาร"
+      },
+      {
+        "word": "降車確認",
+        "kana": "こうしゃかくにん",
+        "romaji": "kousha kakunin",
+        "id": "Memastikan penumpang telah turun",
+        "en": "Checking passenger alighting",
+        "ja": "お客様が降り終えたことを確認すること",
+        "my": "ခရီးသည်ဆင်းပြီးကြောင်း စစ်ဆေးခြင်း",
+        "th": "การตรวจว่าผู้โดยสารลงแล้ว"
+      },
+      {
+        "word": "予約時刻",
+        "kana": "よやくじこく",
+        "romaji": "yoyaku jikoku",
+        "id": "Waktu penjemputan yang dipesan",
+        "en": "Reserved pickup time",
+        "ja": "予約で定めた迎車などの時刻",
+        "my": "ကြိုတင်သတ်မှတ်ထားသော ကြိုယူချိန်",
+        "th": "เวลารับผู้โดยสารที่จองไว้"
+      },
+      {
+        "word": "敬語",
+        "kana": "けいご",
+        "romaji": "keigo",
+        "id": "Bahasa hormat",
+        "en": "Honorific language",
+        "ja": "相手に敬意を表す言葉遣い",
+        "my": "ရိုသေသည့် စကားအသုံးအနှုန်း",
+        "th": "ภาษาสุภาพแบบยกย่อง"
+      },
+      {
+        "word": "復唱",
+        "kana": "ふくしょう",
+        "romaji": "fukushou",
+        "id": "Mengulangi informasi secara lisan",
+        "en": "Verbal repetition",
+        "ja": "聞いた行き先などを声に出して繰り返すこと",
+        "my": "ကြားရသော အချက်အလက် ပြန်ဆိုခြင်း",
+        "th": "การทวนข้อมูลด้วยวาจา"
+      },
+      {
+        "word": "案内図",
+        "kana": "あんないず",
+        "romaji": "annaizu",
+        "id": "Peta petunjuk",
+        "en": "Guide map",
+        "ja": "場所や経路を示す図",
+        "my": "နေရာနှင့် လမ်းကြောင်းပြမြေပုံ",
+        "th": "แผนที่แนะนำเส้นทาง"
+      },
+      {
+        "word": "車両入口",
+        "kana": "しゃりょういりぐち",
+        "romaji": "sharyou iriguchi",
+        "id": "Pintu masuk kendaraan",
+        "en": "Vehicle entrance",
+        "ja": "車両が入るための入口",
+        "my": "ယာဉ်ဝင်ပေါက်",
+        "th": "ทางเข้ารถ"
+      },
+      {
+        "word": "進入禁止",
+        "kana": "しんにゅうきんし",
+        "romaji": "shinnyuu kinshi",
+        "id": "Dilarang masuk",
+        "en": "No entry",
+        "ja": "車両が入ってはいけないこと",
+        "my": "ယာဉ်ဝင်ခွင့်မပြုခြင်း",
+        "th": "ห้ามเข้า"
+      },
+      {
+        "word": "転回",
+        "kana": "てんかい",
+        "romaji": "tenkai",
+        "id": "Putar balik",
+        "en": "U-turn",
+        "ja": "車両の進行方向を反対にすること",
+        "my": "ယာဉ်ဦးတည်ရာ ပြောင်းပြန်ကွေ့ခြင်း",
+        "th": "การกลับรถ"
+      },
+      {
+        "word": "優先通行",
+        "kana": "ゆうせんつうこう",
+        "romaji": "yuusen tsuukou",
+        "id": "Hak melintas lebih dahulu",
+        "en": "Priority passage",
+        "ja": "交通上先に通行すること",
+        "my": "ယာဉ်ကြောတွင် ဦးစားပေးဖြတ်သန်းခြင်း",
+        "th": "การผ่านทางก่อนตามสิทธิ"
+      },
+      {
+        "word": "路面標示",
+        "kana": "ろめんひょうじ",
+        "romaji": "romen hyouji",
+        "id": "Marka jalan",
+        "en": "Road marking",
+        "ja": "路面に描かれた線や記号",
+        "my": "လမ်းမျက်နှာပြင် အမှတ်အသား",
+        "th": "เครื่องหมายบนผิวทาง"
+      },
+      {
+        "word": "徐行",
+        "kana": "じょこう",
+        "romaji": "jokou",
+        "id": "Melaju perlahan",
+        "en": "Slow driving",
+        "ja": "すぐに止まれるような速度で進むこと",
+        "my": "ချက်ချင်းရပ်နိုင်သည့်နှုန်းဖြင့် မောင်းခြင်း",
+        "th": "ขับด้วยความเร็วที่หยุดได้ทันที"
+      },
+      {
+        "word": "急発進",
+        "kana": "きゅうはっしん",
+        "romaji": "kyuu hasshin",
+        "id": "Mulai bergerak mendadak",
+        "en": "Sudden start",
+        "ja": "停車状態から急に車を発進させること",
+        "my": "ယာဉ်ရပ်နေရာမှ ရုတ်တရက်ထွက်ခြင်း",
+        "th": "การออกรถกะทันหัน"
+      },
+      {
+        "word": "急加速",
+        "kana": "きゅうかそく",
+        "romaji": "kyuu kasoku",
+        "id": "Akselerasi mendadak",
+        "en": "Sudden acceleration",
+        "ja": "短時間で急に速度を上げること",
+        "my": "ရုတ်တရက်အရှိန်မြှင့်ခြင်း",
+        "th": "การเร่งความเร็วกะทันหัน"
+      },
+      {
+        "word": "急旋回",
+        "kana": "きゅうせんかい",
+        "romaji": "kyuu senkai",
+        "id": "Berbelok secara tajam",
+        "en": "Sharp turning",
+        "ja": "車両の方向を急激に変えること",
+        "my": "ယာဉ်ကို ရုတ်တရက် ချိုးကွေ့ခြင်း",
+        "th": "การเลี้ยวหักอย่างกะทันหัน"
+      },
+      {
+        "word": "視界不良",
+        "kana": "しかいふりょう",
+        "romaji": "shikai furyou",
+        "id": "Jarak pandang buruk",
+        "en": "Poor visibility",
+        "ja": "周囲がよく見えない状態",
+        "my": "မြင်ကွင်းမရှင်းလင်းခြင်း",
+        "th": "ทัศนวิสัยไม่ดี"
+      },
+      {
+        "word": "車間距離",
+        "kana": "しゃかんきょり",
+        "romaji": "shakan kyori",
+        "id": "Jarak antar kendaraan",
+        "en": "Following distance",
+        "ja": "前の車との間の距離",
+        "my": "ရှေ့ယာဉ်နှင့် အကွာအဝေး",
+        "th": "ระยะห่างจากรถคันหน้า"
+      },
+      {
+        "word": "禁煙",
+        "kana": "きんえん",
+        "romaji": "kinen",
+        "id": "Dilarang merokok",
+        "en": "No smoking",
+        "ja": "たばこを吸ってはいけないこと",
+        "my": "ဆေးလိပ်သောက်ခွင့်မပြုခြင်း",
+        "th": "ห้ามสูบบุหรี่"
+      },
+      {
+        "word": "タクシーチケット",
+        "kana": "たくしーちけっと",
+        "romaji": "takushii chiketto",
+        "id": "Voucer pembayaran taksi",
+        "en": "Taxi payment voucher",
+        "ja": "タクシー料金の支払いに使う券",
+        "my": "တက္ကစီယာဉ်စီးခ ပေးချေရာတွင်သုံးသည့် ကူပွန်",
+        "th": "บัตรชำระค่าแท็กซี่"
+      },
+      {
+        "word": "運賃改定",
+        "kana": "うんちんかいてい",
+        "romaji": "unchin kaitei",
+        "id": "Perubahan tarif",
+        "en": "Fare revision",
+        "ja": "運賃を新しい額や方式に改めること",
+        "my": "ယာဉ်စီးခနှုန်း ပြင်ဆင်ခြင်း",
+        "th": "การปรับอัตราค่าโดยสาร"
+      },
+      {
+        "word": "前照灯",
+        "kana": "ぜんしょうとう",
+        "romaji": "zenshoutou",
+        "id": "Lampu depan",
+        "en": "Headlight",
+        "ja": "車の前方を照らす灯火",
+        "my": "ရှေ့မီးကြီး",
+        "th": "ไฟหน้า"
+      },
+      {
+        "word": "タイヤ摩耗",
+        "kana": "たいやまもう",
+        "romaji": "taiya mamou",
+        "id": "Keausan ban",
+        "en": "Tyre wear",
+        "ja": "タイヤの表面がすり減ること",
+        "my": "တာယာပွန်းစားခြင်း",
+        "th": "การสึกหรอของยาง"
+      },
+      {
+        "word": "空気圧",
+        "kana": "くうきあつ",
+        "romaji": "kuukiatsu",
+        "id": "Tekanan udara ban",
+        "en": "Tyre air pressure",
+        "ja": "タイヤ内部の空気の圧力",
+        "my": "တာယာအတွင်း လေဖိအား",
+        "th": "แรงดันลมยาง"
+      },
+      {
+        "word": "救急箱",
+        "kana": "きゅうきゅうばこ",
+        "romaji": "kyuukyuubako",
+        "id": "Kotak P3K",
+        "en": "First-aid kit",
+        "ja": "応急手当用品が入った箱",
+        "my": "ရှေးဦးသူနာပြုသေတ္တာ",
+        "th": "กล่องปฐมพยาบาล"
+      }
+    ],
+    "titles": {
+      "id": "Komunikasi, perjalanan dan pemeriksaan taksi",
+      "en": "Communication, trips and taxi checks",
+      "ja": "接客・走行・タクシー点検",
+      "my": "ခရီးသည်ဆက်ဆံရေး၊ ခရီးစဉ်နှင့် တက္ကစီစစ်ဆေးမှု",
+      "th": "การสื่อสาร การเดินทาง และการตรวจแท็กซี่"
+    }
   }
 ]
