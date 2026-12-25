@@ -1,37 +1,7 @@
 [
   {
-    "title": "Pemesinan, perakitan elektronika, pelapisan dan mutu",
+    "title": "Kategori ujian · Mesin dan pengerjaan logam",
     "cards": [
-      {
-        "word": "寸法公差",
-        "kana": "すんぽうこうさ",
-        "romaji": "sunpō kōsa",
-        "id": "toleransi dimensi",
-        "en": "dimensional tolerance",
-        "ja": "指定寸法に対して許される寸法の変動幅",
-        "my": "သတ်မှတ်အတိုင်းအတာမှ ခွင့်ပြုထားသော ကွာဟမှုအပိုင်းအခြား",
-        "th": "พิกัดความเผื่อของขนาด"
-      },
-      {
-        "word": "幾何公差",
-        "kana": "きかこうさ",
-        "romaji": "kika kōsa",
-        "id": "toleransi geometris",
-        "en": "geometric tolerance",
-        "ja": "形状や位置などに許される幾何学的なずれの範囲",
-        "my": "ပုံသဏ္ဍာန် သို့မဟုတ် တည်နေရာအတွက် ခွင့်ပြုသော ဂျီဩမေတြီကွာဟမှု",
-        "th": "พิกัดความเผื่อทางเรขาคณิต"
-      },
-      {
-        "word": "表面粗さ",
-        "kana": "ひょうめんあらさ",
-        "romaji": "hyōmen arasa",
-        "id": "kekasaran permukaan",
-        "en": "surface roughness",
-        "ja": "材料の表面の微細な凹凸の程度",
-        "my": "ပစ္စည်းမျက်နှာပြင်ရှိ အသေးစားအဖုအထစ် အဆင့်",
-        "th": "ความขรุขระของพื้นผิว"
-      },
       {
         "word": "はめあい",
         "kana": "はめあい",
@@ -73,16 +43,6 @@
         "th": "การสึกหรอของเครื่องมือ"
       },
       {
-        "word": "段取り替え",
-        "kana": "だんどりがえ",
-        "romaji": "dandorigae",
-        "id": "penggantian persiapan produksi",
-        "en": "production changeover",
-        "ja": "別の製品などに合わせて設備や工具の準備を変更すること",
-        "my": "အခြားထုတ်ကုန်အလိုက် စက်နှင့် ကိရိယာ ပြင်ဆင်မှုကို ပြောင်းလဲခြင်း",
-        "th": "การเปลี่ยนการตั้งงานเพื่อผลิตสินค้าอื่น"
-      },
-      {
         "word": "数値制御",
         "kana": "すうちせいぎょ",
         "romaji": "sūchi seigyo",
@@ -112,158 +72,6 @@
         "my": "မာကျောအောင်လုပ်ပြီးသော သံမဏိကို ပြန်အပူပေး၍ ဂုဏ်သတ္တိညှိခြင်း",
         "th": "การอบคืนไฟเพื่อปรับสมบัติเหล็กหลังชุบแข็ง"
       },
-      {
-        "word": "電気めっき",
-        "kana": "でんきめっき",
-        "romaji": "denki mekki",
-        "id": "Pelapisan logam secara elektrolisis",
-        "en": "Electroplating",
-        "ja": "電流を利用して材料の表面に金属皮膜を形成する処理",
-        "my": "လျှပ်စစ်ဓာတုနည်းဖြင့် ပစ္စည်းမျက်နှာပြင်ပေါ် သတ္တုအလွှာ ဖွဲ့စည်းခြင်း",
-        "th": "การเคลือบโลหะบนพื้นผิวด้วยกระบวนการไฟฟ้าเคมี"
-      },
-      {
-        "word": "前処理",
-        "kana": "まえしょり",
-        "romaji": "maeshori",
-        "id": "perlakuan awal permukaan",
-        "en": "surface pretreatment",
-        "ja": "表面処理前に汚れなどを除去して整える工程",
-        "my": "မျက်နှာပြင်ပြုပြင်မှုမတိုင်မီ အညစ်အကြေး ဖယ်ရှားပြင်ဆင်သော အဆင့်",
-        "th": "การเตรียมผิวก่อนการเคลือบหรือปรับสภาพ"
-      },
-      {
-        "word": "皮膜厚さ",
-        "kana": "ひまくあつさ",
-        "romaji": "himaku atsusa",
-        "id": "ketebalan lapisan permukaan",
-        "en": "coating thickness",
-        "ja": "表面に形成された皮膜の厚み",
-        "my": "မျက်နှာပြင်တွင် ဖွဲ့စည်းထားသော အလွှာအထူ",
-        "th": "ความหนาของชั้นเคลือบ"
-      },
-      {
-        "word": "密着性",
-        "kana": "みっちゃくせい",
-        "romaji": "mitchakusei",
-        "id": "daya lekat lapisan",
-        "en": "coating adhesion",
-        "ja": "皮膜などが基材に付着する性質",
-        "my": "အလွှာသည် အခြေခံပစ္စည်းပေါ် ကပ်ငြိနိုင်သည့် ဂုဏ်သတ္တိ",
-        "th": "ความสามารถในการยึดเกาะของชั้นเคลือบ"
-      },
-      {
-        "word": "絶縁抵抗",
-        "kana": "ぜつえんていこう",
-        "romaji": "zetsuen teikō",
-        "id": "resistansi isolasi",
-        "en": "insulation resistance",
-        "ja": "絶縁物を通る漏れ電流に対する抵抗",
-        "my": "လျှပ်ကာပစ္စည်းမှ ယိုစီးသည့် လျှပ်စီးကြောင်းအပေါ် ခုခံမှု",
-        "th": "ความต้านทานฉนวนไฟฟ้า"
-      },
-      {
-        "word": "導通検査",
-        "kana": "どうつうけんさ",
-        "romaji": "dōtsū kensa",
-        "id": "uji kontinuitas listrik",
-        "en": "electrical continuity test",
-        "ja": "電気回路がつながっているかを確かめる検査",
-        "my": "လျှပ်စစ်ဆားကစ် ဆက်သွယ်မှုရှိမရှိ စစ်ဆေးခြင်း",
-        "th": "การทดสอบความต่อเนื่องทางไฟฟ้า"
-      },
-      {
-        "word": "はんだ付け",
-        "kana": "はんだづけ",
-        "romaji": "handazuke",
-        "id": "penyolderan",
-        "en": "soldering",
-        "ja": "はんだを溶かして部品などを接合すること",
-        "my": "ခဲဂဟေကို အရည်ပျော်စေ၍ အစိတ်အပိုင်းများ ဆက်ခြင်း",
-        "th": "การบัดกรี"
-      },
-      {
-        "word": "静電気対策",
-        "kana": "せいでんきたいさく",
-        "romaji": "seidenki taisaku",
-        "id": "pengendalian listrik statis",
-        "en": "electrostatic discharge control",
-        "ja": "静電気による電子部品などの損傷を防ぐ対策",
-        "my": "တည်ငြိမ်လျှပ်စစ်ကြောင့် အီလက်ထရွန်းနစ်ပစ္စည်း ပျက်စီးမှု ကာကွယ်ရေး",
-        "th": "มาตรการป้องกันความเสียหายจากไฟฟ้าสถิต"
-      },
-      {
-        "word": "配線図",
-        "kana": "はいせんず",
-        "romaji": "haisenzu",
-        "id": "diagram pengawatan",
-        "en": "wiring diagram",
-        "ja": "電気機器の配線や接続関係を示した図",
-        "my": "လျှပ်စစ်ကိရိယာများ၏ ဝါယာကြိုးနှင့် ချိတ်ဆက်ပုံ ပြသသည့် ပုံ",
-        "th": "แผนภาพการเดินสายไฟ"
-      },
-      {
-        "word": "工程能力",
-        "kana": "こうていのうりょく",
-        "romaji": "kōtei nōryoku",
-        "id": "kapabilitas proses",
-        "en": "process capability",
-        "ja": "工程が規格内の製品を作る能力",
-        "my": "ထုတ်လုပ်မှုအဆင့်က သတ်မှတ်စံအတွင်း ထုတ်ကုန်ထုတ်နိုင်သော စွမ်းရည်",
-        "th": "ความสามารถของกระบวนการผลิตให้อยู่ในข้อกำหนด"
-      },
-      {
-        "word": "管理図",
-        "kana": "かんりず",
-        "romaji": "kanrizu",
-        "id": "peta kendali statistik",
-        "en": "control chart",
-        "ja": "工程の変動を時系列で監視する図",
-        "my": "လုပ်ငန်းစဉ်ပြောင်းလဲမှုကို အချိန်လိုက် စောင့်ကြည့်သည့် ဇယား",
-        "th": "แผนภูมิควบคุมกระบวนการ"
-      },
-      {
-        "word": "不良率",
-        "kana": "ふりょうりつ",
-        "romaji": "furyōritsu",
-        "id": "persentase produk cacat",
-        "en": "defect rate",
-        "ja": "生産数などに対する不良品数の割合",
-        "my": "ထုတ်လုပ်မှုအရေအတွက်အပေါ် ချို့ယွင်းပစ္စည်း အချိုး",
-        "th": "อัตราของเสียหรือชิ้นงานบกพร่อง"
-      },
-      {
-        "word": "予防保全",
-        "kana": "よぼうほぜん",
-        "romaji": "yobō hozen",
-        "id": "pemeliharaan preventif",
-        "en": "preventive maintenance",
-        "ja": "故障を防ぐ目的で事前に設備を整備すること",
-        "my": "ပျက်စီးမှု ကာကွယ်ရန် စက်ပစ္စည်းကို ကြိုတင်ပြုပြင်ထိန်းသိမ်းခြင်း",
-        "th": "การบำรุงรักษาเชิงป้องกัน"
-      },
-      {
-        "word": "標準作業時間",
-        "kana": "ひょうじゅんさぎょうじかん",
-        "romaji": "hyōjun sagyō jikan",
-        "id": "Waktu kerja standar",
-        "en": "Standard work time",
-        "ja": "定められた方法と条件で作業を行うための標準的な時間",
-        "my": "သတ်မှတ်နည်းလမ်းနှင့် အခြေအနေအောက်တွင် အလုပ်လုပ်ရန် စံအချိန်",
-        "th": "เวลามาตรฐานในการทำงานตามวิธีและเงื่อนไขที่กำหนด"
-      }
-    ],
-    "titles": {
-      "id": "Pemesinan, perakitan elektronika, pelapisan dan mutu",
-      "en": "Machining, electronics assembly, coating and quality",
-      "ja": "機械加工・電気電子組立て・表面処理と品質",
-      "my": "စက်ဖြင့်ပြုပြင်ထုတ်လုပ်မှု၊ အီလက်ထရွန်းနစ်တပ်ဆင်မှု၊ မျက်နှာပြင်ပြုပြင်မှုနှင့် အရည်အသွေး",
-      "th": "การตัดเฉือน การประกอบอิเล็กทรอนิกส์ การปรับผิวและคุณภาพ"
-    }
-  },
-  {
-    "title": "Tiga jalur: mekanik-logam, perlakuan permukaan, elektronik dan kendali produksi",
-    "cards": [
       {
         "word": "鋳造",
         "kana": "ちゅうぞう",
@@ -335,198 +143,6 @@
         "th": "ความเค้นตกค้างในวัสดุ"
       },
       {
-        "word": "基準面",
-        "kana": "きじゅんめん",
-        "romaji": "kijunmen",
-        "id": "bidang acuan",
-        "en": "reference surface",
-        "ja": "寸法測定や加工位置などの基準とする面",
-        "my": "အတိုင်းအတာနှင့် ပြုပြင်ရာနေရာအတွက် ကိုးကားသော မျက်နှာပြင်",
-        "th": "ผิวอ้างอิง"
-      },
-      {
-        "word": "脱脂",
-        "kana": "だっし",
-        "romaji": "dasshi",
-        "id": "penghilangan minyak dan lemak",
-        "en": "degreasing",
-        "ja": "材料の表面から油分を取り除く処理",
-        "my": "ပစ္စည်းမျက်နှာပြင်မှ ဆီနှင့် အဆီအညစ်အကြေး ဖယ်ရှားခြင်း",
-        "th": "การขจัดคราบน้ำมัน"
-      },
-      {
-        "word": "陽極酸化",
-        "kana": "ようきょくさんか",
-        "romaji": "yōkyoku sanka",
-        "id": "anodisasi",
-        "en": "anodizing",
-        "ja": "金属を陽極として酸化皮膜を形成させる表面処理",
-        "my": "သတ္တုကို အန်နိုးအဖြစ် သုံး၍ အောက်ဆိုဒ်အလွှာ ဖွဲ့စည်းစေသော မျက်နှာပြင်ကုသမှု",
-        "th": "การสร้างชั้นออกไซด์บนโลหะด้วยกระบวนการแอโนไดซ์"
-      },
-      {
-        "word": "耐食性",
-        "kana": "たいしょくせい",
-        "romaji": "taishokusei",
-        "id": "ketahanan korosi",
-        "en": "corrosion resistance",
-        "ja": "材料が腐食しにくい性質",
-        "my": "ပစ္စည်းသည် ချေးစားပျက်စီးရန် ခက်ခဲသည့် ဂုဏ်သတ္တိ",
-        "th": "ความทนทานต่อการกัดกร่อน"
-      },
-      {
-        "word": "電流密度",
-        "kana": "でんりゅうみつど",
-        "romaji": "denryū mitsudo",
-        "id": "rapat arus listrik",
-        "en": "current density",
-        "ja": "単位面積を流れる電流の大きさ",
-        "my": "ဧရိယာတစ်ယူနစ်အလိုက် စီးဆင်းသော လျှပ်စီးကြောင်းပမာဏ",
-        "th": "ความหนาแน่นกระแสไฟฟ้าต่อหน่วยพื้นที่"
-      },
-      {
-        "word": "封孔処理",
-        "kana": "ふうこうしょり",
-        "romaji": "fūkō shori",
-        "id": "perlakuan penutupan pori lapisan",
-        "en": "sealing treatment",
-        "ja": "陽極酸化皮膜などの微細な孔を封じる表面処理",
-        "my": "အန်နိုးအောက်ဆိုဒ်အလွှာရှိ အပေါက်ငယ်များကို ပိတ်ပေးသော မျက်နှာပြင်ကုသမှု",
-        "th": "การปิดรูพรุนของชั้นออกไซด์หลังแอโนไดซ์"
-      },
-      {
-        "word": "プリント配線板",
-        "kana": "ぷりんとはいせんばん",
-        "romaji": "purinto haisenban",
-        "id": "papan sirkuit tercetak",
-        "en": "printed wiring board",
-        "ja": "導体の配線パターンを形成した基板",
-        "my": "လျှပ်ကူးပစ္စည်း ဝါယာလမ်းကြောင်းများ ဖွဲ့ထားသည့် ပြား",
-        "th": "แผ่นวงจรพิมพ์"
-      },
-      {
-        "word": "極性",
-        "kana": "きょくせい",
-        "romaji": "kyokusei",
-        "id": "polaritas",
-        "en": "polarity",
-        "ja": "電気部品などにおける正負の区別",
-        "my": "လျှပ်စစ်အစိတ်အပိုင်းများ၏ အပေါင်းအနုတ် ခွဲခြားမှု",
-        "th": "ขั้วบวกและขั้วลบ"
-      },
-      {
-        "word": "短絡",
-        "kana": "たんらく",
-        "romaji": "tanraku",
-        "id": "hubung singkat",
-        "en": "short circuit",
-        "ja": "異なる電位の部分が低い抵抗でつながる状態",
-        "my": "ဗို့အားကွာသည့် နေရာများ ခုခံမှုနည်းစွာ ဆက်သွားသော အခြေအနေ",
-        "th": "การลัดวงจร"
-      },
-      {
-        "word": "断線",
-        "kana": "だんせん",
-        "romaji": "dansen",
-        "id": "putusnya jalur kabel",
-        "en": "open wire or broken conductor",
-        "ja": "電線や導体の一部が切れて電気が通らなくなる状態",
-        "my": "ဝါယာကြိုး သို့မဟုတ် လျှပ်ကူးအစိတ်အပိုင်း ပြတ်၍ လျှပ်စစ်မစီးသော အခြေအနေ",
-        "th": "สายไฟหรือทางนำไฟฟ้าขาด"
-      },
-      {
-        "word": "圧着端子",
-        "kana": "あっちゃくたんし",
-        "romaji": "atchaku tanshi",
-        "id": "terminal crimp",
-        "en": "crimp terminal",
-        "ja": "電線を圧着して接続するための端子",
-        "my": "ဝါယာကြိုးကို ဖိချိတ်ဆက်ရန် သုံးသော အစွန်းပစ္စည်း",
-        "th": "ขั้วต่อสายไฟแบบย้ำ"
-      },
-      {
-        "word": "締付け管理",
-        "kana": "しめつけかんり",
-        "romaji": "shimetsuke kanri",
-        "id": "pengendalian pengencangan",
-        "en": "fastening control",
-        "ja": "ねじなどが指定された条件で締め付けられるように管理すること",
-        "my": "ဝက်အူများကို သတ်မှတ်အခြေအနေအတိုင်း တင်းကျပ်စေရန် စီမံခြင်း",
-        "th": "การควบคุมการขันยึดตามข้อกำหนด"
-      },
-      {
-        "word": "作業標準",
-        "kana": "さぎょうひょうじゅん",
-        "romaji": "sagyō hyōjun",
-        "id": "standar kerja",
-        "en": "work standard",
-        "ja": "作業の方法や条件などを定めた基準",
-        "my": "အလုပ်လုပ်နည်းနှင့် အခြေအနေများ သတ်မှတ်ထားသည့် စံ",
-        "th": "มาตรฐานวิธีปฏิบัติงาน"
-      },
-      {
-        "word": "工程管理",
-        "kana": "こうていかんり",
-        "romaji": "kōtei kanri",
-        "id": "manajemen proses produksi",
-        "en": "production process control",
-        "ja": "製造工程の進捗や品質などを管理すること",
-        "my": "ထုတ်လုပ်မှုအဆင့်၏ တိုးတက်မှုနှင့် အရည်အသွေး စီမံခြင်း",
-        "th": "การควบคุมกระบวนการผลิต"
-      },
-      {
-        "word": "歩留まり",
-        "kana": "ぶどまり",
-        "romaji": "budomari",
-        "id": "tingkat hasil produksi yang baik",
-        "en": "production yield",
-        "ja": "投入量などに対して良品として得られた量の割合",
-        "my": "သုံးစွဲထည့်သွင်းသည့် ပမာဏနှင့် နှိုင်းယှဉ်၍ ရရှိသော အရည်အသွေးကောင်း ပမာဏအချိုး",
-        "th": "อัตราผลผลิตที่ได้ตามเกณฑ์เทียบกับปริมาณป้อนเข้า"
-      },
-      {
-        "word": "設備稼働率",
-        "kana": "せつびかどうりつ",
-        "romaji": "setsubi kadōritsu",
-        "id": "rasio waktu operasi mesin",
-        "en": "equipment operating rate",
-        "ja": "基準とする時間に対して設備が稼働した時間の割合",
-        "my": "ကိုးကားသတ်မှတ်ထားသော အချိန်နှင့် နှိုင်း၍ စက်လည်ပတ်ခဲ့ချိန်အချိုး",
-        "th": "อัตราเวลาที่เครื่องจักรทำงานเทียบกับเวลาฐาน"
-      },
-      {
-        "word": "原因分析",
-        "kana": "げんいんぶんせき",
-        "romaji": "gen'in bunseki",
-        "id": "analisis penyebab",
-        "en": "cause analysis",
-        "ja": "不良や故障などが起きた原因を調べること",
-        "my": "ချို့ယွင်းချက်နှင့် စက်ပျက်မှု ဖြစ်ရသည့် အကြောင်းရင်းကို စိစစ်ခြင်း",
-        "th": "การวิเคราะห์หาสาเหตุของปัญหา"
-      },
-      {
-        "word": "再発防止",
-        "kana": "さいはつぼうし",
-        "romaji": "saihatsu bōshi",
-        "id": "pencegahan masalah berulang",
-        "en": "recurrence prevention",
-        "ja": "同じ問題が再び起こらないようにする対策",
-        "my": "တူညီသော ပြဿနာ ထပ်မံမဖြစ်စေရန် ဆောင်ရွက်ခြင်း",
-        "th": "มาตรการป้องกันปัญหาเกิดซ้ำ"
-      }
-    ],
-    "titles": {
-      "id": "Tiga jalur: mekanik-logam, perlakuan permukaan, elektronik dan kendali produksi",
-      "en": "Three tracks: mechanical-metal, surface treatment, electronics and production control",
-      "ja": "機械金属・金属表面処理・電気電子の３区分と生産管理",
-      "my": "စက်မှုသတ္တု၊ မျက်နှာပြင်ကုသမှု၊ လျှပ်စစ်အီလက်ထရွန်းနစ် ကဏ္ဍသုံးခုနှင့် ထုတ်လုပ်မှုစီမံခြင်း",
-      "th": "สามสาขา: เครื่องกลโลหะ การปรับผิวโลหะ ไฟฟ้าอิเล็กทรอนิกส์ และการควบคุมการผลิต"
-    }
-  },
-  {
-    "title": "Pengerjaan logam, pelapisan, kelistrikan dan pengelolaan produksi",
-    "cards": [
-      {
         "word": "治工具",
         "kana": "じこうぐ",
         "romaji": "jikōgu",
@@ -557,26 +173,6 @@
         "th": "อุปกรณ์จับยึดชิ้นงาน"
       },
       {
-        "word": "真円度",
-        "kana": "しんえんど",
-        "romaji": "shin'endo",
-        "id": "Kebulatan geometris",
-        "en": "Roundness",
-        "ja": "断面の形状が理想的な円に近い程度",
-        "my": "ဖြတ်ပိုင်းပုံသဏ္ဌာန်သည် စံအဝိုင်းပုံနှင့် နီးစပ်မှု",
-        "th": "ความใกล้เคียงของหน้าตัดกับวงกลมสมบูรณ์"
-      },
-      {
-        "word": "平面度",
-        "kana": "へいめんど",
-        "romaji": "heimendo",
-        "id": "Kerataan geometris",
-        "en": "Flatness",
-        "ja": "面が理想的な平面に近い程度",
-        "my": "မျက်နှာပြင်သည် စံပြင်ညီနှင့် နီးစပ်မှု",
-        "th": "ความใกล้เคียงของพื้นผิวกับระนาบสมบูรณ์"
-      },
-      {
         "word": "加工硬化",
         "kana": "かこうこうか",
         "romaji": "kakō kōka",
@@ -585,16 +181,6 @@
         "ja": "金属が塑性変形によって硬くなる現象",
         "my": "သတ္တုသည် ပုံသဏ္ဌာန်အမြဲပြောင်းလဲခြင်းကြောင့် ပိုမာလာသော ဖြစ်စဉ်",
         "th": "ปรากฏการณ์โลหะแข็งขึ้นจากการเสียรูปถาวร"
-      },
-      {
-        "word": "測定の繰返し性",
-        "kana": "そくていのくりかえしせい",
-        "romaji": "sokutei no kurikaeshisei",
-        "id": "Keterulangan hasil pengukuran",
-        "en": "Measurement repeatability",
-        "ja": "同じ条件で繰り返し測定した結果の一致の程度",
-        "my": "တူညီသော အခြေအနေတွင် ထပ်ခါတလဲလဲ တိုင်းတာရလဒ်များ ကိုက်ညီမှုအဆင့်",
-        "th": "ความสอดคล้องของผลการวัดซ้ำภายใต้เงื่อนไขเดียวกัน"
       },
       {
         "word": "圧延",
@@ -617,258 +203,6 @@
         "th": "การฉีดวัสดุเข้าแม่พิมพ์เพื่อขึ้นรูป"
       },
       {
-        "word": "めっき浴",
-        "kana": "めっきよく",
-        "romaji": "mekkiyoku",
-        "id": "Bak larutan pelapisan",
-        "en": "Plating bath",
-        "ja": "めっき処理に用いる液体またはその槽",
-        "my": "သတ္တုအပေါ်ယံတင်ရာတွင် အသုံးပြုသော အရည် သို့မဟုတ် ကန်",
-        "th": "สารละลายหรือบ่อที่ใช้ชุบผิวโลหะ"
-      },
-      {
-        "word": "不動態皮膜",
-        "kana": "ふどうたいひまく",
-        "romaji": "fudōtai himaku",
-        "id": "Lapisan pasif pelindung permukaan logam",
-        "en": "Passive protective film",
-        "ja": "金属表面に形成され腐食を抑える皮膜",
-        "my": "သတ္တုမျက်နှာပြင်ပေါ် ဖြစ်ပေါ်၍ ချေးတက်မှု လျှော့ချသော အလွှာ",
-        "th": "ฟิล์มแพสซีฟที่เกิดบนผิวโลหะและช่วยลดการกัดกร่อน"
-      },
-      {
-        "word": "析出",
-        "kana": "せきしゅつ",
-        "romaji": "sekishutsu",
-        "id": "Pengendapan atau deposisi material",
-        "en": "Material deposition",
-        "ja": "溶液などから物質が分離して現れる現象",
-        "my": "ပျော်ရည်မှ ဓာတ်ပစ္စည်း ခွဲထွက်ပေါ်လာသော ဖြစ်စဉ်",
-        "th": "ปรากฏการณ์ที่สารแยกตัวออกจากสารละลาย"
-      },
-      {
-        "word": "膜厚計",
-        "kana": "まくあつけい",
-        "romaji": "makuatsukei",
-        "id": "Alat pengukur ketebalan lapisan",
-        "en": "Coating thickness gauge",
-        "ja": "皮膜の厚さを測る器具",
-        "my": "အပေါ်ယံအလွှာ၏ အထူကို တိုင်းတာသော ကိရိယာ",
-        "th": "เครื่องวัดความหนาชั้นเคลือบ"
-      },
-      {
-        "word": "変色",
-        "kana": "へんしょく",
-        "romaji": "henshoku",
-        "id": "Perubahan warna permukaan",
-        "en": "Surface discoloration",
-        "ja": "表面などの色が変わること",
-        "my": "မျက်နှာပြင် အရောင်ပြောင်းလဲခြင်း",
-        "th": "การเปลี่ยนสีของผิวชิ้นงาน"
-      },
-      {
-        "word": "整流器",
-        "kana": "せいりゅうき",
-        "romaji": "seiryūki",
-        "id": "Penyearah arus",
-        "en": "Rectifier",
-        "ja": "交流を直流に変換する装置",
-        "my": "အပြန်အလှန် လျှပ်စီးကို တစ်ဖက်သတ် လျှပ်စီးအဖြစ် ပြောင်းသည့်စက်",
-        "th": "อุปกรณ์แปลงไฟฟ้ากระแสสลับเป็นกระแสตรง"
-      },
-      {
-        "word": "抵抗器",
-        "kana": "ていこうき",
-        "romaji": "teikōki",
-        "id": "Resistor",
-        "en": "Resistor",
-        "ja": "電気回路で抵抗を与える部品",
-        "my": "လျှပ်စစ်ဆားကစ်တွင် ခုခံမှု ပေးသော အစိတ်အပိုင်း",
-        "th": "ตัวต้านทานในวงจรไฟฟ้า"
-      },
-      {
-        "word": "コンデンサー",
-        "kana": "コンデンサー",
-        "romaji": "kondensā",
-        "id": "Kapasitor",
-        "en": "Capacitor",
-        "ja": "電荷を蓄える性質を持つ電子部品",
-        "my": "လျှပ်စစ်ဓာတ်ကို သိုလှောင်နိုင်သော အီလက်ထရွန်းနစ်အစိတ်အပိုင်း",
-        "th": "ตัวเก็บประจุไฟฟ้า"
-      },
-      {
-        "word": "コネクター",
-        "kana": "コネクター",
-        "romaji": "konekutā",
-        "id": "Konektor",
-        "en": "Connector",
-        "ja": "電気的な接続を行うための部品",
-        "my": "လျှပ်စစ်ဆက်သွယ်မှုအတွက် အသုံးပြုသော အစိတ်အပိုင်း",
-        "th": "ขั้วต่อสำหรับเชื่อมต่อทางไฟฟ้า"
-      },
-      {
-        "word": "圧着強度",
-        "kana": "あっちゃくきょうど",
-        "romaji": "atchaku kyōdo",
-        "id": "Kekuatan sambungan crimp",
-        "en": "Crimp joint strength",
-        "ja": "圧着接続部が外力に耐える強さ",
-        "my": "ဖိဆက်ထားသော ဆက်ကြောင်းက ပြင်ပအားကို ခံနိုင်ရည်",
-        "th": "ความแข็งแรงของจุดต่อแบบย้ำ"
-      },
-      {
-        "word": "絶縁破壊",
-        "kana": "ぜつえんはかい",
-        "romaji": "zetsuen hakai",
-        "id": "Kegagalan dielektrik atau isolasi",
-        "en": "Dielectric breakdown",
-        "ja": "絶縁物が高い電界などによって絶縁性を失う現象",
-        "my": "အားကောင်းသော လျှပ်စစ်စက်ကွင်းကြောင့် လျှပ်ကာပစ္စည်း၏ လျှပ်ကာဂုဏ်သတ္တိ ပျက်သွားခြင်း",
-        "th": "การที่ฉนวนสูญเสียสมบัติการเป็นฉนวนจากสนามไฟฟ้า"
-      },
-      {
-        "word": "生産計画",
-        "kana": "せいさんけいかく",
-        "romaji": "seisan keikaku",
-        "id": "Rencana produksi",
-        "en": "Production plan",
-        "ja": "生産数量や日程などを定めた計画",
-        "my": "ထုတ်လုပ်မည့် ပမာဏနှင့် အချိန်ဇယား သတ်မှတ်သော အစီအစဉ်",
-        "th": "แผนกำหนดจำนวนและกำหนดการผลิต"
-      },
-      {
-        "word": "タクトタイム",
-        "kana": "タクトタイム",
-        "romaji": "takuto taimu",
-        "id": "Waktu produksi tersedia per unit berdasarkan kebutuhan pelanggan",
-        "en": "Takt time",
-        "ja": "使用できる生産時間を必要生産数で割った時間",
-        "my": "အသုံးပြုနိုင်သော ထုတ်လုပ်ချိန်ကို လိုအပ်သည့် ထုတ်လုပ်ရေဖြင့် စားထားသော အချိန်",
-        "th": "เวลาผลิตที่มีอยู่หารด้วยจำนวนที่ต้องผลิต"
-      },
-      {
-        "word": "仕掛品",
-        "kana": "しかかりひん",
-        "romaji": "shikakarihin",
-        "id": "Barang dalam proses produksi",
-        "en": "Work in progress",
-        "ja": "製造途中で完成していない製品",
-        "my": "ထုတ်လုပ်ဆဲ အပြီးမသတ်သေးသော ထုတ်ကုန်",
-        "th": "สินค้าที่อยู่ระหว่างการผลิตและยังไม่เสร็จ"
-      },
-      {
-        "word": "変更管理",
-        "kana": "へんこうかんり",
-        "romaji": "henkō kanri",
-        "id": "Pengendalian perubahan proses atau spesifikasi",
-        "en": "Change control",
-        "ja": "工程や仕様などの変更を管理すること",
-        "my": "လုပ်ငန်းစဉ် သို့မဟုတ် သတ်မှတ်ချက် ပြောင်းလဲမှုကို စီမံခြင်း",
-        "th": "การควบคุมการเปลี่ยนแปลงกระบวนการหรือข้อกำหนด"
-      },
-      {
-        "word": "作業者教育",
-        "kana": "さぎょうしゃきょういく",
-        "romaji": "sagyōsha kyōiku",
-        "id": "Pelatihan pekerja produksi",
-        "en": "Worker training",
-        "ja": "作業者に必要な知識や技能を教えること",
-        "my": "လုပ်သားများအား လိုအပ်သော အသိပညာနှင့် ကျွမ်းကျင်မှု သင်ကြားပေးခြင်း",
-        "th": "การอบรมความรู้และทักษะที่จำเป็นแก่ผู้ปฏิบัติงาน"
-      }
-    ],
-    "titles": {
-      "id": "Pengerjaan logam, pelapisan, kelistrikan dan pengelolaan produksi",
-      "en": "Metalworking, surface treatment, electronics and production management",
-      "ja": "金属加工・表面処理・電気電子・生産管理",
-      "my": "သတ္တုပြုပြင်မှု၊ မျက်နှာပြင်ပြုပြင်မှု၊ လျှပ်စစ်အီလက်ထရွန်းနစ်နှင့် ထုတ်လုပ်မှုစီမံခြင်း",
-      "th": "การแปรรูปโลหะ การปรับสภาพผิว ไฟฟ้าอิเล็กทรอนิกส์ และการจัดการการผลิต"
-    }
-  },
-  {
-    "title": "Kontrol mutu, pengukuran dan produksi",
-    "cards": [
-      {
-        "word": "規格値",
-        "kana": "きかくち",
-        "romaji": "kikakuchi",
-        "id": "nilai standar spesifikasi",
-        "en": "specification value",
-        "ja": "規格で定められた数値",
-        "my": "သတ်မှတ်စံတွင် ဖော်ပြထားသည့် တန်ဖိုး",
-        "th": "ค่าตามมาตรฐาน"
-      },
-      {
-        "word": "規格上限",
-        "kana": "きかくじょうげん",
-        "romaji": "kikaku jōgen",
-        "id": "batas atas spesifikasi",
-        "en": "upper specification limit",
-        "ja": "規格上で許容される上限の値",
-        "my": "စံတွင် ခွင့်ပြုထားသည့် အမြင့်ဆုံးတန်ဖိုး",
-        "th": "ขีดจำกัดบนตามสเปก"
-      },
-      {
-        "word": "規格下限",
-        "kana": "きかくかげん",
-        "romaji": "kikaku kagen",
-        "id": "batas bawah spesifikasi",
-        "en": "lower specification limit",
-        "ja": "規格上で許容される下限の値",
-        "my": "စံတွင် ခွင့်ပြုထားသည့် အနိမ့်ဆုံးတန်ဖိုး",
-        "th": "ขีดจำกัดล่างตามสเปก"
-      },
-      {
-        "word": "測定誤差",
-        "kana": "そくていごさ",
-        "romaji": "sokutei gosa",
-        "id": "kesalahan pengukuran",
-        "en": "measurement error",
-        "ja": "測定値と参照値との差",
-        "my": "တိုင်းတာတန်ဖိုးနှင့် ကိုးကားတန်ဖိုး ခြားနားမှု",
-        "th": "ความคลาดเคลื่อนของการวัด"
-      },
-      {
-        "word": "校正",
-        "kana": "こうせい",
-        "romaji": "kōsei",
-        "id": "kalibrasi",
-        "en": "calibration",
-        "ja": "測定器の指示値と標準の関係を調べること",
-        "my": "တိုင်းကိရိယာ ပြသတန်ဖိုးနှင့် စံတန်ဖိုး ဆက်စပ်မှု စစ်ဆေးခြင်း",
-        "th": "การสอบเทียบ"
-      },
-      {
-        "word": "分解能",
-        "kana": "ぶんかいのう",
-        "romaji": "bunkainō",
-        "id": "resolusi alat ukur",
-        "en": "measurement resolution",
-        "ja": "測定器が識別できる変化の最小の程度",
-        "my": "တိုင်းကိရိယာ ခွဲခြားသိနိုင်သည့် အသေးငယ်ဆုံး ပြောင်းလဲမှု",
-        "th": "ความละเอียดของเครื่องวัด"
-      },
-      {
-        "word": "直角度",
-        "kana": "ちょっかくど",
-        "romaji": "chokkakudo",
-        "id": "kesikuan",
-        "en": "perpendicularity",
-        "ja": "基準に対する直角からのずれを管理する特性",
-        "my": "ကိုးကားမျက်နှာပြင်နှင့် ထောင့်မှန်မှ လွဲမှု အရည်အသွေး",
-        "th": "ความตั้งฉาก"
-      },
-      {
-        "word": "同軸度",
-        "kana": "どうじくど",
-        "romaji": "dōjikudo",
-        "id": "kesesumbuan",
-        "en": "coaxiality",
-        "ja": "軸の中心が基準軸と一致する程度",
-        "my": "ဝင်ရိုး ဗဟိုနှင့် ကိုးကားဝင်ရိုး တစ်ထပ်တည်းဖြစ်မှု အတိုင်းအတာ",
-        "th": "ความร่วมแกน"
-      },
-      {
         "word": "硬さ試験",
         "kana": "かたさしけん",
         "romaji": "katasa shiken",
@@ -887,268 +221,6 @@
         "ja": "材料に引張力を加えて性質を調べる試験",
         "my": "ပစ္စည်းကို ဆွဲအားပေး၍ ဂုဏ်သတ္တိ စစ်သည့် စမ်းသပ်မှု",
         "th": "การทดสอบแรงดึง"
-      },
-      {
-        "word": "欠陥検出",
-        "kana": "けっかんけんしゅつ",
-        "romaji": "kekkan kenshutsu",
-        "id": "pendeteksian cacat",
-        "en": "defect detection",
-        "ja": "製品や材料の欠陥を見つけること",
-        "my": "ထုတ်ကုန် သို့မဟုတ် ပစ္စည်း၏ ချို့ယွင်းချက် ရှာဖွေခြင်း",
-        "th": "การตรวจหาตำหนิ"
-      },
-      {
-        "word": "抜取検査",
-        "kana": "ぬきとりけんさ",
-        "romaji": "nukitori kensa",
-        "id": "inspeksi sampling",
-        "en": "sampling inspection",
-        "ja": "一部の試料を選んで検査すること",
-        "my": "နမူနာအချို့ကို ရွေး၍ စစ်ဆေးခြင်း",
-        "th": "การตรวจสอบแบบสุ่มตัวอย่าง"
-      },
-      {
-        "word": "全数検査",
-        "kana": "ぜんすうけんさ",
-        "romaji": "zensū kensa",
-        "id": "inspeksi seluruh unit",
-        "en": "100% inspection",
-        "ja": "対象となる製品をすべて検査すること",
-        "my": "သတ်မှတ်ထုတ်ကုန် အားလုံးကို စစ်ဆေးခြင်း",
-        "th": "การตรวจสอบทุกชิ้น"
-      },
-      {
-        "word": "層別",
-        "kana": "そうべつ",
-        "romaji": "sōbetsu",
-        "id": "stratifikasi data",
-        "en": "data stratification",
-        "ja": "データを条件や特性ごとに分けること",
-        "my": "အချက်အလက်များကို အခြေအနေ သို့မဟုတ် ဂုဏ်သတ္တိအလိုက် ခွဲခြားခြင်း",
-        "th": "การจำแนกชั้นข้อมูล"
-      },
-      {
-        "word": "散布図",
-        "kana": "さんぷず",
-        "romaji": "sanpuzu",
-        "id": "diagram pencar",
-        "en": "scatter plot",
-        "ja": "二つの変数の関係を点で示す図",
-        "my": "ကိန်းရှင်နှစ်ခု ဆက်စပ်မှုကို အမှတ်များဖြင့် ပြသသည့် ပုံ",
-        "th": "แผนภาพการกระจาย"
-      },
-      {
-        "word": "パレート図",
-        "kana": "ぱれーとず",
-        "romaji": "parēto zu",
-        "id": "diagram Pareto",
-        "en": "Pareto chart",
-        "ja": "項目を大きい順に並べ累積比率を示す図",
-        "my": "အမျိုးအစားများကို အကြီးမှအသေးစီပြီး စုပေါင်းအချိုးပြသည့် ပုံ",
-        "th": "แผนภูมิพาเรโต"
-      },
-      {
-        "word": "特性要因図",
-        "kana": "とくせいよういんず",
-        "romaji": "tokusei yōinzu",
-        "id": "diagram sebab-akibat",
-        "en": "cause-and-effect diagram",
-        "ja": "結果と原因候補の関係を整理する図",
-        "my": "ရလဒ်နှင့် ဖြစ်နိုင်သော အကြောင်းရင်းများ ဆက်စပ်မှု စီစဉ်ပြသည့်ပုံ",
-        "th": "แผนผังเหตุและผล"
-      },
-      {
-        "word": "ロット追跡",
-        "kana": "ろっとついせき",
-        "romaji": "rotto tsuiseki",
-        "id": "pelacakan lot",
-        "en": "lot traceability",
-        "ja": "製品のロットを記録により追跡すること",
-        "my": "မှတ်တမ်းဖြင့် ထုတ်ကုန် အသုတ်ကို ခြေရာခံခြင်း",
-        "th": "การติดตามล็อตสินค้า"
-      },
-      {
-        "word": "異常処置",
-        "kana": "いじょうしょち",
-        "romaji": "ijō shochi",
-        "id": "penanganan kondisi abnormal",
-        "en": "abnormality response",
-        "ja": "異常発生時に必要な対応を行うこと",
-        "my": "ပုံမှန်မဟုတ်မှု ဖြစ်ပေါ်ချိန် လိုအပ်သော တုံ့ပြန်မှု ဆောင်ရွက်ခြင်း",
-        "th": "การจัดการเมื่อเกิดความผิดปกติ"
-      },
-      {
-        "word": "手直し",
-        "kana": "てなおし",
-        "romaji": "tenaoshi",
-        "id": "pengerjaan ulang",
-        "en": "rework",
-        "ja": "製品を修正して要求を満たすようにすること",
-        "my": "ထုတ်ကုန်ကို လိုအပ်ချက် ပြည့်မီအောင် ပြန်ပြင်ခြင်း",
-        "th": "การแก้ไขชิ้นงาน"
-      },
-      {
-        "word": "廃却",
-        "kana": "はいきゃく",
-        "romaji": "haikyaku",
-        "id": "pembuangan barang tidak layak",
-        "en": "scrapping",
-        "ja": "不要または使用不能な品物を処分すること",
-        "my": "မလိုအပ်သော သို့မဟုတ် အသုံးမပြုနိုင်သော ပစ္စည်း စွန့်ပစ်ခြင်း",
-        "th": "การคัดทิ้ง"
-      },
-      {
-        "word": "負荷計画",
-        "kana": "ふかけいかく",
-        "romaji": "fuka keikaku",
-        "id": "perencanaan beban produksi",
-        "en": "capacity loading plan",
-        "ja": "人や設備に割り当てる作業量の計画",
-        "my": "လူနှင့် စက်ပစ္စည်းများအား ခွဲပေးမည့် အလုပ်ပမာဏ အစီအစဉ်",
-        "th": "แผนการจัดภาระงาน"
-      },
-      {
-        "word": "能力調整",
-        "kana": "のうりょくちょうせい",
-        "romaji": "nōryoku chōsei",
-        "id": "penyesuaian kapasitas produksi",
-        "en": "production capacity adjustment",
-        "ja": "作業負荷と生産能力の均衡を調整すること",
-        "my": "အလုပ်ဝန်နှင့် ထုတ်လုပ်နိုင်စွမ်း ညီမျှအောင် ချိန်ညှိခြင်း",
-        "th": "การปรับกำลังการผลิต"
-      },
-      {
-        "word": "稼働損失",
-        "kana": "かどうそんしつ",
-        "romaji": "kadō sonshitsu",
-        "id": "kerugian akibat kehilangan waktu operasi",
-        "en": "operating time loss",
-        "ja": "設備が稼働できないことなどによる損失",
-        "my": "စက်မလည်ပတ်နိုင်ခြင်း စသည်တို့ကြောင့် ဆုံးရှုံးမှု",
-        "th": "ความสูญเสียเวลาการเดินเครื่อง"
-      },
-      {
-        "word": "保全計画",
-        "kana": "ほぜんけいかく",
-        "romaji": "hozen keikaku",
-        "id": "rencana pemeliharaan",
-        "en": "maintenance plan",
-        "ja": "設備の保全作業の内容や時期を定める計画",
-        "my": "စက်ပစ္စည်း ထိန်းသိမ်းမှု အလုပ်အမျိုးအစားနှင့် အချိန် သတ်မှတ်သည့် အစီအစဉ်",
-        "th": "แผนการบำรุงรักษา"
-      }
-    ],
-    "titles": {
-      "id": "Kontrol mutu, pengukuran dan produksi",
-      "en": "Quality control, metrology and production",
-      "ja": "品質管理・測定・生産",
-      "my": "အရည်အသွေးထိန်းချုပ်မှု၊ တိုင်းတာမှုနှင့် ထုတ်လုပ်ရေး",
-      "th": "การควบคุมคุณภาพ การวัด และการผลิต"
-    }
-  },
-  {
-    "title": "Pengendalian mutu, teknologi proses dan manajemen produksi",
-    "cards": [
-      {
-        "word": "工程内検査",
-        "kana": "こうていないけんさ",
-        "romaji": "kouteinai kensa",
-        "id": "Inspeksi dalam proses",
-        "en": "In-process inspection",
-        "ja": "製造工程の途中で品質を確認する検査",
-        "my": "ထုတ်လုပ်မှုအတွင်း အရည်အသွေးစစ်ဆေးခြင်း",
-        "th": "การตรวจสอบระหว่างกระบวนการผลิต"
-      },
-      {
-        "word": "初品検査",
-        "kana": "しょひんけんさ",
-        "romaji": "shohin kensa",
-        "id": "Inspeksi produk pertama",
-        "en": "First-piece inspection",
-        "ja": "加工開始後の最初の製品などを検査すること",
-        "my": "ထုတ်လုပ်စတင်ပြီး ပထမထွက်ကုန် စစ်ဆေးခြင်း",
-        "th": "การตรวจชิ้นงานแรก"
-      },
-      {
-        "word": "測定環境",
-        "kana": "そくていかんきょう",
-        "romaji": "sokutei kankyou",
-        "id": "Lingkungan pengukuran",
-        "en": "Measurement environment",
-        "ja": "測定結果に影響する温度や湿度などの環境条件",
-        "my": "တိုင်းတာရလဒ်ကို သက်ရောက်သည့် အပူချိန်နှင့် စိုထိုင်းမှုအခြေအနေ",
-        "th": "สภาพแวดล้อมที่มีผลต่อการวัด เช่น อุณหภูมิและความชื้น"
-      },
-      {
-        "word": "測定不確かさ",
-        "kana": "そくていふたしかさ",
-        "romaji": "sokutei futashikasa",
-        "id": "Ketidakpastian pengukuran",
-        "en": "Measurement uncertainty",
-        "ja": "測定結果に付随する値のばらつきの程度を示す量",
-        "my": "တိုင်းတာရလဒ်နှင့် ဆက်စပ်တန်ဖိုးကွဲလွဲမှုကို ဖော်ပြသည့်ပမာဏ",
-        "th": "ความไม่แน่นอนของการวัด"
-      },
-      {
-        "word": "ゲージ",
-        "kana": "げーじ",
-        "romaji": "geeji",
-        "id": "Alat ukur pembanding",
-        "en": "Gauge",
-        "ja": "寸法や形状などを確認するための測定器具",
-        "my": "အတိုင်းအတာနှင့် ပုံသဏ္ဌာန် စစ်ဆေးသည့်ကိရိယာ",
-        "th": "เกจตรวจสอบขนาดหรือรูปร่าง"
-      },
-      {
-        "word": "抜き取り数",
-        "kana": "ぬきとりすう",
-        "romaji": "nukitori suu",
-        "id": "Jumlah sampel yang diambil",
-        "en": "Sample size",
-        "ja": "検査などで抜き取る試料の個数",
-        "my": "စစ်ဆေးရန် ရွေးယူသော နမူနာအရေအတွက်",
-        "th": "จำนวนตัวอย่างที่สุ่มตรวจ"
-      },
-      {
-        "word": "外れ値",
-        "kana": "はずれち",
-        "romaji": "hazurechi",
-        "id": "Nilai pencilan",
-        "en": "Outlier",
-        "ja": "ほかの測定値から大きく離れた値",
-        "my": "အခြားတိုင်းတာတန်ဖိုးများနှင့် အလွန်ကွာသောတန်ဖိုး",
-        "th": "ค่าผิดกลุ่มอย่างมาก"
-      },
-      {
-        "word": "標準偏差",
-        "kana": "ひょうじゅんへんさ",
-        "romaji": "hyoujun hensa",
-        "id": "Simpangan baku",
-        "en": "Standard deviation",
-        "ja": "データのばらつきの大きさを示す指標",
-        "my": "ဒေတာကွဲလွဲမှုပမာဏကို ဖော်ပြသည့်ညွှန်းကိန်း",
-        "th": "ส่วนเบี่ยงเบนมาตรฐาน"
-      },
-      {
-        "word": "管理限界",
-        "kana": "かんりげんかい",
-        "romaji": "kanri genkai",
-        "id": "Batas kendali proses",
-        "en": "Control limits",
-        "ja": "管理図で工程状態を判断するための限界値",
-        "my": "ထိန်းချုပ်ဇယားတွင် လုပ်ငန်းစဉ်အခြေအနေ ဆုံးဖြတ်ရန် အကန့်အသတ်တန်ဖိုး",
-        "th": "ขีดจำกัดควบคุมในแผนภูมิควบคุม"
-      },
-      {
-        "word": "工程異常",
-        "kana": "こうていいじょう",
-        "romaji": "koutei ijou",
-        "id": "Penyimpangan proses",
-        "en": "Process abnormality",
-        "ja": "工程の状態が通常と異なること",
-        "my": "ထုတ်လုပ်မှုလုပ်ငန်းစဉ် အခြေအနေ ပုံမှန်နှင့်ကွာခြားခြင်း",
-        "th": "ความผิดปกติของกระบวนการ"
       },
       {
         "word": "加工条件",
@@ -1239,6 +311,179 @@
         "ja": "金型の表面などがすり減ること",
         "my": "ပုံသွင်းမှိုမျက်နှာပြင် ပွန်းစားခြင်း",
         "th": "การสึกหรอของแม่พิมพ์"
+      }
+    ],
+    "titles": {
+      "id": "Kategori ujian · Mesin dan pengerjaan logam",
+      "en": "Exam category · Mechanical and metal working",
+      "ja": "試験区分 · 機械金属加工",
+      "my": "စာမေးပွဲအမျိုးအစား · စက်နှင့် သတ္တုပြုပြင်မှု",
+      "th": "หมวดสอบ · เครื่องจักรและงานโลหะ"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Kategori ujian · Perakitan listrik dan elektronik",
+    "cards": [
+      {
+        "word": "絶縁抵抗",
+        "kana": "ぜつえんていこう",
+        "romaji": "zetsuen teikō",
+        "id": "resistansi isolasi",
+        "en": "insulation resistance",
+        "ja": "絶縁物を通る漏れ電流に対する抵抗",
+        "my": "လျှပ်ကာပစ္စည်းမှ ယိုစီးသည့် လျှပ်စီးကြောင်းအပေါ် ခုခံမှု",
+        "th": "ความต้านทานฉนวนไฟฟ้า"
+      },
+      {
+        "word": "導通検査",
+        "kana": "どうつうけんさ",
+        "romaji": "dōtsū kensa",
+        "id": "uji kontinuitas listrik",
+        "en": "electrical continuity test",
+        "ja": "電気回路がつながっているかを確かめる検査",
+        "my": "လျှပ်စစ်ဆားကစ် ဆက်သွယ်မှုရှိမရှိ စစ်ဆေးခြင်း",
+        "th": "การทดสอบความต่อเนื่องทางไฟฟ้า"
+      },
+      {
+        "word": "はんだ付け",
+        "kana": "はんだづけ",
+        "romaji": "handazuke",
+        "id": "penyolderan",
+        "en": "soldering",
+        "ja": "はんだを溶かして部品などを接合すること",
+        "my": "ခဲဂဟေကို အရည်ပျော်စေ၍ အစိတ်အပိုင်းများ ဆက်ခြင်း",
+        "th": "การบัดกรี"
+      },
+      {
+        "word": "静電気対策",
+        "kana": "せいでんきたいさく",
+        "romaji": "seidenki taisaku",
+        "id": "pengendalian listrik statis",
+        "en": "electrostatic discharge control",
+        "ja": "静電気による電子部品などの損傷を防ぐ対策",
+        "my": "တည်ငြိမ်လျှပ်စစ်ကြောင့် အီလက်ထရွန်းနစ်ပစ္စည်း ပျက်စီးမှု ကာကွယ်ရေး",
+        "th": "มาตรการป้องกันความเสียหายจากไฟฟ้าสถิต"
+      },
+      {
+        "word": "配線図",
+        "kana": "はいせんず",
+        "romaji": "haisenzu",
+        "id": "diagram pengawatan",
+        "en": "wiring diagram",
+        "ja": "電気機器の配線や接続関係を示した図",
+        "my": "လျှပ်စစ်ကိရိယာများ၏ ဝါယာကြိုးနှင့် ချိတ်ဆက်ပုံ ပြသသည့် ပုံ",
+        "th": "แผนภาพการเดินสายไฟ"
+      },
+      {
+        "word": "プリント配線板",
+        "kana": "ぷりんとはいせんばん",
+        "romaji": "purinto haisenban",
+        "id": "papan sirkuit tercetak",
+        "en": "printed wiring board",
+        "ja": "導体の配線パターンを形成した基板",
+        "my": "လျှပ်ကူးပစ္စည်း ဝါယာလမ်းကြောင်းများ ဖွဲ့ထားသည့် ပြား",
+        "th": "แผ่นวงจรพิมพ์"
+      },
+      {
+        "word": "極性",
+        "kana": "きょくせい",
+        "romaji": "kyokusei",
+        "id": "polaritas",
+        "en": "polarity",
+        "ja": "電気部品などにおける正負の区別",
+        "my": "လျှပ်စစ်အစိတ်အပိုင်းများ၏ အပေါင်းအနုတ် ခွဲခြားမှု",
+        "th": "ขั้วบวกและขั้วลบ"
+      },
+      {
+        "word": "短絡",
+        "kana": "たんらく",
+        "romaji": "tanraku",
+        "id": "hubung singkat",
+        "en": "short circuit",
+        "ja": "異なる電位の部分が低い抵抗でつながる状態",
+        "my": "ဗို့အားကွာသည့် နေရာများ ခုခံမှုနည်းစွာ ဆက်သွားသော အခြေအနေ",
+        "th": "การลัดวงจร"
+      },
+      {
+        "word": "断線",
+        "kana": "だんせん",
+        "romaji": "dansen",
+        "id": "putusnya jalur kabel",
+        "en": "open wire or broken conductor",
+        "ja": "電線や導体の一部が切れて電気が通らなくなる状態",
+        "my": "ဝါယာကြိုး သို့မဟုတ် လျှပ်ကူးအစိတ်အပိုင်း ပြတ်၍ လျှပ်စစ်မစီးသော အခြေအနေ",
+        "th": "สายไฟหรือทางนำไฟฟ้าขาด"
+      },
+      {
+        "word": "圧着端子",
+        "kana": "あっちゃくたんし",
+        "romaji": "atchaku tanshi",
+        "id": "terminal crimp",
+        "en": "crimp terminal",
+        "ja": "電線を圧着して接続するための端子",
+        "my": "ဝါယာကြိုးကို ဖိချိတ်ဆက်ရန် သုံးသော အစွန်းပစ္စည်း",
+        "th": "ขั้วต่อสายไฟแบบย้ำ"
+      },
+      {
+        "word": "締付け管理",
+        "kana": "しめつけかんり",
+        "romaji": "shimetsuke kanri",
+        "id": "pengendalian pengencangan",
+        "en": "fastening control",
+        "ja": "ねじなどが指定された条件で締め付けられるように管理すること",
+        "my": "ဝက်အူများကို သတ်မှတ်အခြေအနေအတိုင်း တင်းကျပ်စေရန် စီမံခြင်း",
+        "th": "การควบคุมการขันยึดตามข้อกำหนด"
+      },
+      {
+        "word": "抵抗器",
+        "kana": "ていこうき",
+        "romaji": "teikōki",
+        "id": "Resistor",
+        "en": "Resistor",
+        "ja": "電気回路で抵抗を与える部品",
+        "my": "လျှပ်စစ်ဆားကစ်တွင် ခုခံမှု ပေးသော အစိတ်အပိုင်း",
+        "th": "ตัวต้านทานในวงจรไฟฟ้า"
+      },
+      {
+        "word": "コンデンサー",
+        "kana": "コンデンサー",
+        "romaji": "kondensā",
+        "id": "Kapasitor",
+        "en": "Capacitor",
+        "ja": "電荷を蓄える性質を持つ電子部品",
+        "my": "လျှပ်စစ်ဓာတ်ကို သိုလှောင်နိုင်သော အီလက်ထရွန်းနစ်အစိတ်အပိုင်း",
+        "th": "ตัวเก็บประจุไฟฟ้า"
+      },
+      {
+        "word": "コネクター",
+        "kana": "コネクター",
+        "romaji": "konekutā",
+        "id": "Konektor",
+        "en": "Connector",
+        "ja": "電気的な接続を行うための部品",
+        "my": "လျှပ်စစ်ဆက်သွယ်မှုအတွက် အသုံးပြုသော အစိတ်အပိုင်း",
+        "th": "ขั้วต่อสำหรับเชื่อมต่อทางไฟฟ้า"
+      },
+      {
+        "word": "圧着強度",
+        "kana": "あっちゃくきょうど",
+        "romaji": "atchaku kyōdo",
+        "id": "Kekuatan sambungan crimp",
+        "en": "Crimp joint strength",
+        "ja": "圧着接続部が外力に耐える強さ",
+        "my": "ဖိဆက်ထားသော ဆက်ကြောင်းက ပြင်ပအားကို ခံနိုင်ရည်",
+        "th": "ความแข็งแรงของจุดต่อแบบย้ำ"
+      },
+      {
+        "word": "絶縁破壊",
+        "kana": "ぜつえんはかい",
+        "romaji": "zetsuen hakai",
+        "id": "Kegagalan dielektrik atau isolasi",
+        "en": "Dielectric breakdown",
+        "ja": "絶縁物が高い電界などによって絶縁性を失う現象",
+        "my": "အားကောင်းသော လျှပ်စစ်စက်ကွင်းကြောင့် လျှပ်ကာပစ္စည်း၏ လျှပ်ကာဂုဏ်သတ္တိ ပျက်သွားခြင်း",
+        "th": "การที่ฉนวนสูญเสียสมบัติการเป็นฉนวนจากสนามไฟฟ้า"
       },
       {
         "word": "接触抵抗",
@@ -1259,6 +504,485 @@
         "ja": "溶けたはんだが接合面に広がる性質",
         "my": "အရည်ပျော်ဂဟေသည် ဆက်စပ်မျက်နှာပြင်ပေါ် ပျံ့နှံ့နိုင်သည့်ဂုဏ်သတ္တိ",
         "th": "ความสามารถที่ตะกั่วบัดกรีหลอมเหลวแผ่บนผิว"
+      }
+    ],
+    "titles": {
+      "id": "Kategori ujian · Perakitan listrik dan elektronik",
+      "en": "Exam category · Electrical/electronic assembly",
+      "ja": "試験区分 · 電気電子機器組立て",
+      "my": "စာမေးပွဲအမျိုးအစား · လျှပ်စစ် အီလက်ထရောနစ် တပ်ဆင်မှု",
+      "th": "หมวดสอบ · ประกอบไฟฟ้าและอิเล็กทรอนิกส์"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Kategori ujian · Perlakuan permukaan logam",
+    "cards": [
+      {
+        "word": "電気めっき",
+        "kana": "でんきめっき",
+        "romaji": "denki mekki",
+        "id": "Pelapisan logam secara elektrolisis",
+        "en": "Electroplating",
+        "ja": "電流を利用して材料の表面に金属皮膜を形成する処理",
+        "my": "လျှပ်စစ်ဓာတုနည်းဖြင့် ပစ္စည်းမျက်နှာပြင်ပေါ် သတ္တုအလွှာ ဖွဲ့စည်းခြင်း",
+        "th": "การเคลือบโลหะบนพื้นผิวด้วยกระบวนการไฟฟ้าเคมี"
+      },
+      {
+        "word": "前処理",
+        "kana": "まえしょり",
+        "romaji": "maeshori",
+        "id": "perlakuan awal permukaan",
+        "en": "surface pretreatment",
+        "ja": "表面処理前に汚れなどを除去して整える工程",
+        "my": "မျက်နှာပြင်ပြုပြင်မှုမတိုင်မီ အညစ်အကြေး ဖယ်ရှားပြင်ဆင်သော အဆင့်",
+        "th": "การเตรียมผิวก่อนการเคลือบหรือปรับสภาพ"
+      },
+      {
+        "word": "皮膜厚さ",
+        "kana": "ひまくあつさ",
+        "romaji": "himaku atsusa",
+        "id": "ketebalan lapisan permukaan",
+        "en": "coating thickness",
+        "ja": "表面に形成された皮膜の厚み",
+        "my": "မျက်နှာပြင်တွင် ဖွဲ့စည်းထားသော အလွှာအထူ",
+        "th": "ความหนาของชั้นเคลือบ"
+      },
+      {
+        "word": "密着性",
+        "kana": "みっちゃくせい",
+        "romaji": "mitchakusei",
+        "id": "daya lekat lapisan",
+        "en": "coating adhesion",
+        "ja": "皮膜などが基材に付着する性質",
+        "my": "အလွှာသည် အခြေခံပစ္စည်းပေါ် ကပ်ငြိနိုင်သည့် ဂုဏ်သတ္တိ",
+        "th": "ความสามารถในการยึดเกาะของชั้นเคลือบ"
+      },
+      {
+        "word": "脱脂",
+        "kana": "だっし",
+        "romaji": "dasshi",
+        "id": "penghilangan minyak dan lemak",
+        "en": "degreasing",
+        "ja": "材料の表面から油分を取り除く処理",
+        "my": "ပစ္စည်းမျက်နှာပြင်မှ ဆီနှင့် အဆီအညစ်အကြေး ဖယ်ရှားခြင်း",
+        "th": "การขจัดคราบน้ำมัน"
+      },
+      {
+        "word": "陽極酸化",
+        "kana": "ようきょくさんか",
+        "romaji": "yōkyoku sanka",
+        "id": "anodisasi",
+        "en": "anodizing",
+        "ja": "金属を陽極として酸化皮膜を形成させる表面処理",
+        "my": "သတ္တုကို အန်နိုးအဖြစ် သုံး၍ အောက်ဆိုဒ်အလွှာ ဖွဲ့စည်းစေသော မျက်နှာပြင်ကုသမှု",
+        "th": "การสร้างชั้นออกไซด์บนโลหะด้วยกระบวนการแอโนไดซ์"
+      },
+      {
+        "word": "耐食性",
+        "kana": "たいしょくせい",
+        "romaji": "taishokusei",
+        "id": "ketahanan korosi",
+        "en": "corrosion resistance",
+        "ja": "材料が腐食しにくい性質",
+        "my": "ပစ္စည်းသည် ချေးစားပျက်စီးရန် ခက်ခဲသည့် ဂုဏ်သတ္တိ",
+        "th": "ความทนทานต่อการกัดกร่อน"
+      },
+      {
+        "word": "電流密度",
+        "kana": "でんりゅうみつど",
+        "romaji": "denryū mitsudo",
+        "id": "rapat arus listrik",
+        "en": "current density",
+        "ja": "単位面積を流れる電流の大きさ",
+        "my": "ဧရိယာတစ်ယူနစ်အလိုက် စီးဆင်းသော လျှပ်စီးကြောင်းပမာဏ",
+        "th": "ความหนาแน่นกระแสไฟฟ้าต่อหน่วยพื้นที่"
+      },
+      {
+        "word": "封孔処理",
+        "kana": "ふうこうしょり",
+        "romaji": "fūkō shori",
+        "id": "perlakuan penutupan pori lapisan",
+        "en": "sealing treatment",
+        "ja": "陽極酸化皮膜などの微細な孔を封じる表面処理",
+        "my": "အန်နိုးအောက်ဆိုဒ်အလွှာရှိ အပေါက်ငယ်များကို ပိတ်ပေးသော မျက်နှာပြင်ကုသမှု",
+        "th": "การปิดรูพรุนของชั้นออกไซด์หลังแอโนไดซ์"
+      },
+      {
+        "word": "めっき浴",
+        "kana": "めっきよく",
+        "romaji": "mekkiyoku",
+        "id": "Bak larutan pelapisan",
+        "en": "Plating bath",
+        "ja": "めっき処理に用いる液体またはその槽",
+        "my": "သတ္တုအပေါ်ယံတင်ရာတွင် အသုံးပြုသော အရည် သို့မဟုတ် ကန်",
+        "th": "สารละลายหรือบ่อที่ใช้ชุบผิวโลหะ"
+      },
+      {
+        "word": "不動態皮膜",
+        "kana": "ふどうたいひまく",
+        "romaji": "fudōtai himaku",
+        "id": "Lapisan pasif pelindung permukaan logam",
+        "en": "Passive protective film",
+        "ja": "金属表面に形成され腐食を抑える皮膜",
+        "my": "သတ္တုမျက်နှာပြင်ပေါ် ဖြစ်ပေါ်၍ ချေးတက်မှု လျှော့ချသော အလွှာ",
+        "th": "ฟิล์มแพสซีฟที่เกิดบนผิวโลหะและช่วยลดการกัดกร่อน"
+      },
+      {
+        "word": "析出",
+        "kana": "せきしゅつ",
+        "romaji": "sekishutsu",
+        "id": "Pengendapan atau deposisi material",
+        "en": "Material deposition",
+        "ja": "溶液などから物質が分離して現れる現象",
+        "my": "ပျော်ရည်မှ ဓာတ်ပစ္စည်း ခွဲထွက်ပေါ်လာသော ဖြစ်စဉ်",
+        "th": "ปรากฏการณ์ที่สารแยกตัวออกจากสารละลาย"
+      },
+      {
+        "word": "膜厚計",
+        "kana": "まくあつけい",
+        "romaji": "makuatsukei",
+        "id": "Alat pengukur ketebalan lapisan",
+        "en": "Coating thickness gauge",
+        "ja": "皮膜の厚さを測る器具",
+        "my": "အပေါ်ယံအလွှာ၏ အထူကို တိုင်းတာသော ကိရိယာ",
+        "th": "เครื่องวัดความหนาชั้นเคลือบ"
+      },
+      {
+        "word": "変色",
+        "kana": "へんしょく",
+        "romaji": "henshoku",
+        "id": "Perubahan warna permukaan",
+        "en": "Surface discoloration",
+        "ja": "表面などの色が変わること",
+        "my": "မျက်နှာပြင် အရောင်ပြောင်းလဲခြင်း",
+        "th": "การเปลี่ยนสีของผิวชิ้นงาน"
+      },
+      {
+        "word": "整流器",
+        "kana": "せいりゅうき",
+        "romaji": "seiryūki",
+        "id": "Penyearah arus",
+        "en": "Rectifier",
+        "ja": "交流を直流に変換する装置",
+        "my": "အပြန်အလှန် လျှပ်စီးကို တစ်ဖက်သတ် လျှပ်စီးအဖြစ် ပြောင်းသည့်စက်",
+        "th": "อุปกรณ์แปลงไฟฟ้ากระแสสลับเป็นกระแสตรง"
+      }
+    ],
+    "titles": {
+      "id": "Kategori ujian · Perlakuan permukaan logam",
+      "en": "Exam category · Metal surface treatment",
+      "ja": "試験区分 · 金属表面処理",
+      "my": "စာမေးပွဲအမျိုးအစား · သတ္တုမျက်နှာပြင် ပြုပြင်မှု",
+      "th": "หมวดสอบ · การปรับสภาพผิวโลหะ"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Tema lintas kategori · Pengukuran dan inspeksi",
+    "cards": [
+      {
+        "word": "寸法公差",
+        "kana": "すんぽうこうさ",
+        "romaji": "sunpō kōsa",
+        "id": "toleransi dimensi",
+        "en": "dimensional tolerance",
+        "ja": "指定寸法に対して許される寸法の変動幅",
+        "my": "သတ်မှတ်အတိုင်းအတာမှ ခွင့်ပြုထားသော ကွာဟမှုအပိုင်းအခြား",
+        "th": "พิกัดความเผื่อของขนาด"
+      },
+      {
+        "word": "幾何公差",
+        "kana": "きかこうさ",
+        "romaji": "kika kōsa",
+        "id": "toleransi geometris",
+        "en": "geometric tolerance",
+        "ja": "形状や位置などに許される幾何学的なずれの範囲",
+        "my": "ပုံသဏ္ဍာန် သို့မဟုတ် တည်နေရာအတွက် ခွင့်ပြုသော ဂျီဩမေတြီကွာဟမှု",
+        "th": "พิกัดความเผื่อทางเรขาคณิต"
+      },
+      {
+        "word": "表面粗さ",
+        "kana": "ひょうめんあらさ",
+        "romaji": "hyōmen arasa",
+        "id": "kekasaran permukaan",
+        "en": "surface roughness",
+        "ja": "材料の表面の微細な凹凸の程度",
+        "my": "ပစ္စည်းမျက်နှာပြင်ရှိ အသေးစားအဖုအထစ် အဆင့်",
+        "th": "ความขรุขระของพื้นผิว"
+      },
+      {
+        "word": "基準面",
+        "kana": "きじゅんめん",
+        "romaji": "kijunmen",
+        "id": "bidang acuan",
+        "en": "reference surface",
+        "ja": "寸法測定や加工位置などの基準とする面",
+        "my": "အတိုင်းအတာနှင့် ပြုပြင်ရာနေရာအတွက် ကိုးကားသော မျက်နှာပြင်",
+        "th": "ผิวอ้างอิง"
+      },
+      {
+        "word": "真円度",
+        "kana": "しんえんど",
+        "romaji": "shin'endo",
+        "id": "Kebulatan geometris",
+        "en": "Roundness",
+        "ja": "断面の形状が理想的な円に近い程度",
+        "my": "ဖြတ်ပိုင်းပုံသဏ္ဌာန်သည် စံအဝိုင်းပုံနှင့် နီးစပ်မှု",
+        "th": "ความใกล้เคียงของหน้าตัดกับวงกลมสมบูรณ์"
+      },
+      {
+        "word": "平面度",
+        "kana": "へいめんど",
+        "romaji": "heimendo",
+        "id": "Kerataan geometris",
+        "en": "Flatness",
+        "ja": "面が理想的な平面に近い程度",
+        "my": "မျက်နှာပြင်သည် စံပြင်ညီနှင့် နီးစပ်မှု",
+        "th": "ความใกล้เคียงของพื้นผิวกับระนาบสมบูรณ์"
+      },
+      {
+        "word": "測定の繰返し性",
+        "kana": "そくていのくりかえしせい",
+        "romaji": "sokutei no kurikaeshisei",
+        "id": "Keterulangan hasil pengukuran",
+        "en": "Measurement repeatability",
+        "ja": "同じ条件で繰り返し測定した結果の一致の程度",
+        "my": "တူညီသော အခြေအနေတွင် ထပ်ခါတလဲလဲ တိုင်းတာရလဒ်များ ကိုက်ညီမှုအဆင့်",
+        "th": "ความสอดคล้องของผลการวัดซ้ำภายใต้เงื่อนไขเดียวกัน"
+      },
+      {
+        "word": "規格値",
+        "kana": "きかくち",
+        "romaji": "kikakuchi",
+        "id": "nilai standar spesifikasi",
+        "en": "specification value",
+        "ja": "規格で定められた数値",
+        "my": "သတ်မှတ်စံတွင် ဖော်ပြထားသည့် တန်ဖိုး",
+        "th": "ค่าตามมาตรฐาน"
+      },
+      {
+        "word": "規格上限",
+        "kana": "きかくじょうげん",
+        "romaji": "kikaku jōgen",
+        "id": "batas atas spesifikasi",
+        "en": "upper specification limit",
+        "ja": "規格上で許容される上限の値",
+        "my": "စံတွင် ခွင့်ပြုထားသည့် အမြင့်ဆုံးတန်ဖိုး",
+        "th": "ขีดจำกัดบนตามสเปก"
+      },
+      {
+        "word": "規格下限",
+        "kana": "きかくかげん",
+        "romaji": "kikaku kagen",
+        "id": "batas bawah spesifikasi",
+        "en": "lower specification limit",
+        "ja": "規格上で許容される下限の値",
+        "my": "စံတွင် ခွင့်ပြုထားသည့် အနိမ့်ဆုံးတန်ဖိုး",
+        "th": "ขีดจำกัดล่างตามสเปก"
+      },
+      {
+        "word": "測定誤差",
+        "kana": "そくていごさ",
+        "romaji": "sokutei gosa",
+        "id": "kesalahan pengukuran",
+        "en": "measurement error",
+        "ja": "測定値と参照値との差",
+        "my": "တိုင်းတာတန်ဖိုးနှင့် ကိုးကားတန်ဖိုး ခြားနားမှု",
+        "th": "ความคลาดเคลื่อนของการวัด"
+      },
+      {
+        "word": "校正",
+        "kana": "こうせい",
+        "romaji": "kōsei",
+        "id": "kalibrasi",
+        "en": "calibration",
+        "ja": "測定器の指示値と標準の関係を調べること",
+        "my": "တိုင်းကိရိယာ ပြသတန်ဖိုးနှင့် စံတန်ဖိုး ဆက်စပ်မှု စစ်ဆေးခြင်း",
+        "th": "การสอบเทียบ"
+      },
+      {
+        "word": "分解能",
+        "kana": "ぶんかいのう",
+        "romaji": "bunkainō",
+        "id": "resolusi alat ukur",
+        "en": "measurement resolution",
+        "ja": "測定器が識別できる変化の最小の程度",
+        "my": "တိုင်းကိရိယာ ခွဲခြားသိနိုင်သည့် အသေးငယ်ဆုံး ပြောင်းလဲမှု",
+        "th": "ความละเอียดของเครื่องวัด"
+      },
+      {
+        "word": "直角度",
+        "kana": "ちょっかくど",
+        "romaji": "chokkakudo",
+        "id": "kesikuan",
+        "en": "perpendicularity",
+        "ja": "基準に対する直角からのずれを管理する特性",
+        "my": "ကိုးကားမျက်နှာပြင်နှင့် ထောင့်မှန်မှ လွဲမှု အရည်အသွေး",
+        "th": "ความตั้งฉาก"
+      },
+      {
+        "word": "同軸度",
+        "kana": "どうじくど",
+        "romaji": "dōjikudo",
+        "id": "kesesumbuan",
+        "en": "coaxiality",
+        "ja": "軸の中心が基準軸と一致する程度",
+        "my": "ဝင်ရိုး ဗဟိုနှင့် ကိုးကားဝင်ရိုး တစ်ထပ်တည်းဖြစ်မှု အတိုင်းအတာ",
+        "th": "ความร่วมแกน"
+      },
+      {
+        "word": "欠陥検出",
+        "kana": "けっかんけんしゅつ",
+        "romaji": "kekkan kenshutsu",
+        "id": "pendeteksian cacat",
+        "en": "defect detection",
+        "ja": "製品や材料の欠陥を見つけること",
+        "my": "ထုတ်ကုန် သို့မဟုတ် ပစ္စည်း၏ ချို့ယွင်းချက် ရှာဖွေခြင်း",
+        "th": "การตรวจหาตำหนิ"
+      },
+      {
+        "word": "抜取検査",
+        "kana": "ぬきとりけんさ",
+        "romaji": "nukitori kensa",
+        "id": "inspeksi sampling",
+        "en": "sampling inspection",
+        "ja": "一部の試料を選んで検査すること",
+        "my": "နမူနာအချို့ကို ရွေး၍ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบแบบสุ่มตัวอย่าง"
+      },
+      {
+        "word": "全数検査",
+        "kana": "ぜんすうけんさ",
+        "romaji": "zensū kensa",
+        "id": "inspeksi seluruh unit",
+        "en": "100% inspection",
+        "ja": "対象となる製品をすべて検査すること",
+        "my": "သတ်မှတ်ထုတ်ကုန် အားလုံးကို စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบทุกชิ้น"
+      },
+      {
+        "word": "工程内検査",
+        "kana": "こうていないけんさ",
+        "romaji": "kouteinai kensa",
+        "id": "Inspeksi dalam proses",
+        "en": "In-process inspection",
+        "ja": "製造工程の途中で品質を確認する検査",
+        "my": "ထုတ်လုပ်မှုအတွင်း အရည်အသွေးစစ်ဆေးခြင်း",
+        "th": "การตรวจสอบระหว่างกระบวนการผลิต"
+      },
+      {
+        "word": "初品検査",
+        "kana": "しょひんけんさ",
+        "romaji": "shohin kensa",
+        "id": "Inspeksi produk pertama",
+        "en": "First-piece inspection",
+        "ja": "加工開始後の最初の製品などを検査すること",
+        "my": "ထုတ်လုပ်စတင်ပြီး ပထမထွက်ကုန် စစ်ဆေးခြင်း",
+        "th": "การตรวจชิ้นงานแรก"
+      },
+      {
+        "word": "測定環境",
+        "kana": "そくていかんきょう",
+        "romaji": "sokutei kankyou",
+        "id": "Lingkungan pengukuran",
+        "en": "Measurement environment",
+        "ja": "測定結果に影響する温度や湿度などの環境条件",
+        "my": "တိုင်းတာရလဒ်ကို သက်ရောက်သည့် အပူချိန်နှင့် စိုထိုင်းမှုအခြေအနေ",
+        "th": "สภาพแวดล้อมที่มีผลต่อการวัด เช่น อุณหภูมิและความชื้น"
+      },
+      {
+        "word": "測定不確かさ",
+        "kana": "そくていふたしかさ",
+        "romaji": "sokutei futashikasa",
+        "id": "Ketidakpastian pengukuran",
+        "en": "Measurement uncertainty",
+        "ja": "測定結果に付随する値のばらつきの程度を示す量",
+        "my": "တိုင်းတာရလဒ်နှင့် ဆက်စပ်တန်ဖိုးကွဲလွဲမှုကို ဖော်ပြသည့်ပမာဏ",
+        "th": "ความไม่แน่นอนของการวัด"
+      },
+      {
+        "word": "ゲージ",
+        "kana": "げーじ",
+        "romaji": "geeji",
+        "id": "Alat ukur pembanding",
+        "en": "Gauge",
+        "ja": "寸法や形状などを確認するための測定器具",
+        "my": "အတိုင်းအတာနှင့် ပုံသဏ္ဌာန် စစ်ဆေးသည့်ကိရိယာ",
+        "th": "เกจตรวจสอบขนาดหรือรูปร่าง"
+      },
+      {
+        "word": "抜き取り数",
+        "kana": "ぬきとりすう",
+        "romaji": "nukitori suu",
+        "id": "Jumlah sampel yang diambil",
+        "en": "Sample size",
+        "ja": "検査などで抜き取る試料の個数",
+        "my": "စစ်ဆေးရန် ရွေးယူသော နမူနာအရေအတွက်",
+        "th": "จำนวนตัวอย่างที่สุ่มตรวจ"
+      }
+    ],
+    "titles": {
+      "id": "Tema lintas kategori · Pengukuran dan inspeksi",
+      "en": "Cross-category topic · Measurement and inspection",
+      "ja": "共通テーマ · 測定と検査",
+      "my": "အမျိုးအစားအားလုံး · တိုင်းတာမှုနှင့် စစ်ဆေးမှု",
+      "th": "หัวข้อร่วม · การวัดและตรวจสอบ"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "JAVADA · Perencanaan produksi (tema)",
+    "cards": [
+      {
+        "word": "生産計画",
+        "kana": "せいさんけいかく",
+        "romaji": "seisan keikaku",
+        "id": "Rencana produksi",
+        "en": "Production plan",
+        "ja": "生産数量や日程などを定めた計画",
+        "my": "ထုတ်လုပ်မည့် ပမာဏနှင့် အချိန်ဇယား သတ်မှတ်သော အစီအစဉ်",
+        "th": "แผนกำหนดจำนวนและกำหนดการผลิต"
+      },
+      {
+        "word": "タクトタイム",
+        "kana": "タクトタイム",
+        "romaji": "takuto taimu",
+        "id": "Waktu produksi tersedia per unit berdasarkan kebutuhan pelanggan",
+        "en": "Takt time",
+        "ja": "使用できる生産時間を必要生産数で割った時間",
+        "my": "အသုံးပြုနိုင်သော ထုတ်လုပ်ချိန်ကို လိုအပ်သည့် ထုတ်လုပ်ရေဖြင့် စားထားသော အချိန်",
+        "th": "เวลาผลิตที่มีอยู่หารด้วยจำนวนที่ต้องผลิต"
+      },
+      {
+        "word": "仕掛品",
+        "kana": "しかかりひん",
+        "romaji": "shikakarihin",
+        "id": "Barang dalam proses produksi",
+        "en": "Work in progress",
+        "ja": "製造途中で完成していない製品",
+        "my": "ထုတ်လုပ်ဆဲ အပြီးမသတ်သေးသော ထုတ်ကုန်",
+        "th": "สินค้าที่อยู่ระหว่างการผลิตและยังไม่เสร็จ"
+      },
+      {
+        "word": "負荷計画",
+        "kana": "ふかけいかく",
+        "romaji": "fuka keikaku",
+        "id": "perencanaan beban produksi",
+        "en": "capacity loading plan",
+        "ja": "人や設備に割り当てる作業量の計画",
+        "my": "လူနှင့် စက်ပစ္စည်းများအား ခွဲပေးမည့် အလုပ်ပမာဏ အစီအစဉ်",
+        "th": "แผนการจัดภาระงาน"
+      },
+      {
+        "word": "能力調整",
+        "kana": "のうりょくちょうせい",
+        "romaji": "nōryoku chōsei",
+        "id": "penyesuaian kapasitas produksi",
+        "en": "production capacity adjustment",
+        "ja": "作業負荷と生産能力の均衡を調整すること",
+        "my": "အလုပ်ဝန်နှင့် ထုတ်လုပ်နိုင်စွမ်း ညီမျှအောင် ချိန်ညှိခြင်း",
+        "th": "การปรับกำลังการผลิต"
       },
       {
         "word": "納期管理",
@@ -1302,11 +1026,305 @@
       }
     ],
     "titles": {
-      "id": "Pengendalian mutu, teknologi proses dan manajemen produksi",
-      "en": "Quality control, process technology and production management",
-      "ja": "品質管理・加工技術・生産管理",
-      "my": "အရည်အသွေးထိန်းချုပ်မှု၊ ထုတ်လုပ်မှုနည်းပညာနှင့် စီမံမှု",
-      "th": "การควบคุมคุณภาพ เทคโนโลยีการผลิต และการจัดการผลิต"
-    }
+      "id": "JAVADA · Perencanaan produksi (tema)",
+      "en": "JAVADA · Production planning (topic)",
+      "ja": "JAVADA · 生産管理プランニング関連",
+      "my": "JAVADA · ထုတ်လုပ်မှု အစီအစဉ်",
+      "th": "JAVADA · การวางแผนการผลิต"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "JAVADA · Operasional produksi (tema)",
+    "cards": [
+      {
+        "word": "段取り替え",
+        "kana": "だんどりがえ",
+        "romaji": "dandorigae",
+        "id": "penggantian persiapan produksi",
+        "en": "production changeover",
+        "ja": "別の製品などに合わせて設備や工具の準備を変更すること",
+        "my": "အခြားထုတ်ကုန်အလိုက် စက်နှင့် ကိရိယာ ပြင်ဆင်မှုကို ပြောင်းလဲခြင်း",
+        "th": "การเปลี่ยนการตั้งงานเพื่อผลิตสินค้าอื่น"
+      },
+      {
+        "word": "工程能力",
+        "kana": "こうていのうりょく",
+        "romaji": "kōtei nōryoku",
+        "id": "kapabilitas proses",
+        "en": "process capability",
+        "ja": "工程が規格内の製品を作る能力",
+        "my": "ထုတ်လုပ်မှုအဆင့်က သတ်မှတ်စံအတွင်း ထုတ်ကုန်ထုတ်နိုင်သော စွမ်းရည်",
+        "th": "ความสามารถของกระบวนการผลิตให้อยู่ในข้อกำหนด"
+      },
+      {
+        "word": "管理図",
+        "kana": "かんりず",
+        "romaji": "kanrizu",
+        "id": "peta kendali statistik",
+        "en": "control chart",
+        "ja": "工程の変動を時系列で監視する図",
+        "my": "လုပ်ငန်းစဉ်ပြောင်းလဲမှုကို အချိန်လိုက် စောင့်ကြည့်သည့် ဇယား",
+        "th": "แผนภูมิควบคุมกระบวนการ"
+      },
+      {
+        "word": "不良率",
+        "kana": "ふりょうりつ",
+        "romaji": "furyōritsu",
+        "id": "persentase produk cacat",
+        "en": "defect rate",
+        "ja": "生産数などに対する不良品数の割合",
+        "my": "ထုတ်လုပ်မှုအရေအတွက်အပေါ် ချို့ယွင်းပစ္စည်း အချိုး",
+        "th": "อัตราของเสียหรือชิ้นงานบกพร่อง"
+      },
+      {
+        "word": "予防保全",
+        "kana": "よぼうほぜん",
+        "romaji": "yobō hozen",
+        "id": "pemeliharaan preventif",
+        "en": "preventive maintenance",
+        "ja": "故障を防ぐ目的で事前に設備を整備すること",
+        "my": "ပျက်စီးမှု ကာကွယ်ရန် စက်ပစ္စည်းကို ကြိုတင်ပြုပြင်ထိန်းသိမ်းခြင်း",
+        "th": "การบำรุงรักษาเชิงป้องกัน"
+      },
+      {
+        "word": "標準作業時間",
+        "kana": "ひょうじゅんさぎょうじかん",
+        "romaji": "hyōjun sagyō jikan",
+        "id": "Waktu kerja standar",
+        "en": "Standard work time",
+        "ja": "定められた方法と条件で作業を行うための標準的な時間",
+        "my": "သတ်မှတ်နည်းလမ်းနှင့် အခြေအနေအောက်တွင် အလုပ်လုပ်ရန် စံအချိန်",
+        "th": "เวลามาตรฐานในการทำงานตามวิธีและเงื่อนไขที่กำหนด"
+      },
+      {
+        "word": "作業標準",
+        "kana": "さぎょうひょうじゅん",
+        "romaji": "sagyō hyōjun",
+        "id": "standar kerja",
+        "en": "work standard",
+        "ja": "作業の方法や条件などを定めた基準",
+        "my": "အလုပ်လုပ်နည်းနှင့် အခြေအနေများ သတ်မှတ်ထားသည့် စံ",
+        "th": "มาตรฐานวิธีปฏิบัติงาน"
+      },
+      {
+        "word": "工程管理",
+        "kana": "こうていかんり",
+        "romaji": "kōtei kanri",
+        "id": "manajemen proses produksi",
+        "en": "production process control",
+        "ja": "製造工程の進捗や品質などを管理すること",
+        "my": "ထုတ်လုပ်မှုအဆင့်၏ တိုးတက်မှုနှင့် အရည်အသွေး စီမံခြင်း",
+        "th": "การควบคุมกระบวนการผลิต"
+      },
+      {
+        "word": "歩留まり",
+        "kana": "ぶどまり",
+        "romaji": "budomari",
+        "id": "tingkat hasil produksi yang baik",
+        "en": "production yield",
+        "ja": "投入量などに対して良品として得られた量の割合",
+        "my": "သုံးစွဲထည့်သွင်းသည့် ပမာဏနှင့် နှိုင်းယှဉ်၍ ရရှိသော အရည်အသွေးကောင်း ပမာဏအချိုး",
+        "th": "อัตราผลผลิตที่ได้ตามเกณฑ์เทียบกับปริมาณป้อนเข้า"
+      },
+      {
+        "word": "設備稼働率",
+        "kana": "せつびかどうりつ",
+        "romaji": "setsubi kadōritsu",
+        "id": "rasio waktu operasi mesin",
+        "en": "equipment operating rate",
+        "ja": "基準とする時間に対して設備が稼働した時間の割合",
+        "my": "ကိုးကားသတ်မှတ်ထားသော အချိန်နှင့် နှိုင်း၍ စက်လည်ပတ်ခဲ့ချိန်အချိုး",
+        "th": "อัตราเวลาที่เครื่องจักรทำงานเทียบกับเวลาฐาน"
+      },
+      {
+        "word": "原因分析",
+        "kana": "げんいんぶんせき",
+        "romaji": "gen'in bunseki",
+        "id": "analisis penyebab",
+        "en": "cause analysis",
+        "ja": "不良や故障などが起きた原因を調べること",
+        "my": "ချို့ယွင်းချက်နှင့် စက်ပျက်မှု ဖြစ်ရသည့် အကြောင်းရင်းကို စိစစ်ခြင်း",
+        "th": "การวิเคราะห์หาสาเหตุของปัญหา"
+      },
+      {
+        "word": "再発防止",
+        "kana": "さいはつぼうし",
+        "romaji": "saihatsu bōshi",
+        "id": "pencegahan masalah berulang",
+        "en": "recurrence prevention",
+        "ja": "同じ問題が再び起こらないようにする対策",
+        "my": "တူညီသော ပြဿနာ ထပ်မံမဖြစ်စေရန် ဆောင်ရွက်ခြင်း",
+        "th": "มาตรการป้องกันปัญหาเกิดซ้ำ"
+      },
+      {
+        "word": "変更管理",
+        "kana": "へんこうかんり",
+        "romaji": "henkō kanri",
+        "id": "Pengendalian perubahan proses atau spesifikasi",
+        "en": "Change control",
+        "ja": "工程や仕様などの変更を管理すること",
+        "my": "လုပ်ငန်းစဉ် သို့မဟုတ် သတ်မှတ်ချက် ပြောင်းလဲမှုကို စီမံခြင်း",
+        "th": "การควบคุมการเปลี่ยนแปลงกระบวนการหรือข้อกำหนด"
+      },
+      {
+        "word": "作業者教育",
+        "kana": "さぎょうしゃきょういく",
+        "romaji": "sagyōsha kyōiku",
+        "id": "Pelatihan pekerja produksi",
+        "en": "Worker training",
+        "ja": "作業者に必要な知識や技能を教えること",
+        "my": "လုပ်သားများအား လိုအပ်သော အသိပညာနှင့် ကျွမ်းကျင်မှု သင်ကြားပေးခြင်း",
+        "th": "การอบรมความรู้และทักษะที่จำเป็นแก่ผู้ปฏิบัติงาน"
+      },
+      {
+        "word": "層別",
+        "kana": "そうべつ",
+        "romaji": "sōbetsu",
+        "id": "stratifikasi data",
+        "en": "data stratification",
+        "ja": "データを条件や特性ごとに分けること",
+        "my": "အချက်အလက်များကို အခြေအနေ သို့မဟုတ် ဂုဏ်သတ္တိအလိုက် ခွဲခြားခြင်း",
+        "th": "การจำแนกชั้นข้อมูล"
+      },
+      {
+        "word": "散布図",
+        "kana": "さんぷず",
+        "romaji": "sanpuzu",
+        "id": "diagram pencar",
+        "en": "scatter plot",
+        "ja": "二つの変数の関係を点で示す図",
+        "my": "ကိန်းရှင်နှစ်ခု ဆက်စပ်မှုကို အမှတ်များဖြင့် ပြသသည့် ပုံ",
+        "th": "แผนภาพการกระจาย"
+      },
+      {
+        "word": "パレート図",
+        "kana": "ぱれーとず",
+        "romaji": "parēto zu",
+        "id": "diagram Pareto",
+        "en": "Pareto chart",
+        "ja": "項目を大きい順に並べ累積比率を示す図",
+        "my": "အမျိုးအစားများကို အကြီးမှအသေးစီပြီး စုပေါင်းအချိုးပြသည့် ပုံ",
+        "th": "แผนภูมิพาเรโต"
+      },
+      {
+        "word": "特性要因図",
+        "kana": "とくせいよういんず",
+        "romaji": "tokusei yōinzu",
+        "id": "diagram sebab-akibat",
+        "en": "cause-and-effect diagram",
+        "ja": "結果と原因候補の関係を整理する図",
+        "my": "ရလဒ်နှင့် ဖြစ်နိုင်သော အကြောင်းရင်းများ ဆက်စပ်မှု စီစဉ်ပြသည့်ပုံ",
+        "th": "แผนผังเหตุและผล"
+      },
+      {
+        "word": "ロット追跡",
+        "kana": "ろっとついせき",
+        "romaji": "rotto tsuiseki",
+        "id": "pelacakan lot",
+        "en": "lot traceability",
+        "ja": "製品のロットを記録により追跡すること",
+        "my": "မှတ်တမ်းဖြင့် ထုတ်ကုန် အသုတ်ကို ခြေရာခံခြင်း",
+        "th": "การติดตามล็อตสินค้า"
+      },
+      {
+        "word": "異常処置",
+        "kana": "いじょうしょち",
+        "romaji": "ijō shochi",
+        "id": "penanganan kondisi abnormal",
+        "en": "abnormality response",
+        "ja": "異常発生時に必要な対応を行うこと",
+        "my": "ပုံမှန်မဟုတ်မှု ဖြစ်ပေါ်ချိန် လိုအပ်သော တုံ့ပြန်မှု ဆောင်ရွက်ခြင်း",
+        "th": "การจัดการเมื่อเกิดความผิดปกติ"
+      },
+      {
+        "word": "手直し",
+        "kana": "てなおし",
+        "romaji": "tenaoshi",
+        "id": "pengerjaan ulang",
+        "en": "rework",
+        "ja": "製品を修正して要求を満たすようにすること",
+        "my": "ထုတ်ကုန်ကို လိုအပ်ချက် ပြည့်မီအောင် ပြန်ပြင်ခြင်း",
+        "th": "การแก้ไขชิ้นงาน"
+      },
+      {
+        "word": "廃却",
+        "kana": "はいきゃく",
+        "romaji": "haikyaku",
+        "id": "pembuangan barang tidak layak",
+        "en": "scrapping",
+        "ja": "不要または使用不能な品物を処分すること",
+        "my": "မလိုအပ်သော သို့မဟုတ် အသုံးမပြုနိုင်သော ပစ္စည်း စွန့်ပစ်ခြင်း",
+        "th": "การคัดทิ้ง"
+      },
+      {
+        "word": "稼働損失",
+        "kana": "かどうそんしつ",
+        "romaji": "kadō sonshitsu",
+        "id": "kerugian akibat kehilangan waktu operasi",
+        "en": "operating time loss",
+        "ja": "設備が稼働できないことなどによる損失",
+        "my": "စက်မလည်ပတ်နိုင်ခြင်း စသည်တို့ကြောင့် ဆုံးရှုံးမှု",
+        "th": "ความสูญเสียเวลาการเดินเครื่อง"
+      },
+      {
+        "word": "保全計画",
+        "kana": "ほぜんけいかく",
+        "romaji": "hozen keikaku",
+        "id": "rencana pemeliharaan",
+        "en": "maintenance plan",
+        "ja": "設備の保全作業の内容や時期を定める計画",
+        "my": "စက်ပစ္စည်း ထိန်းသိမ်းမှု အလုပ်အမျိုးအစားနှင့် အချိန် သတ်မှတ်သည့် အစီအစဉ်",
+        "th": "แผนการบำรุงรักษา"
+      },
+      {
+        "word": "外れ値",
+        "kana": "はずれち",
+        "romaji": "hazurechi",
+        "id": "Nilai pencilan",
+        "en": "Outlier",
+        "ja": "ほかの測定値から大きく離れた値",
+        "my": "အခြားတိုင်းတာတန်ဖိုးများနှင့် အလွန်ကွာသောတန်ဖိုး",
+        "th": "ค่าผิดกลุ่มอย่างมาก"
+      },
+      {
+        "word": "標準偏差",
+        "kana": "ひょうじゅんへんさ",
+        "romaji": "hyoujun hensa",
+        "id": "Simpangan baku",
+        "en": "Standard deviation",
+        "ja": "データのばらつきの大きさを示す指標",
+        "my": "ဒေတာကွဲလွဲမှုပမာဏကို ဖော်ပြသည့်ညွှန်းကိန်း",
+        "th": "ส่วนเบี่ยงเบนมาตรฐาน"
+      },
+      {
+        "word": "管理限界",
+        "kana": "かんりげんかい",
+        "romaji": "kanri genkai",
+        "id": "Batas kendali proses",
+        "en": "Control limits",
+        "ja": "管理図で工程状態を判断するための限界値",
+        "my": "ထိန်းချုပ်ဇယားတွင် လုပ်ငန်းစဉ်အခြေအနေ ဆုံးဖြတ်ရန် အကန့်အသတ်တန်ဖိုး",
+        "th": "ขีดจำกัดควบคุมในแผนภูมิควบคุม"
+      },
+      {
+        "word": "工程異常",
+        "kana": "こうていいじょう",
+        "romaji": "koutei ijou",
+        "id": "Penyimpangan proses",
+        "en": "Process abnormality",
+        "ja": "工程の状態が通常と異なること",
+        "my": "ထုတ်လုပ်မှုလုပ်ငန်းစဉ် အခြေအနေ ပုံမှန်နှင့်ကွာခြားခြင်း",
+        "th": "ความผิดปกติของกระบวนการ"
+      }
+    ],
+    "titles": {
+      "id": "JAVADA · Operasional produksi (tema)",
+      "en": "JAVADA · Production operations (topic)",
+      "ja": "JAVADA · 生産管理オペレーション関連",
+      "my": "JAVADA · ထုတ်လုပ်မှု လုပ်ငန်း",
+      "th": "JAVADA · การดำเนินการผลิต"
+    },
+    "explicitChapterLabel": true
   }
 ]

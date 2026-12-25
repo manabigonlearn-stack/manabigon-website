@@ -1,6 +1,6 @@
 [
   {
-    "title": "Kosakata umum bekerja di gudang",
+    "title": "Bagian 1 · Dasar gudang logistik",
     "cards": [
       {
         "word": "物流倉庫",
@@ -12,6 +12,419 @@
         "my": "ကုန်စည် သိုလှောင်၊ လက်ခံ၊ ထုတ်ယူရာ သိုလှောင်ရုံ",
         "th": "คลังสินค้าด้านโลจิสติกส์"
       },
+      {
+        "word": "保管",
+        "kana": "ほかん",
+        "romaji": "hokan",
+        "id": "penyimpanan barang",
+        "en": "storage",
+        "ja": "物品を適切な状態で置いて管理すること",
+        "my": "ကုန်ပစ္စည်းကို သင့်တော်သည့် အခြေအနေဖြင့် ထားသိုထိန်းသိမ်းခြင်း",
+        "th": "การเก็บรักษาสินค้า"
+      },
+      {
+        "word": "在庫",
+        "kana": "ざいこ",
+        "romaji": "zaiko",
+        "id": "stok barang",
+        "en": "inventory",
+        "ja": "保管されていて利用や出荷ができる物品",
+        "my": "သိုလှောင်ထားပြီး အသုံးပြုရန် သို့မဟုတ် ပို့ရန် ရှိသော ပစ္စည်း",
+        "th": "สินค้าคงคลัง"
+      },
+      {
+        "word": "棚卸し",
+        "kana": "たなおろし",
+        "romaji": "tanaoroshi",
+        "id": "stock opname",
+        "en": "physical inventory count",
+        "ja": "保管している品目と数量を実際に確認すること",
+        "my": "သိုလှောင်ထားသော ပစ္စည်းအမျိုးအစားနှင့် အရေအတွက်ကို လက်တွေ့ ရေတွက်စစ်ဆေးခြင်း",
+        "th": "การตรวจนับสินค้าคงคลังจริง"
+      },
+      {
+        "word": "先入れ先出し",
+        "kana": "さきいれさきだし",
+        "romaji": "sakiire sakidashi",
+        "id": "barang masuk pertama dikeluarkan pertama",
+        "en": "first in, first out",
+        "ja": "先に入庫した物から先に出庫する方法",
+        "my": "အရင်ဝင်လာသော ပစ္စည်းကို အရင်ထုတ်သည့် နည်းလမ်း",
+        "th": "เข้าก่อนออกก่อน"
+      },
+      {
+        "word": "保管棚",
+        "kana": "ほかんだな",
+        "romaji": "hokandana",
+        "id": "rak penyimpanan",
+        "en": "storage rack",
+        "ja": "貨物を乗せて保管する棚",
+        "my": "ကုန်ပစ္စည်း ထားသိုသည့် စင်",
+        "th": "ชั้นวางสินค้าคลัง"
+      },
+      {
+        "word": "パレット",
+        "kana": "ぱれっと",
+        "romaji": "paretto",
+        "id": "palet barang",
+        "en": "pallet",
+        "ja": "荷物をまとめて運ぶための台",
+        "my": "ကုန်ပစ္စည်းများ စုပေါင်းသယ်ရန် အောက်ခံပြား",
+        "th": "พาเลทวางสินค้า"
+      },
+      {
+        "word": "台車",
+        "kana": "だいしゃ",
+        "romaji": "daisha",
+        "id": "troli pengangkut",
+        "en": "transport trolley",
+        "ja": "荷物を運ぶための車輪付きの台",
+        "my": "ကုန်ပစ္စည်းသယ်ရန် ဘီးတပ်လှည်း",
+        "th": "รถเข็นขนสินค้า"
+      },
+      {
+        "word": "普通倉庫",
+        "kana": "ふつうそうこ",
+        "romaji": "futsū sōko",
+        "id": "gudang umum",
+        "en": "general warehouse",
+        "ja": "一般的な貨物を保管する倉庫",
+        "my": "ယေဘုယျကုန်ပစ္စည်း သိုလှောင်သည့် ရုံ",
+        "th": "คลังสินค้าทั่วไป"
+      },
+      {
+        "word": "冷蔵倉庫",
+        "kana": "れいぞうそうこ",
+        "romaji": "reizō sōko",
+        "id": "gudang berpendingin",
+        "en": "refrigerated warehouse",
+        "ja": "低温で貨物を保管する倉庫",
+        "my": "အပူချိန်နိမ့်ဖြင့် ကုန်ပစ္စည်း သိုလှောင်သည့် ရုံ",
+        "th": "คลังสินค้าแบบควบคุมความเย็น"
+      },
+      {
+        "word": "危険品倉庫",
+        "kana": "きけんひんそうこ",
+        "romaji": "kikenhin sōko",
+        "id": "gudang barang berbahaya",
+        "en": "dangerous goods warehouse",
+        "ja": "危険性のある貨物を保管する専用倉庫",
+        "my": "အန္တရာယ်ရှိသော ကုန်ပစ္စည်းများအတွက် သီးသန့်သိုလှောင်ရုံ",
+        "th": "คลังสินค้าสำหรับวัตถุอันตราย"
+      },
+      {
+        "word": "カゴ台車",
+        "kana": "かごだいしゃ",
+        "romaji": "kago daisha",
+        "id": "troli sangkar beroda",
+        "en": "roll cage trolley",
+        "ja": "荷物の周囲を囲う枠が付いた台車",
+        "my": "ကုန်ပစ္စည်း မကျစေရန် ဘောင်ပါ ဘီးတပ်လှည်း",
+        "th": "รถเข็นกรงสำหรับขนสินค้า"
+      },
+      {
+        "word": "垂直搬送機",
+        "kana": "すいちょくはんそうき",
+        "romaji": "suichoku hansōki",
+        "id": "alat pemindah barang vertikal",
+        "en": "vertical goods conveyor",
+        "ja": "荷物を上下方向に運ぶ設備",
+        "my": "ကုန်ပစ္စည်းကို အပေါ်အောက် သယ်ပို့သည့် စက်",
+        "th": "เครื่องลำเลียงสินค้าแนวดิ่ง"
+      },
+      {
+        "word": "ロケーション管理",
+        "kana": "ろけーしょんかんり",
+        "romaji": "rokēshon kanri",
+        "id": "pengelolaan lokasi penyimpanan",
+        "en": "storage location management",
+        "ja": "倉庫内で各貨物を置く位置を把握・管理すること",
+        "my": "သိုလှောင်ရုံအတွင်း ကုန်တစ်ခုစီ၏ တည်နေရာကို သိရှိစီမံခြင်း",
+        "th": "การจัดการตำแหน่งจัดเก็บสินค้า"
+      },
+      {
+        "word": "棚番",
+        "kana": "たなばん",
+        "romaji": "tanaban",
+        "id": "nomor rak",
+        "en": "shelf location number",
+        "ja": "保管棚の位置を識別する番号",
+        "my": "သိုလှောင်စင် တည်နေရာကို ခွဲခြားသည့် နံပါတ်",
+        "th": "หมายเลขตำแหน่งชั้นวาง"
+      },
+      {
+        "word": "容積",
+        "kana": "ようせき",
+        "romaji": "yōseki",
+        "id": "volume ruang atau muatan",
+        "en": "volume or capacity",
+        "ja": "空間や容器などの大きさを示す量",
+        "my": "နေရာလွတ် သို့မဟုတ် ထည့်စရာ၏ ထုထည်ပမာဏ",
+        "th": "ปริมาตรหรือความจุ"
+      },
+      {
+        "word": "単位換算",
+        "kana": "たんいかんさん",
+        "romaji": "tan'i kansan",
+        "id": "konversi satuan",
+        "en": "unit conversion",
+        "ja": "長さや重さなどを別の単位で表すこと",
+        "my": "အလျားနှင့် အလေးချိန် စသည်ကို အခြားယူနစ်ဖြင့် ပြောင်းဖော်ပြခြင်း",
+        "th": "การแปลงหน่วยวัด"
+      },
+      {
+        "word": "在庫差異",
+        "kana": "ざいこさい",
+        "romaji": "zaiko sai",
+        "id": "Selisih antara stok tercatat dan stok aktual",
+        "en": "Inventory discrepancy",
+        "ja": "記録上の在庫と実際の在庫の違い",
+        "my": "မှတ်တမ်းရှိ သိုလှောင်ပစ္စည်းနှင့် အမှန်တကယ်ပမာဏ ကွာခြားမှု",
+        "th": "ความคลาดเคลื่อนระหว่างสต๊อกในระบบกับสต๊อกจริง"
+      },
+      {
+        "word": "過剰在庫",
+        "kana": "かじょうざいこ",
+        "romaji": "kajō zaiko",
+        "id": "Stok berlebih",
+        "en": "Excess inventory",
+        "ja": "必要量を超えて保管している在庫",
+        "my": "လိုအပ်သည့် ပမာဏထက် ကျော်လွန်သော သိုလှောင်ကုန်",
+        "th": "สินค้าคงคลังส่วนเกิน"
+      },
+      {
+        "word": "棚札",
+        "kana": "たなふだ",
+        "romaji": "tanafuda",
+        "id": "Label pada rak",
+        "en": "Shelf label",
+        "ja": "棚の品目や場所を示す札",
+        "my": "စင်ပေါ်ရှိ ပစ္စည်း သို့မဟုတ် နေရာ ဖော်ပြသည့် အမှတ်အသား",
+        "th": "ป้ายแสดงรายการสินค้าหรือตำแหน่งบนชั้น"
+      },
+      {
+        "word": "ハンディ端末",
+        "kana": "ハンディたんまつ",
+        "romaji": "handi tanmatsu",
+        "id": "Terminal genggam pemindaian barang",
+        "en": "Handheld terminal",
+        "ja": "手で持って情報の入力や読取りをする端末",
+        "my": "လက်ကိုင်၍ အချက်အလက် ထည့်သွင်း သို့မဟုတ် ဖတ်ရှုသည့် ကိရိယာ",
+        "th": "เครื่องอ่านและป้อนข้อมูลแบบพกพา"
+      },
+      {
+        "word": "計量器",
+        "kana": "けいりょうき",
+        "romaji": "keiryōki",
+        "id": "Alat penimbang barang",
+        "en": "Weighing device",
+        "ja": "荷物などの重量を量る器具",
+        "my": "ကုန်ပစ္စည်း အလေးချိန်တိုင်းသည့် ကိရိယာ",
+        "th": "เครื่องชั่งน้ำหนักสินค้า"
+      },
+      {
+        "word": "荷捌き場",
+        "kana": "にさばきば",
+        "romaji": "nisabakiba",
+        "id": "Area penanganan dan pengaturan barang",
+        "en": "Cargo handling area",
+        "ja": "荷物の積卸しや仕分けなどを行う場所",
+        "my": "ကုန်ပစ္စည်း တင်ချခြင်းနှင့် ခွဲခြားခြင်း လုပ်ဆောင်ရာနေရာ",
+        "th": "พื้นที่ขนถ่ายและจัดแยกสินค้า"
+      },
+      {
+        "word": "搬入口",
+        "kana": "はんにゅうぐち",
+        "romaji": "hannyūguchi",
+        "id": "Pintu pemasukan barang",
+        "en": "Goods receiving entrance",
+        "ja": "貨物を施設内に入れるための出入口",
+        "my": "ကုန်ပစ္စည်းများ အဆောက်အအုံထဲ သွင်းရန် ဝင်ပေါက်",
+        "th": "ประตูรับสินค้าขาเข้า"
+      },
+      {
+        "word": "冷凍倉庫",
+        "kana": "れいとうそうこ",
+        "romaji": "reitō sōko",
+        "id": "Gudang pembeku",
+        "en": "Frozen storage warehouse",
+        "ja": "貨物を凍結した状態で保管する倉庫",
+        "my": "ကုန်ပစ္စည်းများကို အေးခဲထားသည့် သိုလှောင်ရုံ",
+        "th": "คลังสินค้าสำหรับเก็บของแช่แข็ง"
+      },
+      {
+        "word": "温度記録",
+        "kana": "おんどきろく",
+        "romaji": "ondo kiroku",
+        "id": "Catatan suhu penyimpanan",
+        "en": "Storage temperature record",
+        "ja": "保管場所などの温度を記録したもの",
+        "my": "သိုလှောင်ရာနေရာ၏ အပူချိန်ကို မှတ်တမ်းတင်ထားခြင်း",
+        "th": "บันทึกอุณหภูมิพื้นที่จัดเก็บ"
+      },
+      {
+        "word": "荷主",
+        "kana": "にぬし",
+        "romaji": "ninushi",
+        "id": "pemilik atau pengirim barang",
+        "en": "cargo owner or shipper",
+        "ja": "貨物の所有者や輸送を依頼する者",
+        "my": "ကုန်စည်ပိုင်ရှင် သို့မဟုတ် ပို့ဆောင်ရေး အပ်နှံသူ",
+        "th": "เจ้าของหรือผู้ส่งสินค้า"
+      },
+      {
+        "word": "保管期限",
+        "kana": "ほかんきげん",
+        "romaji": "hokan kigen",
+        "id": "batas waktu penyimpanan",
+        "en": "storage time limit",
+        "ja": "保管が可能な期限",
+        "my": "သိုလှောင်ထားနိုင်သည့် နောက်ဆုံးရက်",
+        "th": "ระยะเวลาที่เก็บได้"
+      },
+      {
+        "word": "長期滞留品",
+        "kana": "ちょうきたいりゅうひん",
+        "romaji": "chōki tairyūhin",
+        "id": "stok yang lama tidak bergerak",
+        "en": "slow-moving stock",
+        "ja": "長期間倉庫に残っている品物",
+        "my": "သိုလှောင်ရုံထဲ ကြာမြင့်စွာ ကျန်နေသည့် ပစ္စည်း",
+        "th": "สินค้าค้างคลังนาน"
+      },
+      {
+        "word": "通路幅",
+        "kana": "つうろはば",
+        "romaji": "tsūro haba",
+        "id": "lebar lorong",
+        "en": "aisle width",
+        "ja": "通路の幅",
+        "my": "လမ်းကြောင်း၏ အကျယ်",
+        "th": "ความกว้างทางเดิน"
+      },
+      {
+        "word": "荷物用エレベーター",
+        "kana": "にもつようえれべーたー",
+        "romaji": "nimotsuyō erebētā",
+        "id": "lift barang",
+        "en": "freight elevator",
+        "ja": "荷物を上下に運ぶ昇降機",
+        "my": "ကုန်ပစ္စည်း အထက်အောက် သယ်သည့် ဓာတ်လှေကား",
+        "th": "ลิฟต์ขนสินค้า"
+      },
+      {
+        "word": "防火扉",
+        "kana": "ぼうかとびら",
+        "romaji": "bōka tobira",
+        "id": "pintu tahan api",
+        "en": "fire door",
+        "ja": "火災の拡大を抑えるための扉",
+        "my": "မီးပျံ့နှံ့မှု တားရန် တံခါး",
+        "th": "ประตูกันไฟ"
+      },
+      {
+        "word": "外寸",
+        "kana": "がいすん",
+        "romaji": "gaisun",
+        "id": "Dimensi luar",
+        "en": "External dimensions",
+        "ja": "箱などの外側の寸法",
+        "my": "သေတ္တာစသည်၏ ပြင်ပအတိုင်းအတာ",
+        "th": "ขนาดภายนอก"
+      },
+      {
+        "word": "内寸",
+        "kana": "ないすん",
+        "romaji": "naisun",
+        "id": "Dimensi dalam",
+        "en": "Internal dimensions",
+        "ja": "箱などの内側の寸法",
+        "my": "သေတ္တာစသည်၏ အတွင်းအတိုင်းအတာ",
+        "th": "ขนาดภายใน"
+      },
+      {
+        "word": "総重量",
+        "kana": "そうじゅうりょう",
+        "romaji": "soujuuryou",
+        "id": "Berat kotor",
+        "en": "Gross weight",
+        "ja": "荷物と包装などを合わせた重量",
+        "my": "ကုန်နှင့် ထုပ်ပိုးပစ္စည်းပါ စုစုပေါင်းအလေးချိန်",
+        "th": "น้ำหนักรวมบรรจุภัณฑ์"
+      },
+      {
+        "word": "正味重量",
+        "kana": "しょうみじゅうりょう",
+        "romaji": "shoumi juuryou",
+        "id": "Berat bersih",
+        "en": "Net weight",
+        "ja": "包装などを除いた商品の重量",
+        "my": "ထုပ်ပိုးပစ္စည်းမပါ ကုန်၏အလေးချိန်",
+        "th": "น้ำหนักสุทธิ"
+      },
+      {
+        "word": "フリーロケーション",
+        "kana": "ふりーろけーしょん",
+        "romaji": "furii rokeeshon",
+        "id": "Penyimpanan lokasi dinamis",
+        "en": "Dynamic storage location",
+        "ja": "空いている保管場所に品物を割り当てる方式",
+        "my": "လွတ်နေသော သိုလှောင်နေရာသို့ ပစ္စည်းသတ်မှတ်ချထားသည့်စနစ်",
+        "th": "ระบบจัดเก็บตามตำแหน่งว่าง"
+      },
+      {
+        "word": "棚段",
+        "kana": "たなだん",
+        "romaji": "tanadan",
+        "id": "Tingkat rak",
+        "en": "Rack level",
+        "ja": "棚の高さ方向に分けた一段",
+        "my": "စင်အမြင့်အလိုက် ခွဲထားသည့်အထပ်",
+        "th": "ระดับชั้นวางสินค้า"
+      },
+      {
+        "word": "保管温度",
+        "kana": "ほかんおんど",
+        "romaji": "hokan ondo",
+        "id": "Suhu penyimpanan",
+        "en": "Storage temperature",
+        "ja": "品物を保管する際に管理する温度",
+        "my": "ကုန်ပစ္စည်းသိုလှောင်ရာတွင် ထိန်းသိမ်းသည့် အပူချိန်",
+        "th": "อุณหภูมิการจัดเก็บ"
+      },
+      {
+        "word": "結露",
+        "kana": "けつろ",
+        "romaji": "ketsuro",
+        "id": "Kondensasi",
+        "en": "Condensation",
+        "ja": "空気中の水蒸気が冷えた表面で水滴になること",
+        "my": "လေထဲရှိ ရေငွေ့ အေးသောမျက်နှာပြင်ပေါ် ရေစက်ဖြစ်ခြင်း",
+        "th": "การควบแน่นเป็นหยดน้ำ"
+      },
+      {
+        "word": "防湿",
+        "kana": "ぼうしつ",
+        "romaji": "boushitsu",
+        "id": "Perlindungan dari kelembapan",
+        "en": "Moisture protection",
+        "ja": "湿気が品物などに及ぼす影響を防ぐこと",
+        "my": "စိုထိုင်းမှုကြောင့် ပစ္စည်းထိခိုက်မှု ကာကွယ်ခြင်း",
+        "th": "การป้องกันความชื้น"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 1 · Dasar gudang logistik",
+      "en": "Part 1 · Warehouse fundamentals",
+      "ja": "第1編 · 物流倉庫の基本",
+      "my": "အပိုင်း ၁ · ကုန်လှောင်ရုံ အခြေခံ",
+      "th": "ส่วนที่ 1 · พื้นฐานคลังสินค้า"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 2 · Alur dan prosedur kerja",
+    "cards": [
       {
         "word": "入庫",
         "kana": "にゅうこ",
@@ -31,16 +444,6 @@
         "ja": "保管した貨物を倉庫から出すこと",
         "my": "သိုလှောင်ထားသော ကုန်စည်ကို ထုတ်ယူခြင်း",
         "th": "การนำสินค้าออกจากคลัง"
-      },
-      {
-        "word": "保管",
-        "kana": "ほかん",
-        "romaji": "hokan",
-        "id": "penyimpanan barang",
-        "en": "storage",
-        "ja": "物品を適切な状態で置いて管理すること",
-        "my": "ကုန်ပစ္စည်းကို သင့်တော်သည့် အခြေအနေဖြင့် ထားသိုထိန်းသိမ်းခြင်း",
-        "th": "การเก็บรักษาสินค้า"
       },
       {
         "word": "検収",
@@ -123,76 +526,6 @@
         "th": "บาร์โค้ด"
       },
       {
-        "word": "在庫",
-        "kana": "ざいこ",
-        "romaji": "zaiko",
-        "id": "stok barang",
-        "en": "inventory",
-        "ja": "保管されていて利用や出荷ができる物品",
-        "my": "သိုလှောင်ထားပြီး အသုံးပြုရန် သို့မဟုတ် ပို့ရန် ရှိသော ပစ္စည်း",
-        "th": "สินค้าคงคลัง"
-      },
-      {
-        "word": "棚卸し",
-        "kana": "たなおろし",
-        "romaji": "tanaoroshi",
-        "id": "stock opname",
-        "en": "physical inventory count",
-        "ja": "保管している品目と数量を実際に確認すること",
-        "my": "သိုလှောင်ထားသော ပစ္စည်းအမျိုးအစားနှင့် အရေအတွက်ကို လက်တွေ့ ရေတွက်စစ်ဆေးခြင်း",
-        "th": "การตรวจนับสินค้าคงคลังจริง"
-      },
-      {
-        "word": "先入れ先出し",
-        "kana": "さきいれさきだし",
-        "romaji": "sakiire sakidashi",
-        "id": "barang masuk pertama dikeluarkan pertama",
-        "en": "first in, first out",
-        "ja": "先に入庫した物から先に出庫する方法",
-        "my": "အရင်ဝင်လာသော ပစ္စည်းကို အရင်ထုတ်သည့် နည်းလမ်း",
-        "th": "เข้าก่อนออกก่อน"
-      },
-      {
-        "word": "保管棚",
-        "kana": "ほかんだな",
-        "romaji": "hokandana",
-        "id": "rak penyimpanan",
-        "en": "storage rack",
-        "ja": "貨物を乗せて保管する棚",
-        "my": "ကုန်ပစ္စည်း ထားသိုသည့် စင်",
-        "th": "ชั้นวางสินค้าคลัง"
-      },
-      {
-        "word": "パレット",
-        "kana": "ぱれっと",
-        "romaji": "paretto",
-        "id": "palet barang",
-        "en": "pallet",
-        "ja": "荷物をまとめて運ぶための台",
-        "my": "ကုန်ပစ္စည်းများ စုပေါင်းသယ်ရန် အောက်ခံပြား",
-        "th": "พาเลทวางสินค้า"
-      },
-      {
-        "word": "台車",
-        "kana": "だいしゃ",
-        "romaji": "daisha",
-        "id": "troli pengangkut",
-        "en": "transport trolley",
-        "ja": "荷物を運ぶための車輪付きの台",
-        "my": "ကုန်ပစ္စည်းသယ်ရန် ဘီးတပ်လှည်း",
-        "th": "รถเข็นขนสินค้า"
-      },
-      {
-        "word": "フォークリフト",
-        "kana": "ふぉーくりふと",
-        "romaji": "fōkurifuto",
-        "id": "forklift",
-        "en": "forklift",
-        "ja": "つめで荷物を持ち上げて運ぶ車両",
-        "my": "ခွသွားဖြင့် ကုန်ပစ္စည်း မြှောက်သယ်သည့် ယာဉ်",
-        "th": "รถยกสินค้า"
-      },
-      {
         "word": "積み替え",
         "kana": "つみかえ",
         "romaji": "tsumikae",
@@ -201,16 +534,6 @@
         "ja": "荷物を別の台や車両などに載せ替えること",
         "my": "ကုန်ကို အခြားယာဉ် သို့မဟုတ် အောက်ခံပေါ် ပြောင်းတင်ခြင်း",
         "th": "การถ่ายสินค้าไปยังพาหนะหรือแท่นอื่น"
-      },
-      {
-        "word": "荷崩れ",
-        "kana": "にくずれ",
-        "romaji": "nikuzure",
-        "id": "runtuhnya susunan barang",
-        "en": "load collapse",
-        "ja": "積んだ荷物がずれたり崩れたりすること",
-        "my": "စီထားသော ကုန်ပစ္စည်းများ ရွေ့လျား သို့မဟုတ် ပြိုကျခြင်း",
-        "th": "การเลื่อนหรือพังทลายของกองสินค้า"
       },
       {
         "word": "誤出荷",
@@ -243,58 +566,6 @@
         "th": "สินค้าเสียหาย"
       },
       {
-        "word": "作業通路",
-        "kana": "さぎょうつうろ",
-        "romaji": "sagyō tsūro",
-        "id": "jalur lalu lintas kerja gudang",
-        "en": "work aisle",
-        "ja": "作業員や運搬機器が通るための通路",
-        "my": "အလုပ်သမားနှင့် သယ်ဆောင်စက်များ သွားလာရာ လမ်းကြောင်း",
-        "th": "ทางเดินปฏิบัติงานในคลัง"
-      }
-    ],
-    "titles": {
-      "id": "Kosakata umum bekerja di gudang",
-      "en": "General warehouse work vocabulary",
-      "ja": "倉庫作業の一般語彙",
-      "my": "သိုလှောင်ရုံလုပ်ငန်း အထွေထွေဝေါဟာရ",
-      "th": "คำศัพท์ทั่วไปด้านงานคลังสินค้า"
-    }
-  },
-  {
-    "title": "Penyimpanan, penanganan, simbol kemasan dan keselamatan gudang",
-    "cards": [
-      {
-        "word": "普通倉庫",
-        "kana": "ふつうそうこ",
-        "romaji": "futsū sōko",
-        "id": "gudang umum",
-        "en": "general warehouse",
-        "ja": "一般的な貨物を保管する倉庫",
-        "my": "ယေဘုယျကုန်ပစ္စည်း သိုလှောင်သည့် ရုံ",
-        "th": "คลังสินค้าทั่วไป"
-      },
-      {
-        "word": "冷蔵倉庫",
-        "kana": "れいぞうそうこ",
-        "romaji": "reizō sōko",
-        "id": "gudang berpendingin",
-        "en": "refrigerated warehouse",
-        "ja": "低温で貨物を保管する倉庫",
-        "my": "အပူချိန်နိမ့်ဖြင့် ကုန်ပစ္စည်း သိုလှောင်သည့် ရုံ",
-        "th": "คลังสินค้าแบบควบคุมความเย็น"
-      },
-      {
-        "word": "危険品倉庫",
-        "kana": "きけんひんそうこ",
-        "romaji": "kikenhin sōko",
-        "id": "gudang barang berbahaya",
-        "en": "dangerous goods warehouse",
-        "ja": "危険性のある貨物を保管する専用倉庫",
-        "my": "အန္တရာယ်ရှိသော ကုန်ပစ္စည်းများအတွက် သီးသန့်သိုလှောင်ရုံ",
-        "th": "คลังสินค้าสำหรับวัตถุอันตราย"
-      },
-      {
         "word": "荷役",
         "kana": "にやく",
         "romaji": "niyaku",
@@ -303,36 +574,6 @@
         "ja": "荷物の積み卸しや運搬などの作業",
         "my": "ကုန်ပစ္စည်း တင်ချသယ်ယူသည့် လုပ်ငန်း",
         "th": "การยกขนและขนถ่ายสินค้า"
-      },
-      {
-        "word": "カゴ台車",
-        "kana": "かごだいしゃ",
-        "romaji": "kago daisha",
-        "id": "troli sangkar beroda",
-        "en": "roll cage trolley",
-        "ja": "荷物の周囲を囲う枠が付いた台車",
-        "my": "ကုန်ပစ္စည်း မကျစေရန် ဘောင်ပါ ဘီးတပ်လှည်း",
-        "th": "รถเข็นกรงสำหรับขนสินค้า"
-      },
-      {
-        "word": "垂直搬送機",
-        "kana": "すいちょくはんそうき",
-        "romaji": "suichoku hansōki",
-        "id": "alat pemindah barang vertikal",
-        "en": "vertical goods conveyor",
-        "ja": "荷物を上下方向に運ぶ設備",
-        "my": "ကုန်ပစ္စည်းကို အပေါ်အောက် သယ်ပို့သည့် စက်",
-        "th": "เครื่องลำเลียงสินค้าแนวดิ่ง"
-      },
-      {
-        "word": "積付け",
-        "kana": "つみつけ",
-        "romaji": "tsumitsuke",
-        "id": "penataan muatan",
-        "en": "load stowage",
-        "ja": "パレットや車両などに荷物を配置して積むこと",
-        "my": "အောက်ခံပြား သို့မဟုတ် ယာဉ်ပေါ်တွင် ကုန်များကို စီ၍ တင်ခြင်း",
-        "th": "การจัดวางบรรทุกสินค้า"
       },
       {
         "word": "ケアマーク",
@@ -385,26 +626,6 @@
         "th": "จำนวนชั้นสูงสุดที่วางซ้อนได้"
       },
       {
-        "word": "ロケーション管理",
-        "kana": "ろけーしょんかんり",
-        "romaji": "rokēshon kanri",
-        "id": "pengelolaan lokasi penyimpanan",
-        "en": "storage location management",
-        "ja": "倉庫内で各貨物を置く位置を把握・管理すること",
-        "my": "သိုလှောင်ရုံအတွင်း ကုန်တစ်ခုစီ၏ တည်နေရာကို သိရှိစီမံခြင်း",
-        "th": "การจัดการตำแหน่งจัดเก็บสินค้า"
-      },
-      {
-        "word": "棚番",
-        "kana": "たなばん",
-        "romaji": "tanaban",
-        "id": "nomor rak",
-        "en": "shelf location number",
-        "ja": "保管棚の位置を識別する番号",
-        "my": "သိုလှောင်စင် တည်နေရာကို ခွဲခြားသည့် နံပါတ်",
-        "th": "หมายเลขตำแหน่งชั้นวาง"
-      },
-      {
         "word": "開梱",
         "kana": "かいこん",
         "romaji": "kaikon",
@@ -425,26 +646,6 @@
         "th": "วัสดุกันกระแทก"
       },
       {
-        "word": "容積",
-        "kana": "ようせき",
-        "romaji": "yōseki",
-        "id": "volume ruang atau muatan",
-        "en": "volume or capacity",
-        "ja": "空間や容器などの大きさを示す量",
-        "my": "နေရာလွတ် သို့မဟုတ် ထည့်စရာ၏ ထုထည်ပမာဏ",
-        "th": "ปริมาตรหรือความจุ"
-      },
-      {
-        "word": "単位換算",
-        "kana": "たんいかんさん",
-        "romaji": "tan'i kansan",
-        "id": "konversi satuan",
-        "en": "unit conversion",
-        "ja": "長さや重さなどを別の単位で表すこと",
-        "my": "အလျားနှင့် အလေးချိန် စသည်ကို အခြားယူနစ်ဖြင့် ပြောင်းဖော်ပြခြင်း",
-        "th": "การแปลงหน่วยวัด"
-      },
-      {
         "word": "所要時間",
         "kana": "しょようじかん",
         "romaji": "shoyō jikan",
@@ -454,78 +655,6 @@
         "my": "အလုပ်တစ်ခု လုပ်ရန် လိုအပ်သည့် အချိန်",
         "th": "ระยะเวลาที่ต้องใช้"
       },
-      {
-        "word": "保護具",
-        "kana": "ほごぐ",
-        "romaji": "hogogu",
-        "id": "alat pelindung diri",
-        "en": "personal protective equipment",
-        "ja": "作業者の身体を危険から守る用具",
-        "my": "အလုပ်သမား၏ ခန္ဓာကိုယ်ကို အန္တရာယ်မှ ကာကွယ်ပေးသော ပစ္စည်း",
-        "th": "อุปกรณ์ป้องกันส่วนบุคคล"
-      },
-      {
-        "word": "始業前点検",
-        "kana": "しぎょうまえてんけん",
-        "romaji": "shigyō mae tenken",
-        "id": "pemeriksaan sebelum mulai kerja",
-        "en": "pre-shift inspection",
-        "ja": "作業を始める前に設備などの状態を確認すること",
-        "my": "အလုပ်မစတင်မီ စက်ပစ္စည်းအခြေအနေ စစ်ဆေးခြင်း",
-        "th": "การตรวจสอบก่อนเริ่มงาน"
-      },
-      {
-        "word": "立入禁止区域",
-        "kana": "たちいりきんしくいき",
-        "romaji": "tachiiri kinshi kuiki",
-        "id": "zona dilarang masuk",
-        "en": "no-entry zone",
-        "ja": "安全上などの理由で入ってはいけない区域",
-        "my": "ဘေးကင်းရေး စသည့်အကြောင်းကြောင့် မဝင်ရသည့် နေရာ",
-        "th": "เขตห้ามเข้า"
-      },
-      {
-        "word": "危険予知訓練",
-        "kana": "きけんよちくんれん",
-        "romaji": "kiken yochi kunren",
-        "id": "latihan mengenali bahaya kerja",
-        "en": "hazard prediction training",
-        "ja": "作業に潜む危険を事前に見つけるための訓練",
-        "my": "လုပ်ငန်းအတွင်း ဖုံးကွယ်နေသော အန္တရာယ်ကို ကြိုတင်သတိပြုရန် လေ့ကျင့်မှု",
-        "th": "การฝึกคาดการณ์อันตรายก่อนทำงาน"
-      },
-      {
-        "word": "避難経路",
-        "kana": "ひなんけいろ",
-        "romaji": "hinan keiro",
-        "id": "jalur evakuasi",
-        "en": "evacuation route",
-        "ja": "危険な場所から安全な場所へ移動する経路",
-        "my": "အန္တရာယ်ရှိရာမှ ဘေးကင်းရာသို့ ရွှေ့ပြောင်းလမ်းကြောင်း",
-        "th": "เส้นทางอพยพ"
-      },
-      {
-        "word": "体調管理",
-        "kana": "たいちょうかんり",
-        "romaji": "taichō kanri",
-        "id": "pemantauan kondisi kesehatan pekerja",
-        "en": "worker health management",
-        "ja": "自身の健康状態を把握して適切に管理すること",
-        "my": "မိမိကျန်းမာရေးအခြေအနေကို သိရှိထိန်းသိမ်းခြင်း",
-        "th": "การดูแลและตรวจสอบสภาพร่างกายของผู้ปฏิบัติงาน"
-      }
-    ],
-    "titles": {
-      "id": "Penyimpanan, penanganan, simbol kemasan dan keselamatan gudang",
-      "en": "Storage, handling, package symbols and warehouse safety",
-      "ja": "保管・荷役・ケアマーク・倉庫安全",
-      "my": "သိုလှောင်မှု၊ ကုန်ကိုင်တွယ်မှု၊ ထုပ်ပိုးအမှတ်အသားနှင့် သိုလှောင်ရုံဘေးကင်းရေး",
-      "th": "การจัดเก็บ ขนถ่าย สัญลักษณ์หีบห่อ และความปลอดภัยในคลัง"
-    }
-  },
-  {
-    "title": "Kosakata umum: dokumen, pengendalian stok dan pengiriman",
-    "cards": [
       {
         "word": "入荷予定",
         "kana": "にゅうかよてい",
@@ -607,26 +736,6 @@
         "th": "การคืนสินค้า"
       },
       {
-        "word": "在庫差異",
-        "kana": "ざいこさい",
-        "romaji": "zaiko sai",
-        "id": "Selisih antara stok tercatat dan stok aktual",
-        "en": "Inventory discrepancy",
-        "ja": "記録上の在庫と実際の在庫の違い",
-        "my": "မှတ်တမ်းရှိ သိုလှောင်ပစ္စည်းနှင့် အမှန်တကယ်ပမာဏ ကွာခြားမှု",
-        "th": "ความคลาดเคลื่อนระหว่างสต๊อกในระบบกับสต๊อกจริง"
-      },
-      {
-        "word": "過剰在庫",
-        "kana": "かじょうざいこ",
-        "romaji": "kajō zaiko",
-        "id": "Stok berlebih",
-        "en": "Excess inventory",
-        "ja": "必要量を超えて保管している在庫",
-        "my": "လိုအပ်သည့် ပမာဏထက် ကျော်လွန်သော သိုလှောင်ကုန်",
-        "th": "สินค้าคงคลังส่วนเกิน"
-      },
-      {
         "word": "補充",
         "kana": "ほじゅう",
         "romaji": "hojū",
@@ -657,26 +766,6 @@
         "th": "จำนวนสินค้าที่เกินจากที่กำหนด"
       },
       {
-        "word": "棚札",
-        "kana": "たなふだ",
-        "romaji": "tanafuda",
-        "id": "Label pada rak",
-        "en": "Shelf label",
-        "ja": "棚の品目や場所を示す札",
-        "my": "စင်ပေါ်ရှိ ပစ္စည်း သို့မဟုတ် နေရာ ဖော်ပြသည့် အမှတ်အသား",
-        "th": "ป้ายแสดงรายการสินค้าหรือตำแหน่งบนชั้น"
-      },
-      {
-        "word": "ハンディ端末",
-        "kana": "ハンディたんまつ",
-        "romaji": "handi tanmatsu",
-        "id": "Terminal genggam pemindaian barang",
-        "en": "Handheld terminal",
-        "ja": "手で持って情報の入力や読取りをする端末",
-        "my": "လက်ကိုင်၍ အချက်အလက် ထည့်သွင်း သို့မဟုတ် ဖတ်ရှုသည့် ကိရိယာ",
-        "th": "เครื่องอ่านและป้อนข้อมูลแบบพกพา"
-      },
-      {
         "word": "読み取り",
         "kana": "よみとり",
         "romaji": "yomitori",
@@ -685,16 +774,6 @@
         "ja": "バーコードなどの情報を読み取ること",
         "my": "ဘားကုဒ်စသည့် အချက်အလက်ကို ဖတ်ယူခြင်း",
         "th": "การอ่านข้อมูลบาร์โค้ด"
-      },
-      {
-        "word": "計量器",
-        "kana": "けいりょうき",
-        "romaji": "keiryōki",
-        "id": "Alat penimbang barang",
-        "en": "Weighing device",
-        "ja": "荷物などの重量を量る器具",
-        "my": "ကုန်ပစ္စည်း အလေးချိန်တိုင်းသည့် ကိရိယာ",
-        "th": "เครื่องชั่งน้ำหนักสินค้า"
       },
       {
         "word": "外装",
@@ -727,26 +806,6 @@
         "th": "สายรัดสำหรับมัดสิ่งของเข้าด้วยกัน"
       },
       {
-        "word": "荷捌き場",
-        "kana": "にさばきば",
-        "romaji": "nisabakiba",
-        "id": "Area penanganan dan pengaturan barang",
-        "en": "Cargo handling area",
-        "ja": "荷物の積卸しや仕分けなどを行う場所",
-        "my": "ကုန်ပစ္စည်း တင်ချခြင်းနှင့် ခွဲခြားခြင်း လုပ်ဆောင်ရာနေရာ",
-        "th": "พื้นที่ขนถ่ายและจัดแยกสินค้า"
-      },
-      {
-        "word": "搬入口",
-        "kana": "はんにゅうぐち",
-        "romaji": "hannyūguchi",
-        "id": "Pintu pemasukan barang",
-        "en": "Goods receiving entrance",
-        "ja": "貨物を施設内に入れるための出入口",
-        "my": "ကုန်ပစ္စည်းများ အဆောက်အအုံထဲ သွင်းရန် ဝင်ပေါက်",
-        "th": "ประตูรับสินค้าขาเข้า"
-      },
-      {
         "word": "荷受け",
         "kana": "にうけ",
         "romaji": "niuke",
@@ -755,48 +814,6 @@
         "ja": "輸送されて来た荷物を受け取ること",
         "my": "သယ်ယူရောက်လာသော ကုန်ပစ္စည်းကို လက်ခံခြင်း",
         "th": "การรับสินค้าที่ขนส่งมาถึง"
-      },
-      {
-        "word": "冷凍倉庫",
-        "kana": "れいとうそうこ",
-        "romaji": "reitō sōko",
-        "id": "Gudang pembeku",
-        "en": "Frozen storage warehouse",
-        "ja": "貨物を凍結した状態で保管する倉庫",
-        "my": "ကုန်ပစ္စည်းများကို အေးခဲထားသည့် သိုလှောင်ရုံ",
-        "th": "คลังสินค้าสำหรับเก็บของแช่แข็ง"
-      },
-      {
-        "word": "温度記録",
-        "kana": "おんどきろく",
-        "romaji": "ondo kiroku",
-        "id": "Catatan suhu penyimpanan",
-        "en": "Storage temperature record",
-        "ja": "保管場所などの温度を記録したもの",
-        "my": "သိုလှောင်ရာနေရာ၏ အပူချိန်ကို မှတ်တမ်းတင်ထားခြင်း",
-        "th": "บันทึกอุณหภูมิพื้นที่จัดเก็บ"
-      }
-    ],
-    "titles": {
-      "id": "Kosakata umum: dokumen, pengendalian stok dan pengiriman",
-      "en": "General vocabulary: documents, inventory control and shipping",
-      "ja": "一般用語：伝票・在庫管理・出荷",
-      "my": "ယေဘုယျဝေါဟာရ၊ စာရွက်စာတမ်း၊ သိုလှောင်ကုန်ထိန်းချုပ်မှုနှင့် ပို့ဆောင်ခြင်း",
-      "th": "คำศัพท์ทั่วไป: เอกสาร การควบคุมสินค้าคงคลัง และการจัดส่ง"
-    }
-  },
-  {
-    "title": "Pengiriman dan pengendalian gudang (kosakata kerja umum)",
-    "cards": [
-      {
-        "word": "荷主",
-        "kana": "にぬし",
-        "romaji": "ninushi",
-        "id": "pemilik atau pengirim barang",
-        "en": "cargo owner or shipper",
-        "ja": "貨物の所有者や輸送を依頼する者",
-        "my": "ကုန်စည်ပိုင်ရှင် သို့မဟုတ် ပို့ဆောင်ရေး အပ်နှံသူ",
-        "th": "เจ้าของหรือผู้ส่งสินค้า"
       },
       {
         "word": "配送先",
@@ -889,26 +906,6 @@
         "th": "โต๊ะตรวจสินค้า"
       },
       {
-        "word": "保管期限",
-        "kana": "ほかんきげん",
-        "romaji": "hokan kigen",
-        "id": "batas waktu penyimpanan",
-        "en": "storage time limit",
-        "ja": "保管が可能な期限",
-        "my": "သိုလှောင်ထားနိုင်သည့် နောက်ဆုံးရက်",
-        "th": "ระยะเวลาที่เก็บได้"
-      },
-      {
-        "word": "長期滞留品",
-        "kana": "ちょうきたいりゅうひん",
-        "romaji": "chōki tairyūhin",
-        "id": "stok yang lama tidak bergerak",
-        "en": "slow-moving stock",
-        "ja": "長期間倉庫に残っている品物",
-        "my": "သိုလှောင်ရုံထဲ ကြာမြင့်စွာ ကျန်နေသည့် ပစ္စည်း",
-        "th": "สินค้าค้างคลังนาน"
-      },
-      {
         "word": "引当",
         "kana": "ひきあて",
         "romaji": "hikiate",
@@ -937,16 +934,6 @@
         "ja": "作業の内容や指示を記載した書類",
         "my": "အလုပ်အကြောင်းအရာနှင့် ညွှန်ကြားချက် စာရွက်",
         "th": "ใบสั่งงาน"
-      },
-      {
-        "word": "通路幅",
-        "kana": "つうろはば",
-        "romaji": "tsūro haba",
-        "id": "lebar lorong",
-        "en": "aisle width",
-        "ja": "通路の幅",
-        "my": "လမ်းကြောင်း၏ အကျယ်",
-        "th": "ความกว้างทางเดิน"
       },
       {
         "word": "ラベルプリンター",
@@ -989,68 +976,6 @@
         "th": "สายรัดสินค้า"
       },
       {
-        "word": "荷重",
-        "kana": "かじゅう",
-        "romaji": "kajū",
-        "id": "beban",
-        "en": "load",
-        "ja": "物にかかる力や重さ",
-        "my": "ပစ္စည်းပေါ် သက်ရောက်သော အား သို့မဟုတ် အလေးချိန်",
-        "th": "น้ำหนักบรรทุกหรือแรงกระทำ"
-      },
-      {
-        "word": "重心",
-        "kana": "じゅうしん",
-        "romaji": "jūshin",
-        "id": "pusat gravitasi",
-        "en": "center of gravity",
-        "ja": "物体の重さの中心とみなせる点",
-        "my": "အရာဝတ္ထု အလေးချိန် ဗဟိုချက်",
-        "th": "จุดศูนย์ถ่วง"
-      },
-      {
-        "word": "荷物用エレベーター",
-        "kana": "にもつようえれべーたー",
-        "romaji": "nimotsuyō erebētā",
-        "id": "lift barang",
-        "en": "freight elevator",
-        "ja": "荷物を上下に運ぶ昇降機",
-        "my": "ကုန်ပစ္စည်း အထက်အောက် သယ်သည့် ဓာတ်လှေကား",
-        "th": "ลิฟต์ขนสินค้า"
-      },
-      {
-        "word": "車止め",
-        "kana": "くるまどめ",
-        "romaji": "kurumadome",
-        "id": "penahan kendaraan",
-        "en": "vehicle stop",
-        "ja": "車両の移動を防ぐ器具",
-        "my": "ယာဉ် မရွေ့အောင် တားသည့်ကိရိယာ",
-        "th": "อุปกรณ์กันรถเคลื่อน"
-      },
-      {
-        "word": "防火扉",
-        "kana": "ぼうかとびら",
-        "romaji": "bōka tobira",
-        "id": "pintu tahan api",
-        "en": "fire door",
-        "ja": "火災の拡大を抑えるための扉",
-        "my": "မီးပျံ့နှံ့မှု တားရန် တံခါး",
-        "th": "ประตูกันไฟ"
-      }
-    ],
-    "titles": {
-      "id": "Pengiriman dan pengendalian gudang (kosakata kerja umum)",
-      "en": "Dispatch and warehouse control (general occupational vocabulary)",
-      "ja": "出荷・倉庫管理（一般職場用語）",
-      "my": "ကုန်ပို့ခြင်းနှင့် သိုလှောင်ရုံစီမံမှု (အထွေထွေလုပ်ငန်းဝေါဟာရ)",
-      "th": "การจัดส่งและจัดการคลัง (คำศัพท์งานทั่วไป)"
-    }
-  },
-  {
-    "title": "Kosakata kerja umum: pemeriksaan barang, penempatan dan keselamatan gudang",
-    "cards": [
-      {
         "word": "入荷予約",
         "kana": "にゅうかよやく",
         "romaji": "nyuuka yoyaku",
@@ -1059,16 +984,6 @@
         "ja": "荷物の受入れ日時を事前に決めること",
         "my": "ကုန်ပစ္စည်းလက်ခံမည့်ရက်နှင့်အချိန် ကြိုတင်သတ်မှတ်ခြင်း",
         "th": "การจองวันเวลาเข้ารับสินค้า"
-      },
-      {
-        "word": "積載順序",
-        "kana": "せきさいじゅんじょ",
-        "romaji": "sekisai junjo",
-        "id": "Urutan pemuatan",
-        "en": "Loading sequence",
-        "ja": "荷物を車両などに積む順番",
-        "my": "ယာဉ်ပေါ် ကုန်ပစ္စည်းတင်ရမည့် အစဉ်",
-        "th": "ลำดับการบรรทุกสินค้า"
       },
       {
         "word": "品目",
@@ -1089,66 +1004,6 @@
         "ja": "荷物を包装した状態や外形",
         "my": "ကုန်ပစ္စည်းထုပ်ပိုးထားသည့် ပုံသဏ္ဌာန်",
         "th": "ลักษณะรูปแบบการบรรจุสินค้า"
-      },
-      {
-        "word": "外寸",
-        "kana": "がいすん",
-        "romaji": "gaisun",
-        "id": "Dimensi luar",
-        "en": "External dimensions",
-        "ja": "箱などの外側の寸法",
-        "my": "သေတ္တာစသည်၏ ပြင်ပအတိုင်းအတာ",
-        "th": "ขนาดภายนอก"
-      },
-      {
-        "word": "内寸",
-        "kana": "ないすん",
-        "romaji": "naisun",
-        "id": "Dimensi dalam",
-        "en": "Internal dimensions",
-        "ja": "箱などの内側の寸法",
-        "my": "သေတ္တာစသည်၏ အတွင်းအတိုင်းအတာ",
-        "th": "ขนาดภายใน"
-      },
-      {
-        "word": "総重量",
-        "kana": "そうじゅうりょう",
-        "romaji": "soujuuryou",
-        "id": "Berat kotor",
-        "en": "Gross weight",
-        "ja": "荷物と包装などを合わせた重量",
-        "my": "ကုန်နှင့် ထုပ်ပိုးပစ္စည်းပါ စုစုပေါင်းအလေးချိန်",
-        "th": "น้ำหนักรวมบรรจุภัณฑ์"
-      },
-      {
-        "word": "正味重量",
-        "kana": "しょうみじゅうりょう",
-        "romaji": "shoumi juuryou",
-        "id": "Berat bersih",
-        "en": "Net weight",
-        "ja": "包装などを除いた商品の重量",
-        "my": "ထုပ်ပိုးပစ္စည်းမပါ ကုန်၏အလေးချိန်",
-        "th": "น้ำหนักสุทธิ"
-      },
-      {
-        "word": "フリーロケーション",
-        "kana": "ふりーろけーしょん",
-        "romaji": "furii rokeeshon",
-        "id": "Penyimpanan lokasi dinamis",
-        "en": "Dynamic storage location",
-        "ja": "空いている保管場所に品物を割り当てる方式",
-        "my": "လွတ်နေသော သိုလှောင်နေရာသို့ ပစ္စည်းသတ်မှတ်ချထားသည့်စနစ်",
-        "th": "ระบบจัดเก็บตามตำแหน่งว่าง"
-      },
-      {
-        "word": "棚段",
-        "kana": "たなだん",
-        "romaji": "tanadan",
-        "id": "Tingkat rak",
-        "en": "Rack level",
-        "ja": "棚の高さ方向に分けた一段",
-        "my": "စင်အမြင့်အလိုက် ခွဲထားသည့်အထပ်",
-        "th": "ระดับชั้นวางสินค้า"
       },
       {
         "word": "積み残し",
@@ -1201,36 +1056,6 @@
         "th": "เส้นทางลำเลียงสินค้า"
       },
       {
-        "word": "保管温度",
-        "kana": "ほかんおんど",
-        "romaji": "hokan ondo",
-        "id": "Suhu penyimpanan",
-        "en": "Storage temperature",
-        "ja": "品物を保管する際に管理する温度",
-        "my": "ကုန်ပစ္စည်းသိုလှောင်ရာတွင် ထိန်းသိမ်းသည့် အပူချိန်",
-        "th": "อุณหภูมิการจัดเก็บ"
-      },
-      {
-        "word": "結露",
-        "kana": "けつろ",
-        "romaji": "ketsuro",
-        "id": "Kondensasi",
-        "en": "Condensation",
-        "ja": "空気中の水蒸気が冷えた表面で水滴になること",
-        "my": "လေထဲရှိ ရေငွေ့ အေးသောမျက်နှာပြင်ပေါ် ရေစက်ဖြစ်ခြင်း",
-        "th": "การควบแน่นเป็นหยดน้ำ"
-      },
-      {
-        "word": "防湿",
-        "kana": "ぼうしつ",
-        "romaji": "boushitsu",
-        "id": "Perlindungan dari kelembapan",
-        "en": "Moisture protection",
-        "ja": "湿気が品物などに及ぼす影響を防ぐこと",
-        "my": "စိုထိုင်းမှုကြောင့် ပစ္စည်းထိခိုက်မှု ကာကွယ်ခြင်း",
-        "th": "การป้องกันความชื้น"
-      },
-      {
         "word": "梱包破れ",
         "kana": "こんぽうやぶれ",
         "romaji": "konpou yabure",
@@ -1239,6 +1064,89 @@
         "ja": "荷物の包装に破れがある状態",
         "my": "ကုန်ထုပ်ပိုးပစ္စည်း စုတ်ပြဲနေခြင်း",
         "th": "บรรจุภัณฑ์ฉีกขาด"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 2 · Alur dan prosedur kerja",
+      "en": "Part 2 · Warehouse operations",
+      "ja": "第2編 · 作業マニュアル",
+      "my": "အပိုင်း ၂ · ကုန်လှောင်ရုံ လုပ်ငန်း",
+      "th": "ส่วนที่ 2 · คู่มือการทำงาน"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 3 · Keselamatan dan higiene",
+    "cards": [
+      {
+        "word": "荷崩れ",
+        "kana": "にくずれ",
+        "romaji": "nikuzure",
+        "id": "runtuhnya susunan barang",
+        "en": "load collapse",
+        "ja": "積んだ荷物がずれたり崩れたりすること",
+        "my": "စီထားသော ကုန်ပစ္စည်းများ ရွေ့လျား သို့မဟုတ် ပြိုကျခြင်း",
+        "th": "การเลื่อนหรือพังทลายของกองสินค้า"
+      },
+      {
+        "word": "作業通路",
+        "kana": "さぎょうつうろ",
+        "romaji": "sagyō tsūro",
+        "id": "jalur lalu lintas kerja gudang",
+        "en": "work aisle",
+        "ja": "作業員や運搬機器が通るための通路",
+        "my": "အလုပ်သမားနှင့် သယ်ဆောင်စက်များ သွားလာရာ လမ်းကြောင်း",
+        "th": "ทางเดินปฏิบัติงานในคลัง"
+      },
+      {
+        "word": "保護具",
+        "kana": "ほごぐ",
+        "romaji": "hogogu",
+        "id": "alat pelindung diri",
+        "en": "personal protective equipment",
+        "ja": "作業者の身体を危険から守る用具",
+        "my": "အလုပ်သမား၏ ခန္ဓာကိုယ်ကို အန္တရာယ်မှ ကာကွယ်ပေးသော ပစ္စည်း",
+        "th": "อุปกรณ์ป้องกันส่วนบุคคล"
+      },
+      {
+        "word": "立入禁止区域",
+        "kana": "たちいりきんしくいき",
+        "romaji": "tachiiri kinshi kuiki",
+        "id": "zona dilarang masuk",
+        "en": "no-entry zone",
+        "ja": "安全上などの理由で入ってはいけない区域",
+        "my": "ဘေးကင်းရေး စသည့်အကြောင်းကြောင့် မဝင်ရသည့် နေရာ",
+        "th": "เขตห้ามเข้า"
+      },
+      {
+        "word": "危険予知訓練",
+        "kana": "きけんよちくんれん",
+        "romaji": "kiken yochi kunren",
+        "id": "latihan mengenali bahaya kerja",
+        "en": "hazard prediction training",
+        "ja": "作業に潜む危険を事前に見つけるための訓練",
+        "my": "လုပ်ငန်းအတွင်း ဖုံးကွယ်နေသော အန္တရာယ်ကို ကြိုတင်သတိပြုရန် လေ့ကျင့်မှု",
+        "th": "การฝึกคาดการณ์อันตรายก่อนทำงาน"
+      },
+      {
+        "word": "避難経路",
+        "kana": "ひなんけいろ",
+        "romaji": "hinan keiro",
+        "id": "jalur evakuasi",
+        "en": "evacuation route",
+        "ja": "危険な場所から安全な場所へ移動する経路",
+        "my": "အန္တရာယ်ရှိရာမှ ဘေးကင်းရာသို့ ရွှေ့ပြောင်းလမ်းကြောင်း",
+        "th": "เส้นทางอพยพ"
+      },
+      {
+        "word": "体調管理",
+        "kana": "たいちょうかんり",
+        "romaji": "taichō kanri",
+        "id": "pemantauan kondisi kesehatan pekerja",
+        "en": "worker health management",
+        "ja": "自身の健康状態を把握して適切に管理すること",
+        "my": "မိမိကျန်းမာရေးအခြေအနေကို သိရှိထိန်းသိမ်းခြင်း",
+        "th": "การดูแลและตรวจสอบสภาพร่างกายของผู้ปฏิบัติงาน"
       },
       {
         "word": "荷物の転倒",
@@ -1249,26 +1157,6 @@
         "ja": "置いた荷物が倒れること",
         "my": "ထားရှိသောကုန်ပစ္စည်း လဲကျခြင်း",
         "th": "สินค้าล้มคว่ำ"
-      },
-      {
-        "word": "段積み",
-        "kana": "だんづみ",
-        "romaji": "danzumi",
-        "id": "Penumpukan berlapis",
-        "en": "Layer stacking",
-        "ja": "品物を上下に重ねて積むこと",
-        "my": "ကုန်ပစ္စည်းများ အထပ်လိုက် စီပုံခြင်း",
-        "th": "การวางซ้อนเป็นชั้น"
-      },
-      {
-        "word": "許容荷重",
-        "kana": "きょようかじゅう",
-        "romaji": "kyoyou kajuu",
-        "id": "Beban maksimum yang diizinkan",
-        "en": "Allowable load",
-        "ja": "設備などにかけてもよい荷重の範囲",
-        "my": "စက်ပစ္စည်းပေါ် ခွင့်ပြုထားသော ဝန်ပမာဏ",
-        "th": "น้ำหนักบรรทุกที่อนุญาต"
       },
       {
         "word": "作業区域表示",
@@ -1302,11 +1190,115 @@
       }
     ],
     "titles": {
-      "id": "Kosakata kerja umum: pemeriksaan barang, penempatan dan keselamatan gudang",
-      "en": "General workplace vocabulary: quantity control, storage and warehouse safety",
-      "ja": "一般職場用語：荷物確認・保管・倉庫安全",
-      "my": "အထွေထွေလုပ်ငန်းဝေါဟာရ — ကုန်ပစ္စည်းစစ်ဆေးခြင်း၊ သိုလှောင်ခြင်းနှင့် ဂိုဒေါင်ဘေးကင်းရေး",
-      "th": "คำศัพท์งานทั่วไป: ตรวจสินค้า การจัดเก็บ และความปลอดภัยคลังสินค้า"
-    }
+      "id": "Bagian 3 · Keselamatan dan higiene",
+      "en": "Part 3 · Safety and hygiene",
+      "ja": "第3編 · 物流倉庫の安全衛生",
+      "my": "အပိုင်း ၃ · ဘေးကင်းရေးနှင့် သန့်ရှင်းရေး",
+      "th": "ส่วนที่ 3 · ความปลอดภัยและสุขอนามัย"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 4 · Standar kerja forklift",
+    "cards": [
+      {
+        "word": "フォークリフト",
+        "kana": "ふぉーくりふと",
+        "romaji": "fōkurifuto",
+        "id": "forklift",
+        "en": "forklift",
+        "ja": "つめで荷物を持ち上げて運ぶ車両",
+        "my": "ခွသွားဖြင့် ကုန်ပစ္စည်း မြှောက်သယ်သည့် ယာဉ်",
+        "th": "รถยกสินค้า"
+      },
+      {
+        "word": "積付け",
+        "kana": "つみつけ",
+        "romaji": "tsumitsuke",
+        "id": "penataan muatan",
+        "en": "load stowage",
+        "ja": "パレットや車両などに荷物を配置して積むこと",
+        "my": "အောက်ခံပြား သို့မဟုတ် ယာဉ်ပေါ်တွင် ကုန်များကို စီ၍ တင်ခြင်း",
+        "th": "การจัดวางบรรทุกสินค้า"
+      },
+      {
+        "word": "始業前点検",
+        "kana": "しぎょうまえてんけん",
+        "romaji": "shigyō mae tenken",
+        "id": "pemeriksaan sebelum mulai kerja",
+        "en": "pre-shift inspection",
+        "ja": "作業を始める前に設備などの状態を確認すること",
+        "my": "အလုပ်မစတင်မီ စက်ပစ္စည်းအခြေအနေ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบก่อนเริ่มงาน"
+      },
+      {
+        "word": "荷重",
+        "kana": "かじゅう",
+        "romaji": "kajū",
+        "id": "beban",
+        "en": "load",
+        "ja": "物にかかる力や重さ",
+        "my": "ပစ္စည်းပေါ် သက်ရောက်သော အား သို့မဟုတ် အလေးချိန်",
+        "th": "น้ำหนักบรรทุกหรือแรงกระทำ"
+      },
+      {
+        "word": "重心",
+        "kana": "じゅうしん",
+        "romaji": "jūshin",
+        "id": "pusat gravitasi",
+        "en": "center of gravity",
+        "ja": "物体の重さの中心とみなせる点",
+        "my": "အရာဝတ္ထု အလေးချိန် ဗဟိုချက်",
+        "th": "จุดศูนย์ถ่วง"
+      },
+      {
+        "word": "車止め",
+        "kana": "くるまどめ",
+        "romaji": "kurumadome",
+        "id": "penahan kendaraan",
+        "en": "vehicle stop",
+        "ja": "車両の移動を防ぐ器具",
+        "my": "ယာဉ် မရွေ့အောင် တားသည့်ကိရိယာ",
+        "th": "อุปกรณ์กันรถเคลื่อน"
+      },
+      {
+        "word": "積載順序",
+        "kana": "せきさいじゅんじょ",
+        "romaji": "sekisai junjo",
+        "id": "Urutan pemuatan",
+        "en": "Loading sequence",
+        "ja": "荷物を車両などに積む順番",
+        "my": "ယာဉ်ပေါ် ကုန်ပစ္စည်းတင်ရမည့် အစဉ်",
+        "th": "ลำดับการบรรทุกสินค้า"
+      },
+      {
+        "word": "段積み",
+        "kana": "だんづみ",
+        "romaji": "danzumi",
+        "id": "Penumpukan berlapis",
+        "en": "Layer stacking",
+        "ja": "品物を上下に重ねて積むこと",
+        "my": "ကုန်ပစ္စည်းများ အထပ်လိုက် စီပုံခြင်း",
+        "th": "การวางซ้อนเป็นชั้น"
+      },
+      {
+        "word": "許容荷重",
+        "kana": "きょようかじゅう",
+        "romaji": "kyoyou kajuu",
+        "id": "Beban maksimum yang diizinkan",
+        "en": "Allowable load",
+        "ja": "設備などにかけてもよい荷重の範囲",
+        "my": "စက်ပစ္စည်းပေါ် ခွင့်ပြုထားသော ဝန်ပမာဏ",
+        "th": "น้ำหนักบรรทุกที่อนุญาต"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 4 · Standar kerja forklift",
+      "en": "Part 4 · Forklift work standards",
+      "ja": "第4編 · フォークリフト作業基準",
+      "my": "အပိုင်း ၄ · ဖော့ကလစ် လုပ်ငန်းစံ",
+      "th": "ส่วนที่ 4 · มาตรฐานงานรถยก"
+    },
+    "explicitChapterLabel": true
   }
 ]

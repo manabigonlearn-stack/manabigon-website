@@ -1,27 +1,7 @@
 [
   {
-    "title": "Pengelasan, pelapisan dan manajemen perakitan kapal",
+    "title": "Area lama · Pengelasan",
     "cards": [
-      {
-        "word": "ブロック建造",
-        "kana": "ぶろっくけんぞう",
-        "romaji": "burokku kenzō",
-        "id": "konstruksi kapal metode blok",
-        "en": "ship block construction",
-        "ja": "船体を複数のブロックに分けて建造する工法",
-        "my": "သင်္ဘောကိုယ်ထည်ကို အပိုင်းတုံးများ ခွဲ၍ တည်ဆောက်သည့် နည်း",
-        "th": "การต่อเรือแบบบล็อก"
-      },
-      {
-        "word": "組立図",
-        "kana": "くみたてず",
-        "romaji": "kumitatezu",
-        "id": "gambar perakitan",
-        "en": "assembly drawing",
-        "ja": "部材の配置や組立て関係を示す図面",
-        "my": "အစိတ်အပိုင်းနေရာချထားမှုနှင့် တပ်ဆင်ဆက်နွယ်မှု ပုံ",
-        "th": "แบบประกอบชิ้นส่วน"
-      },
       {
         "word": "溶接施工要領",
         "kana": "ようせつせこうようりょう",
@@ -123,148 +103,6 @@
         "th": "การตรวจสอบโดยไม่ทำลาย"
       },
       {
-        "word": "ひずみ取り",
-        "kana": "ひずみとり",
-        "romaji": "hizumitori",
-        "id": "pelurusan deformasi",
-        "en": "distortion correction",
-        "ja": "加工などで生じた変形を直すこと",
-        "my": "ပြုပြင်မှုကြောင့် ဖြစ်သော ပုံပျက်မှုကို ပြင်ခြင်း",
-        "th": "การแก้ไขการบิดเบี้ยวของชิ้นงาน"
-      },
-      {
-        "word": "仮組立て",
-        "kana": "かりくみたて",
-        "romaji": "kari kumitate",
-        "id": "perakitan sementara untuk verifikasi",
-        "en": "trial assembly",
-        "ja": "最終接合前などに部材を仮に組み合わせること",
-        "my": "နောက်ဆုံးဆက်သွယ်မှုမတိုင်မီ အစိတ်အပိုင်းများ ယာယီတပ်ဆင်ခြင်း",
-        "th": "การประกอบชั่วคราวก่อนประกอบจริง"
-      },
-      {
-        "word": "芯出し",
-        "kana": "しんだし",
-        "romaji": "shindashi",
-        "id": "penyelarasan sumbu",
-        "en": "alignment",
-        "ja": "部品や軸などの中心位置を合わせること",
-        "my": "အစိတ်အပိုင်း သို့မဟုတ် ဝင်ရိုးဗဟိုနေရာ ညှိခြင်း",
-        "th": "การปรับแนวศูนย์กลาง"
-      },
-      {
-        "word": "素地調整",
-        "kana": "そじちょうせい",
-        "romaji": "soji chōsei",
-        "id": "persiapan permukaan sebelum pelapisan",
-        "en": "surface preparation",
-        "ja": "塗装前に表面のさびや汚れなどを除去し整えること",
-        "my": "ဆေးမသုတ်မီ သံချေးနှင့် အညစ်အကြေး ဖယ်ရှားပြင်ဆင်ခြင်း",
-        "th": "การเตรียมพื้นผิวก่อนทาสี"
-      },
-      {
-        "word": "ブラスト処理",
-        "kana": "ぶらすとしょり",
-        "romaji": "burasuto shori",
-        "id": "pembersihan dengan abrasif sembur",
-        "en": "abrasive blast cleaning",
-        "ja": "研掃材を吹き付けて表面を清浄にする処理",
-        "my": "ပွတ်စားပစ္စည်းများ ပက်ဖျန်း၍ မျက်နှာပြင် သန့်စင်ခြင်း",
-        "th": "การพ่นวัสดุขัดเพื่อเตรียมผิว"
-      },
-      {
-        "word": "塗膜厚さ",
-        "kana": "とまくあつさ",
-        "romaji": "tomaku atsusa",
-        "id": "ketebalan lapisan cat",
-        "en": "paint film thickness",
-        "ja": "塗料によって形成された膜の厚さ",
-        "my": "ဆေးသုတ်မှုကြောင့် ဖွဲ့စည်းသော အလွှာအထူ",
-        "th": "ความหนาฟิล์มสี"
-      },
-      {
-        "word": "塗装間隔",
-        "kana": "とそうかんかく",
-        "romaji": "tosō kankaku",
-        "id": "interval antarlapisan cat",
-        "en": "coating application interval",
-        "ja": "前の塗装から次の塗装までの時間",
-        "my": "ပထမဆေးအလွှာမှ နောက်ဆေးသုတ်ချိန်အထိ ကြားကာလ",
-        "th": "ระยะเวลาระหว่างการทาสีแต่ละชั้น"
-      },
-      {
-        "word": "付着力",
-        "kana": "ふちゃくりょく",
-        "romaji": "fuchakuryoku",
-        "id": "kekuatan adhesi lapisan",
-        "en": "adhesion strength",
-        "ja": "塗膜などが下地に付着する強さ",
-        "my": "ဆေးအလွှာသည် အောက်ခံမျက်နှာပြင်ပေါ် ကပ်နေသည့် အား",
-        "th": "แรงยึดเกาะของชั้นเคลือบ"
-      },
-      {
-        "word": "露点",
-        "kana": "ろてん",
-        "romaji": "roten",
-        "id": "titik embun",
-        "en": "dew point",
-        "ja": "空気中の水蒸気が凝結し始める温度",
-        "my": "လေထုရေငွေ့ စတင်ငွေ့ရည်ဖွဲ့သည့် အပူချိန်",
-        "th": "จุดน้ำค้าง"
-      },
-      {
-        "word": "閉所作業",
-        "kana": "へいしょさぎょう",
-        "romaji": "heisho sagyō",
-        "id": "pekerjaan ruang terbatas",
-        "en": "confined-space work",
-        "ja": "出入りや換気が制限される場所での作業",
-        "my": "ဝင်ထွက်မှုနှင့် လေဝင်လေထွက် ကန့်သတ်ထားသော နေရာတွင် အလုပ်လုပ်ခြင်း",
-        "th": "งานในพื้นที่อับอากาศหรือพื้นที่จำกัด"
-      },
-      {
-        "word": "酸素欠乏",
-        "kana": "さんそけつぼう",
-        "romaji": "sanso ketsubō",
-        "id": "kekurangan oksigen",
-        "en": "oxygen deficiency",
-        "ja": "空気中の酸素が不足した状態",
-        "my": "လေထုတွင် အောက်ဆီဂျင် မလုံလောက်သော အခြေအနေ",
-        "th": "ภาวะออกซิเจนไม่เพียงพอ"
-      },
-      {
-        "word": "工程管理",
-        "kana": "こうていかんり",
-        "romaji": "kōtei kanri",
-        "id": "pengelolaan tahapan produksi kapal",
-        "en": "shipbuilding process management",
-        "ja": "建造作業の順序や進行を管理すること",
-        "my": "သင်္ဘောတည်ဆောက်မှု အဆင့်အစီအစဉ်နှင့် တိုးတက်မှု စီမံခြင်း",
-        "th": "การควบคุมขั้นตอนและความคืบหน้าการต่อเรือ"
-      },
-      {
-        "word": "検査記録",
-        "kana": "けんさきろく",
-        "romaji": "kensa kiroku",
-        "id": "rekaman hasil inspeksi",
-        "en": "inspection records",
-        "ja": "検査項目や測定結果などを記録したもの",
-        "my": "စစ်ဆေးမှုအချက်များနှင့် တိုင်းတာရလဒ် မှတ်တမ်း",
-        "th": "บันทึกรายการตรวจสอบและผลการวัด"
-      }
-    ],
-    "titles": {
-      "id": "Pengelasan, pelapisan dan manajemen perakitan kapal",
-      "en": "Welding, coating and ship assembly management",
-      "ja": "溶接・塗装・船体組立ての管理",
-      "my": "ဂဟေဆက်ခြင်း၊ ဆေးသုတ်ခြင်းနှင့် သင်္ဘောကိုယ်ထည်တပ်ဆင် စီမံမှု",
-      "th": "งานเชื่อม เคลือบผิว และควบคุมการประกอบตัวเรือ"
-    }
-  },
-  {
-    "title": "Pengelasan, konstruksi baja dan pengecatan kapal (bidang kerja berbeda)",
-    "cards": [
-      {
         "word": "母材",
         "kana": "ぼざい",
         "romaji": "bozai",
@@ -333,510 +171,6 @@
         "ja": "製品や接合部などの外観を確認する検査",
         "my": "ထုတ်ကုန်နှင့် အဆစ်များ၏ အပြင်ပန်းအခြေအနေ စစ်ဆေးခြင်း",
         "th": "การตรวจสอบลักษณะภายนอก"
-      },
-      {
-        "word": "鋼材",
-        "kana": "こうざい",
-        "romaji": "kōzai",
-        "id": "material baja",
-        "en": "steel material",
-        "ja": "鋼でできた板や形材などの材料",
-        "my": "သံမဏိဖြင့် ပြုလုပ်ထားသော ပြားနှင့် ပုံသဏ္ဌာန်ပစ္စည်းများ",
-        "th": "วัสดุเหล็กกล้า"
-      },
-      {
-        "word": "形鋼",
-        "kana": "かたこう",
-        "romaji": "katakō",
-        "id": "profil baja struktural",
-        "en": "structural steel section",
-        "ja": "決まった断面形状に成形された鋼材",
-        "my": "သတ်မှတ်ဖြတ်ပိုင်းပုံစံဖြင့် ဖွဲ့ထားသော သံမဏိပစ္စည်း",
-        "th": "เหล็กกล้ารูปพรรณ"
-      },
-      {
-        "word": "板厚",
-        "kana": "いたあつ",
-        "romaji": "itaatsu",
-        "id": "ketebalan pelat",
-        "en": "plate thickness",
-        "ja": "鋼板などの厚さ",
-        "my": "သံမဏိပြား၏ အထူ",
-        "th": "ความหนาของแผ่นโลหะ"
-      },
-      {
-        "word": "罫書き線",
-        "kana": "けがきせん",
-        "romaji": "kegakisen",
-        "id": "garis penandaan material",
-        "en": "layout marking line",
-        "ja": "切断や加工の位置を示すため材料に付けた線",
-        "my": "ဖြတ်တောက်မှုနေရာ ဖော်ပြရန် ပစ္စည်းပေါ် မှတ်ထားသည့် မျဉ်း",
-        "th": "เส้นขีดกำหนดตำแหน่งบนชิ้นงาน"
-      },
-      {
-        "word": "補強材",
-        "kana": "ほきょうざい",
-        "romaji": "hokyōzai",
-        "id": "komponen penguat struktur",
-        "en": "reinforcement member",
-        "ja": "構造物の強度や剛性を補う部材",
-        "my": "တည်ဆောက်ပုံ၏ ခိုင်ခံ့မှုကို ထောက်ပံ့သည့် အစိတ်အပိုင်း",
-        "th": "ชิ้นส่วนเสริมความแข็งแรง"
-      },
-      {
-        "word": "平面度",
-        "kana": "へいめんど",
-        "romaji": "heimendo",
-        "id": "kerataan bidang",
-        "en": "flatness",
-        "ja": "実際の面が平らな理想面にどれだけ近いかを表す量",
-        "my": "လက်တွေ့မျက်နှာပြင်သည် ညီညာသော စံမျက်နှာပြင်နှင့် မည်မျှနီးစပ်မှုကို ဖော်ပြသည့် ပမာဏ",
-        "th": "ค่าความราบของพื้นผิว"
-      },
-      {
-        "word": "寸法許容差",
-        "kana": "すんぽうきょようさ",
-        "romaji": "sunpō kyoyōsa",
-        "id": "deviasi dimensi yang diizinkan",
-        "en": "permissible dimensional deviation",
-        "ja": "基準寸法に対して許容される寸法の差",
-        "my": "သတ်မှတ်အတိုင်းအတာနှင့် နှိုင်းယှဉ် ခွင့်ပြုသော ကွာခြားမှု",
-        "th": "ค่าความเบี่ยงเบนของขนาดที่อนุญาต"
-      },
-      {
-        "word": "下塗り",
-        "kana": "したぬり",
-        "romaji": "shitanuri",
-        "id": "lapisan cat dasar",
-        "en": "priming coat",
-        "ja": "仕上げ塗装に先立って行う塗装",
-        "my": "အပြီးသတ်ဆေးမသုတ်မီ အခြေခံဆေးသုတ်ခြင်း",
-        "th": "การทาสีรองพื้น"
-      },
-      {
-        "word": "上塗り",
-        "kana": "うわぬり",
-        "romaji": "uwanuri",
-        "id": "lapisan cat akhir",
-        "en": "topcoat",
-        "ja": "仕上げのため表面に行う塗装",
-        "my": "အပြီးသတ်ရန် မျက်နှာပြင်ပေါ် ဆေးသုတ်ခြင်း",
-        "th": "การทาสีทับหน้าชั้นสุดท้าย"
-      },
-      {
-        "word": "乾燥時間",
-        "kana": "かんそうじかん",
-        "romaji": "kansō jikan",
-        "id": "waktu pengeringan lapisan cat",
-        "en": "coating drying time",
-        "ja": "塗膜が所定の乾燥状態になるまでの時間",
-        "my": "ဆေးအလွှာ သတ်မှတ်ခြောက်သွေ့မှုရောက်ရန် ကြာချိန်",
-        "th": "เวลาที่ชั้นสีแห้งตามเงื่อนไข"
-      },
-      {
-        "word": "たれ",
-        "kana": "たれ",
-        "romaji": "tare",
-        "id": "cacat cat melorot",
-        "en": "paint sagging",
-        "ja": "塗料が重力で流れ落ちて生じる塗膜の不良",
-        "my": "ဆေးရည်သည် ဆွဲငင်အားကြောင့် စီးကျ၍ ဖြစ်သော ဆေးအလွှာချို့ယွင်းချက်",
-        "th": "ตำหนิสีไหลย้อย"
-      },
-      {
-        "word": "ピンホール",
-        "kana": "ぴんほーる",
-        "romaji": "pinhōru",
-        "id": "lubang jarum pada lapisan cat",
-        "en": "coating pinhole",
-        "ja": "塗膜にできる針穴のような小さな欠陥",
-        "my": "ဆေးအလွှာ၌ အပ်ပေါက်ကဲ့သို့ ဖြစ်သော ချို့ယွင်းမှုငယ်",
-        "th": "รูเข็มขนาดเล็กในชั้นสี"
-      },
-      {
-        "word": "塗料管理",
-        "kana": "とりょうかんり",
-        "romaji": "toryō kanri",
-        "id": "pengelolaan bahan cat",
-        "en": "paint material control",
-        "ja": "塗料の種類や保管状態などを管理すること",
-        "my": "ဆေးအမျိုးအစားနှင့် သိုလှောင်အခြေအနေ စီမံခြင်း",
-        "th": "การจัดการชนิดและสภาพการเก็บสี"
-      },
-      {
-        "word": "作業許可",
-        "kana": "さぎょうきょか",
-        "romaji": "sagyō kyoka",
-        "id": "izin pelaksanaan pekerjaan",
-        "en": "work permit",
-        "ja": "必要な確認を経て作業を行うことが認められること",
-        "my": "လိုအပ်သော စစ်ဆေးမှုများပြီးနောက် အလုပ်လုပ်ရန် ခွင့်ပြုခြင်း",
-        "th": "การอนุญาตให้ปฏิบัติงานหลังตรวจสอบเงื่อนไข"
-      },
-      {
-        "word": "火気監視",
-        "kana": "かきかんし",
-        "romaji": "kaki kanshi",
-        "id": "pengawasan bahaya api",
-        "en": "fire watch",
-        "ja": "火気作業などで火災の危険がないか監視すること",
-        "my": "မီးသုံးအလုပ်တွင် မီးလောင်နိုင်သည့် အန္တရာယ် စောင့်ကြည့်ခြင်း",
-        "th": "การเฝ้าระวังอัคคีภัยระหว่างงานที่มีประกายไฟ"
-      },
-      {
-        "word": "換気設備",
-        "kana": "かんきせつび",
-        "romaji": "kanki setsubi",
-        "id": "peralatan ventilasi",
-        "en": "ventilation equipment",
-        "ja": "作業場所の空気を入れ替えるための設備",
-        "my": "လုပ်ငန်းခွင်လေ လဲလှယ်ရန် အသုံးပြုသော စက်ပစ္စည်း",
-        "th": "อุปกรณ์ระบายอากาศ"
-      },
-      {
-        "word": "不適合品",
-        "kana": "ふてきごうひん",
-        "romaji": "futekigōhin",
-        "id": "produk yang tidak sesuai persyaratan",
-        "en": "nonconforming item",
-        "ja": "規格や要求条件を満たしていない製品など",
-        "my": "သတ်မှတ်စံနှင့် လိုအပ်ချက်များ မပြည့်မီသော ထုတ်ကုန်",
-        "th": "ชิ้นงานไม่เป็นไปตามข้อกำหนด"
-      },
-      {
-        "word": "作業指導",
-        "kana": "さぎょうしどう",
-        "romaji": "sagyō shidō",
-        "id": "pembimbingan pelaksanaan kerja",
-        "en": "work instruction and coaching",
-        "ja": "作業者に適切な仕事の方法や注意事項を教えること",
-        "my": "အလုပ်သမားအား သင့်တော်သော အလုပ်နည်းနှင့် သတိပြုချက် သင်ကြားခြင်း",
-        "th": "การสอนและแนะนำวิธีทำงานแก่ผู้ปฏิบัติงาน"
-      }
-    ],
-    "titles": {
-      "id": "Pengelasan, konstruksi baja dan pengecatan kapal (bidang kerja berbeda)",
-      "en": "Ship welding, steel fabrication and painting (distinct work categories)",
-      "ja": "船舶の溶接・鉄工・塗装（別職種）と共通管理",
-      "my": "သင်္ဘောဂဟေဆက်၊ သံထည်ပြုလုပ်မှု၊ ဆေးသုတ်ခြင်း (သီးခြားအလုပ်အမျိုးအစား)",
-      "th": "งานเชื่อม งานเหล็ก และงานพ่นสีเรือ (ประเภทงานแยกกัน)"
-    }
-  },
-  {
-    "title": "Struktur, permesinan, kelistrikan dan koordinasi kerja kapal",
-    "cards": [
-      {
-        "word": "船体構造",
-        "kana": "せんたいこうぞう",
-        "romaji": "sentai kōzō",
-        "id": "Struktur badan kapal",
-        "en": "Hull structure",
-        "ja": "船体を構成する骨組みや外板などの構造",
-        "my": "သင်္ဘောကိုယ်ထည်ဖြစ်စေသော အရိုးစုနှင့် အပြင်ပြား ဖွဲ့စည်းပုံ",
-        "th": "โครงสร้างตัวเรือรวมโครงและแผ่นเปลือกเรือ"
-      },
-      {
-        "word": "艤装",
-        "kana": "ぎそう",
-        "romaji": "gisō",
-        "id": "Pemasangan perlengkapan kapal",
-        "en": "Ship outfitting",
-        "ja": "船に機器や設備などを取り付けること",
-        "my": "သင်္ဘောတွင် စက်နှင့် အဆောက်အကူပစ္စည်းများ တပ်ဆင်ခြင်း",
-        "th": "การติดตั้งเครื่องจักรและอุปกรณ์ภายในเรือ"
-      },
-      {
-        "word": "艤装品",
-        "kana": "ぎそうひん",
-        "romaji": "gisōhin",
-        "id": "Komponen perlengkapan kapal",
-        "en": "Ship outfitting components",
-        "ja": "船に取り付ける機器や設備などの部品",
-        "my": "သင်္ဘောတွင် တပ်ဆင်မည့် စက်နှင့် ကိရိယာအစိတ်အပိုင်းများ",
-        "th": "ชิ้นส่วนเครื่องจักรและอุปกรณ์สำหรับติดตั้งบนเรือ"
-      },
-      {
-        "word": "船台",
-        "kana": "せんだい",
-        "romaji": "sendai",
-        "id": "Landasan penyangga kapal selama pembuatan",
-        "en": "Shipbuilding berth or slipway",
-        "ja": "船の建造や進水などに使う台や施設",
-        "my": "သင်္ဘောတည်ဆောက်ခြင်းနှင့် ရေပေါ်ချခြင်းတွင် အသုံးပြုသော အောက်ခံစင် သို့မဟုတ် အဆောက်အအုံ",
-        "th": "แท่นหรือสถานที่รองรับเรือระหว่างต่อเรือ"
-      },
-      {
-        "word": "船舶機関",
-        "kana": "せんぱくきかん",
-        "romaji": "senpaku kikan",
-        "id": "Mesin atau permesinan kapal",
-        "en": "Marine machinery",
-        "ja": "船舶の推進や運航を支える機関",
-        "my": "သင်္ဘော မောင်းနှင်မှုနှင့် ပြေးဆွဲမှုကို ထောက်ပံ့သော စက်",
-        "th": "เครื่องจักรกลเรือที่รองรับการขับเคลื่อนและเดินเรือ"
-      },
-      {
-        "word": "機関室",
-        "kana": "きかんしつ",
-        "romaji": "kikanshitsu",
-        "id": "Ruang mesin kapal",
-        "en": "Engine room",
-        "ja": "船内で主機などを設置する区画",
-        "my": "သင်္ဘောတွင်း အဓိကအင်ဂျင် စသည် တပ်ဆင်ထားသော အခန်း",
-        "th": "ห้องติดตั้งเครื่องจักรหลักของเรือ"
-      },
-      {
-        "word": "原動機",
-        "kana": "げんどうき",
-        "romaji": "gendōki",
-        "id": "Mesin penggerak sumber tenaga mekanis",
-        "en": "Prime mover",
-        "ja": "機械を動かすための動力を生み出す装置",
-        "my": "စက်များကို လည်ပတ်စေရန် မောင်းနှင်အား ထုတ်ပေးသော စက်",
-        "th": "เครื่องต้นกำลังที่ผลิตกำลังกล"
-      },
-      {
-        "word": "推進軸",
-        "kana": "すいしんじく",
-        "romaji": "suishinjiku",
-        "id": "Poros penggerak propulsi kapal",
-        "en": "Propulsion shaft",
-        "ja": "原動機の力を推進器に伝える軸",
-        "my": "အင်ဂျင်အားကို သင်္ဘောမောင်းနှင်ပန်ကာထံ လွှဲပြောင်းသော ရှပ်တံ",
-        "th": "เพลาส่งกำลังไปยังอุปกรณ์ขับเคลื่อนเรือ"
-      },
-      {
-        "word": "軸受",
-        "kana": "じくうけ",
-        "romaji": "jikuuke",
-        "id": "Bantalan poros",
-        "en": "Bearing",
-        "ja": "回転する軸などを支える部品",
-        "my": "လည်ပတ်နေသော ရှပ်တံကို ထောက်ပံ့သည့် အစိတ်အပိုင်း",
-        "th": "แบริ่งสำหรับรองรับเพลา"
-      },
-      {
-        "word": "熱交換器",
-        "kana": "ねつこうかんき",
-        "romaji": "netsu kōkanki",
-        "id": "Penukar panas",
-        "en": "Heat exchanger",
-        "ja": "流体などの間で熱を移す機器",
-        "my": "အရည် သို့မဟုတ် ဓာတ်ငွေ့များအကြား အပူလွှဲပြောင်းသော ကိရိယာ",
-        "th": "เครื่องแลกเปลี่ยนความร้อนระหว่างของไหล"
-      },
-      {
-        "word": "配管系統",
-        "kana": "はいかんけいとう",
-        "romaji": "haikan keitō",
-        "id": "Rangkaian sistem perpipaan",
-        "en": "Piping system",
-        "ja": "目的別につながった管や機器の系統",
-        "my": "ရည်ရွယ်ချက်အလိုက် ဆက်ထားသော ပိုက်နှင့် ကိရိယာစနစ်",
-        "th": "ระบบท่อและอุปกรณ์ที่เชื่อมต่อกันตามหน้าที่"
-      },
-      {
-        "word": "フランジ",
-        "kana": "フランジ",
-        "romaji": "furanji",
-        "id": "Flensa sambungan",
-        "en": "Flange",
-        "ja": "管や機器を接続するためのつば状の部分",
-        "my": "ပိုက်နှင့် ကိရိယာ ဆက်ရန် အသုံးပြုသော အနားဝိုင်းပုံ အစိတ်အပိုင်း",
-        "th": "หน้าแปลนสำหรับเชื่อมต่อท่อหรืออุปกรณ์"
-      },
-      {
-        "word": "ガスケット",
-        "kana": "ガスケット",
-        "romaji": "gasuketto",
-        "id": "Gasket atau paking sambungan",
-        "en": "Gasket",
-        "ja": "接合部のすき間を密封する部品",
-        "my": "ဆက်ကြောင်းအကြား ပိတ်ဆို့ရန် သုံးသည့် အစိတ်အပိုင်း",
-        "th": "ปะเก็นสำหรับปิดผนึกรอยต่อ"
-      },
-      {
-        "word": "気密性",
-        "kana": "きみつせい",
-        "romaji": "kimitsusei",
-        "id": "Kemampuan menahan kebocoran udara atau gas",
-        "en": "Gas-tightness",
-        "ja": "空気や気体が漏れにくい性質",
-        "my": "လေ သို့မဟုတ် ဓာတ်ငွေ့ မယိုစိမ့်နိုင်မှု ဂုဏ်သတ္တိ",
-        "th": "ความสามารถในการป้องกันการรั่วของอากาศหรือก๊าซ"
-      },
-      {
-        "word": "水密性",
-        "kana": "すいみつせい",
-        "romaji": "suimitsusei",
-        "id": "Kemampuan menahan kebocoran air",
-        "en": "Watertightness",
-        "ja": "水の侵入や漏れを防ぐ性質",
-        "my": "ရေဝင်ရောက်ခြင်းနှင့် ယိုစိမ့်ခြင်းကို ကာကွယ်နိုင်မှု",
-        "th": "ความสามารถในการป้องกันน้ำไหลเข้าหรือรั่วออก"
-      },
-      {
-        "word": "船内電源",
-        "kana": "せんないでんげん",
-        "romaji": "sennai dengen",
-        "id": "Pasokan listrik kapal",
-        "en": "Shipboard power supply",
-        "ja": "船内の電気設備などに供給される電源",
-        "my": "သင်္ဘောတွင်း လျှပ်စစ်ပစ္စည်းများကို ပေးသည့် လျှပ်စစ်အား",
-        "th": "แหล่งจ่ายไฟสำหรับอุปกรณ์ไฟฟ้าบนเรือ"
-      },
-      {
-        "word": "配電盤",
-        "kana": "はいでんばん",
-        "romaji": "haidenban",
-        "id": "Panel distribusi kelistrikan kapal",
-        "en": "Electrical distribution board",
-        "ja": "船内の各回路に電力を分配する盤",
-        "my": "သင်္ဘောတွင်း ဆားကစ်အသီးသီးထံ လျှပ်စစ်အား ဖြန့်ပေးသည့် ဘုတ်",
-        "th": "แผงจ่ายไฟไปยังวงจรต่าง ๆ บนเรือ"
-      },
-      {
-        "word": "絶縁抵抗",
-        "kana": "ぜつえんていこう",
-        "romaji": "zetsuen teikō",
-        "id": "Tahanan isolasi listrik",
-        "en": "Insulation resistance",
-        "ja": "絶縁物による電流の流れにくさを表す抵抗",
-        "my": "လျှပ်ကာပစ္စည်းက လျှပ်စစ်စီးဆင်းမှုကို တားဆီးသည့် ခုခံမှု",
-        "th": "ค่าความต้านทานฉนวนไฟฟ้า"
-      },
-      {
-        "word": "接地",
-        "kana": "せっち",
-        "romaji": "setchi",
-        "id": "Pembumian kelistrikan kapal",
-        "en": "Shipboard electrical grounding",
-        "ja": "電気設備を接地系統や船体などに接続すること",
-        "my": "လျှပ်စစ်ပစ္စည်းကို မြေချစနစ် သို့မဟုတ် သင်္ဘောကိုယ်ထည်နှင့် ဆက်သွယ်ခြင်း",
-        "th": "การต่ออุปกรณ์ไฟฟ้าเข้าระบบกราวด์หรือตัวเรือตามความเหมาะสม"
-      },
-      {
-        "word": "表面粗さ",
-        "kana": "ひょうめんあらさ",
-        "romaji": "hyōmen arasa",
-        "id": "Kekasaran permukaan material",
-        "en": "Surface roughness",
-        "ja": "材料表面の細かな凹凸の程度",
-        "my": "ပစ္စည်းမျက်နှာပြင်၏ အသေးစားအဖုအထစ် အဆင့်",
-        "th": "ความหยาบของพื้นผิววัสดุ"
-      },
-      {
-        "word": "塗り残し",
-        "kana": "ぬりのこし",
-        "romaji": "nurinokoshi",
-        "id": "Bagian permukaan yang terlewat saat pengecatan",
-        "en": "Uncoated area",
-        "ja": "塗装するべきなのに塗られていない箇所",
-        "my": "ဆေးသုတ်ရမည့် နေရာတွင် ဆေးမသုတ်ဘဲ ကျန်ခဲ့သော အပိုင်း",
-        "th": "บริเวณที่ควรทาสีแต่ยังไม่ได้ทา"
-      },
-      {
-        "word": "密着不良",
-        "kana": "みっちゃくふりょう",
-        "romaji": "mitchaku furyō",
-        "id": "Kelekatan lapisan yang tidak memadai",
-        "en": "Poor coating adhesion",
-        "ja": "塗膜などが下地に十分付着していない状態",
-        "my": "ဆေးအလွှာသည် အောက်ခံမျက်နှာပြင်တွင် လုံလောက်စွာ မကပ်သော အခြေအနေ",
-        "th": "ชั้นเคลือบยึดติดพื้นผิวไม่เพียงพอ"
-      },
-      {
-        "word": "受入検査",
-        "kana": "うけいれけんさ",
-        "romaji": "ukeire kensa",
-        "id": "Inspeksi penerimaan komponen dan bahan",
-        "en": "Incoming inspection",
-        "ja": "受け入れる部品や材料が要求に適合するか確認する検査",
-        "my": "လက်ခံမည့် အစိတ်အပိုင်းနှင့် ကုန်ကြမ်းသည် လိုအပ်ချက်နှင့် ကိုက်ညီမညီ စစ်ဆေးခြင်း",
-        "th": "การตรวจรับชิ้นส่วนและวัสดุตามข้อกำหนด"
-      },
-      {
-        "word": "作業分担",
-        "kana": "さぎょうぶんたん",
-        "romaji": "sagyō buntan",
-        "id": "Pembagian tugas antar pekerja",
-        "en": "Division of work",
-        "ja": "作業の役割を複数の人に分けること",
-        "my": "အလုပ်တာဝန်များကို လူအများအကြား ခွဲဝေခြင်း",
-        "th": "การแบ่งหน้าที่งานระหว่างผู้ปฏิบัติงาน"
-      },
-      {
-        "word": "作業間調整",
-        "kana": "さぎょうかんちょうせい",
-        "romaji": "sagyōkan chōsei",
-        "id": "Koordinasi antar tim dan kegiatan",
-        "en": "Coordination between work activities",
-        "ja": "複数の作業が円滑に進むよう調整すること",
-        "my": "အလုပ်များ ချောမွေ့စွာ ဆောင်ရွက်နိုင်စေရန် ညှိနှိုင်းခြင်း",
-        "th": "การประสานงานหลายกิจกรรมให้ดำเนินไปอย่างราบรื่น"
-      }
-    ],
-    "titles": {
-      "id": "Struktur, permesinan, kelistrikan dan koordinasi kerja kapal",
-      "en": "Ship structure, machinery, electrical systems and work coordination",
-      "ja": "船体・機関・電装・作業調整",
-      "my": "သင်္ဘောကိုယ်ထည်၊ စက်ပစ္စည်း၊ လျှပ်စစ်စနစ်နှင့် လုပ်ငန်းညှိနှိုင်းမှု",
-      "th": "ตัวเรือ เครื่องจักร ระบบไฟฟ้า และการประสานงาน"
-    }
-  },
-  {
-    "title": "Inspeksi pengelasan, pengecatan dan manajemen galangan",
-    "cards": [
-      {
-        "word": "建造工程",
-        "kana": "けんぞうこうてい",
-        "romaji": "kenzō kōtei",
-        "id": "tahapan pembangunan kapal",
-        "en": "shipbuilding process",
-        "ja": "船舶を建造する作業の流れ",
-        "my": "သင်္ဘော တည်ဆောက်ရေး လုပ်ငန်းစဉ်",
-        "th": "ขั้นตอนการต่อเรือ"
-      },
-      {
-        "word": "船殻",
-        "kana": "せんこく",
-        "romaji": "senkoku",
-        "id": "struktur lambung kapal",
-        "en": "ship hull structure",
-        "ja": "船体の主要な骨組みや外板などの構造",
-        "my": "သင်္ဘော အဓိက ဘောင်နှင့် အပြင်သတ္တုပြားများ တည်ဆောက်ပုံ",
-        "th": "โครงสร้างตัวเรือ"
-      },
-      {
-        "word": "ロンジ材",
-        "kana": "ろんじざい",
-        "romaji": "ronjizai",
-        "id": "penguat memanjang lambung",
-        "en": "longitudinal stiffener",
-        "ja": "船体の長手方向に配置する補強部材",
-        "my": "သင်္ဘော အလျားလိုက် တပ်ထားသော အားဖြည့်အစိတ်အပိုင်း",
-        "th": "เหล็กเสริมตามยาวเรือ"
-      },
-      {
-        "word": "トランス材",
-        "kana": "とらんすざい",
-        "romaji": "toransuzai",
-        "id": "penguat melintang lambung",
-        "en": "transverse structural member",
-        "ja": "船体の横方向に配置する部材",
-        "my": "သင်္ဘော အနံဘက် ဖြတ်လျက် တပ်ဆင်သည့် အစိတ်အပိုင်း",
-        "th": "โครงสร้างเสริมตามขวางเรือ"
-      },
-      {
-        "word": "組立精度",
-        "kana": "くみたてせいど",
-        "romaji": "kumitate seido",
-        "id": "akurasi perakitan",
-        "en": "assembly accuracy",
-        "ja": "組立後の寸法や形状の正確さ",
-        "my": "တပ်ဆင်ပြီး အရွယ်အစားနှင့် ပုံသဏ္ဌာန် တိကျမှု",
-        "th": "ความแม่นยำในการประกอบ"
       },
       {
         "word": "開先角度",
@@ -959,148 +293,6 @@
         "th": "การซ่อมแนวเชื่อม"
       },
       {
-        "word": "塩分付着",
-        "kana": "えんぶんふちゃく",
-        "romaji": "enbun fuchaku",
-        "id": "kontaminasi garam pada permukaan",
-        "en": "surface salt contamination",
-        "ja": "表面に塩分が付着している状態",
-        "my": "မျက်နှာပြင်တွင် ဆားဓာတ် ကပ်နေခြင်း",
-        "th": "การปนเปื้อนเกลือบนพื้นผิว"
-      },
-      {
-        "word": "相対湿度",
-        "kana": "そうたいしつど",
-        "romaji": "sōtai shitsudo",
-        "id": "kelembapan relatif",
-        "en": "relative humidity",
-        "ja": "空気中の水蒸気量の飽和に対する割合",
-        "my": "လေထဲရှိ ရေငွေ့ပမာဏ၏ ပြည့်ဝနိုင်မှုနှင့် အချိုး",
-        "th": "ความชื้นสัมพัทธ์"
-      },
-      {
-        "word": "塗装環境",
-        "kana": "とそうかんきょう",
-        "romaji": "tosō kankyō",
-        "id": "kondisi lingkungan pengecatan",
-        "en": "coating environment",
-        "ja": "塗装時の気温や湿度などの条件",
-        "my": "ဆေးသုတ်ချိန် အပူချိန်နှင့် စိုထိုင်းမှု စသည့်အခြေအနေ",
-        "th": "สภาพแวดล้อมการพ่นหรือทาสี"
-      },
-      {
-        "word": "可使時間",
-        "kana": "かしじかん",
-        "romaji": "kashi jikan",
-        "id": "masa pakai setelah pencampuran",
-        "en": "pot life",
-        "ja": "混合した塗料などが使用可能な時間",
-        "my": "ရောစပ်ပြီးသော ဆေးကို အသုံးပြုနိုင်သည့် အချိန်",
-        "th": "อายุการใช้งานหลังผสม"
-      },
-      {
-        "word": "塗装むら",
-        "kana": "とそうむら",
-        "romaji": "tosō mura",
-        "id": "ketidakrataan lapisan cat",
-        "en": "uneven coating",
-        "ja": "塗装の色や厚さが均一でない状態",
-        "my": "ဆေးအရောင် သို့မဟုတ် အထူ ညီညာမှု မရှိခြင်း",
-        "th": "สีเคลือบไม่สม่ำเสมอ"
-      },
-      {
-        "word": "塗膜膨れ",
-        "kana": "とまくふくれ",
-        "romaji": "tomaku fukure",
-        "id": "gelembung pada lapisan cat",
-        "en": "coating blistering",
-        "ja": "塗膜が局所的にふくらむ欠陥",
-        "my": "ဆေးလွှာ အချို့ ဖောင်းတက်သည့် ချို့ယွင်းချက်",
-        "th": "ฟิล์มสีพอง"
-      },
-      {
-        "word": "ガス検知器",
-        "kana": "がすけんちき",
-        "romaji": "gasu kenchiki",
-        "id": "detektor gas",
-        "en": "gas detector",
-        "ja": "特定のガスの存在や濃度を検知する機器",
-        "my": "သတ်မှတ်ဓာတ်ငွေ့ ရှိမှု သို့မဟုတ် ပါဝင်မှု တိုင်းသည့်စက်",
-        "th": "เครื่องตรวจจับก๊าซ"
-      },
-      {
-        "word": "作業責任者",
-        "kana": "さぎょうせきにんしゃ",
-        "romaji": "sagyō sekininsha",
-        "id": "penanggung jawab pekerjaan",
-        "en": "person responsible for work",
-        "ja": "作業の実施や安全について責任を持つ者",
-        "my": "လုပ်ငန်းဆောင်ရွက်မှုနှင့် ဘေးကင်းရေး တာဝန်ရှိသူ",
-        "th": "ผู้รับผิดชอบงาน"
-      }
-    ],
-    "titles": {
-      "id": "Inspeksi pengelasan, pengecatan dan manajemen galangan",
-      "en": "Welding inspection, coating and shipyard management",
-      "ja": "溶接検査・塗装・造船現場管理",
-      "my": "ဂဟေဆော်မှု စစ်ဆေးရေး၊ ဆေးသုတ်ခြင်းနှင့် သင်္ဘောကျင်း စီမံမှု",
-      "th": "การตรวจงานเชื่อม งานสี และจัดการอู่ต่อเรือ"
-    }
-  },
-  {
-    "title": "Pengendalian sambungan, pengujian dan koordinasi pembangunan kapal",
-    "cards": [
-      {
-        "word": "船体重量",
-        "kana": "せんたいじゅうりょう",
-        "romaji": "sentai juuryou",
-        "id": "Berat lambung kapal",
-        "en": "Hull weight",
-        "ja": "船体構造などの重量",
-        "my": "သင်္ဘောကိုယ်ထည်ဖွဲ့စည်းပုံ စသည်၏ အလေးချိန်",
-        "th": "น้ำหนักโครงสร้างตัวเรือ"
-      },
-      {
-        "word": "二重底",
-        "kana": "にじゅうぞこ",
-        "romaji": "nijuuzoko",
-        "id": "Struktur dasar kapal ganda",
-        "en": "Double bottom",
-        "ja": "船底を二重に構成した構造",
-        "my": "အလွှာနှစ်ထပ် သင်္ဘောအောက်ခြေဖွဲ့စည်းပုံ",
-        "th": "โครงสร้างท้องเรือสองชั้น"
-      },
-      {
-        "word": "隔壁",
-        "kana": "かくへき",
-        "romaji": "kakuheki",
-        "id": "Sekat struktur kapal",
-        "en": "Bulkhead",
-        "ja": "船内の区画を分ける壁状の部材",
-        "my": "သင်္ဘောအတွင်းခန်းများ ခွဲထားသည့်နံရံအစိတ်အပိုင်း",
-        "th": "ผนังกั้นห้องภายในเรือ"
-      },
-      {
-        "word": "船底外板",
-        "kana": "せんていがいはん",
-        "romaji": "sentei gaihan",
-        "id": "Pelat luar dasar kapal",
-        "en": "Bottom shell plating",
-        "ja": "船底の外側を構成する鋼板など",
-        "my": "သင်္ဘောအောက်ခြေ အပြင်ဘက်ဖွဲ့စည်းသည့် သံမဏိပြား",
-        "th": "แผ่นเปลือกภายนอกท้องเรือ"
-      },
-      {
-        "word": "曲げ半径",
-        "kana": "まげはんけい",
-        "romaji": "mage hankei",
-        "id": "Radius tekuk",
-        "en": "Bend radius",
-        "ja": "曲げ加工した部分の曲率を表す半径",
-        "my": "ကွေးထားသောနေရာ၏ ကွေးဝိုင်းအချင်းဝက်",
-        "th": "รัศมีการดัด"
-      },
-      {
         "word": "仮付け",
         "kana": "かりづけ",
         "romaji": "karizuke",
@@ -1179,26 +371,229 @@
         "ja": "放射線の透過像などから内部欠陥を調べる試験",
         "my": "ရောင်ခြည်ဖြတ်သန်းပုံရိပ်ဖြင့် အတွင်းပိုင်းချို့ယွင်းမှုစစ်ဆေးခြင်း",
         "th": "การทดสอบตรวจข้อบกพร่องภายในด้วยภาพรังสี"
+      }
+    ],
+    "titles": {
+      "id": "Area lama · Pengelasan",
+      "en": "Outgoing exam area · Welding",
+      "ja": "従来区分・溶接",
+      "my": "ယခင်စာမေးပွဲ · ဂဟေဆော်ခြင်း",
+      "th": "หมวดสอบเดิม · เชื่อม"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Area lama · Pengecatan",
+    "cards": [
+      {
+        "word": "素地調整",
+        "kana": "そじちょうせい",
+        "romaji": "soji chōsei",
+        "id": "persiapan permukaan sebelum pelapisan",
+        "en": "surface preparation",
+        "ja": "塗装前に表面のさびや汚れなどを除去し整えること",
+        "my": "ဆေးမသုတ်မီ သံချေးနှင့် အညစ်အကြေး ဖယ်ရှားပြင်ဆင်ခြင်း",
+        "th": "การเตรียมพื้นผิวก่อนทาสี"
       },
       {
-        "word": "再検査",
-        "kana": "さいけんさ",
-        "romaji": "saikensa",
-        "id": "Inspeksi ulang",
-        "en": "Reinspection",
-        "ja": "補修後などに改めて検査すること",
-        "my": "ပြုပြင်ပြီးနောက် စသည်ဖြင့် ထပ်မံစစ်ဆေးခြင်း",
-        "th": "การตรวจสอบซ้ำ"
+        "word": "ブラスト処理",
+        "kana": "ぶらすとしょり",
+        "romaji": "burasuto shori",
+        "id": "pembersihan dengan abrasif sembur",
+        "en": "abrasive blast cleaning",
+        "ja": "研掃材を吹き付けて表面を清浄にする処理",
+        "my": "ပွတ်စားပစ္စည်းများ ပက်ဖျန်း၍ မျက်နှာပြင် သန့်စင်ခြင်း",
+        "th": "การพ่นวัสดุขัดเพื่อเตรียมผิว"
       },
       {
-        "word": "検査要領",
-        "kana": "けんさようりょう",
-        "romaji": "kensa youryou",
-        "id": "Pedoman pemeriksaan",
-        "en": "Inspection procedure guidance",
-        "ja": "検査の方法や判定の進め方を定めたもの",
-        "my": "စစ်ဆေးနည်းနှင့် အကဲဖြတ်အစီအစဉ် သတ်မှတ်ချက်",
-        "th": "แนวทางวิธีตรวจและการตัดสินผล"
+        "word": "塗膜厚さ",
+        "kana": "とまくあつさ",
+        "romaji": "tomaku atsusa",
+        "id": "ketebalan lapisan cat",
+        "en": "paint film thickness",
+        "ja": "塗料によって形成された膜の厚さ",
+        "my": "ဆေးသုတ်မှုကြောင့် ဖွဲ့စည်းသော အလွှာအထူ",
+        "th": "ความหนาฟิล์มสี"
+      },
+      {
+        "word": "塗装間隔",
+        "kana": "とそうかんかく",
+        "romaji": "tosō kankaku",
+        "id": "interval antarlapisan cat",
+        "en": "coating application interval",
+        "ja": "前の塗装から次の塗装までの時間",
+        "my": "ပထမဆေးအလွှာမှ နောက်ဆေးသုတ်ချိန်အထိ ကြားကာလ",
+        "th": "ระยะเวลาระหว่างการทาสีแต่ละชั้น"
+      },
+      {
+        "word": "付着力",
+        "kana": "ふちゃくりょく",
+        "romaji": "fuchakuryoku",
+        "id": "kekuatan adhesi lapisan",
+        "en": "adhesion strength",
+        "ja": "塗膜などが下地に付着する強さ",
+        "my": "ဆေးအလွှာသည် အောက်ခံမျက်နှာပြင်ပေါ် ကပ်နေသည့် အား",
+        "th": "แรงยึดเกาะของชั้นเคลือบ"
+      },
+      {
+        "word": "露点",
+        "kana": "ろてん",
+        "romaji": "roten",
+        "id": "titik embun",
+        "en": "dew point",
+        "ja": "空気中の水蒸気が凝結し始める温度",
+        "my": "လေထုရေငွေ့ စတင်ငွေ့ရည်ဖွဲ့သည့် အပူချိန်",
+        "th": "จุดน้ำค้าง"
+      },
+      {
+        "word": "下塗り",
+        "kana": "したぬり",
+        "romaji": "shitanuri",
+        "id": "lapisan cat dasar",
+        "en": "priming coat",
+        "ja": "仕上げ塗装に先立って行う塗装",
+        "my": "အပြီးသတ်ဆေးမသုတ်မီ အခြေခံဆေးသုတ်ခြင်း",
+        "th": "การทาสีรองพื้น"
+      },
+      {
+        "word": "上塗り",
+        "kana": "うわぬり",
+        "romaji": "uwanuri",
+        "id": "lapisan cat akhir",
+        "en": "topcoat",
+        "ja": "仕上げのため表面に行う塗装",
+        "my": "အပြီးသတ်ရန် မျက်နှာပြင်ပေါ် ဆေးသုတ်ခြင်း",
+        "th": "การทาสีทับหน้าชั้นสุดท้าย"
+      },
+      {
+        "word": "乾燥時間",
+        "kana": "かんそうじかん",
+        "romaji": "kansō jikan",
+        "id": "waktu pengeringan lapisan cat",
+        "en": "coating drying time",
+        "ja": "塗膜が所定の乾燥状態になるまでの時間",
+        "my": "ဆေးအလွှာ သတ်မှတ်ခြောက်သွေ့မှုရောက်ရန် ကြာချိန်",
+        "th": "เวลาที่ชั้นสีแห้งตามเงื่อนไข"
+      },
+      {
+        "word": "たれ",
+        "kana": "たれ",
+        "romaji": "tare",
+        "id": "cacat cat melorot",
+        "en": "paint sagging",
+        "ja": "塗料が重力で流れ落ちて生じる塗膜の不良",
+        "my": "ဆေးရည်သည် ဆွဲငင်အားကြောင့် စီးကျ၍ ဖြစ်သော ဆေးအလွှာချို့ယွင်းချက်",
+        "th": "ตำหนิสีไหลย้อย"
+      },
+      {
+        "word": "ピンホール",
+        "kana": "ぴんほーる",
+        "romaji": "pinhōru",
+        "id": "lubang jarum pada lapisan cat",
+        "en": "coating pinhole",
+        "ja": "塗膜にできる針穴のような小さな欠陥",
+        "my": "ဆေးအလွှာ၌ အပ်ပေါက်ကဲ့သို့ ဖြစ်သော ချို့ယွင်းမှုငယ်",
+        "th": "รูเข็มขนาดเล็กในชั้นสี"
+      },
+      {
+        "word": "塗料管理",
+        "kana": "とりょうかんり",
+        "romaji": "toryō kanri",
+        "id": "pengelolaan bahan cat",
+        "en": "paint material control",
+        "ja": "塗料の種類や保管状態などを管理すること",
+        "my": "ဆေးအမျိုးအစားနှင့် သိုလှောင်အခြေအနေ စီမံခြင်း",
+        "th": "การจัดการชนิดและสภาพการเก็บสี"
+      },
+      {
+        "word": "表面粗さ",
+        "kana": "ひょうめんあらさ",
+        "romaji": "hyōmen arasa",
+        "id": "Kekasaran permukaan material",
+        "en": "Surface roughness",
+        "ja": "材料表面の細かな凹凸の程度",
+        "my": "ပစ္စည်းမျက်နှာပြင်၏ အသေးစားအဖုအထစ် အဆင့်",
+        "th": "ความหยาบของพื้นผิววัสดุ"
+      },
+      {
+        "word": "塗り残し",
+        "kana": "ぬりのこし",
+        "romaji": "nurinokoshi",
+        "id": "Bagian permukaan yang terlewat saat pengecatan",
+        "en": "Uncoated area",
+        "ja": "塗装するべきなのに塗られていない箇所",
+        "my": "ဆေးသုတ်ရမည့် နေရာတွင် ဆေးမသုတ်ဘဲ ကျန်ခဲ့သော အပိုင်း",
+        "th": "บริเวณที่ควรทาสีแต่ยังไม่ได้ทา"
+      },
+      {
+        "word": "密着不良",
+        "kana": "みっちゃくふりょう",
+        "romaji": "mitchaku furyō",
+        "id": "Kelekatan lapisan yang tidak memadai",
+        "en": "Poor coating adhesion",
+        "ja": "塗膜などが下地に十分付着していない状態",
+        "my": "ဆေးအလွှာသည် အောက်ခံမျက်နှာပြင်တွင် လုံလောက်စွာ မကပ်သော အခြေအနေ",
+        "th": "ชั้นเคลือบยึดติดพื้นผิวไม่เพียงพอ"
+      },
+      {
+        "word": "塩分付着",
+        "kana": "えんぶんふちゃく",
+        "romaji": "enbun fuchaku",
+        "id": "kontaminasi garam pada permukaan",
+        "en": "surface salt contamination",
+        "ja": "表面に塩分が付着している状態",
+        "my": "မျက်နှာပြင်တွင် ဆားဓာတ် ကပ်နေခြင်း",
+        "th": "การปนเปื้อนเกลือบนพื้นผิว"
+      },
+      {
+        "word": "相対湿度",
+        "kana": "そうたいしつど",
+        "romaji": "sōtai shitsudo",
+        "id": "kelembapan relatif",
+        "en": "relative humidity",
+        "ja": "空気中の水蒸気量の飽和に対する割合",
+        "my": "လေထဲရှိ ရေငွေ့ပမာဏ၏ ပြည့်ဝနိုင်မှုနှင့် အချိုး",
+        "th": "ความชื้นสัมพัทธ์"
+      },
+      {
+        "word": "塗装環境",
+        "kana": "とそうかんきょう",
+        "romaji": "tosō kankyō",
+        "id": "kondisi lingkungan pengecatan",
+        "en": "coating environment",
+        "ja": "塗装時の気温や湿度などの条件",
+        "my": "ဆေးသုတ်ချိန် အပူချိန်နှင့် စိုထိုင်းမှု စသည့်အခြေအနေ",
+        "th": "สภาพแวดล้อมการพ่นหรือทาสี"
+      },
+      {
+        "word": "可使時間",
+        "kana": "かしじかん",
+        "romaji": "kashi jikan",
+        "id": "masa pakai setelah pencampuran",
+        "en": "pot life",
+        "ja": "混合した塗料などが使用可能な時間",
+        "my": "ရောစပ်ပြီးသော ဆေးကို အသုံးပြုနိုင်သည့် အချိန်",
+        "th": "อายุการใช้งานหลังผสม"
+      },
+      {
+        "word": "塗装むら",
+        "kana": "とそうむら",
+        "romaji": "tosō mura",
+        "id": "ketidakrataan lapisan cat",
+        "en": "uneven coating",
+        "ja": "塗装の色や厚さが均一でない状態",
+        "my": "ဆေးအရောင် သို့မဟုတ် အထူ ညီညာမှု မရှိခြင်း",
+        "th": "สีเคลือบไม่สม่ำเสมอ"
+      },
+      {
+        "word": "塗膜膨れ",
+        "kana": "とまくふくれ",
+        "romaji": "tomaku fukure",
+        "id": "gelembung pada lapisan cat",
+        "en": "coating blistering",
+        "ja": "塗膜が局所的にふくらむ欠陥",
+        "my": "ဆေးလွှာ အချို့ ဖောင်းတက်သည့် ချို့ယွင်းချက်",
+        "th": "ฟิล์มสีพอง"
       },
       {
         "word": "塗装仕様",
@@ -1239,6 +634,392 @@
         "ja": "塗膜にひび割れが生じる欠陥",
         "my": "ဆေးအလွှာ အက်ကွဲသည့်ချို့ယွင်းမှု",
         "th": "รอยแตกร้าวของชั้นเคลือบ"
+      }
+    ],
+    "titles": {
+      "id": "Area lama · Pengecatan",
+      "en": "Outgoing exam area · Painting",
+      "ja": "従来区分・塗装",
+      "my": "ယခင်စာမေးပွဲ · ဆေးသုတ်ခြင်း",
+      "th": "หมวดสอบเดิม · พ่นสี"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Area lama · Pengerjaan baja kapal",
+    "cards": [
+      {
+        "word": "ブロック建造",
+        "kana": "ぶろっくけんぞう",
+        "romaji": "burokku kenzō",
+        "id": "konstruksi kapal metode blok",
+        "en": "ship block construction",
+        "ja": "船体を複数のブロックに分けて建造する工法",
+        "my": "သင်္ဘောကိုယ်ထည်ကို အပိုင်းတုံးများ ခွဲ၍ တည်ဆောက်သည့် နည်း",
+        "th": "การต่อเรือแบบบล็อก"
+      },
+      {
+        "word": "組立図",
+        "kana": "くみたてず",
+        "romaji": "kumitatezu",
+        "id": "gambar perakitan",
+        "en": "assembly drawing",
+        "ja": "部材の配置や組立て関係を示す図面",
+        "my": "အစိတ်အပိုင်းနေရာချထားမှုနှင့် တပ်ဆင်ဆက်နွယ်မှု ပုံ",
+        "th": "แบบประกอบชิ้นส่วน"
+      },
+      {
+        "word": "ひずみ取り",
+        "kana": "ひずみとり",
+        "romaji": "hizumitori",
+        "id": "pelurusan deformasi",
+        "en": "distortion correction",
+        "ja": "加工などで生じた変形を直すこと",
+        "my": "ပြုပြင်မှုကြောင့် ဖြစ်သော ပုံပျက်မှုကို ပြင်ခြင်း",
+        "th": "การแก้ไขการบิดเบี้ยวของชิ้นงาน"
+      },
+      {
+        "word": "仮組立て",
+        "kana": "かりくみたて",
+        "romaji": "kari kumitate",
+        "id": "perakitan sementara untuk verifikasi",
+        "en": "trial assembly",
+        "ja": "最終接合前などに部材を仮に組み合わせること",
+        "my": "နောက်ဆုံးဆက်သွယ်မှုမတိုင်မီ အစိတ်အပိုင်းများ ယာယီတပ်ဆင်ခြင်း",
+        "th": "การประกอบชั่วคราวก่อนประกอบจริง"
+      },
+      {
+        "word": "芯出し",
+        "kana": "しんだし",
+        "romaji": "shindashi",
+        "id": "penyelarasan sumbu",
+        "en": "alignment",
+        "ja": "部品や軸などの中心位置を合わせること",
+        "my": "အစိတ်အပိုင်း သို့မဟုတ် ဝင်ရိုးဗဟိုနေရာ ညှိခြင်း",
+        "th": "การปรับแนวศูนย์กลาง"
+      },
+      {
+        "word": "鋼材",
+        "kana": "こうざい",
+        "romaji": "kōzai",
+        "id": "material baja",
+        "en": "steel material",
+        "ja": "鋼でできた板や形材などの材料",
+        "my": "သံမဏိဖြင့် ပြုလုပ်ထားသော ပြားနှင့် ပုံသဏ္ဌာန်ပစ္စည်းများ",
+        "th": "วัสดุเหล็กกล้า"
+      },
+      {
+        "word": "形鋼",
+        "kana": "かたこう",
+        "romaji": "katakō",
+        "id": "profil baja struktural",
+        "en": "structural steel section",
+        "ja": "決まった断面形状に成形された鋼材",
+        "my": "သတ်မှတ်ဖြတ်ပိုင်းပုံစံဖြင့် ဖွဲ့ထားသော သံမဏိပစ္စည်း",
+        "th": "เหล็กกล้ารูปพรรณ"
+      },
+      {
+        "word": "板厚",
+        "kana": "いたあつ",
+        "romaji": "itaatsu",
+        "id": "ketebalan pelat",
+        "en": "plate thickness",
+        "ja": "鋼板などの厚さ",
+        "my": "သံမဏိပြား၏ အထူ",
+        "th": "ความหนาของแผ่นโลหะ"
+      },
+      {
+        "word": "罫書き線",
+        "kana": "けがきせん",
+        "romaji": "kegakisen",
+        "id": "garis penandaan material",
+        "en": "layout marking line",
+        "ja": "切断や加工の位置を示すため材料に付けた線",
+        "my": "ဖြတ်တောက်မှုနေရာ ဖော်ပြရန် ပစ္စည်းပေါ် မှတ်ထားသည့် မျဉ်း",
+        "th": "เส้นขีดกำหนดตำแหน่งบนชิ้นงาน"
+      },
+      {
+        "word": "補強材",
+        "kana": "ほきょうざい",
+        "romaji": "hokyōzai",
+        "id": "komponen penguat struktur",
+        "en": "reinforcement member",
+        "ja": "構造物の強度や剛性を補う部材",
+        "my": "တည်ဆောက်ပုံ၏ ခိုင်ခံ့မှုကို ထောက်ပံ့သည့် အစိတ်အပိုင်း",
+        "th": "ชิ้นส่วนเสริมความแข็งแรง"
+      },
+      {
+        "word": "平面度",
+        "kana": "へいめんど",
+        "romaji": "heimendo",
+        "id": "kerataan bidang",
+        "en": "flatness",
+        "ja": "実際の面が平らな理想面にどれだけ近いかを表す量",
+        "my": "လက်တွေ့မျက်နှာပြင်သည် ညီညာသော စံမျက်နှာပြင်နှင့် မည်မျှနီးစပ်မှုကို ဖော်ပြသည့် ပမာဏ",
+        "th": "ค่าความราบของพื้นผิว"
+      },
+      {
+        "word": "寸法許容差",
+        "kana": "すんぽうきょようさ",
+        "romaji": "sunpō kyoyōsa",
+        "id": "deviasi dimensi yang diizinkan",
+        "en": "permissible dimensional deviation",
+        "ja": "基準寸法に対して許容される寸法の差",
+        "my": "သတ်မှတ်အတိုင်းအတာနှင့် နှိုင်းယှဉ် ခွင့်ပြုသော ကွာခြားမှု",
+        "th": "ค่าความเบี่ยงเบนของขนาดที่อนุญาต"
+      },
+      {
+        "word": "船体構造",
+        "kana": "せんたいこうぞう",
+        "romaji": "sentai kōzō",
+        "id": "Struktur badan kapal",
+        "en": "Hull structure",
+        "ja": "船体を構成する骨組みや外板などの構造",
+        "my": "သင်္ဘောကိုယ်ထည်ဖြစ်စေသော အရိုးစုနှင့် အပြင်ပြား ဖွဲ့စည်းပုံ",
+        "th": "โครงสร้างตัวเรือรวมโครงและแผ่นเปลือกเรือ"
+      },
+      {
+        "word": "艤装",
+        "kana": "ぎそう",
+        "romaji": "gisō",
+        "id": "Pemasangan perlengkapan kapal",
+        "en": "Ship outfitting",
+        "ja": "船に機器や設備などを取り付けること",
+        "my": "သင်္ဘောတွင် စက်နှင့် အဆောက်အကူပစ္စည်းများ တပ်ဆင်ခြင်း",
+        "th": "การติดตั้งเครื่องจักรและอุปกรณ์ภายในเรือ"
+      },
+      {
+        "word": "艤装品",
+        "kana": "ぎそうひん",
+        "romaji": "gisōhin",
+        "id": "Komponen perlengkapan kapal",
+        "en": "Ship outfitting components",
+        "ja": "船に取り付ける機器や設備などの部品",
+        "my": "သင်္ဘောတွင် တပ်ဆင်မည့် စက်နှင့် ကိရိယာအစိတ်အပိုင်းများ",
+        "th": "ชิ้นส่วนเครื่องจักรและอุปกรณ์สำหรับติดตั้งบนเรือ"
+      },
+      {
+        "word": "船台",
+        "kana": "せんだい",
+        "romaji": "sendai",
+        "id": "Landasan penyangga kapal selama pembuatan",
+        "en": "Shipbuilding berth or slipway",
+        "ja": "船の建造や進水などに使う台や施設",
+        "my": "သင်္ဘောတည်ဆောက်ခြင်းနှင့် ရေပေါ်ချခြင်းတွင် အသုံးပြုသော အောက်ခံစင် သို့မဟုတ် အဆောက်အအုံ",
+        "th": "แท่นหรือสถานที่รองรับเรือระหว่างต่อเรือ"
+      },
+      {
+        "word": "船殻",
+        "kana": "せんこく",
+        "romaji": "senkoku",
+        "id": "struktur lambung kapal",
+        "en": "ship hull structure",
+        "ja": "船体の主要な骨組みや外板などの構造",
+        "my": "သင်္ဘော အဓိက ဘောင်နှင့် အပြင်သတ္တုပြားများ တည်ဆောက်ပုံ",
+        "th": "โครงสร้างตัวเรือ"
+      },
+      {
+        "word": "ロンジ材",
+        "kana": "ろんじざい",
+        "romaji": "ronjizai",
+        "id": "penguat memanjang lambung",
+        "en": "longitudinal stiffener",
+        "ja": "船体の長手方向に配置する補強部材",
+        "my": "သင်္ဘော အလျားလိုက် တပ်ထားသော အားဖြည့်အစိတ်အပိုင်း",
+        "th": "เหล็กเสริมตามยาวเรือ"
+      },
+      {
+        "word": "トランス材",
+        "kana": "とらんすざい",
+        "romaji": "toransuzai",
+        "id": "penguat melintang lambung",
+        "en": "transverse structural member",
+        "ja": "船体の横方向に配置する部材",
+        "my": "သင်္ဘော အနံဘက် ဖြတ်လျက် တပ်ဆင်သည့် အစိတ်အပိုင်း",
+        "th": "โครงสร้างเสริมตามขวางเรือ"
+      },
+      {
+        "word": "組立精度",
+        "kana": "くみたてせいど",
+        "romaji": "kumitate seido",
+        "id": "akurasi perakitan",
+        "en": "assembly accuracy",
+        "ja": "組立後の寸法や形状の正確さ",
+        "my": "တပ်ဆင်ပြီး အရွယ်အစားနှင့် ပုံသဏ္ဌာန် တိကျမှု",
+        "th": "ความแม่นยำในการประกอบ"
+      },
+      {
+        "word": "船体重量",
+        "kana": "せんたいじゅうりょう",
+        "romaji": "sentai juuryou",
+        "id": "Berat lambung kapal",
+        "en": "Hull weight",
+        "ja": "船体構造などの重量",
+        "my": "သင်္ဘောကိုယ်ထည်ဖွဲ့စည်းပုံ စသည်၏ အလေးချိန်",
+        "th": "น้ำหนักโครงสร้างตัวเรือ"
+      },
+      {
+        "word": "二重底",
+        "kana": "にじゅうぞこ",
+        "romaji": "nijuuzoko",
+        "id": "Struktur dasar kapal ganda",
+        "en": "Double bottom",
+        "ja": "船底を二重に構成した構造",
+        "my": "အလွှာနှစ်ထပ် သင်္ဘောအောက်ခြေဖွဲ့စည်းပုံ",
+        "th": "โครงสร้างท้องเรือสองชั้น"
+      },
+      {
+        "word": "隔壁",
+        "kana": "かくへき",
+        "romaji": "kakuheki",
+        "id": "Sekat struktur kapal",
+        "en": "Bulkhead",
+        "ja": "船内の区画を分ける壁状の部材",
+        "my": "သင်္ဘောအတွင်းခန်းများ ခွဲထားသည့်နံရံအစိတ်အပိုင်း",
+        "th": "ผนังกั้นห้องภายในเรือ"
+      },
+      {
+        "word": "船底外板",
+        "kana": "せんていがいはん",
+        "romaji": "sentei gaihan",
+        "id": "Pelat luar dasar kapal",
+        "en": "Bottom shell plating",
+        "ja": "船底の外側を構成する鋼板など",
+        "my": "သင်္ဘောအောက်ခြေ အပြင်ဘက်ဖွဲ့စည်းသည့် သံမဏိပြား",
+        "th": "แผ่นเปลือกภายนอกท้องเรือ"
+      },
+      {
+        "word": "曲げ半径",
+        "kana": "まげはんけい",
+        "romaji": "mage hankei",
+        "id": "Radius tekuk",
+        "en": "Bend radius",
+        "ja": "曲げ加工した部分の曲率を表す半径",
+        "my": "ကွေးထားသောနေရာ၏ ကွေးဝိုင်းအချင်းဝက်",
+        "th": "รัศมีการดัด"
+      }
+    ],
+    "titles": {
+      "id": "Area lama · Pengerjaan baja kapal",
+      "en": "Outgoing exam area · Ironwork",
+      "ja": "従来区分・鉄工",
+      "my": "ယခင်စာမေးပွဲ · သံထည်လုပ်ငန်း",
+      "th": "หมวดสอบเดิม · งานเหล็ก"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Tema tambahan · Mesin kapal",
+    "cards": [
+      {
+        "word": "船舶機関",
+        "kana": "せんぱくきかん",
+        "romaji": "senpaku kikan",
+        "id": "Mesin atau permesinan kapal",
+        "en": "Marine machinery",
+        "ja": "船舶の推進や運航を支える機関",
+        "my": "သင်္ဘော မောင်းနှင်မှုနှင့် ပြေးဆွဲမှုကို ထောက်ပံ့သော စက်",
+        "th": "เครื่องจักรกลเรือที่รองรับการขับเคลื่อนและเดินเรือ"
+      },
+      {
+        "word": "機関室",
+        "kana": "きかんしつ",
+        "romaji": "kikanshitsu",
+        "id": "Ruang mesin kapal",
+        "en": "Engine room",
+        "ja": "船内で主機などを設置する区画",
+        "my": "သင်္ဘောတွင်း အဓိကအင်ဂျင် စသည် တပ်ဆင်ထားသော အခန်း",
+        "th": "ห้องติดตั้งเครื่องจักรหลักของเรือ"
+      },
+      {
+        "word": "原動機",
+        "kana": "げんどうき",
+        "romaji": "gendōki",
+        "id": "Mesin penggerak sumber tenaga mekanis",
+        "en": "Prime mover",
+        "ja": "機械を動かすための動力を生み出す装置",
+        "my": "စက်များကို လည်ပတ်စေရန် မောင်းနှင်အား ထုတ်ပေးသော စက်",
+        "th": "เครื่องต้นกำลังที่ผลิตกำลังกล"
+      },
+      {
+        "word": "推進軸",
+        "kana": "すいしんじく",
+        "romaji": "suishinjiku",
+        "id": "Poros penggerak propulsi kapal",
+        "en": "Propulsion shaft",
+        "ja": "原動機の力を推進器に伝える軸",
+        "my": "အင်ဂျင်အားကို သင်္ဘောမောင်းနှင်ပန်ကာထံ လွှဲပြောင်းသော ရှပ်တံ",
+        "th": "เพลาส่งกำลังไปยังอุปกรณ์ขับเคลื่อนเรือ"
+      },
+      {
+        "word": "軸受",
+        "kana": "じくうけ",
+        "romaji": "jikuuke",
+        "id": "Bantalan poros",
+        "en": "Bearing",
+        "ja": "回転する軸などを支える部品",
+        "my": "လည်ပတ်နေသော ရှပ်တံကို ထောက်ပံ့သည့် အစိတ်အပိုင်း",
+        "th": "แบริ่งสำหรับรองรับเพลา"
+      },
+      {
+        "word": "熱交換器",
+        "kana": "ねつこうかんき",
+        "romaji": "netsu kōkanki",
+        "id": "Penukar panas",
+        "en": "Heat exchanger",
+        "ja": "流体などの間で熱を移す機器",
+        "my": "အရည် သို့မဟုတ် ဓာတ်ငွေ့များအကြား အပူလွှဲပြောင်းသော ကိရိယာ",
+        "th": "เครื่องแลกเปลี่ยนความร้อนระหว่างของไหล"
+      },
+      {
+        "word": "配管系統",
+        "kana": "はいかんけいとう",
+        "romaji": "haikan keitō",
+        "id": "Rangkaian sistem perpipaan",
+        "en": "Piping system",
+        "ja": "目的別につながった管や機器の系統",
+        "my": "ရည်ရွယ်ချက်အလိုက် ဆက်ထားသော ပိုက်နှင့် ကိရိယာစနစ်",
+        "th": "ระบบท่อและอุปกรณ์ที่เชื่อมต่อกันตามหน้าที่"
+      },
+      {
+        "word": "フランジ",
+        "kana": "フランジ",
+        "romaji": "furanji",
+        "id": "Flensa sambungan",
+        "en": "Flange",
+        "ja": "管や機器を接続するためのつば状の部分",
+        "my": "ပိုက်နှင့် ကိရိယာ ဆက်ရန် အသုံးပြုသော အနားဝိုင်းပုံ အစိတ်အပိုင်း",
+        "th": "หน้าแปลนสำหรับเชื่อมต่อท่อหรืออุปกรณ์"
+      },
+      {
+        "word": "ガスケット",
+        "kana": "ガスケット",
+        "romaji": "gasuketto",
+        "id": "Gasket atau paking sambungan",
+        "en": "Gasket",
+        "ja": "接合部のすき間を密封する部品",
+        "my": "ဆက်ကြောင်းအကြား ပိတ်ဆို့ရန် သုံးသည့် အစိတ်အပိုင်း",
+        "th": "ปะเก็นสำหรับปิดผนึกรอยต่อ"
+      },
+      {
+        "word": "気密性",
+        "kana": "きみつせい",
+        "romaji": "kimitsusei",
+        "id": "Kemampuan menahan kebocoran udara atau gas",
+        "en": "Gas-tightness",
+        "ja": "空気や気体が漏れにくい性質",
+        "my": "လေ သို့မဟုတ် ဓာတ်ငွေ့ မယိုစိမ့်နိုင်မှု ဂုဏ်သတ္တိ",
+        "th": "ความสามารถในการป้องกันการรั่วของอากาศหรือก๊าซ"
+      },
+      {
+        "word": "水密性",
+        "kana": "すいみつせい",
+        "romaji": "suimitsusei",
+        "id": "Kemampuan menahan kebocoran air",
+        "en": "Watertightness",
+        "ja": "水の侵入や漏れを防ぐ性質",
+        "my": "ရေဝင်ရောက်ခြင်းနှင့် ယိုစိမ့်ခြင်းကို ကာကွယ်နိုင်မှု",
+        "th": "ความสามารถในการป้องกันน้ำไหลเข้าหรือรั่วออก"
       },
       {
         "word": "配管支持",
@@ -1261,16 +1042,6 @@
         "th": "การทดสอบแรงดันของท่อหรืออุปกรณ์"
       },
       {
-        "word": "通電確認",
-        "kana": "つうでんかくにん",
-        "romaji": "tsuuden kakunin",
-        "id": "Pemeriksaan aliran listrik",
-        "en": "Power supply verification",
-        "ja": "電気が所定の回路などに供給されることを確認する作業",
-        "my": "သတ်မှတ်လျှပ်စစ်ပတ်လမ်းသို့ ဓာတ်အားရောက်မှု စစ်ဆေးခြင်း",
-        "th": "การตรวจยืนยันการจ่ายไฟในวงจรที่กำหนด"
-      },
-      {
         "word": "試運転",
         "kana": "しうんてん",
         "romaji": "shiunten",
@@ -1279,6 +1050,252 @@
         "ja": "設備などの動作を確認するための運転",
         "my": "စက်ပစ္စည်း အလုပ်လုပ်ပုံ စစ်ဆေးရန် စမ်းသပ်မောင်းနှင်ခြင်း",
         "th": "การเดินเครื่องทดสอบ"
+      }
+    ],
+    "titles": {
+      "id": "Tema tambahan · Mesin kapal",
+      "en": "Supplementary topic · Marine machinery",
+      "ja": "補足テーマ・舶用機械",
+      "my": "ဖြည့်စွက် · သင်္ဘောစက်",
+      "th": "หัวข้อเสริม · เครื่องจักรเรือ"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Tema tambahan · Listrik kapal",
+    "cards": [
+      {
+        "word": "船内電源",
+        "kana": "せんないでんげん",
+        "romaji": "sennai dengen",
+        "id": "Pasokan listrik kapal",
+        "en": "Shipboard power supply",
+        "ja": "船内の電気設備などに供給される電源",
+        "my": "သင်္ဘောတွင်း လျှပ်စစ်ပစ္စည်းများကို ပေးသည့် လျှပ်စစ်အား",
+        "th": "แหล่งจ่ายไฟสำหรับอุปกรณ์ไฟฟ้าบนเรือ"
+      },
+      {
+        "word": "配電盤",
+        "kana": "はいでんばん",
+        "romaji": "haidenban",
+        "id": "Panel distribusi kelistrikan kapal",
+        "en": "Electrical distribution board",
+        "ja": "船内の各回路に電力を分配する盤",
+        "my": "သင်္ဘောတွင်း ဆားကစ်အသီးသီးထံ လျှပ်စစ်အား ဖြန့်ပေးသည့် ဘုတ်",
+        "th": "แผงจ่ายไฟไปยังวงจรต่าง ๆ บนเรือ"
+      },
+      {
+        "word": "絶縁抵抗",
+        "kana": "ぜつえんていこう",
+        "romaji": "zetsuen teikō",
+        "id": "Tahanan isolasi listrik",
+        "en": "Insulation resistance",
+        "ja": "絶縁物による電流の流れにくさを表す抵抗",
+        "my": "လျှပ်ကာပစ္စည်းက လျှပ်စစ်စီးဆင်းမှုကို တားဆီးသည့် ခုခံမှု",
+        "th": "ค่าความต้านทานฉนวนไฟฟ้า"
+      },
+      {
+        "word": "接地",
+        "kana": "せっち",
+        "romaji": "setchi",
+        "id": "Pembumian kelistrikan kapal",
+        "en": "Shipboard electrical grounding",
+        "ja": "電気設備を接地系統や船体などに接続すること",
+        "my": "လျှပ်စစ်ပစ္စည်းကို မြေချစနစ် သို့မဟုတ် သင်္ဘောကိုယ်ထည်နှင့် ဆက်သွယ်ခြင်း",
+        "th": "การต่ออุปกรณ์ไฟฟ้าเข้าระบบกราวด์หรือตัวเรือตามความเหมาะสม"
+      },
+      {
+        "word": "通電確認",
+        "kana": "つうでんかくにん",
+        "romaji": "tsuuden kakunin",
+        "id": "Pemeriksaan aliran listrik",
+        "en": "Power supply verification",
+        "ja": "電気が所定の回路などに供給されることを確認する作業",
+        "my": "သတ်မှတ်လျှပ်စစ်ပတ်လမ်းသို့ ဓာတ်အားရောက်မှု စစ်ဆေးခြင်း",
+        "th": "การตรวจยืนยันการจ่ายไฟในวงจรที่กำหนด"
+      }
+    ],
+    "titles": {
+      "id": "Tema tambahan · Listrik kapal",
+      "en": "Supplementary topic · Marine electrical equipment",
+      "ja": "補足テーマ・舶用電気機器",
+      "my": "ဖြည့်စွက် · သင်္ဘောလျှပ်စစ်",
+      "th": "หัวข้อเสริม · ไฟฟ้าเรือ"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Tema tambahan · Manajemen, mutu, keselamatan",
+    "cards": [
+      {
+        "word": "閉所作業",
+        "kana": "へいしょさぎょう",
+        "romaji": "heisho sagyō",
+        "id": "pekerjaan ruang terbatas",
+        "en": "confined-space work",
+        "ja": "出入りや換気が制限される場所での作業",
+        "my": "ဝင်ထွက်မှုနှင့် လေဝင်လေထွက် ကန့်သတ်ထားသော နေရာတွင် အလုပ်လုပ်ခြင်း",
+        "th": "งานในพื้นที่อับอากาศหรือพื้นที่จำกัด"
+      },
+      {
+        "word": "酸素欠乏",
+        "kana": "さんそけつぼう",
+        "romaji": "sanso ketsubō",
+        "id": "kekurangan oksigen",
+        "en": "oxygen deficiency",
+        "ja": "空気中の酸素が不足した状態",
+        "my": "လေထုတွင် အောက်ဆီဂျင် မလုံလောက်သော အခြေအနေ",
+        "th": "ภาวะออกซิเจนไม่เพียงพอ"
+      },
+      {
+        "word": "工程管理",
+        "kana": "こうていかんり",
+        "romaji": "kōtei kanri",
+        "id": "pengelolaan tahapan produksi kapal",
+        "en": "shipbuilding process management",
+        "ja": "建造作業の順序や進行を管理すること",
+        "my": "သင်္ဘောတည်ဆောက်မှု အဆင့်အစီအစဉ်နှင့် တိုးတက်မှု စီမံခြင်း",
+        "th": "การควบคุมขั้นตอนและความคืบหน้าการต่อเรือ"
+      },
+      {
+        "word": "検査記録",
+        "kana": "けんさきろく",
+        "romaji": "kensa kiroku",
+        "id": "rekaman hasil inspeksi",
+        "en": "inspection records",
+        "ja": "検査項目や測定結果などを記録したもの",
+        "my": "စစ်ဆေးမှုအချက်များနှင့် တိုင်းတာရလဒ် မှတ်တမ်း",
+        "th": "บันทึกรายการตรวจสอบและผลการวัด"
+      },
+      {
+        "word": "作業許可",
+        "kana": "さぎょうきょか",
+        "romaji": "sagyō kyoka",
+        "id": "izin pelaksanaan pekerjaan",
+        "en": "work permit",
+        "ja": "必要な確認を経て作業を行うことが認められること",
+        "my": "လိုအပ်သော စစ်ဆေးမှုများပြီးနောက် အလုပ်လုပ်ရန် ခွင့်ပြုခြင်း",
+        "th": "การอนุญาตให้ปฏิบัติงานหลังตรวจสอบเงื่อนไข"
+      },
+      {
+        "word": "火気監視",
+        "kana": "かきかんし",
+        "romaji": "kaki kanshi",
+        "id": "pengawasan bahaya api",
+        "en": "fire watch",
+        "ja": "火気作業などで火災の危険がないか監視すること",
+        "my": "မီးသုံးအလုပ်တွင် မီးလောင်နိုင်သည့် အန္တရာယ် စောင့်ကြည့်ခြင်း",
+        "th": "การเฝ้าระวังอัคคีภัยระหว่างงานที่มีประกายไฟ"
+      },
+      {
+        "word": "換気設備",
+        "kana": "かんきせつび",
+        "romaji": "kanki setsubi",
+        "id": "peralatan ventilasi",
+        "en": "ventilation equipment",
+        "ja": "作業場所の空気を入れ替えるための設備",
+        "my": "လုပ်ငန်းခွင်လေ လဲလှယ်ရန် အသုံးပြုသော စက်ပစ္စည်း",
+        "th": "อุปกรณ์ระบายอากาศ"
+      },
+      {
+        "word": "不適合品",
+        "kana": "ふてきごうひん",
+        "romaji": "futekigōhin",
+        "id": "produk yang tidak sesuai persyaratan",
+        "en": "nonconforming item",
+        "ja": "規格や要求条件を満たしていない製品など",
+        "my": "သတ်မှတ်စံနှင့် လိုအပ်ချက်များ မပြည့်မီသော ထုတ်ကုန်",
+        "th": "ชิ้นงานไม่เป็นไปตามข้อกำหนด"
+      },
+      {
+        "word": "作業指導",
+        "kana": "さぎょうしどう",
+        "romaji": "sagyō shidō",
+        "id": "pembimbingan pelaksanaan kerja",
+        "en": "work instruction and coaching",
+        "ja": "作業者に適切な仕事の方法や注意事項を教えること",
+        "my": "အလုပ်သမားအား သင့်တော်သော အလုပ်နည်းနှင့် သတိပြုချက် သင်ကြားခြင်း",
+        "th": "การสอนและแนะนำวิธีทำงานแก่ผู้ปฏิบัติงาน"
+      },
+      {
+        "word": "受入検査",
+        "kana": "うけいれけんさ",
+        "romaji": "ukeire kensa",
+        "id": "Inspeksi penerimaan komponen dan bahan",
+        "en": "Incoming inspection",
+        "ja": "受け入れる部品や材料が要求に適合するか確認する検査",
+        "my": "လက်ခံမည့် အစိတ်အပိုင်းနှင့် ကုန်ကြမ်းသည် လိုအပ်ချက်နှင့် ကိုက်ညီမညီ စစ်ဆေးခြင်း",
+        "th": "การตรวจรับชิ้นส่วนและวัสดุตามข้อกำหนด"
+      },
+      {
+        "word": "作業分担",
+        "kana": "さぎょうぶんたん",
+        "romaji": "sagyō buntan",
+        "id": "Pembagian tugas antar pekerja",
+        "en": "Division of work",
+        "ja": "作業の役割を複数の人に分けること",
+        "my": "အလုပ်တာဝန်များကို လူအများအကြား ခွဲဝေခြင်း",
+        "th": "การแบ่งหน้าที่งานระหว่างผู้ปฏิบัติงาน"
+      },
+      {
+        "word": "作業間調整",
+        "kana": "さぎょうかんちょうせい",
+        "romaji": "sagyōkan chōsei",
+        "id": "Koordinasi antar tim dan kegiatan",
+        "en": "Coordination between work activities",
+        "ja": "複数の作業が円滑に進むよう調整すること",
+        "my": "အလုပ်များ ချောမွေ့စွာ ဆောင်ရွက်နိုင်စေရန် ညှိနှိုင်းခြင်း",
+        "th": "การประสานงานหลายกิจกรรมให้ดำเนินไปอย่างราบรื่น"
+      },
+      {
+        "word": "建造工程",
+        "kana": "けんぞうこうてい",
+        "romaji": "kenzō kōtei",
+        "id": "tahapan pembangunan kapal",
+        "en": "shipbuilding process",
+        "ja": "船舶を建造する作業の流れ",
+        "my": "သင်္ဘော တည်ဆောက်ရေး လုပ်ငန်းစဉ်",
+        "th": "ขั้นตอนการต่อเรือ"
+      },
+      {
+        "word": "ガス検知器",
+        "kana": "がすけんちき",
+        "romaji": "gasu kenchiki",
+        "id": "detektor gas",
+        "en": "gas detector",
+        "ja": "特定のガスの存在や濃度を検知する機器",
+        "my": "သတ်မှတ်ဓာတ်ငွေ့ ရှိမှု သို့မဟုတ် ပါဝင်မှု တိုင်းသည့်စက်",
+        "th": "เครื่องตรวจจับก๊าซ"
+      },
+      {
+        "word": "作業責任者",
+        "kana": "さぎょうせきにんしゃ",
+        "romaji": "sagyō sekininsha",
+        "id": "penanggung jawab pekerjaan",
+        "en": "person responsible for work",
+        "ja": "作業の実施や安全について責任を持つ者",
+        "my": "လုပ်ငန်းဆောင်ရွက်မှုနှင့် ဘေးကင်းရေး တာဝန်ရှိသူ",
+        "th": "ผู้รับผิดชอบงาน"
+      },
+      {
+        "word": "再検査",
+        "kana": "さいけんさ",
+        "romaji": "saikensa",
+        "id": "Inspeksi ulang",
+        "en": "Reinspection",
+        "ja": "補修後などに改めて検査すること",
+        "my": "ပြုပြင်ပြီးနောက် စသည်ဖြင့် ထပ်မံစစ်ဆေးခြင်း",
+        "th": "การตรวจสอบซ้ำ"
+      },
+      {
+        "word": "検査要領",
+        "kana": "けんさようりょう",
+        "romaji": "kensa youryou",
+        "id": "Pedoman pemeriksaan",
+        "en": "Inspection procedure guidance",
+        "ja": "検査の方法や判定の進め方を定めたもの",
+        "my": "စစ်ဆေးနည်းနှင့် အကဲဖြတ်အစီအစဉ် သတ်မှတ်ချက်",
+        "th": "แนวทางวิธีตรวจและการตัดสินผล"
       },
       {
         "word": "工事進捗",
@@ -1302,11 +1319,12 @@
       }
     ],
     "titles": {
-      "id": "Pengendalian sambungan, pengujian dan koordinasi pembangunan kapal",
-      "en": "Joint control, testing and shipbuilding coordination",
-      "ja": "接合管理・検査試験・造船作業調整",
-      "my": "ဆက်စပ်မှုထိန်းချုပ်ရေး၊ စမ်းသပ်စစ်ဆေးရေးနှင့် သင်္ဘောတည်ဆောက်မှုညှိနှိုင်းရေး",
-      "th": "การควบคุมรอยต่อ การทดสอบ และการประสานงานต่อเรือ"
-    }
+      "id": "Tema tambahan · Manajemen, mutu, keselamatan",
+      "en": "Supplementary topic · Management, quality, safety",
+      "ja": "補足テーマ・管理と品質、安全",
+      "my": "ဖြည့်စွက် · စီမံမှု အရည်အသွေး ဘေးကင်းရေး",
+      "th": "หัวข้อเสริม · จัดการ คุณภาพ ความปลอดภัย"
+    },
+    "explicitChapterLabel": true
   }
 ]

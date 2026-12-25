@@ -1,17 +1,270 @@
 [
   {
-    "title": "Manajemen pakan, reproduksi dan higiene ternak",
+    "title": "Peternakan 1 · Karakteristik peternakan",
     "cards": [
       {
-        "word": "飼養管理",
-        "kana": "しようかんり",
-        "romaji": "shiyō kanri",
-        "id": "manajemen pemeliharaan ternak",
-        "en": "livestock husbandry management",
-        "ja": "家畜の飼育環境や健康などを管理すること",
-        "my": "မွေးမြူရေးတိရစ္ဆာန်များ၏ နေထိုင်မှုနှင့် ကျန်းမာရေးကို စီမံခြင်း",
-        "th": "การจัดการเลี้ยงดูสัตว์"
+        "word": "増体量",
+        "kana": "ぞうたいりょう",
+        "romaji": "zōtairyō",
+        "id": "pertambahan bobot badan",
+        "en": "body weight gain",
+        "ja": "一定期間に増加した家畜の体重",
+        "my": "သတ်မှတ်ကာလအတွင်း တိရစ္ဆာန်၏ ကိုယ်အလေးချိန် တိုးလာမှုပမာဏ",
+        "th": "ปริมาณน้ำหนักตัวที่เพิ่มขึ้น"
       },
+      {
+        "word": "飼育密度",
+        "kana": "しいくみつど",
+        "romaji": "shiiku mitsudo",
+        "id": "kepadatan pemeliharaan ternak",
+        "en": "stocking density",
+        "ja": "一定面積などに飼育する家畜の数や重量",
+        "my": "သတ်မှတ်ဧရိယာတွင် မွေးထားသော တိရစ္ဆာန် အရေအတွက် သို့မဟုတ် အလေးချိန်",
+        "th": "ความหนาแน่นของสัตว์ที่เลี้ยง"
+      },
+      {
+        "word": "肥育",
+        "kana": "ひいく",
+        "romaji": "hiiku",
+        "id": "penggemukan ternak",
+        "en": "fattening",
+        "ja": "食肉生産などのために家畜を大きく育てること",
+        "my": "အသားထုတ်လုပ်ရန် တိရစ္ဆာန်ကို ကြီးထွားစေသော မွေးမြူမှု",
+        "th": "การขุนสัตว์เพื่อผลิตเนื้อ"
+      },
+      {
+        "word": "泌乳量",
+        "kana": "ひつにゅうりょう",
+        "romaji": "hitsunyūryō",
+        "id": "jumlah produksi susu",
+        "en": "milk yield",
+        "ja": "一定期間に乳腺から分泌される乳の量",
+        "my": "သတ်မှတ်ကာလတွင် နို့အုံမှ ထွက်သည့် နို့ပမာဏ",
+        "th": "ปริมาณน้ำนมที่ผลิต"
+      },
+      {
+        "word": "乳質",
+        "kana": "にゅうしつ",
+        "romaji": "nyūshitsu",
+        "id": "kualitas susu",
+        "en": "milk quality",
+        "ja": "乳の成分や衛生状態などの品質",
+        "my": "နို့တွင် ပါဝင်ပစ္စည်းနှင့် သန့်ရှင်းမှု အရည်အသွေး",
+        "th": "คุณภาพน้ำนม"
+      },
+      {
+        "word": "分娩間隔",
+        "kana": "ぶんべんかんかく",
+        "romaji": "bunben kankaku",
+        "id": "jarak antar kelahiran",
+        "en": "calving or farrowing interval",
+        "ja": "前の分娩から次の分娩までの期間",
+        "my": "တစ်ကြိမ်မွေးဖွားမှုမှ နောက်တစ်ကြိမ်အထိ ကာလ",
+        "th": "ระยะห่างระหว่างการคลอด"
+      },
+      {
+        "word": "受胎率",
+        "kana": "じゅたいりつ",
+        "romaji": "jutairitsu",
+        "id": "tingkat keberhasilan kebuntingan",
+        "en": "conception rate",
+        "ja": "交配や授精をした家畜などのうち受胎した割合",
+        "my": "မိတ်လိုက်စေသော သို့မဟုတ် မျိုးစေ့ထည့်သော တိရစ္ဆာန်များအနက် ကိုယ်ဝန်ရရှိမှုအချိုး",
+        "th": "อัตราการผสมติด"
+      },
+      {
+        "word": "産子数",
+        "kana": "さんしすう",
+        "romaji": "sanshisū",
+        "id": "jumlah anak yang dilahirkan",
+        "en": "litter size or number born",
+        "ja": "一回の分娩などで生まれた子の数",
+        "my": "တစ်ကြိမ်မွေးဖွားရာတွင် မွေးလာသော သားပေါက်အရေအတွက်",
+        "th": "จำนวนลูกที่เกิด"
+      },
+      {
+        "word": "育成率",
+        "kana": "いくせいりつ",
+        "romaji": "ikuseiritsu",
+        "id": "tingkat keberhasilan pembesaran ternak",
+        "en": "rearing survival rate",
+        "ja": "飼育を始めた家畜のうち所定段階まで育った割合",
+        "my": "စတင်မွေးမြူသော တိရစ္ဆာန်များအနက် သတ်မှတ်အဆင့်အထိ ကြီးထွားရောက်ရှိမှုအချိုး",
+        "th": "สัดส่วนสัตว์ที่เลี้ยงรอดถึงระยะที่กำหนด"
+      },
+      {
+        "word": "産卵率",
+        "kana": "さんらんりつ",
+        "romaji": "sanranritsu",
+        "id": "tingkat produksi telur",
+        "en": "laying rate",
+        "ja": "飼育する雌鶏数などに対する一定期間の産卵数の割合",
+        "my": "မွေးထားသော ကြက်မအရေအတွက်နှင့် နှိုင်းယှဉ် သတ်မှတ်ကာလအတွင်း ဥအရေအတွက်အချိုး",
+        "th": "อัตราการให้ไข่เทียบจำนวนแม่ไก่ในช่วงเวลาที่กำหนด"
+      },
+      {
+        "word": "卵重",
+        "kana": "らんじゅう",
+        "romaji": "ranjū",
+        "id": "berat telur",
+        "en": "egg weight",
+        "ja": "卵一個の重さ",
+        "my": "ကြက်ဥတစ်လုံး၏ အလေးချိန်",
+        "th": "น้ำหนักไข่หนึ่งฟอง"
+      },
+      {
+        "word": "死亡率",
+        "kana": "しぼうりつ",
+        "romaji": "shibōritsu",
+        "id": "tingkat kematian ternak",
+        "en": "animal mortality rate",
+        "ja": "対象の家畜数のうち死亡した頭羽数の割合",
+        "my": "သက်ဆိုင်သော တိရစ္ဆာန်အရေအတွက်အနက် သေဆုံးမှုအချိုး",
+        "th": "อัตราการตายของสัตว์"
+      },
+      {
+        "word": "出荷体重",
+        "kana": "しゅっかたいじゅう",
+        "romaji": "shukka taijū",
+        "id": "Bobot ternak saat pengiriman",
+        "en": "Market or shipment weight",
+        "ja": "家畜を出荷するときの体重",
+        "my": "ပို့ရောင်းချိန်တွင် တိရစ္ဆာန်၏ ကိုယ်အလေးချိန်",
+        "th": "น้ำหนักตัวสัตว์เมื่อส่งออกจำหน่าย"
+      },
+      {
+        "word": "乳脂肪率",
+        "kana": "にゅうしぼうりつ",
+        "romaji": "nyūshibōritsu",
+        "id": "Persentase lemak susu",
+        "en": "Milk fat percentage",
+        "ja": "乳の中に含まれる脂肪の割合",
+        "my": "နို့တွင် ပါဝင်သော အဆီဓာတ် အချိုး",
+        "th": "ร้อยละไขมันน้ำนม"
+      },
+      {
+        "word": "乳たんぱく質率",
+        "kana": "にゅうたんぱくしつりつ",
+        "romaji": "nyūtanpakushitsuritsu",
+        "id": "Persentase protein susu",
+        "en": "Milk protein percentage",
+        "ja": "乳の中に含まれるたんぱく質の割合",
+        "my": "နို့တွင် ပါဝင်သော ပရိုတင်းဓာတ် အချိုး",
+        "th": "ร้อยละโปรตีนในน้ำนม"
+      },
+      {
+        "word": "ふ化率",
+        "kana": "ふかりつ",
+        "romaji": "fukaritsu",
+        "id": "Tingkat keberhasilan penetasan",
+        "en": "Hatchability",
+        "ja": "対象となる卵のうちふ化した卵の割合",
+        "my": "သတ်မှတ်ဥများအနက် ပေါက်ဖွားသော ဥ၏ အချိုး",
+        "th": "สัดส่วนไข่ที่ฟักออกเป็นตัวจากกลุ่มไข่ที่พิจารณา"
+      },
+      {
+        "word": "鶏卵品質",
+        "kana": "けいらんひんしつ",
+        "romaji": "keiran hinshitsu",
+        "id": "Kualitas telur ayam",
+        "en": "Chicken egg quality",
+        "ja": "鶏卵の外観や内部などの品質",
+        "my": "ကြက်ဥ၏ အပြင်ပန်းနှင့် အတွင်းပိုင်း အရည်အသွေး",
+        "th": "คุณภาพภายนอกและภายในของไข่ไก่"
+      },
+      {
+        "word": "飼料費",
+        "kana": "しりょうひ",
+        "romaji": "shiryouhi",
+        "id": "Biaya pakan",
+        "en": "Feed cost",
+        "ja": "家畜に与える飼料にかかる費用",
+        "my": "မွေးမြူတိရစ္ဆာန်အစာအတွက် ကုန်ကျစရိတ်",
+        "th": "ต้นทุนอาหารสัตว์"
+      },
+      {
+        "word": "飼料自給率",
+        "kana": "しりょうじきゅうりつ",
+        "romaji": "shiryou jikyuuritsu",
+        "id": "Tingkat swasembada pakan",
+        "en": "Feed self-sufficiency ratio",
+        "ja": "必要な飼料に対して自給した飼料の割合",
+        "my": "လိုအပ်သောအစာထဲမှ ကိုယ်တိုင်ထုတ်လုပ်နိုင်သည့် အချိုး",
+        "th": "สัดส่วนอาหารสัตว์ที่ผลิตได้เอง"
+      },
+      {
+        "word": "成長曲線",
+        "kana": "せいちょうきょくせん",
+        "romaji": "seichou kyokusen",
+        "id": "Kurva pertumbuhan",
+        "en": "Growth curve",
+        "ja": "体重などの成長の推移を示した曲線",
+        "my": "ကိုယ်အလေးချိန် စသည် တိုးတက်မှု ပြသည့်မျဉ်းကွေး",
+        "th": "กราฟเส้นแสดงการเจริญเติบโต"
+      },
+      {
+        "word": "育成期間",
+        "kana": "いくせいきかん",
+        "romaji": "ikusei kikan",
+        "id": "Masa pembesaran ternak",
+        "en": "Rearing period",
+        "ja": "若い家畜を育てる期間",
+        "my": "တိရစ္ဆာန်ငယ်များ ပြုစုပျိုးထောင်သည့်ကာလ",
+        "th": "ระยะเวลาเลี้ยงสัตว์วัยเจริญเติบโต"
+      },
+      {
+        "word": "淘汰",
+        "kana": "とうた",
+        "romaji": "touta",
+        "id": "Afkir ternak",
+        "en": "Culling",
+        "ja": "生産性や健康状態などを考慮して飼養群から除くこと",
+        "my": "ထုတ်လုပ်နိုင်စွမ်းနှင့် ကျန်းမာရေးစသည်ကို စဉ်းစား၍ မွေးမြူအုပ်စုမှ ဖယ်ထုတ်ခြင်း",
+        "th": "การคัดสัตว์ออกจากฝูงตามผลผลิตหรือสุขภาพ"
+      },
+      {
+        "word": "更新率",
+        "kana": "こうしんりつ",
+        "romaji": "koushinritsu",
+        "id": "Tingkat penggantian ternak",
+        "en": "Herd replacement rate",
+        "ja": "一定期間に家畜群で入れ替えられた個体の割合",
+        "my": "သတ်မှတ်ကာလအတွင်း အစားထိုးခဲ့သော တိရစ္ဆာန်အချိုး",
+        "th": "อัตราการทดแทนสัตว์ในฝูง"
+      },
+      {
+        "word": "生産成績",
+        "kana": "せいさんせいせき",
+        "romaji": "seisan seiseki",
+        "id": "Capaian produksi ternak",
+        "en": "Production performance",
+        "ja": "乳量や産卵率など生産実績を示す指標",
+        "my": "နို့ထွက်ပမာဏနှင့် ဥထွက်နှုန်း စသည့် ထုတ်လုပ်မှုရလဒ်ညွှန်းကိန်း",
+        "th": "ตัวชี้วัดผลผลิต เช่น ปริมาณน้ำนมและอัตราการออกไข่"
+      },
+      {
+        "word": "酪農",
+        "kana": "らくのう",
+        "romaji": "rakunō",
+        "id": "Peternakan sapi perah",
+        "en": "Dairy farming",
+        "ja": "乳牛を飼育して生乳を生産する農業",
+        "my": "နို့စားနွား မွေးမြူရေး",
+        "th": "การเลี้ยงโคนม"
+      }
+    ],
+    "titles": {
+      "id": "Peternakan 1 · Karakteristik peternakan",
+      "en": "Livestock 1 · Livestock characteristics",
+      "ja": "畜産 1 · 畜産の特徴",
+      "my": "မွေးမြူရေး 1 · မွေးမြူရေး လက္ခဏာများ",
+      "th": "ปศุสัตว์ 1 · ลักษณะการเลี้ยงสัตว์"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Peternakan 2 · Dasar ternak dan pakan",
+    "cards": [
       {
         "word": "飼料設計",
         "kana": "しりょうせっけい",
@@ -73,228 +326,6 @@
         "th": "อัตราการเปลี่ยนอาหารเป็นน้ำหนักตัว"
       },
       {
-        "word": "増体量",
-        "kana": "ぞうたいりょう",
-        "romaji": "zōtairyō",
-        "id": "pertambahan bobot badan",
-        "en": "body weight gain",
-        "ja": "一定期間に増加した家畜の体重",
-        "my": "သတ်မှတ်ကာလအတွင်း တိရစ္ဆာန်၏ ကိုယ်အလေးချိန် တိုးလာမှုပမာဏ",
-        "th": "ปริมาณน้ำหนักตัวที่เพิ่มขึ้น"
-      },
-      {
-        "word": "繁殖管理",
-        "kana": "はんしょくかんり",
-        "romaji": "hanshoku kanri",
-        "id": "manajemen reproduksi ternak",
-        "en": "reproductive management",
-        "ja": "交配や妊娠・分娩などを管理すること",
-        "my": "မျိုးပွားခြင်း၊ ကိုယ်ဝန်နှင့် မွေးဖွားခြင်းများ စီမံခြင်း",
-        "th": "การจัดการการสืบพันธุ์"
-      },
-      {
-        "word": "発情",
-        "kana": "はつじょう",
-        "romaji": "hatsujō",
-        "id": "birahi ternak",
-        "en": "estrus",
-        "ja": "雌の家畜が交配を受け入れる生理的な状態",
-        "my": "အမတိရစ္ဆာန် မိတ်လိုက်နိုင်သည့် ဇီဝကမ္မအခြေအနေ",
-        "th": "การเป็นสัด"
-      },
-      {
-        "word": "人工授精",
-        "kana": "じんこうじゅせい",
-        "romaji": "jinkō jusei",
-        "id": "inseminasi buatan",
-        "en": "artificial insemination",
-        "ja": "自然交配によらず精液を注入して授精させる方法",
-        "my": "သဘာဝမိတ်လိုက်မှုမရှိဘဲ သုက်ရည်ထည့်၍ မျိုးအောင်စေခြင်း",
-        "th": "การผสมเทียม"
-      },
-      {
-        "word": "妊娠鑑定",
-        "kana": "にんしんかんてい",
-        "romaji": "ninshin kantei",
-        "id": "diagnosis kebuntingan",
-        "en": "pregnancy diagnosis",
-        "ja": "家畜が妊娠しているか確認すること",
-        "my": "တိရစ္ဆာန် ကိုယ်ဝန်ရှိမရှိ စစ်ဆေးခြင်း",
-        "th": "การตรวจการตั้งท้อง"
-      },
-      {
-        "word": "分娩",
-        "kana": "ぶんべん",
-        "romaji": "bunben",
-        "id": "kelahiran anak ternak",
-        "en": "parturition",
-        "ja": "母体から子が生まれること",
-        "my": "မိခင်တိရစ္ဆာန်မှ သားပေါက် မွေးဖွားခြင်း",
-        "th": "การคลอดลูก"
-      },
-      {
-        "word": "初乳",
-        "kana": "しょにゅう",
-        "romaji": "shonyū",
-        "id": "kolostrum",
-        "en": "colostrum",
-        "ja": "分娩直後に分泌される乳",
-        "my": "မွေးဖွားပြီးခါစ ထွက်လာသော ပထမနို့",
-        "th": "นมน้ำเหลือง"
-      },
-      {
-        "word": "離乳",
-        "kana": "りにゅう",
-        "romaji": "rinyū",
-        "id": "penyapihan",
-        "en": "weaning",
-        "ja": "子が乳から固形飼料などへ移行すること",
-        "my": "သားပေါက်ကို နို့မှ အစာအခဲသို့ ပြောင်းခြင်း",
-        "th": "การหย่านม"
-      },
-      {
-        "word": "乾乳",
-        "kana": "かんにゅう",
-        "romaji": "kannyū",
-        "id": "penghentian pemerahan sebelum kelahiran",
-        "en": "drying off dairy animals",
-        "ja": "次の分娩前などに搾乳を休止すること",
-        "my": "နောက်တစ်ကြိမ် မွေးဖွားမီ နို့ညှစ်ခြင်း ရပ်နားခြင်း",
-        "th": "การหยุดรีดนมก่อนคลอดครั้งถัดไป"
-      },
-      {
-        "word": "乳房炎",
-        "kana": "にゅうぼうえん",
-        "romaji": "nyūbōen",
-        "id": "mastitis atau peradangan ambing",
-        "en": "mastitis",
-        "ja": "乳房に炎症が生じる病気",
-        "my": "နို့အုံ ရောင်ရမ်းသော ရောဂါ",
-        "th": "โรคเต้านมอักเสบ"
-      },
-      {
-        "word": "暑熱対策",
-        "kana": "しょねつたいさく",
-        "romaji": "shonetsu taisaku",
-        "id": "pengendalian stres panas",
-        "en": "heat stress prevention",
-        "ja": "高温による家畜への悪影響を防ぐ対策",
-        "my": "အပူချိန်မြင့်မှုကြောင့် တိရစ္ဆာန် ထိခိုက်ခြင်း ကာကွယ်ရန် အစီအမံ",
-        "th": "มาตรการลดความเครียดจากความร้อน"
-      },
-      {
-        "word": "換気管理",
-        "kana": "かんきかんり",
-        "romaji": "kanki kanri",
-        "id": "pengelolaan ventilasi kandang",
-        "en": "ventilation management",
-        "ja": "畜舎などの空気の入れ替えを管理すること",
-        "my": "တိရစ္ဆာန်ရုံအတွင်း လေဝင်လေထွက် စီမံခြင်း",
-        "th": "การจัดการระบายอากาศในโรงเรือน"
-      },
-      {
-        "word": "飼育密度",
-        "kana": "しいくみつど",
-        "romaji": "shiiku mitsudo",
-        "id": "kepadatan pemeliharaan ternak",
-        "en": "stocking density",
-        "ja": "一定面積などに飼育する家畜の数や重量",
-        "my": "သတ်မှတ်ဧရိယာတွင် မွေးထားသော တိရစ္ဆာန် အရေအတွက် သို့မဟုတ် အလေးချိန်",
-        "th": "ความหนาแน่นของสัตว์ที่เลี้ยง"
-      },
-      {
-        "word": "隔離",
-        "kana": "かくり",
-        "romaji": "kakuri",
-        "id": "isolasi ternak",
-        "en": "isolation",
-        "ja": "疾病の拡大防止などのため家畜を別にして飼うこと",
-        "my": "ရောဂါပျံ့နှံ့မှု ကာကွယ်ရန် တိရစ္ဆာန်ကို ခွဲထားခြင်း",
-        "th": "การแยกสัตว์ออกจากฝูง"
-      },
-      {
-        "word": "防疫",
-        "kana": "ぼうえき",
-        "romaji": "bōeki",
-        "id": "pencegahan dan pengendalian penyakit menular",
-        "en": "animal disease control",
-        "ja": "伝染性疾病の侵入や拡大を防ぐこと",
-        "my": "ကူးစက်ရောဂါ ဝင်ရောက်ပျံ့နှံ့မှုကို ကာကွယ်ခြင်း",
-        "th": "การป้องกันและควบคุมโรคระบาดสัตว์"
-      },
-      {
-        "word": "飼養衛生管理",
-        "kana": "しようえいせいかんり",
-        "romaji": "shiyō eisei kanri",
-        "id": "manajemen higiene peternakan",
-        "en": "farm biosecurity management",
-        "ja": "家畜の病気の侵入・拡大を防ぐ衛生管理",
-        "my": "တိရစ္ဆာန်ရောဂါ ဝင်ရောက်ပျံ့နှံ့မှုကို ကာကွယ်သည့် သန့်ရှင်းရေး စီမံခန့်ခွဲမှု",
-        "th": "การจัดการสุขอนามัยและความปลอดภัยทางชีวภาพในฟาร์ม"
-      },
-      {
-        "word": "堆肥化",
-        "kana": "たいひか",
-        "romaji": "taihika",
-        "id": "pengomposan kotoran ternak",
-        "en": "composting",
-        "ja": "ふん尿などの有機物を発酵分解させ堆肥にすること",
-        "my": "တိရစ္ဆာန်စွန့်ပစ်ပစ္စည်း စသည့် အော်ဂဲနစ်ပစ္စည်းများကို ဆွေးမြည့်စေ၍ သဘာဝမြေဩဇာ ပြုလုပ်ခြင်း",
-        "th": "การหมักมูลสัตว์เป็นปุ๋ยหมัก"
-      },
-      {
-        "word": "飼養記録",
-        "kana": "しようきろく",
-        "romaji": "shiyō kiroku",
-        "id": "catatan pemeliharaan ternak",
-        "en": "husbandry records",
-        "ja": "給餌や健康状態などの飼養情報を記録したもの",
-        "my": "အစာကျွေးမှုနှင့် ကျန်းမာရေး အချက်အလက် စသည့် မွေးမြူမှုမှတ်တမ်း",
-        "th": "บันทึกการเลี้ยงสัตว์"
-      }
-    ],
-    "titles": {
-      "id": "Manajemen pakan, reproduksi dan higiene ternak",
-      "en": "Livestock feed, reproduction and biosecurity management",
-      "ja": "飼料・繁殖と飼養衛生管理",
-      "my": "တိရစ္ဆာန်အစာ၊ မျိုးပွားမှုနှင့် သန့်ရှင်းရေးစီမံမှု",
-      "th": "การจัดการอาหาร การสืบพันธุ์ และสุขอนามัยสัตว์"
-    }
-  },
-  {
-    "title": "Produktivitas ternak, reproduksi, higiene dan pengawasan kerja",
-    "cards": [
-      {
-        "word": "個体識別",
-        "kana": "こたいしきべつ",
-        "romaji": "kotai shikibetsu",
-        "id": "identifikasi individu ternak",
-        "en": "individual animal identification",
-        "ja": "家畜一頭ずつを区別して把握すること",
-        "my": "မွေးမြူရေးတိရစ္ဆာန် တစ်ကောင်ချင်းကို ခွဲခြားသတ်မှတ်ခြင်း",
-        "th": "การระบุตัวสัตว์รายตัว"
-      },
-      {
-        "word": "耳標",
-        "kana": "じひょう",
-        "romaji": "jihyō",
-        "id": "penanda telinga ternak",
-        "en": "ear tag",
-        "ja": "個体識別などのため家畜の耳に付ける札",
-        "my": "တိရစ္ဆာန်တစ်ကောင်ချင်း ခွဲခြားရန် နားတွင်တပ်သော အမှတ်ပြား",
-        "th": "ป้ายประจำตัวที่หูสัตว์"
-      },
-      {
-        "word": "肥育",
-        "kana": "ひいく",
-        "romaji": "hiiku",
-        "id": "penggemukan ternak",
-        "en": "fattening",
-        "ja": "食肉生産などのために家畜を大きく育てること",
-        "my": "အသားထုတ်လုပ်ရန် တိရစ္ဆာန်ကို ကြီးထွားစေသော မွေးမြူမှု",
-        "th": "การขุนสัตว์เพื่อผลิตเนื้อ"
-      },
-      {
         "word": "反芻",
         "kana": "はんすう",
         "romaji": "hansū",
@@ -315,46 +346,6 @@
         "th": "กระเพาะรูเมนหรือกระเพาะแรก"
       },
       {
-        "word": "泌乳量",
-        "kana": "ひつにゅうりょう",
-        "romaji": "hitsunyūryō",
-        "id": "jumlah produksi susu",
-        "en": "milk yield",
-        "ja": "一定期間に乳腺から分泌される乳の量",
-        "my": "သတ်မှတ်ကာလတွင် နို့အုံမှ ထွက်သည့် နို့ပမာဏ",
-        "th": "ปริมาณน้ำนมที่ผลิต"
-      },
-      {
-        "word": "乳質",
-        "kana": "にゅうしつ",
-        "romaji": "nyūshitsu",
-        "id": "kualitas susu",
-        "en": "milk quality",
-        "ja": "乳の成分や衛生状態などの品質",
-        "my": "နို့တွင် ပါဝင်ပစ္စည်းနှင့် သန့်ရှင်းမှု အရည်အသွေး",
-        "th": "คุณภาพน้ำนม"
-      },
-      {
-        "word": "体細胞数",
-        "kana": "たいさいぼうすう",
-        "romaji": "taisaibōsū",
-        "id": "jumlah sel somatik dalam susu",
-        "en": "somatic cell count in milk",
-        "ja": "乳中に含まれる白血球などの体細胞の数",
-        "my": "နို့အတွင်း ပါဝင်သော သွေးဖြူဥ စသည့် ခန္ဓာကိုယ်ဆဲလ် အရေအတွက်",
-        "th": "จำนวนเซลล์โซมาติกในน้ำนม"
-      },
-      {
-        "word": "搾乳衛生",
-        "kana": "さくにゅうえいせい",
-        "romaji": "sakunyū eisei",
-        "id": "higiene pemerahan susu",
-        "en": "milking hygiene",
-        "ja": "搾乳作業時の汚染を防ぐ衛生管理",
-        "my": "နို့ညှစ်ချိန် ညစ်ညမ်းမှု ကာကွယ်သည့် သန့်ရှင်းရေးစီမံမှု",
-        "th": "สุขอนามัยในการรีดนม"
-      },
-      {
         "word": "ボディコンディション",
         "kana": "ぼでぃこんでぃしょん",
         "romaji": "bodi kondishon",
@@ -364,168 +355,6 @@
         "my": "ခန္ဓာကိုယ်အဆီ စုဆောင်းမှုနှင့် ဆက်စပ်သည့် တိရစ္ဆာန် အာဟာရအခြေအနေ",
         "th": "สภาพร่างกายด้านการสะสมไขมันของสัตว์"
       },
-      {
-        "word": "分娩間隔",
-        "kana": "ぶんべんかんかく",
-        "romaji": "bunben kankaku",
-        "id": "jarak antar kelahiran",
-        "en": "calving or farrowing interval",
-        "ja": "前の分娩から次の分娩までの期間",
-        "my": "တစ်ကြိမ်မွေးဖွားမှုမှ နောက်တစ်ကြိမ်အထိ ကာလ",
-        "th": "ระยะห่างระหว่างการคลอด"
-      },
-      {
-        "word": "受胎率",
-        "kana": "じゅたいりつ",
-        "romaji": "jutairitsu",
-        "id": "tingkat keberhasilan kebuntingan",
-        "en": "conception rate",
-        "ja": "交配や授精をした家畜などのうち受胎した割合",
-        "my": "မိတ်လိုက်စေသော သို့မဟုတ် မျိုးစေ့ထည့်သော တိရစ္ဆာန်များအနက် ကိုယ်ဝန်ရရှိမှုအချိုး",
-        "th": "อัตราการผสมติด"
-      },
-      {
-        "word": "産子数",
-        "kana": "さんしすう",
-        "romaji": "sanshisū",
-        "id": "jumlah anak yang dilahirkan",
-        "en": "litter size or number born",
-        "ja": "一回の分娩などで生まれた子の数",
-        "my": "တစ်ကြိမ်မွေးဖွားရာတွင် မွေးလာသော သားပေါက်အရေအတွက်",
-        "th": "จำนวนลูกที่เกิด"
-      },
-      {
-        "word": "哺乳管理",
-        "kana": "ほにゅうかんり",
-        "romaji": "honyū kanri",
-        "id": "manajemen pemberian susu anak ternak",
-        "en": "nursing and milk feeding management",
-        "ja": "子畜が乳を適切に飲めるように管理すること",
-        "my": "သားပေါက်များ နို့သင့်တော်စွာ သောက်နိုင်ရန် စီမံခြင်း",
-        "th": "การจัดการให้นมลูกสัตว์"
-      },
-      {
-        "word": "育成率",
-        "kana": "いくせいりつ",
-        "romaji": "ikuseiritsu",
-        "id": "tingkat keberhasilan pembesaran ternak",
-        "en": "rearing survival rate",
-        "ja": "飼育を始めた家畜のうち所定段階まで育った割合",
-        "my": "စတင်မွေးမြူသော တိရစ္ဆာန်များအနက် သတ်မှတ်အဆင့်အထိ ကြီးထွားရောက်ရှိမှုအချိုး",
-        "th": "สัดส่วนสัตว์ที่เลี้ยงรอดถึงระยะที่กำหนด"
-      },
-      {
-        "word": "育雛",
-        "kana": "いくすう",
-        "romaji": "ikusū",
-        "id": "pemeliharaan anak ayam",
-        "en": "chick rearing",
-        "ja": "ひなを成長させる飼育",
-        "my": "ကြက်ပေါက်များ ကြီးထွားရန် မွေးမြူခြင်း",
-        "th": "การเลี้ยงลูกไก่ให้เติบโต"
-      },
-      {
-        "word": "産卵率",
-        "kana": "さんらんりつ",
-        "romaji": "sanranritsu",
-        "id": "tingkat produksi telur",
-        "en": "laying rate",
-        "ja": "飼育する雌鶏数などに対する一定期間の産卵数の割合",
-        "my": "မွေးထားသော ကြက်မအရေအတွက်နှင့် နှိုင်းယှဉ် သတ်မှတ်ကာလအတွင်း ဥအရေအတွက်အချိုး",
-        "th": "อัตราการให้ไข่เทียบจำนวนแม่ไก่ในช่วงเวลาที่กำหนด"
-      },
-      {
-        "word": "卵重",
-        "kana": "らんじゅう",
-        "romaji": "ranjū",
-        "id": "berat telur",
-        "en": "egg weight",
-        "ja": "卵一個の重さ",
-        "my": "ကြက်ဥတစ်လုံး၏ အလေးချိန်",
-        "th": "น้ำหนักไข่หนึ่งฟอง"
-      },
-      {
-        "word": "敷料",
-        "kana": "しきりょう",
-        "romaji": "shikiryō",
-        "id": "bahan alas kandang",
-        "en": "animal bedding material",
-        "ja": "家畜の床に敷くわらやおがくずなど",
-        "my": "တိရစ္ဆာန်ရုံကြမ်းပြင်တွင် ခင်းသော ကောက်ရိုးနှင့် သစ်မှုန့် စသည်",
-        "th": "วัสดุรองพื้นคอกสัตว์"
-      },
-      {
-        "word": "消毒槽",
-        "kana": "しょうどくそう",
-        "romaji": "shōdokusō",
-        "id": "bak disinfeksi",
-        "en": "disinfection bath",
-        "ja": "靴や器具などを消毒するための槽",
-        "my": "ဖိနပ်နှင့် ကိရိယာများ ပိုးသတ်ရန် ထည့်သည့် ကန်",
-        "th": "อ่างฆ่าเชื้อรองเท้าหรืออุปกรณ์"
-      },
-      {
-        "word": "健康観察",
-        "kana": "けんこうかんさつ",
-        "romaji": "kenkō kansatsu",
-        "id": "pengamatan kesehatan ternak",
-        "en": "animal health observation",
-        "ja": "家畜の行動や外見などから健康状態を確認すること",
-        "my": "အပြုအမူနှင့် အပြင်ပန်းကို ကြည့်၍ တိရစ္ဆာန်ကျန်းမာရေး အခြေအနေ စစ်ဆေးခြင်း",
-        "th": "การสังเกตสุขภาพสัตว์"
-      },
-      {
-        "word": "死亡率",
-        "kana": "しぼうりつ",
-        "romaji": "shibōritsu",
-        "id": "tingkat kematian ternak",
-        "en": "animal mortality rate",
-        "ja": "対象の家畜数のうち死亡した頭羽数の割合",
-        "my": "သက်ဆိုင်သော တိရစ္ဆာန်အရေအတွက်အနက် သေဆုံးမှုအချိုး",
-        "th": "อัตราการตายของสัตว์"
-      },
-      {
-        "word": "作業手順書",
-        "kana": "さぎょうてじゅんしょ",
-        "romaji": "sagyō tejunsho",
-        "id": "dokumen prosedur kerja",
-        "en": "work procedure manual",
-        "ja": "作業の順序や注意点などを記載した文書",
-        "my": "အလုပ်အဆင့်စဉ်နှင့် သတိပြုရမည့် အချက်များ ရေးထားသော စာရွက်စာတမ်း",
-        "th": "เอกสารขั้นตอนการทำงาน"
-      },
-      {
-        "word": "作業分担",
-        "kana": "さぎょうぶんたん",
-        "romaji": "sagyō buntan",
-        "id": "pembagian tugas kerja",
-        "en": "allocation of work duties",
-        "ja": "複数の作業者に仕事を割り当てること",
-        "my": "အလုပ်သမားများကြား တာဝန်ခွဲဝေခြင်း",
-        "th": "การแบ่งหน้าที่งาน"
-      },
-      {
-        "word": "労働災害",
-        "kana": "ろうどうさいがい",
-        "romaji": "rōdō saigai",
-        "id": "kecelakaan atau penyakit akibat kerja",
-        "en": "occupational accident or illness",
-        "ja": "業務に関連して労働者が負傷したり病気になったりすること",
-        "my": "အလုပ်နှင့် ဆက်စပ်၍ အလုပ်သမား ဒဏ်ရာရခြင်း သို့မဟုတ် ဖျားနာခြင်း",
-        "th": "อุบัติเหตุหรือการเจ็บป่วยจากการทำงาน"
-      }
-    ],
-    "titles": {
-      "id": "Produktivitas ternak, reproduksi, higiene dan pengawasan kerja",
-      "en": "Livestock productivity, reproduction, hygiene and work supervision",
-      "ja": "家畜の生産性・繁殖・衛生・作業管理",
-      "my": "တိရစ္ဆာန်ထုတ်လုပ်နိုင်စွမ်း၊ မျိုးပွားမှု၊ သန့်ရှင်းရေးနှင့် လုပ်ငန်းစီမံမှု",
-      "th": "ผลิตภาพสัตว์ การสืบพันธุ์ สุขอนามัย และการจัดการงาน"
-    }
-  },
-  {
-    "title": "Nutrisi, produktivitas, biosekuriti dan pengawasan kerja",
-    "cards": [
       {
         "word": "飼料分析",
         "kana": "しりょうぶんせき",
@@ -647,16 +476,6 @@
         "th": "ระยะเวลาตั้งท้อง"
       },
       {
-        "word": "分娩予定日",
-        "kana": "ぶんべんよていび",
-        "romaji": "bunben yoteibi",
-        "id": "Perkiraan tanggal kelahiran ternak",
-        "en": "Expected calving or birth date",
-        "ja": "家畜が出産すると見込まれる日",
-        "my": "တိရစ္ဆာန် မွေးဖွားမည့် ခန့်မှန်းရက်",
-        "th": "วันที่คาดว่าสัตว์จะคลอด"
-      },
-      {
         "word": "離乳体重",
         "kana": "りにゅうたいじゅう",
         "romaji": "rinyū taijū",
@@ -667,34 +486,347 @@
         "th": "น้ำหนักตัวสัตว์เมื่อหย่านม"
       },
       {
-        "word": "出荷体重",
-        "kana": "しゅっかたいじゅう",
-        "romaji": "shukka taijū",
-        "id": "Bobot ternak saat pengiriman",
-        "en": "Market or shipment weight",
-        "ja": "家畜を出荷するときの体重",
-        "my": "ပို့ရောင်းချိန်တွင် တိရစ္ဆာန်၏ ကိုယ်အလေးချိန်",
-        "th": "น้ำหนักตัวสัตว์เมื่อส่งออกจำหน่าย"
+        "word": "飼料添加物",
+        "kana": "しりょうてんかぶつ",
+        "romaji": "shiryō tenkabutsu",
+        "id": "bahan tambahan pakan",
+        "en": "feed additive",
+        "ja": "飼料に添加する一定の成分",
+        "my": "တိရစ္ဆာန်အစာတွင် ထည့်ပေါင်းသည့် ပစ္စည်း",
+        "th": "วัตถุเจือปนอาหารสัตว์"
       },
       {
-        "word": "乳脂肪率",
-        "kana": "にゅうしぼうりつ",
-        "romaji": "nyūshibōritsu",
-        "id": "Persentase lemak susu",
-        "en": "Milk fat percentage",
-        "ja": "乳の中に含まれる脂肪の割合",
-        "my": "နို့တွင် ပါဝင်သော အဆီဓာတ် အချိုး",
-        "th": "ร้อยละไขมันน้ำนม"
+        "word": "飼料変敗",
+        "kana": "しりょうへんぱい",
+        "romaji": "shiryō henpai",
+        "id": "kerusakan mutu pakan",
+        "en": "feed spoilage",
+        "ja": "飼料の品質が微生物などにより悪化すること",
+        "my": "ပိုးမွှား စသည်တို့ကြောင့် တိရစ္ဆာန်အစာ အရည်အသွေး ကျဆင်းခြင်း",
+        "th": "การเสื่อมเสียของอาหารสัตว์"
       },
       {
-        "word": "乳たんぱく質率",
-        "kana": "にゅうたんぱくしつりつ",
-        "romaji": "nyūtanpakushitsuritsu",
-        "id": "Persentase protein susu",
-        "en": "Milk protein percentage",
-        "ja": "乳の中に含まれるたんぱく質の割合",
-        "my": "နို့တွင် ပါဝင်သော ပရိုတင်းဓာတ် အချိုး",
-        "th": "ร้อยละโปรตีนในน้ำนม"
+        "word": "繊維質",
+        "kana": "せんいしつ",
+        "romaji": "sen'ishitsu",
+        "id": "serat pakan",
+        "en": "dietary fiber",
+        "ja": "飼料中の繊維性の成分",
+        "my": "တိရစ္ဆာန်အစာအတွင်း အမျှင်ဓာတ်",
+        "th": "ใยอาหาร"
+      },
+      {
+        "word": "鉱塩",
+        "kana": "こうえん",
+        "romaji": "kōen",
+        "id": "blok garam mineral",
+        "en": "mineral salt block",
+        "ja": "家畜のミネラル補給に用いる固形の塩など",
+        "my": "တိရစ္ဆာန် သတ္တုဓာတ် ဖြည့်ရန် သုံးသည့် ဆားတုံး",
+        "th": "ก้อนแร่ธาตุและเกลือสำหรับสัตว์"
+      },
+      {
+        "word": "選び食い",
+        "kana": "えらびぐい",
+        "romaji": "erabigui",
+        "id": "perilaku memilih komponen pakan",
+        "en": "selective feeding",
+        "ja": "混合飼料の中から好むものを選んで食べること",
+        "my": "ရောစပ်အစာမှ ကြိုက်နှစ်သက်သည့် အစိတ်အပိုင်းကို ရွေးစားခြင်း",
+        "th": "การเลือกกินส่วนที่ชอบในอาหารผสม"
+      },
+      {
+        "word": "飼料ロス",
+        "kana": "しりょうろす",
+        "romaji": "shiryou rosu",
+        "id": "Kehilangan atau pemborosan pakan",
+        "en": "Feed loss",
+        "ja": "こぼれや廃棄などで利用されなかった飼料",
+        "my": "ဖိတ်ကျမှုနှင့် စွန့်ပစ်မှုကြောင့် အသုံးမပြုရသောအစာ",
+        "th": "อาหารสัตว์ที่สูญเสียจากการหกหรือทิ้ง"
+      },
+      {
+        "word": "ルーメン発酵",
+        "kana": "るーめんはっこう",
+        "romaji": "ruumen hakkou",
+        "id": "Fermentasi rumen",
+        "en": "Rumen fermentation",
+        "ja": "第一胃内で微生物が飼料を発酵させること",
+        "my": "ပထမအစာအိမ်တွင် အဏုဇီဝများက အစာကို အချဉ်ဖောက်ခြင်း",
+        "th": "การหมักอาหารโดยจุลินทรีย์ในกระเพาะรูเมน"
+      }
+    ],
+    "titles": {
+      "id": "Peternakan 2 · Dasar ternak dan pakan",
+      "en": "Livestock 2 · Livestock and feed fundamentals",
+      "ja": "畜産 2 · 家畜と飼料の基礎",
+      "my": "မွေးမြူရေး 2 · မွေးမြူရေးတိရစ္ဆာန်နှင့် အစာ အခြေခံ",
+      "th": "ปศุสัตว์ 2 · พื้นฐานปศุสัตว์และอาหารสัตว์"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Peternakan 3 · Pengelolaan ternak harian",
+    "cards": [
+      {
+        "word": "飼養管理",
+        "kana": "しようかんり",
+        "romaji": "shiyō kanri",
+        "id": "manajemen pemeliharaan ternak",
+        "en": "livestock husbandry management",
+        "ja": "家畜の飼育環境や健康などを管理すること",
+        "my": "မွေးမြူရေးတိရစ္ဆာန်များ၏ နေထိုင်မှုနှင့် ကျန်းမာရေးကို စီမံခြင်း",
+        "th": "การจัดการเลี้ยงดูสัตว์"
+      },
+      {
+        "word": "繁殖管理",
+        "kana": "はんしょくかんり",
+        "romaji": "hanshoku kanri",
+        "id": "manajemen reproduksi ternak",
+        "en": "reproductive management",
+        "ja": "交配や妊娠・分娩などを管理すること",
+        "my": "မျိုးပွားခြင်း၊ ကိုယ်ဝန်နှင့် မွေးဖွားခြင်းများ စီမံခြင်း",
+        "th": "การจัดการการสืบพันธุ์"
+      },
+      {
+        "word": "発情",
+        "kana": "はつじょう",
+        "romaji": "hatsujō",
+        "id": "birahi ternak",
+        "en": "estrus",
+        "ja": "雌の家畜が交配を受け入れる生理的な状態",
+        "my": "အမတိရစ္ဆာန် မိတ်လိုက်နိုင်သည့် ဇီဝကမ္မအခြေအနေ",
+        "th": "การเป็นสัด"
+      },
+      {
+        "word": "人工授精",
+        "kana": "じんこうじゅせい",
+        "romaji": "jinkō jusei",
+        "id": "inseminasi buatan",
+        "en": "artificial insemination",
+        "ja": "自然交配によらず精液を注入して授精させる方法",
+        "my": "သဘာဝမိတ်လိုက်မှုမရှိဘဲ သုက်ရည်ထည့်၍ မျိုးအောင်စေခြင်း",
+        "th": "การผสมเทียม"
+      },
+      {
+        "word": "妊娠鑑定",
+        "kana": "にんしんかんてい",
+        "romaji": "ninshin kantei",
+        "id": "diagnosis kebuntingan",
+        "en": "pregnancy diagnosis",
+        "ja": "家畜が妊娠しているか確認すること",
+        "my": "တိရစ္ဆာန် ကိုယ်ဝန်ရှိမရှိ စစ်ဆေးခြင်း",
+        "th": "การตรวจการตั้งท้อง"
+      },
+      {
+        "word": "分娩",
+        "kana": "ぶんべん",
+        "romaji": "bunben",
+        "id": "kelahiran anak ternak",
+        "en": "parturition",
+        "ja": "母体から子が生まれること",
+        "my": "မိခင်တိရစ္ဆာန်မှ သားပေါက် မွေးဖွားခြင်း",
+        "th": "การคลอดลูก"
+      },
+      {
+        "word": "初乳",
+        "kana": "しょにゅう",
+        "romaji": "shonyū",
+        "id": "kolostrum",
+        "en": "colostrum",
+        "ja": "分娩直後に分泌される乳",
+        "my": "မွေးဖွားပြီးခါစ ထွက်လာသော ပထမနို့",
+        "th": "นมน้ำเหลือง"
+      },
+      {
+        "word": "離乳",
+        "kana": "りにゅう",
+        "romaji": "rinyū",
+        "id": "penyapihan",
+        "en": "weaning",
+        "ja": "子が乳から固形飼料などへ移行すること",
+        "my": "သားပေါက်ကို နို့မှ အစာအခဲသို့ ပြောင်းခြင်း",
+        "th": "การหย่านม"
+      },
+      {
+        "word": "乾乳",
+        "kana": "かんにゅう",
+        "romaji": "kannyū",
+        "id": "penghentian pemerahan sebelum kelahiran",
+        "en": "drying off dairy animals",
+        "ja": "次の分娩前などに搾乳を休止すること",
+        "my": "နောက်တစ်ကြိမ် မွေးဖွားမီ နို့ညှစ်ခြင်း ရပ်နားခြင်း",
+        "th": "การหยุดรีดนมก่อนคลอดครั้งถัดไป"
+      },
+      {
+        "word": "乳房炎",
+        "kana": "にゅうぼうえん",
+        "romaji": "nyūbōen",
+        "id": "mastitis atau peradangan ambing",
+        "en": "mastitis",
+        "ja": "乳房に炎症が生じる病気",
+        "my": "နို့အုံ ရောင်ရမ်းသော ရောဂါ",
+        "th": "โรคเต้านมอักเสบ"
+      },
+      {
+        "word": "換気管理",
+        "kana": "かんきかんり",
+        "romaji": "kanki kanri",
+        "id": "pengelolaan ventilasi kandang",
+        "en": "ventilation management",
+        "ja": "畜舎などの空気の入れ替えを管理すること",
+        "my": "တိရစ္ဆာန်ရုံအတွင်း လေဝင်လေထွက် စီမံခြင်း",
+        "th": "การจัดการระบายอากาศในโรงเรือน"
+      },
+      {
+        "word": "隔離",
+        "kana": "かくり",
+        "romaji": "kakuri",
+        "id": "isolasi ternak",
+        "en": "isolation",
+        "ja": "疾病の拡大防止などのため家畜を別にして飼うこと",
+        "my": "ရောဂါပျံ့နှံ့မှု ကာကွယ်ရန် တိရစ္ဆာန်ကို ခွဲထားခြင်း",
+        "th": "การแยกสัตว์ออกจากฝูง"
+      },
+      {
+        "word": "防疫",
+        "kana": "ぼうえき",
+        "romaji": "bōeki",
+        "id": "pencegahan dan pengendalian penyakit menular",
+        "en": "animal disease control",
+        "ja": "伝染性疾病の侵入や拡大を防ぐこと",
+        "my": "ကူးစက်ရောဂါ ဝင်ရောက်ပျံ့နှံ့မှုကို ကာကွယ်ခြင်း",
+        "th": "การป้องกันและควบคุมโรคระบาดสัตว์"
+      },
+      {
+        "word": "飼養衛生管理",
+        "kana": "しようえいせいかんり",
+        "romaji": "shiyō eisei kanri",
+        "id": "manajemen higiene peternakan",
+        "en": "farm biosecurity management",
+        "ja": "家畜の病気の侵入・拡大を防ぐ衛生管理",
+        "my": "တိရစ္ဆာန်ရောဂါ ဝင်ရောက်ပျံ့နှံ့မှုကို ကာကွယ်သည့် သန့်ရှင်းရေး စီမံခန့်ခွဲမှု",
+        "th": "การจัดการสุขอนามัยและความปลอดภัยทางชีวภาพในฟาร์ม"
+      },
+      {
+        "word": "堆肥化",
+        "kana": "たいひか",
+        "romaji": "taihika",
+        "id": "pengomposan kotoran ternak",
+        "en": "composting",
+        "ja": "ふん尿などの有機物を発酵分解させ堆肥にすること",
+        "my": "တိရစ္ဆာန်စွန့်ပစ်ပစ္စည်း စသည့် အော်ဂဲနစ်ပစ္စည်းများကို ဆွေးမြည့်စေ၍ သဘာဝမြေဩဇာ ပြုလုပ်ခြင်း",
+        "th": "การหมักมูลสัตว์เป็นปุ๋ยหมัก"
+      },
+      {
+        "word": "飼養記録",
+        "kana": "しようきろく",
+        "romaji": "shiyō kiroku",
+        "id": "catatan pemeliharaan ternak",
+        "en": "husbandry records",
+        "ja": "給餌や健康状態などの飼養情報を記録したもの",
+        "my": "အစာကျွေးမှုနှင့် ကျန်းမာရေး အချက်အလက် စသည့် မွေးမြူမှုမှတ်တမ်း",
+        "th": "บันทึกการเลี้ยงสัตว์"
+      },
+      {
+        "word": "個体識別",
+        "kana": "こたいしきべつ",
+        "romaji": "kotai shikibetsu",
+        "id": "identifikasi individu ternak",
+        "en": "individual animal identification",
+        "ja": "家畜一頭ずつを区別して把握すること",
+        "my": "မွေးမြူရေးတိရစ္ဆာန် တစ်ကောင်ချင်းကို ခွဲခြားသတ်မှတ်ခြင်း",
+        "th": "การระบุตัวสัตว์รายตัว"
+      },
+      {
+        "word": "耳標",
+        "kana": "じひょう",
+        "romaji": "jihyō",
+        "id": "penanda telinga ternak",
+        "en": "ear tag",
+        "ja": "個体識別などのため家畜の耳に付ける札",
+        "my": "တိရစ္ဆာန်တစ်ကောင်ချင်း ခွဲခြားရန် နားတွင်တပ်သော အမှတ်ပြား",
+        "th": "ป้ายประจำตัวที่หูสัตว์"
+      },
+      {
+        "word": "体細胞数",
+        "kana": "たいさいぼうすう",
+        "romaji": "taisaibōsū",
+        "id": "jumlah sel somatik dalam susu",
+        "en": "somatic cell count in milk",
+        "ja": "乳中に含まれる白血球などの体細胞の数",
+        "my": "နို့အတွင်း ပါဝင်သော သွေးဖြူဥ စသည့် ခန္ဓာကိုယ်ဆဲလ် အရေအတွက်",
+        "th": "จำนวนเซลล์โซมาติกในน้ำนม"
+      },
+      {
+        "word": "搾乳衛生",
+        "kana": "さくにゅうえいせい",
+        "romaji": "sakunyū eisei",
+        "id": "higiene pemerahan susu",
+        "en": "milking hygiene",
+        "ja": "搾乳作業時の汚染を防ぐ衛生管理",
+        "my": "နို့ညှစ်ချိန် ညစ်ညမ်းမှု ကာကွယ်သည့် သန့်ရှင်းရေးစီမံမှု",
+        "th": "สุขอนามัยในการรีดนม"
+      },
+      {
+        "word": "哺乳管理",
+        "kana": "ほにゅうかんり",
+        "romaji": "honyū kanri",
+        "id": "manajemen pemberian susu anak ternak",
+        "en": "nursing and milk feeding management",
+        "ja": "子畜が乳を適切に飲めるように管理すること",
+        "my": "သားပေါက်များ နို့သင့်တော်စွာ သောက်နိုင်ရန် စီမံခြင်း",
+        "th": "การจัดการให้นมลูกสัตว์"
+      },
+      {
+        "word": "育雛",
+        "kana": "いくすう",
+        "romaji": "ikusū",
+        "id": "pemeliharaan anak ayam",
+        "en": "chick rearing",
+        "ja": "ひなを成長させる飼育",
+        "my": "ကြက်ပေါက်များ ကြီးထွားရန် မွေးမြူခြင်း",
+        "th": "การเลี้ยงลูกไก่ให้เติบโต"
+      },
+      {
+        "word": "敷料",
+        "kana": "しきりょう",
+        "romaji": "shikiryō",
+        "id": "bahan alas kandang",
+        "en": "animal bedding material",
+        "ja": "家畜の床に敷くわらやおがくずなど",
+        "my": "တိရစ္ဆာန်ရုံကြမ်းပြင်တွင် ခင်းသော ကောက်ရိုးနှင့် သစ်မှုန့် စသည်",
+        "th": "วัสดุรองพื้นคอกสัตว์"
+      },
+      {
+        "word": "消毒槽",
+        "kana": "しょうどくそう",
+        "romaji": "shōdokusō",
+        "id": "bak disinfeksi",
+        "en": "disinfection bath",
+        "ja": "靴や器具などを消毒するための槽",
+        "my": "ဖိနပ်နှင့် ကိရိယာများ ပိုးသတ်ရန် ထည့်သည့် ကန်",
+        "th": "อ่างฆ่าเชื้อรองเท้าหรืออุปกรณ์"
+      },
+      {
+        "word": "健康観察",
+        "kana": "けんこうかんさつ",
+        "romaji": "kenkō kansatsu",
+        "id": "pengamatan kesehatan ternak",
+        "en": "animal health observation",
+        "ja": "家畜の行動や外見などから健康状態を確認すること",
+        "my": "အပြုအမူနှင့် အပြင်ပန်းကို ကြည့်၍ တိရစ္ဆာန်ကျန်းမာရေး အခြေအနေ စစ်ဆေးခြင်း",
+        "th": "การสังเกตสุขภาพสัตว์"
+      },
+      {
+        "word": "分娩予定日",
+        "kana": "ぶんべんよていび",
+        "romaji": "bunben yoteibi",
+        "id": "Perkiraan tanggal kelahiran ternak",
+        "en": "Expected calving or birth date",
+        "ja": "家畜が出産すると見込まれる日",
+        "my": "တိရစ္ဆာန် မွေးဖွားမည့် ခန့်မှန်းရက်",
+        "th": "วันที่คาดว่าสัตว์จะคลอด"
       },
       {
         "word": "乳温",
@@ -705,26 +837,6 @@
         "ja": "搾乳した乳などの温度",
         "my": "ညှစ်ယူထားသော နို့၏ အပူချိန်",
         "th": "อุณหภูมิน้ำนม"
-      },
-      {
-        "word": "ふ化率",
-        "kana": "ふかりつ",
-        "romaji": "fukaritsu",
-        "id": "Tingkat keberhasilan penetasan",
-        "en": "Hatchability",
-        "ja": "対象となる卵のうちふ化した卵の割合",
-        "my": "သတ်မှတ်ဥများအနက် ပေါက်ဖွားသော ဥ၏ အချိုး",
-        "th": "สัดส่วนไข่ที่ฟักออกเป็นตัวจากกลุ่มไข่ที่พิจารณา"
-      },
-      {
-        "word": "鶏卵品質",
-        "kana": "けいらんひんしつ",
-        "romaji": "keiran hinshitsu",
-        "id": "Kualitas telur ayam",
-        "en": "Chicken egg quality",
-        "ja": "鶏卵の外観や内部などの品質",
-        "my": "ကြက်ဥ၏ အပြင်ပန်းနှင့် အတွင်းပိုင်း အရည်အသွေး",
-        "th": "คุณภาพภายนอกและภายในของไข่ไก่"
       },
       {
         "word": "衛生管理区域",
@@ -756,38 +868,6 @@
         "my": "တိရစ္ဆာန် သို့မဟုတ် စက်ပစ္စည်း၏ ပုံမမှန်မှုကို တာဝန်ရှိသူထံ အကြောင်းကြားခြင်း",
         "th": "การรายงานความผิดปกติของสัตว์หรืออุปกรณ์ต่อผู้รับผิดชอบ"
       },
-      {
-        "word": "作業計画",
-        "kana": "さぎょうけいかく",
-        "romaji": "sagyō keikaku",
-        "id": "Rencana pekerjaan peternakan",
-        "en": "Work plan",
-        "ja": "実施する作業の内容や時期などを定めた計画",
-        "my": "လုပ်ဆောင်မည့် အလုပ်အကြောင်းအရာနှင့် အချိန်ကို သတ်မှတ်သော အစီအစဉ်",
-        "th": "แผนกำหนดงานและระยะเวลาดำเนินการ"
-      },
-      {
-        "word": "作業者教育",
-        "kana": "さぎょうしゃきょういく",
-        "romaji": "sagyōsha kyōiku",
-        "id": "Pelatihan pekerja peternakan",
-        "en": "Worker training",
-        "ja": "作業者に必要な知識や技能を教えること",
-        "my": "လုပ်သားများအား လိုအပ်သော အသိပညာနှင့် ကျွမ်းကျင်မှု သင်ကြားပေးခြင်း",
-        "th": "การอบรมความรู้และทักษะที่จำเป็นแก่ผู้ปฏิบัติงาน"
-      }
-    ],
-    "titles": {
-      "id": "Nutrisi, produktivitas, biosekuriti dan pengawasan kerja",
-      "en": "Nutrition, productivity, biosecurity and work supervision",
-      "ja": "栄養・生産性・飼養衛生・作業管理",
-      "my": "အာဟာရ၊ ထုတ်လုပ်နိုင်မှု၊ မွေးမြူရေးသန့်ရှင်းရေးနှင့် လုပ်ငန်းစီမံမှု",
-      "th": "โภชนาการ ผลิตภาพ ชีวอนามัย และการกำกับงาน"
-    }
-  },
-  {
-    "title": "Kesehatan ternak, nutrisi dan manajemen produksi",
-    "cards": [
       {
         "word": "家畜伝染病",
         "kana": "かちくでんせんびょう",
@@ -899,46 +979,6 @@
         "th": "ความอยากอาหารลดลง"
       },
       {
-        "word": "飼料添加物",
-        "kana": "しりょうてんかぶつ",
-        "romaji": "shiryō tenkabutsu",
-        "id": "bahan tambahan pakan",
-        "en": "feed additive",
-        "ja": "飼料に添加する一定の成分",
-        "my": "တိရစ္ဆာန်အစာတွင် ထည့်ပေါင်းသည့် ပစ္စည်း",
-        "th": "วัตถุเจือปนอาหารสัตว์"
-      },
-      {
-        "word": "飼料変敗",
-        "kana": "しりょうへんぱい",
-        "romaji": "shiryō henpai",
-        "id": "kerusakan mutu pakan",
-        "en": "feed spoilage",
-        "ja": "飼料の品質が微生物などにより悪化すること",
-        "my": "ပိုးမွှား စသည်တို့ကြောင့် တိရစ္ဆာန်အစာ အရည်အသွေး ကျဆင်းခြင်း",
-        "th": "การเสื่อมเสียของอาหารสัตว์"
-      },
-      {
-        "word": "繊維質",
-        "kana": "せんいしつ",
-        "romaji": "sen'ishitsu",
-        "id": "serat pakan",
-        "en": "dietary fiber",
-        "ja": "飼料中の繊維性の成分",
-        "my": "တိရစ္ဆာန်အစာအတွင်း အမျှင်ဓာတ်",
-        "th": "ใยอาหาร"
-      },
-      {
-        "word": "鉱塩",
-        "kana": "こうえん",
-        "romaji": "kōen",
-        "id": "blok garam mineral",
-        "en": "mineral salt block",
-        "ja": "家畜のミネラル補給に用いる固形の塩など",
-        "my": "တိရစ္ဆာန် သတ္တုဓာတ် ဖြည့်ရန် သုံးသည့် ဆားတုံး",
-        "th": "ก้อนแร่ธาตุและเกลือสำหรับสัตว์"
-      },
-      {
         "word": "給餌量",
         "kana": "きゅうじりょう",
         "romaji": "kyūjiryō",
@@ -947,16 +987,6 @@
         "ja": "家畜に与える餌の量",
         "my": "တိရစ္ဆာန်ကို ပေးသည့် အစာပမာဏ",
         "th": "ปริมาณอาหารที่ให้สัตว์"
-      },
-      {
-        "word": "選び食い",
-        "kana": "えらびぐい",
-        "romaji": "erabigui",
-        "id": "perilaku memilih komponen pakan",
-        "en": "selective feeding",
-        "ja": "混合飼料の中から好むものを選んで食べること",
-        "my": "ရောစပ်အစာမှ ကြိုက်နှစ်သက်သည့် အစိတ်အပိုင်းကို ရွေးစားခြင်း",
-        "th": "การเลือกกินส่วนที่ชอบในอาหารผสม"
       },
       {
         "word": "分娩房",
@@ -1037,19 +1067,7 @@
         "ja": "家畜が生活する周囲の条件",
         "my": "တိရစ္ဆာန် နေထိုင်ရာ ပတ်ဝန်းကျင် အခြေအနေ",
         "th": "สภาพแวดล้อมการเลี้ยงสัตว์"
-      }
-    ],
-    "titles": {
-      "id": "Kesehatan ternak, nutrisi dan manajemen produksi",
-      "en": "Livestock health, nutrition and production management",
-      "ja": "家畜の健康・栄養・生産管理",
-      "my": "မွေးမြူရေးတိရစ္ဆာန် ကျန်းမာရေး၊ အာဟာရနှင့် ထုတ်လုပ်မှုစီမံခန့်ခွဲမှု",
-      "th": "สุขภาพสัตว์ โภชนาการ และการจัดการการผลิต"
-    }
-  },
-  {
-    "title": "Pengendalian produktivitas, kesehatan ternak dan manajemen kandang",
-    "cards": [
+      },
       {
         "word": "給餌時刻",
         "kana": "きゅうじじこく",
@@ -1059,36 +1077,6 @@
         "ja": "家畜に飼料を与える時刻",
         "my": "တိရစ္ဆာန်ကို အစာကျွေးမည့်အချိန်",
         "th": "เวลาให้อาหารสัตว์"
-      },
-      {
-        "word": "飼料費",
-        "kana": "しりょうひ",
-        "romaji": "shiryouhi",
-        "id": "Biaya pakan",
-        "en": "Feed cost",
-        "ja": "家畜に与える飼料にかかる費用",
-        "my": "မွေးမြူတိရစ္ဆာန်အစာအတွက် ကုန်ကျစရိတ်",
-        "th": "ต้นทุนอาหารสัตว์"
-      },
-      {
-        "word": "飼料ロス",
-        "kana": "しりょうろす",
-        "romaji": "shiryou rosu",
-        "id": "Kehilangan atau pemborosan pakan",
-        "en": "Feed loss",
-        "ja": "こぼれや廃棄などで利用されなかった飼料",
-        "my": "ဖိတ်ကျမှုနှင့် စွန့်ပစ်မှုကြောင့် အသုံးမပြုရသောအစာ",
-        "th": "อาหารสัตว์ที่สูญเสียจากการหกหรือทิ้ง"
-      },
-      {
-        "word": "飼料自給率",
-        "kana": "しりょうじきゅうりつ",
-        "romaji": "shiryou jikyuuritsu",
-        "id": "Tingkat swasembada pakan",
-        "en": "Feed self-sufficiency ratio",
-        "ja": "必要な飼料に対して自給した飼料の割合",
-        "my": "လိုအပ်သောအစာထဲမှ ကိုယ်တိုင်ထုတ်လုပ်နိုင်သည့် အချိုး",
-        "th": "สัดส่วนอาหารสัตว์ที่ผลิตได้เอง"
       },
       {
         "word": "給水器",
@@ -1101,16 +1089,6 @@
         "th": "อุปกรณ์ให้น้ำสัตว์"
       },
       {
-        "word": "ルーメン発酵",
-        "kana": "るーめんはっこう",
-        "romaji": "ruumen hakkou",
-        "id": "Fermentasi rumen",
-        "en": "Rumen fermentation",
-        "ja": "第一胃内で微生物が飼料を発酵させること",
-        "my": "ပထမအစာအိမ်တွင် အဏုဇီဝများက အစာကို အချဉ်ဖောက်ခြင်း",
-        "th": "การหมักอาหารโดยจุลินทรีย์ในกระเพาะรูเมน"
-      },
-      {
         "word": "体重測定",
         "kana": "たいじゅうそくてい",
         "romaji": "taijuu sokutei",
@@ -1119,46 +1097,6 @@
         "ja": "家畜の体重を測ること",
         "my": "တိရစ္ဆာန်ကိုယ်အလေးချိန် တိုင်းခြင်း",
         "th": "การชั่งน้ำหนักสัตว์"
-      },
-      {
-        "word": "成長曲線",
-        "kana": "せいちょうきょくせん",
-        "romaji": "seichou kyokusen",
-        "id": "Kurva pertumbuhan",
-        "en": "Growth curve",
-        "ja": "体重などの成長の推移を示した曲線",
-        "my": "ကိုယ်အလေးချိန် စသည် တိုးတက်မှု ပြသည့်မျဉ်းကွေး",
-        "th": "กราฟเส้นแสดงการเจริญเติบโต"
-      },
-      {
-        "word": "育成期間",
-        "kana": "いくせいきかん",
-        "romaji": "ikusei kikan",
-        "id": "Masa pembesaran ternak",
-        "en": "Rearing period",
-        "ja": "若い家畜を育てる期間",
-        "my": "တိရစ္ဆာန်ငယ်များ ပြုစုပျိုးထောင်သည့်ကာလ",
-        "th": "ระยะเวลาเลี้ยงสัตว์วัยเจริญเติบโต"
-      },
-      {
-        "word": "淘汰",
-        "kana": "とうた",
-        "romaji": "touta",
-        "id": "Afkir ternak",
-        "en": "Culling",
-        "ja": "生産性や健康状態などを考慮して飼養群から除くこと",
-        "my": "ထုတ်လုပ်နိုင်စွမ်းနှင့် ကျန်းမာရေးစသည်ကို စဉ်းစား၍ မွေးမြူအုပ်စုမှ ဖယ်ထုတ်ခြင်း",
-        "th": "การคัดสัตว์ออกจากฝูงตามผลผลิตหรือสุขภาพ"
-      },
-      {
-        "word": "更新率",
-        "kana": "こうしんりつ",
-        "romaji": "koushinritsu",
-        "id": "Tingkat penggantian ternak",
-        "en": "Herd replacement rate",
-        "ja": "一定期間に家畜群で入れ替えられた個体の割合",
-        "my": "သတ်မှတ်ကာလအတွင်း အစားထိုးခဲ့သော တိရစ္ဆာန်အချိုး",
-        "th": "อัตราการทดแทนสัตว์ในฝูง"
       },
       {
         "word": "分娩監視",
@@ -1289,24 +1227,141 @@
         "ja": "家畜が排出したふん尿などを処理すること",
         "my": "တိရစ္ဆာန်၏ မစင်ဆီး စသည်ကို စီမံဆောင်ရွက်ခြင်း",
         "th": "การจัดการมูลและสิ่งขับถ่ายสัตว์"
-      },
-      {
-        "word": "生産成績",
-        "kana": "せいさんせいせき",
-        "romaji": "seisan seiseki",
-        "id": "Capaian produksi ternak",
-        "en": "Production performance",
-        "ja": "乳量や産卵率など生産実績を示す指標",
-        "my": "နို့ထွက်ပမာဏနှင့် ဥထွက်နှုန်း စသည့် ထုတ်လုပ်မှုရလဒ်ညွှန်းကိန်း",
-        "th": "ตัวชี้วัดผลผลิต เช่น ปริมาณน้ำนมและอัตราการออกไข่"
       }
     ],
     "titles": {
-      "id": "Pengendalian produktivitas, kesehatan ternak dan manajemen kandang",
-      "en": "Livestock productivity, animal health and facility management",
-      "ja": "生産性管理・家畜の健康・畜舎管理",
-      "my": "မွေးမြူရေးထုတ်လုပ်နိုင်စွမ်း၊ တိရစ္ဆာန်ကျန်းမာရေးနှင့် ခြံစီမံခန့်ခွဲမှု",
-      "th": "การจัดการผลผลิต สุขภาพสัตว์ และโรงเรือน"
-    }
+      "id": "Peternakan 3 · Pengelolaan ternak harian",
+      "en": "Livestock 3 · Daily herd management",
+      "ja": "畜産 3 · 日常の家畜の管理作業",
+      "my": "မွေးမြူရေး 3 · နေ့စဉ် တိရစ္ဆာန် စီမံမှု",
+      "th": "ปศุสัตว์ 3 · การจัดการสัตว์ประจำวัน"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "K3 1 · Pengelolaan tenaga kerja",
+    "cards": [
+      {
+        "word": "作業分担",
+        "kana": "さぎょうぶんたん",
+        "romaji": "sagyō buntan",
+        "id": "pembagian tugas kerja",
+        "en": "allocation of work duties",
+        "ja": "複数の作業者に仕事を割り当てること",
+        "my": "အလုပ်သမားများကြား တာဝန်ခွဲဝေခြင်း",
+        "th": "การแบ่งหน้าที่งาน"
+      },
+      {
+        "word": "作業者教育",
+        "kana": "さぎょうしゃきょういく",
+        "romaji": "sagyōsha kyōiku",
+        "id": "Pelatihan pekerja peternakan",
+        "en": "Worker training",
+        "ja": "作業者に必要な知識や技能を教えること",
+        "my": "လုပ်သားများအား လိုအပ်သော အသိပညာနှင့် ကျွမ်းကျင်မှု သင်ကြားပေးခြင်း",
+        "th": "การอบรมความรู้และทักษะที่จำเป็นแก่ผู้ปฏิบัติงาน"
+      },
+      {
+        "word": "労働基準法",
+        "kana": "ろうどうきじゅんほう",
+        "romaji": "rōdō kijunhō",
+        "id": "Undang-undang standar ketenagakerjaan",
+        "en": "Labour Standards Act",
+        "ja": "労働条件の最低基準を定める法律",
+        "my": "အလုပ်သမား စံနှုန်းဥပဒေ",
+        "th": "กฎหมายมาตรฐานแรงงาน"
+      },
+      {
+        "word": "労働時間",
+        "kana": "ろうどうじかん",
+        "romaji": "rōdō jikan",
+        "id": "Jam kerja",
+        "en": "Working hours",
+        "ja": "労働者が仕事をする時間",
+        "my": "အလုပ်ချိန်",
+        "th": "เวลาทำงาน"
+      },
+      {
+        "word": "賃金",
+        "kana": "ちんぎん",
+        "romaji": "chingin",
+        "id": "Upah",
+        "en": "Wages",
+        "ja": "労働の対価として支払われる金銭",
+        "my": "လုပ်အားခ",
+        "th": "ค่าจ้าง"
+      }
+    ],
+    "titles": {
+      "id": "K3 1 · Pengelolaan tenaga kerja",
+      "en": "Safety & labour 1 · Labour management",
+      "ja": "安全衛生 1 · 労務管理",
+      "my": "ဘေးကင်းရေး 1 · အလုပ်သမား စီမံခန့်ခွဲမှု",
+      "th": "ความปลอดภัย 1 · การบริหารแรงงาน"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "K3 3 · Keselamatan kerja peternakan",
+    "cards": [
+      {
+        "word": "暑熱対策",
+        "kana": "しょねつたいさく",
+        "romaji": "shonetsu taisaku",
+        "id": "pengendalian stres panas",
+        "en": "heat stress prevention",
+        "ja": "高温による家畜への悪影響を防ぐ対策",
+        "my": "အပူချိန်မြင့်မှုကြောင့် တိရစ္ဆာန် ထိခိုက်ခြင်း ကာကွယ်ရန် အစီအမံ",
+        "th": "มาตรการลดความเครียดจากความร้อน"
+      },
+      {
+        "word": "作業手順書",
+        "kana": "さぎょうてじゅんしょ",
+        "romaji": "sagyō tejunsho",
+        "id": "dokumen prosedur kerja",
+        "en": "work procedure manual",
+        "ja": "作業の順序や注意点などを記載した文書",
+        "my": "အလုပ်အဆင့်စဉ်နှင့် သတိပြုရမည့် အချက်များ ရေးထားသော စာရွက်စာတမ်း",
+        "th": "เอกสารขั้นตอนการทำงาน"
+      },
+      {
+        "word": "労働災害",
+        "kana": "ろうどうさいがい",
+        "romaji": "rōdō saigai",
+        "id": "kecelakaan atau penyakit akibat kerja",
+        "en": "occupational accident or illness",
+        "ja": "業務に関連して労働者が負傷したり病気になったりすること",
+        "my": "အလုပ်နှင့် ဆက်စပ်၍ အလုပ်သမား ဒဏ်ရာရခြင်း သို့မဟုတ် ဖျားနာခြင်း",
+        "th": "อุบัติเหตุหรือการเจ็บป่วยจากการทำงาน"
+      },
+      {
+        "word": "作業計画",
+        "kana": "さぎょうけいかく",
+        "romaji": "sagyō keikaku",
+        "id": "Rencana pekerjaan peternakan",
+        "en": "Work plan",
+        "ja": "実施する作業の内容や時期などを定めた計画",
+        "my": "လုပ်ဆောင်မည့် အလုပ်အကြောင်းအရာနှင့် အချိန်ကို သတ်မှတ်သော အစီအစဉ်",
+        "th": "แผนกำหนดงานและระยะเวลาดำเนินการ"
+      },
+      {
+        "word": "安全靴",
+        "kana": "あんぜんぐつ",
+        "romaji": "anzengutsu",
+        "id": "Sepatu keselamatan",
+        "en": "Safety shoes",
+        "ja": "足をけがから守る作業用の靴",
+        "my": "ဘေးကင်းရေးဖိနပ်",
+        "th": "รองเท้านิรภัย"
+      }
+    ],
+    "titles": {
+      "id": "K3 3 · Keselamatan kerja peternakan",
+      "en": "Safety & labour 3 · Livestock work safety",
+      "ja": "安全衛生 3 · 畜産作業の安全",
+      "my": "ဘေးကင်းရေး 3 · မွေးမြူရေး လုပ်ငန်း ဘေးကင်းရေး",
+      "th": "ความปลอดภัย 3 · ความปลอดภัยงานปศุสัตว์"
+    },
+    "explicitChapterLabel": true
   }
 ]

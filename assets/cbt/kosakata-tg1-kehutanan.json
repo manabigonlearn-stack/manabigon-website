@@ -1,17 +1,130 @@
 [
   {
-    "title": "Penanaman, pemeliharaan dan panen kayu",
+    "title": "Area ujian · Bibit pohon",
     "cards": [
       {
-        "word": "森林",
-        "kana": "しんりん",
-        "romaji": "shinrin",
-        "id": "hutan",
-        "en": "forest",
-        "ja": "樹木が広い範囲に生育する場所",
-        "my": "သစ်ပင်များ ကျယ်ပြန့်စွာ ပေါက်ရောက်သည့် နေရာ",
-        "th": "ป่าไม้"
+        "word": "苗木",
+        "kana": "なえぎ",
+        "romaji": "naegi",
+        "id": "bibit pohon",
+        "en": "tree seedling",
+        "ja": "植栽に用いる若い樹木",
+        "my": "စိုက်ပျိုးရန် သစ်ပင်ပျိုးပင်",
+        "th": "กล้าไม้"
       },
+      {
+        "word": "苗畑",
+        "kana": "なえはた",
+        "romaji": "naehata",
+        "id": "persemaian bibit pohon",
+        "en": "tree nursery",
+        "ja": "苗木を育てる畑",
+        "my": "သစ်ပင်ပျိုးပင်များ ပျိုးထောင်ရာမြေ",
+        "th": "แปลงเพาะชำกล้าไม้"
+      },
+      {
+        "word": "種子",
+        "kana": "しゅし",
+        "romaji": "shushi",
+        "id": "benih pohon",
+        "en": "tree seed",
+        "ja": "新しい植物の成長のもととなる種",
+        "my": "အပင်သစ် ကြီးထွားလာစေသည့် အစေ့",
+        "th": "เมล็ดพันธุ์ไม้"
+      },
+      {
+        "word": "根系",
+        "kana": "こんけい",
+        "romaji": "konkei",
+        "id": "sistem perakaran",
+        "en": "root system",
+        "ja": "植物の根の全体",
+        "my": "အပင်၏ အမြစ်စနစ်တစ်ခုလုံး",
+        "th": "ระบบราก"
+      },
+      {
+        "word": "活着",
+        "kana": "かっちゃく",
+        "romaji": "katchaku",
+        "id": "keberhasilan bibit berakar",
+        "en": "seedling establishment",
+        "ja": "植えた苗木が根付き成長を続けること",
+        "my": "စိုက်ထားသော ပျိုးပင် အမြစ်တွယ်၍ ဆက်လက်ကြီးထွားခြင်း",
+        "th": "การตั้งตัวและออกรากของกล้าไม้"
+      },
+      {
+        "word": "実生",
+        "kana": "みしょう",
+        "romaji": "mishō",
+        "id": "Tanaman yang tumbuh dari biji",
+        "en": "Seed-grown plant",
+        "ja": "種子から発芽して育った植物",
+        "my": "မျိုးစေ့မှ အပင်ပေါက်၍ ကြီးထွားသော အပင်",
+        "th": "ต้นพืชที่งอกจากเมล็ด"
+      },
+      {
+        "word": "挿し木",
+        "kana": "さしき",
+        "romaji": "sashiki",
+        "id": "Perbanyakan tanaman dengan stek",
+        "en": "Propagation from cuttings",
+        "ja": "枝などを利用して新しい植物を育てる方法",
+        "my": "အကိုင်းအခက်ကို အသုံးပြု၍ အပင်အသစ် ပျိုးထောင်ခြင်း",
+        "th": "การขยายพันธุ์พืชด้วยกิ่งปักชำ"
+      },
+      {
+        "word": "育苗",
+        "kana": "いくびょう",
+        "romaji": "ikubyou",
+        "id": "Pembibitan pohon",
+        "en": "Raising seedlings",
+        "ja": "植栽に使う苗を育てること",
+        "my": "စိုက်ရန် ပျိုးပင်များ ပြုစုပျိုးထောင်ခြင်း",
+        "th": "การเพาะเลี้ยงกล้าไม้"
+      },
+      {
+        "word": "裸苗",
+        "kana": "はだかなえ",
+        "romaji": "hadakanae",
+        "id": "Bibit akar terbuka",
+        "en": "Bare-root seedling",
+        "ja": "根に土の塊が付いていない苗",
+        "my": "အမြစ်တွင် မြေတုံးမပါသည့် ပျိုးပင်",
+        "th": "กล้าไม้รากเปลือย"
+      },
+      {
+        "word": "コンテナ苗",
+        "kana": "こんてななえ",
+        "romaji": "kontena nae",
+        "id": "Bibit dalam wadah",
+        "en": "Container-grown seedling",
+        "ja": "容器で根鉢を形成させて育てた苗",
+        "my": "အိုးအတွင်း အမြစ်မြေတုံးဖွဲ့စေ၍ မွေးမြူထားသောပျိုးပင်",
+        "th": "กล้าไม้ที่เพาะในภาชนะ"
+      },
+      {
+        "word": "根鉢",
+        "kana": "ねばち",
+        "romaji": "nebachi",
+        "id": "Bola akar dengan tanah",
+        "en": "Root ball",
+        "ja": "苗の根とその周りの土がまとまったもの",
+        "my": "ပျိုးပင်အမြစ်နှင့် ပတ်လည်ရှိ မြေတုံး",
+        "th": "ก้อนดินหุ้มราก"
+      }
+    ],
+    "titles": {
+      "id": "Area ujian · Bibit pohon",
+      "en": "Exam area · Seedlings",
+      "ja": "試験範囲・苗木",
+      "my": "စာမေးပွဲနယ်ပယ် · သစ်ပင်ပျိုးပင်",
+      "th": "ขอบเขตสอบ · กล้าไม้"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Area ujian · Penanaman dan pemeliharaan hutan",
+    "cards": [
       {
         "word": "育林",
         "kana": "いくりん",
@@ -31,16 +144,6 @@
         "ja": "植栽などによって森林を造成すること",
         "my": "သစ်ပင်စိုက်ပျိုး၍ သစ်တောတည်ထောင်ခြင်း",
         "th": "การปลูกสร้างป่า"
-      },
-      {
-        "word": "苗木",
-        "kana": "なえぎ",
-        "romaji": "naegi",
-        "id": "bibit pohon",
-        "en": "tree seedling",
-        "ja": "植栽に用いる若い樹木",
-        "my": "စိုက်ပျိုးရန် သစ်ပင်ပျိုးပင်",
-        "th": "กล้าไม้"
       },
       {
         "word": "地ごしらえ",
@@ -103,136 +206,6 @@
         "th": "การลิดกิ่ง"
       },
       {
-        "word": "立木",
-        "kana": "りゅうぼく",
-        "romaji": "ryūboku",
-        "id": "pohon berdiri",
-        "en": "standing tree",
-        "ja": "地面に根を張って立っている樹木",
-        "my": "မြေ၌ အမြစ်တွယ်၍ ရပ်နေသော သစ်ပင်",
-        "th": "ต้นไม้ยืนต้น"
-      },
-      {
-        "word": "伐採",
-        "kana": "ばっさい",
-        "romaji": "bassai",
-        "id": "penebangan pohon secara umum",
-        "en": "tree harvesting or cutting",
-        "ja": "樹木を切り倒すこと全般",
-        "my": "သစ်ပင်ကို ခုတ်လှဲခြင်း",
-        "th": "การตัดโค่นต้นไม้"
-      },
-      {
-        "word": "伐倒",
-        "kana": "ばっとう",
-        "romaji": "battō",
-        "id": "merobohkan pohon dengan penebangan",
-        "en": "tree felling operation",
-        "ja": "立木を切って倒す作業",
-        "my": "ရပ်နေသော သစ်ပင်ကို ခုတ်၍ လှဲချခြင်း",
-        "th": "งานโค่นไม้"
-      },
-      {
-        "word": "枝払い",
-        "kana": "えだはらい",
-        "romaji": "edaharai",
-        "id": "pemotongan cabang setelah penebangan",
-        "en": "delimbing",
-        "ja": "伐倒した木などから枝を除くこと",
-        "my": "ခုတ်လှဲထားသော သစ်ပင်မှ ကိုင်းများ ဖြတ်ဖယ်ခြင်း",
-        "th": "การตัดกิ่งออกจากต้นที่โค่นแล้ว"
-      },
-      {
-        "word": "玉切り",
-        "kana": "たまぎり",
-        "romaji": "tamagiri",
-        "id": "pemotongan batang menjadi gelondongan",
-        "en": "log bucking",
-        "ja": "幹を所定の長さの丸太に切ること",
-        "my": "ပင်စည်ကို သတ်မှတ်အလျား သစ်လုံးများအဖြစ် ဖြတ်ခြင်း",
-        "th": "การตัดลำต้นเป็นท่อนตามความยาว"
-      },
-      {
-        "word": "素材生産",
-        "kana": "そざいせいさん",
-        "romaji": "sozai seisan",
-        "id": "produksi kayu bulat",
-        "en": "roundwood production",
-        "ja": "森林から丸太などを生産すること",
-        "my": "သစ်တောမှ သစ်လုံးများ ထုတ်လုပ်ခြင်း",
-        "th": "การผลิตไม้ซุงจากป่า"
-      },
-      {
-        "word": "集材",
-        "kana": "しゅうざい",
-        "romaji": "shūzai",
-        "id": "pengumpulan kayu tebangan",
-        "en": "log extraction",
-        "ja": "伐採した木材を集めて運び出すこと",
-        "my": "ခုတ်ယူထားသော သစ်သားများကို စုစည်း သယ်ထုတ်ခြင်း",
-        "th": "การรวบรวมและชักลากไม้"
-      },
-      {
-        "word": "作業道",
-        "kana": "さぎょうどう",
-        "romaji": "sagyōdō",
-        "id": "jalan kerja hutan",
-        "en": "forest work road",
-        "ja": "林業作業のために設けられた道",
-        "my": "သစ်တောလုပ်ငန်းအတွက် ဖောက်လုပ်ထားသော လမ်း",
-        "th": "ทางปฏิบัติงานในป่า"
-      },
-      {
-        "word": "チェーンソー",
-        "kana": "ちぇーんそー",
-        "romaji": "chēnsō",
-        "id": "gergaji mesin rantai",
-        "en": "chainsaw",
-        "ja": "回転するチェーン状の刃で木を切る機械",
-        "my": "လည်ပတ်သော သံကြိုးဓားသွားဖြင့် သစ်ပင်ဖြတ်သည့် စက်လွှ",
-        "th": "เลื่อยโซ่ยนต์"
-      },
-      {
-        "word": "刈払機",
-        "kana": "かりはらいき",
-        "romaji": "kariharaiki",
-        "id": "mesin pemotong semak dan rumput",
-        "en": "brush cutter",
-        "ja": "草や低木などを刈る機械",
-        "my": "မြက်နှင့် ချုံပင်များ ရိတ်ဖြတ်သည့် စက်",
-        "th": "เครื่องตัดหญ้าและพุ่มไม้"
-      },
-      {
-        "word": "傾斜地",
-        "kana": "けいしゃち",
-        "romaji": "keishachi",
-        "id": "lahan miring",
-        "en": "sloping terrain",
-        "ja": "地面が水平でなく傾いている場所",
-        "my": "မြေပြင် စောင်းနေသော နေရာ",
-        "th": "พื้นที่ลาดชัน"
-      },
-      {
-        "word": "胸高直径",
-        "kana": "きょうこうちょっけい",
-        "romaji": "kyōkō chokkei",
-        "id": "diameter batang setinggi dada",
-        "en": "diameter at breast height",
-        "ja": "地上の胸の高さ付近で測る幹の直径",
-        "my": "ရင်ဘတ်အမြင့်ခန့်တွင် တိုင်းတာသော ပင်စည်အချင်း",
-        "th": "เส้นผ่านศูนย์กลางลำต้นที่ระดับอก"
-      },
-      {
-        "word": "樹高",
-        "kana": "じゅこう",
-        "romaji": "jukō",
-        "id": "tinggi pohon",
-        "en": "tree height",
-        "ja": "地面から樹木の先端までの高さ",
-        "my": "မြေပြင်မှ သစ်ပင်ထိပ်အထိ အမြင့်",
-        "th": "ความสูงของต้นไม้"
-      },
-      {
         "word": "再造林",
         "kana": "さいぞうりん",
         "romaji": "saizōrin",
@@ -241,118 +214,6 @@
         "ja": "伐採跡地などに再び森林を造成すること",
         "my": "သစ်ပင်ခုတ်ယူပြီးသော မြေတွင် သစ်တော ပြန်လည်တည်ထောင်ခြင်း",
         "th": "การปลูกสร้างป่าใหม่หลังตัดไม้"
-      },
-      {
-        "word": "退避場所",
-        "kana": "たいひばしょ",
-        "romaji": "taihi basho",
-        "id": "tempat berlindung dari bahaya",
-        "en": "safe retreat area",
-        "ja": "危険を避けるために移動する安全な場所",
-        "my": "အန္တရာယ်မှ ရှောင်တိမ်းရန် ဘေးကင်းသော နေရာ",
-        "th": "จุดหลบภัยที่ปลอดภัย"
-      }
-    ],
-    "titles": {
-      "id": "Penanaman, pemeliharaan dan panen kayu",
-      "en": "Forest planting, maintenance and harvesting",
-      "ja": "造林・育林と素材生産",
-      "my": "သစ်တောစိုက်ပျိုးပြုစုခြင်းနှင့် သစ်ထုတ်လုပ်ခြင်း",
-      "th": "การปลูกดูแลป่าและการผลิตไม้"
-    }
-  },
-  {
-    "title": "Tegakan, pemeliharaan hutan dan alat kerja",
-    "cards": [
-      {
-        "word": "樹種",
-        "kana": "じゅしゅ",
-        "romaji": "jushu",
-        "id": "jenis pohon",
-        "en": "tree species",
-        "ja": "樹木の種類",
-        "my": "သစ်ပင်အမျိုးအစား",
-        "th": "ชนิดพันธุ์ไม้"
-      },
-      {
-        "word": "人工林",
-        "kana": "じんこうりん",
-        "romaji": "jinkōrin",
-        "id": "hutan tanaman",
-        "en": "planted forest",
-        "ja": "主に人が木を植えて造成した森林",
-        "my": "လူတို့ အဓိက စိုက်ပျိုးတည်ထောင်သည့် သစ်တော",
-        "th": "ป่าปลูก"
-      },
-      {
-        "word": "天然林",
-        "kana": "てんねんりん",
-        "romaji": "tennenrin",
-        "id": "hutan yang tumbuh alami",
-        "en": "naturally regenerated forest",
-        "ja": "主に自然の更新によって成立した森林",
-        "my": "သဘာဝအလျောက် ပေါက်ပွားတည်ရှိသော သစ်တော",
-        "th": "ป่าที่ฟื้นตัวตามธรรมชาติ"
-      },
-      {
-        "word": "林齢",
-        "kana": "りんれい",
-        "romaji": "rinrei",
-        "id": "umur tegakan hutan",
-        "en": "stand age",
-        "ja": "森林の主な樹木の年齢",
-        "my": "သစ်တောရှိ အဓိကသစ်ပင်များ၏ အသက်",
-        "th": "อายุหมู่ไม้"
-      },
-      {
-        "word": "林班",
-        "kana": "りんぱん",
-        "romaji": "rinpan",
-        "id": "petak administrasi hutan",
-        "en": "forest compartment",
-        "ja": "森林管理のために区分された区域",
-        "my": "သစ်တောစီမံခန့်ခွဲရန် ခွဲသတ်မှတ်ထားသော ဧရိယာ",
-        "th": "เขตแบ่งแปลงจัดการป่า"
-      },
-      {
-        "word": "苗畑",
-        "kana": "なえはた",
-        "romaji": "naehata",
-        "id": "persemaian bibit pohon",
-        "en": "tree nursery",
-        "ja": "苗木を育てる畑",
-        "my": "သစ်ပင်ပျိုးပင်များ ပျိုးထောင်ရာမြေ",
-        "th": "แปลงเพาะชำกล้าไม้"
-      },
-      {
-        "word": "種子",
-        "kana": "しゅし",
-        "romaji": "shushi",
-        "id": "benih pohon",
-        "en": "tree seed",
-        "ja": "新しい植物の成長のもととなる種",
-        "my": "အပင်သစ် ကြီးထွားလာစေသည့် အစေ့",
-        "th": "เมล็ดพันธุ์ไม้"
-      },
-      {
-        "word": "根系",
-        "kana": "こんけい",
-        "romaji": "konkei",
-        "id": "sistem perakaran",
-        "en": "root system",
-        "ja": "植物の根の全体",
-        "my": "အပင်၏ အမြစ်စနစ်တစ်ခုလုံး",
-        "th": "ระบบราก"
-      },
-      {
-        "word": "活着",
-        "kana": "かっちゃく",
-        "romaji": "katchaku",
-        "id": "keberhasilan bibit berakar",
-        "en": "seedling establishment",
-        "ja": "植えた苗木が根付き成長を続けること",
-        "my": "စိုက်ထားသော ပျိုးပင် အမြစ်တွယ်၍ ဆက်လက်ကြီးထွားခြင်း",
-        "th": "การตั้งตัวและออกรากของกล้าไม้"
       },
       {
         "word": "補植",
@@ -395,44 +256,393 @@
         "th": "ความเสียหายจากโรคและแมลง"
       },
       {
-        "word": "土壌侵食",
-        "kana": "どじょうしんしょく",
-        "romaji": "dojō shinshoku",
-        "id": "erosi tanah",
-        "en": "soil erosion",
-        "ja": "雨水や風などによって土壌が失われること",
-        "my": "မိုးရေနှင့် လေကြောင့် မြေဆီလွှာ တိုက်စားဆုံးရှုံးခြင်း",
-        "th": "การชะล้างพังทลายของดิน"
+        "word": "林分密度",
+        "kana": "りんぶんみつど",
+        "romaji": "rinbun mitsudo",
+        "id": "Kepadatan pohon per satuan luas",
+        "en": "Tree density",
+        "ja": "単位面積にある木の本数などの程度",
+        "my": "ဧရိယာတစ်ယူနစ်အတွင်း ရှိသော သစ်ပင်အရေအတွက်အဆင့်",
+        "th": "ความหนาแน่นของต้นไม้ต่อหน่วยพื้นที่"
       },
       {
-        "word": "落葉",
-        "kana": "らくよう",
-        "romaji": "rakuyō",
-        "id": "gugurnya daun",
-        "en": "leaf fall",
-        "ja": "樹木の葉が落ちること",
-        "my": "သစ်ပင်မှ အရွက်ကြွေခြင်း",
-        "th": "การร่วงของใบไม้"
+        "word": "植栽間隔",
+        "kana": "しょくさいかんかく",
+        "romaji": "shokusai kankaku",
+        "id": "Jarak antar bibit saat penanaman",
+        "en": "Planting spacing",
+        "ja": "植え付けた苗木の間の距離",
+        "my": "စိုက်ထားသော ပျိုးပင်များကြား အကွာအဝေး",
+        "th": "ระยะห่างระหว่างกล้าไม้ที่ปลูก"
       },
       {
-        "word": "樹冠",
-        "kana": "じゅかん",
-        "romaji": "jukan",
-        "id": "tajuk pohon",
-        "en": "tree crown",
-        "ja": "幹の上部で枝や葉が広がる部分",
-        "my": "ပင်စည်အပေါ်ဘက်တွင် ကိုင်းနှင့် အရွက် ပျံ့နှံ့နေသော အပိုင်း",
-        "th": "เรือนยอดต้นไม้"
+        "word": "成長量",
+        "kana": "せいちょうりょう",
+        "romaji": "seichōryō",
+        "id": "Besarnya pertambahan pertumbuhan pohon",
+        "en": "Tree growth increment",
+        "ja": "一定期間に樹木が成長した量",
+        "my": "သတ်မှတ်ကာလအတွင်း သစ်ပင် ကြီးထွားလာသော ပမာဏ",
+        "th": "ปริมาณการเติบโตของต้นไม้ในช่วงเวลาหนึ่ง"
       },
       {
-        "word": "林床",
-        "kana": "りんしょう",
-        "romaji": "rinshō",
-        "id": "lantai hutan",
-        "en": "forest floor",
-        "ja": "森林の地表付近",
-        "my": "သစ်တောရှိ မြေမျက်နှာပြင်အနီး",
-        "th": "พื้นป่า"
+        "word": "枯死",
+        "kana": "こし",
+        "romaji": "koshi",
+        "id": "Kematian pohon atau tanaman",
+        "en": "Plant mortality",
+        "ja": "樹木などが枯れて死ぬこと",
+        "my": "သစ်ပင်စသည် ညှိုးနွမ်း၍ သေဆုံးခြင်း",
+        "th": "การตายของต้นไม้หรือพืช"
+      },
+      {
+        "word": "雑草木",
+        "kana": "ざっそうぼく",
+        "romaji": "zassōboku",
+        "id": "Tumbuhan semak atau gulma yang tumbuh liar",
+        "en": "Unwanted woody and herbaceous vegetation",
+        "ja": "目的の樹木の周囲などに生える草木",
+        "my": "ရည်ရွယ်စိုက်ထားသော သစ်ပင်အနီးတွင် ပေါက်သော မြက်နှင့် ချုံပင်များ",
+        "th": "วัชพืชและไม้พุ่มที่ขึ้นรอบต้นไม้เป้าหมาย"
+      },
+      {
+        "word": "林内照度",
+        "kana": "りんないしょうど",
+        "romaji": "rinnai shōdo",
+        "id": "tingkat pencahayaan dalam hutan",
+        "en": "forest interior illuminance",
+        "ja": "林内で測る明るさ",
+        "my": "သစ်တောအတွင်း တိုင်းတာသည့် အလင်းရောင်အဆင့်",
+        "th": "ระดับความสว่างในป่า"
+      },
+      {
+        "word": "施業",
+        "kana": "せぎょう",
+        "romaji": "segyou",
+        "id": "Pengelolaan pekerjaan kehutanan",
+        "en": "Forestry operations",
+        "ja": "森林の育成や伐採などの管理作業",
+        "my": "သစ်တောပြုစုခြင်းနှင့် ခုတ်ယူခြင်း စီမံလုပ်ငန်း",
+        "th": "การดำเนินงานจัดการป่าไม้"
+      },
+      {
+        "word": "天然更新",
+        "kana": "てんねんこうしん",
+        "romaji": "tennen koushin",
+        "id": "Regenerasi alami",
+        "en": "Natural regeneration",
+        "ja": "自然に発芽した木などによって森林を更新すること",
+        "my": "သဘာဝအလျောက် ပေါက်လာသည့်သစ်ပင်များဖြင့် သစ်တောပြန်လည်ဖြစ်ထွန်းခြင်း",
+        "th": "การฟื้นฟูป่าด้วยต้นไม้ที่เกิดเองตามธรรมชาติ"
+      },
+      {
+        "word": "植穴",
+        "kana": "うえあな",
+        "romaji": "ueana",
+        "id": "Lubang tanam",
+        "en": "Planting hole",
+        "ja": "苗を植えるために掘った穴",
+        "my": "ပျိုးပင်စိုက်ရန် တူးထားသောအပေါက်",
+        "th": "หลุมปลูกต้นไม้"
+      },
+      {
+        "word": "支柱",
+        "kana": "しちゅう",
+        "romaji": "shichuu",
+        "id": "Ajir penyangga bibit",
+        "en": "Seedling support stake",
+        "ja": "苗木などを支える柱",
+        "my": "ပျိုးပင်ကို ထောက်ပံ့သည့်တိုင်",
+        "th": "หลักค้ำกล้าไม้"
+      },
+      {
+        "word": "枯損",
+        "kana": "こそん",
+        "romaji": "koson",
+        "id": "Kerugian akibat kematian pohon",
+        "en": "Tree mortality loss",
+        "ja": "木が枯れることによる損失",
+        "my": "သစ်ပင်ခြောက်သေခြင်းကြောင့် ဆုံးရှုံးမှု",
+        "th": "ความสูญเสียจากต้นไม้ตาย"
+      }
+    ],
+    "titles": {
+      "id": "Area ujian · Penanaman dan pemeliharaan hutan",
+      "en": "Exam area · Forest cultivation",
+      "ja": "試験範囲・造林育林",
+      "my": "စာမေးပွဲနယ်ပယ် · သစ်တောစိုက်ပျိုးပြုစုမှု",
+      "th": "ขอบเขตสอบ · ปลูกและดูแลป่า"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Area ujian · Penebangan pohon",
+    "cards": [
+      {
+        "word": "立木",
+        "kana": "りゅうぼく",
+        "romaji": "ryūboku",
+        "id": "pohon berdiri",
+        "en": "standing tree",
+        "ja": "地面に根を張って立っている樹木",
+        "my": "မြေ၌ အမြစ်တွယ်၍ ရပ်နေသော သစ်ပင်",
+        "th": "ต้นไม้ยืนต้น"
+      },
+      {
+        "word": "伐採",
+        "kana": "ばっさい",
+        "romaji": "bassai",
+        "id": "penebangan pohon secara umum",
+        "en": "tree harvesting or cutting",
+        "ja": "樹木を切り倒すこと全般",
+        "my": "သစ်ပင်ကို ခုတ်လှဲခြင်း",
+        "th": "การตัดโค่นต้นไม้"
+      },
+      {
+        "word": "伐倒",
+        "kana": "ばっとう",
+        "romaji": "battō",
+        "id": "merobohkan pohon dengan penebangan",
+        "en": "tree felling operation",
+        "ja": "立木を切って倒す作業",
+        "my": "ရပ်နေသော သစ်ပင်ကို ခုတ်၍ လှဲချခြင်း",
+        "th": "งานโค่นไม้"
+      },
+      {
+        "word": "根返り",
+        "kana": "ねがえり",
+        "romaji": "negaeri",
+        "id": "Pohon tumbang beserta akar",
+        "en": "Uprooting of a tree",
+        "ja": "根が地面から抜けて木が倒れること",
+        "my": "အမြစ် မြေပြင်မှ လွတ်ထွက်၍ သစ်ပင်လဲခြင်း",
+        "th": "ต้นไม้ล้มพร้อมรากที่หลุดจากพื้นดิน"
+      },
+      {
+        "word": "風倒木",
+        "kana": "ふうとうぼく",
+        "romaji": "fūtōboku",
+        "id": "Pohon tumbang akibat angin",
+        "en": "Windthrown tree",
+        "ja": "強い風によって倒れた木",
+        "my": "လေပြင်းကြောင့် လဲကျသော သစ်ပင်",
+        "th": "ต้นไม้ที่ล้มจากแรงลม"
+      },
+      {
+        "word": "かかり木",
+        "kana": "かかりぎ",
+        "romaji": "kakarigi",
+        "id": "Pohon yang tersangkut pada pohon lain",
+        "en": "Hung-up tree",
+        "ja": "倒れずに他の木などに引っかかった木",
+        "my": "အခြားသစ်ပင်တွင် ငြိကပ်နေပြီး အပြည့်အဝမလဲကျသော သစ်ပင်",
+        "th": "ต้นไม้ที่ค้างหรือพาดติดกับต้นไม้อื่น"
+      },
+      {
+        "word": "切り株",
+        "kana": "きりかぶ",
+        "romaji": "kirikabu",
+        "id": "Tunggul yang tersisa setelah penebangan",
+        "en": "Tree stump",
+        "ja": "木を伐った後に地面に残る根元部分",
+        "my": "ဖြတ်လှဲပြီးနောက် မြေပြင်တွင် ကျန်သော သစ်ငုတ်",
+        "th": "ตอไม้ที่เหลือหลังตัดต้นไม้"
+      },
+      {
+        "word": "皆伐",
+        "kana": "かいばつ",
+        "romaji": "kaibatsu",
+        "id": "Tebang habis",
+        "en": "Clear-cutting",
+        "ja": "一定の区域の立木をまとめて伐採すること",
+        "my": "သတ်မှတ်ဧရိယာရှိ သစ်ပင်များ အကုန်ခုတ်ယူခြင်း",
+        "th": "การตัดไม้หมดพื้นที่ที่กำหนด"
+      },
+      {
+        "word": "択伐",
+        "kana": "たくばつ",
+        "romaji": "takubatsu",
+        "id": "Tebang pilih",
+        "en": "Selective cutting",
+        "ja": "林分の一部の木を選んで伐採すること",
+        "my": "သစ်တောအတွင်း သစ်ပင်အချို့ ရွေးချယ်ခုတ်ယူခြင်း",
+        "th": "การคัดเลือกตัดต้นไม้บางต้น"
+      },
+      {
+        "word": "伐倒方向",
+        "kana": "ばっとうほうこう",
+        "romaji": "battou houkou",
+        "id": "Arah pohon rebah",
+        "en": "Felling direction",
+        "ja": "伐倒する木が倒れる方向",
+        "my": "ခုတ်ယူသော သစ်ပင် လဲကျမည့်ဦးတည်ရာ",
+        "th": "ทิศทางการล้มของต้นไม้"
+      },
+      {
+        "word": "受け口",
+        "kana": "うけくち",
+        "romaji": "ukekuchi",
+        "id": "Takik arah rebah",
+        "en": "Felling notch",
+        "ja": "伐倒方向などを定めるため木に作る切り口",
+        "my": "သစ်ပင်လဲကျမည့်ဦးတည်ရာ သတ်မှတ်ရန် ဖြတ်ထားသောအချိုင့်",
+        "th": "รอยบากกำหนดทิศทางโค่น"
+      },
+      {
+        "word": "追い口",
+        "kana": "おいくち",
+        "romaji": "oikuchi",
+        "id": "Potongan belakang penebangan",
+        "en": "Back cut",
+        "ja": "伐倒時に受け口の反対側から入れる切り口",
+        "my": "သစ်ပင်ခုတ်ချရာတွင် လဲကျဘက်အချိုင့်နှင့် ဆန့်ကျင်ဘက် ဖြတ်ထားသောနေရာ",
+        "th": "รอยตัดด้านหลังเพื่อโค่นต้นไม้"
+      },
+      {
+        "word": "つる",
+        "kana": "つる",
+        "romaji": "tsuru",
+        "id": "Kayu engsel yang tersisa",
+        "en": "Hinge wood",
+        "ja": "伐倒時に木の倒れる動きを制御するため残す部分",
+        "my": "သစ်ပင်လဲကျမှု ထိန်းရန် ချန်ထားသည့် သစ်သားအပိုင်း",
+        "th": "เนื้อไม้บานพับที่เหลือไว้ขณะโค่น"
+      }
+    ],
+    "titles": {
+      "id": "Area ujian · Penebangan pohon",
+      "en": "Exam area · Tree felling",
+      "ja": "試験範囲・伐倒",
+      "my": "စာမေးပွဲနယ်ပယ် · သစ်ပင်လှဲခြင်း",
+      "th": "ขอบเขตสอบ · ตัดโค่นต้นไม้"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Area ujian · Pemotongan dan pengolahan kayu",
+    "cards": [
+      {
+        "word": "枝払い",
+        "kana": "えだはらい",
+        "romaji": "edaharai",
+        "id": "pemotongan cabang setelah penebangan",
+        "en": "delimbing",
+        "ja": "伐倒した木などから枝を除くこと",
+        "my": "ခုတ်လှဲထားသော သစ်ပင်မှ ကိုင်းများ ဖြတ်ဖယ်ခြင်း",
+        "th": "การตัดกิ่งออกจากต้นที่โค่นแล้ว"
+      },
+      {
+        "word": "玉切り",
+        "kana": "たまぎり",
+        "romaji": "tamagiri",
+        "id": "pemotongan batang menjadi gelondongan",
+        "en": "log bucking",
+        "ja": "幹を所定の長さの丸太に切ること",
+        "my": "ပင်စည်ကို သတ်မှတ်အလျား သစ်လုံးများအဖြစ် ဖြတ်ခြင်း",
+        "th": "การตัดลำต้นเป็นท่อนตามความยาว"
+      },
+      {
+        "word": "素材生産",
+        "kana": "そざいせいさん",
+        "romaji": "sozai seisan",
+        "id": "produksi kayu bulat",
+        "en": "roundwood production",
+        "ja": "森林から丸太などを生産すること",
+        "my": "သစ်တောမှ သစ်လုံးများ ထုတ်လုပ်ခြင်း",
+        "th": "การผลิตไม้ซุงจากป่า"
+      },
+      {
+        "word": "胸高直径",
+        "kana": "きょうこうちょっけい",
+        "romaji": "kyōkō chokkei",
+        "id": "diameter batang setinggi dada",
+        "en": "diameter at breast height",
+        "ja": "地上の胸の高さ付近で測る幹の直径",
+        "my": "ရင်ဘတ်အမြင့်ခန့်တွင် တိုင်းတာသော ပင်စည်အချင်း",
+        "th": "เส้นผ่านศูนย์กลางลำต้นที่ระดับอก"
+      },
+      {
+        "word": "樹高",
+        "kana": "じゅこう",
+        "romaji": "jukō",
+        "id": "tinggi pohon",
+        "en": "tree height",
+        "ja": "地面から樹木の先端までの高さ",
+        "my": "မြေပြင်မှ သစ်ပင်ထိပ်အထိ အမြင့်",
+        "th": "ความสูงของต้นไม้"
+      },
+      {
+        "word": "材積",
+        "kana": "ざいせき",
+        "romaji": "zaiseki",
+        "id": "volume kayu",
+        "en": "timber volume",
+        "ja": "樹木や丸太などの体積",
+        "my": "သစ်ပင် သို့မဟုတ် သစ်လုံး၏ ထုထည်",
+        "th": "ปริมาตรไม้"
+      },
+      {
+        "word": "検知",
+        "kana": "けんち",
+        "romaji": "kenchi",
+        "id": "Pengukuran volume atau ukuran kayu bulat",
+        "en": "Log scaling",
+        "ja": "丸太の長さや径などを測って数量を確認すること",
+        "my": "သစ်လုံး၏ အရှည်နှင့် အချင်းကို တိုင်း၍ ပမာဏစစ်ဆေးခြင်း",
+        "th": "การวัดความยาวและเส้นผ่านศูนย์กลางไม้ซุงเพื่อหาปริมาณ"
+      },
+      {
+        "word": "末口径",
+        "kana": "すえくちけい",
+        "romaji": "suekuchi kei",
+        "id": "Diameter ujung kecil gelondongan",
+        "en": "Small-end diameter",
+        "ja": "丸太の先端側の切り口の直径",
+        "my": "သစ်လုံးထိပ်ဘက် ဖြတ်မျက်နှာပြင်အချင်း",
+        "th": "เส้นผ่านศูนย์กลางด้านปลายเล็กของท่อนไม้"
+      },
+      {
+        "word": "元口径",
+        "kana": "もとくちけい",
+        "romaji": "motokuchi kei",
+        "id": "Diameter pangkal gelondongan",
+        "en": "Butt-end diameter",
+        "ja": "丸太の根元側の切り口の直径",
+        "my": "သစ်လုံးအရင်းဘက် ဖြတ်မျက်နှာပြင်အချင်း",
+        "th": "เส้นผ่านศูนย์กลางด้านโคนท่อนไม้"
+      }
+    ],
+    "titles": {
+      "id": "Area ujian · Pemotongan dan pengolahan kayu",
+      "en": "Exam area · Timber processing",
+      "ja": "試験範囲・造材",
+      "my": "စာမေးပွဲနယ်ပယ် · သစ်တုံးပြုပြင်မှု",
+      "th": "ขอบเขตสอบ · ตัดทอนไม้"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Area ujian · Pengumpulan kayu",
+    "cards": [
+      {
+        "word": "集材",
+        "kana": "しゅうざい",
+        "romaji": "shūzai",
+        "id": "pengumpulan kayu tebangan",
+        "en": "log extraction",
+        "ja": "伐採した木材を集めて運び出すこと",
+        "my": "ခုတ်ယူထားသော သစ်သားများကို စုစည်း သယ်ထုတ်ခြင်း",
+        "th": "การรวบรวมและชักลากไม้"
+      },
+      {
+        "word": "作業道",
+        "kana": "さぎょうどう",
+        "romaji": "sagyōdō",
+        "id": "jalan kerja hutan",
+        "en": "forest work road",
+        "ja": "林業作業のために設けられた道",
+        "my": "သစ်တောလုပ်ငန်းအတွက် ဖောက်လုပ်ထားသော လမ်း",
+        "th": "ทางปฏิบัติงานในป่า"
       },
       {
         "word": "林道",
@@ -485,14 +695,87 @@
         "th": "เครื่องจักรเก็บเกี่ยวไม้แบบหลายหน้าที่"
       },
       {
-        "word": "材積",
-        "kana": "ざいせき",
-        "romaji": "zaiseki",
-        "id": "volume kayu",
-        "en": "timber volume",
-        "ja": "樹木や丸太などの体積",
-        "my": "သစ်ပင် သို့မဟုတ် သစ်လုံး၏ ထုထည်",
-        "th": "ปริมาตรไม้"
+        "word": "土場",
+        "kana": "どば",
+        "romaji": "doba",
+        "id": "Tempat penampungan sementara kayu",
+        "en": "Log landing area",
+        "ja": "集めた木材を一時的に置く場所",
+        "my": "စုဆောင်းထားသော သစ်လုံးများ ယာယီထားရှိရာနေရာ",
+        "th": "ลานพักไม้ซุงชั่วคราว"
+      },
+      {
+        "word": "丸太積み",
+        "kana": "まるたづみ",
+        "romaji": "marutazumi",
+        "id": "Penumpukan gelondongan kayu",
+        "en": "Log stacking",
+        "ja": "丸太を積み重ねて置く作業",
+        "my": "သစ်လုံးများ ထပ်ဆင့်စီပုံခြင်း",
+        "th": "การกองท่อนไม้"
+      },
+      {
+        "word": "木寄せ",
+        "kana": "きよせ",
+        "romaji": "kiyose",
+        "id": "Pengumpulan kayu ke titik pengangkutan",
+        "en": "Timber gathering",
+        "ja": "伐採した木を集材しやすい場所に寄せること",
+        "my": "ခုတ်ထားသော သစ်တုံးများ စုစည်းခြင်း",
+        "th": "รวบรวมไม้ไปยังจุดขนย้าย"
+      }
+    ],
+    "titles": {
+      "id": "Area ujian · Pengumpulan kayu",
+      "en": "Exam area · Gathering timber",
+      "ja": "試験範囲・木寄せ",
+      "my": "စာမေးပွဲနယ်ပယ် · သစ်တုံးစုစည်းမှု",
+      "th": "ขอบเขตสอบ · รวบรวมไม้"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Area ujian · Keselamatan, alat dan kesehatan",
+    "cards": [
+      {
+        "word": "チェーンソー",
+        "kana": "ちぇーんそー",
+        "romaji": "chēnsō",
+        "id": "gergaji mesin rantai",
+        "en": "chainsaw",
+        "ja": "回転するチェーン状の刃で木を切る機械",
+        "my": "လည်ပတ်သော သံကြိုးဓားသွားဖြင့် သစ်ပင်ဖြတ်သည့် စက်လွှ",
+        "th": "เลื่อยโซ่ยนต์"
+      },
+      {
+        "word": "刈払機",
+        "kana": "かりはらいき",
+        "romaji": "kariharaiki",
+        "id": "mesin pemotong semak dan rumput",
+        "en": "brush cutter",
+        "ja": "草や低木などを刈る機械",
+        "my": "မြက်နှင့် ချုံပင်များ ရိတ်ဖြတ်သည့် စက်",
+        "th": "เครื่องตัดหญ้าและพุ่มไม้"
+      },
+      {
+        "word": "傾斜地",
+        "kana": "けいしゃち",
+        "romaji": "keishachi",
+        "id": "lahan miring",
+        "en": "sloping terrain",
+        "ja": "地面が水平でなく傾いている場所",
+        "my": "မြေပြင် စောင်းနေသော နေရာ",
+        "th": "พื้นที่ลาดชัน"
+      },
+      {
+        "word": "退避場所",
+        "kana": "たいひばしょ",
+        "romaji": "taihi basho",
+        "id": "tempat berlindung dari bahaya",
+        "en": "safe retreat area",
+        "ja": "危険を避けるために移動する安全な場所",
+        "my": "အန္တရာယ်မှ ရှောင်တိမ်းရန် ဘေးကင်းသော နေရာ",
+        "th": "จุดหลบภัยที่ปลอดภัย"
       },
       {
         "word": "刃の摩耗",
@@ -513,19 +796,280 @@
         "ja": "落下物などから頭部を守る帽子",
         "my": "ပြုတ်ကျလာသော ပစ္စည်းများမှ ဦးခေါင်းကို ကာကွယ်သည့် ဦးထုပ်",
         "th": "หมวกนิรภัย"
+      },
+      {
+        "word": "地滑り",
+        "kana": "じすべり",
+        "romaji": "jisuberi",
+        "id": "Longsor berupa pergeseran massa tanah",
+        "en": "Landslide",
+        "ja": "斜面の地盤がまとまって移動する現象",
+        "my": "တောင်စောင်း မြေထုအစုလိုက် ရွေ့လျားကျဆင်းခြင်း",
+        "th": "ปรากฏการณ์มวลดินบนลาดเขาเคลื่อนตัว"
+      },
+      {
+        "word": "落石",
+        "kana": "らくせき",
+        "romaji": "rakuseki",
+        "id": "Batu yang jatuh dari lereng",
+        "en": "Rockfall",
+        "ja": "斜面などから石が落ちてくること",
+        "my": "တောင်စောင်းမှ ကျောက်တုံးများ ကျလာခြင်း",
+        "th": "หินที่ตกลงมาจากพื้นที่ลาดชัน"
+      },
+      {
+        "word": "防護ズボン",
+        "kana": "ぼうごズボン",
+        "romaji": "bōgo zubon",
+        "id": "Celana pelindung kerja kehutanan",
+        "en": "Protective forestry trousers",
+        "ja": "林業作業などで脚を守る保護用のズボン",
+        "my": "သစ်တောလုပ်ငန်းတွင် ခြေထောက်ကို ကာကွယ်သည့် ဘောင်းဘီ",
+        "th": "กางเกงป้องกันอันตรายต่อขาในงานป่าไม้"
+      },
+      {
+        "word": "森林火災",
+        "kana": "しんりんかさい",
+        "romaji": "shinrin kasai",
+        "id": "kebakaran hutan",
+        "en": "forest fire",
+        "ja": "森林で発生する火災",
+        "my": "သစ်တောတွင် ဖြစ်ပေါ်သည့် မီးလောင်မှု",
+        "th": "ไฟป่า"
+      },
+      {
+        "word": "防火帯",
+        "kana": "ぼうかたい",
+        "romaji": "bōkatai",
+        "id": "jalur pemisah kebakaran",
+        "en": "firebreak",
+        "ja": "火災の延焼を防ぐため設ける帯状の区域",
+        "my": "မီးကူးစက်မှု ကာကွယ်ရန် သတ်မှတ်ထားသော အကန့်ဧရိယာ",
+        "th": "แนวกันไฟ"
+      },
+      {
+        "word": "刃物",
+        "kana": "はもの",
+        "romaji": "hamono",
+        "id": "alat bermata tajam",
+        "en": "cutting tool",
+        "ja": "物を切るための刃のある道具",
+        "my": "ဖြတ်ရန် ဓားသွားပါသည့်ကိရိယာ",
+        "th": "เครื่องมือตัดที่มีคม"
+      },
+      {
+        "word": "目立て",
+        "kana": "めたて",
+        "romaji": "metate",
+        "id": "pengasahan gigi gergaji",
+        "en": "saw tooth sharpening",
+        "ja": "のこぎりなどの刃を整えて研ぐこと",
+        "my": "လွှသွားများကို ချိန်ညှိပြီး သွေးခြင်း",
+        "th": "การลับฟันเลื่อย"
+      },
+      {
+        "word": "ガイドバー",
+        "kana": "がいどばー",
+        "romaji": "gaidobā",
+        "id": "bilah pemandu gergaji rantai",
+        "en": "chainsaw guide bar",
+        "ja": "ソーチェーンを案内する板状の部品",
+        "my": "ချိန်းဆော သံကြိုးကို လမ်းညွှန်သည့် ပြားပုံ အစိတ်အပိုင်း",
+        "th": "บาร์นำโซ่เลื่อย"
+      },
+      {
+        "word": "ソーチェーン",
+        "kana": "そーちぇーん",
+        "romaji": "sōchēn",
+        "id": "rantai mata gergaji",
+        "en": "saw chain",
+        "ja": "チェーンソーで切断を行う刃付きチェーン",
+        "my": "ချိန်းဆောတွင် ဖြတ်တောက်ရန် သွားပါသည့် ကြိုး",
+        "th": "โซ่เลื่อย"
+      },
+      {
+        "word": "手袋",
+        "kana": "てぶくろ",
+        "romaji": "tebukuro",
+        "id": "sarung tangan",
+        "en": "gloves",
+        "ja": "手を保護するために着けるもの",
+        "my": "လက်ကို ကာကွယ်ရန် ဝတ်သည့် လက်အိတ်",
+        "th": "ถุงมือ"
+      },
+      {
+        "word": "安全靴",
+        "kana": "あんぜんぐつ",
+        "romaji": "anzengutsu",
+        "id": "sepatu keselamatan",
+        "en": "safety boots",
+        "ja": "足を落下物などから守る作業靴",
+        "my": "ခြေထောက်ကို ပစ္စည်းပြုတ်ကျမှု စသည်မှ ကာကွယ်သည့် ဖိနပ်",
+        "th": "รองเท้านิรภัย"
+      },
+      {
+        "word": "救急箱",
+        "kana": "きゅうきゅうばこ",
+        "romaji": "kyūkyūbako",
+        "id": "kotak P3K",
+        "en": "first aid kit",
+        "ja": "応急手当用品を入れる箱",
+        "my": "ရှေးဦးသူနာပြု ပစ္စည်းများ ထည့်သည့်ဘူး",
+        "th": "กล่องปฐมพยาบาล"
+      },
+      {
+        "word": "作業前点検",
+        "kana": "さぎょうまえてんけん",
+        "romaji": "sagyō mae tenken",
+        "id": "pemeriksaan sebelum bekerja",
+        "en": "pre-work inspection",
+        "ja": "作業を始める前に機材などを確認すること",
+        "my": "အလုပ်မစမီ စက်ကိရိယာများ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบก่อนเริ่มงาน"
+      },
+      {
+        "word": "作業班",
+        "kana": "さぎょうはん",
+        "romaji": "sagyouhan",
+        "id": "Regu pekerja",
+        "en": "Work crew",
+        "ja": "共同で作業を行う人員のまとまり",
+        "my": "အတူတကွ အလုပ်လုပ်သည့် လုပ်သားအဖွဲ့",
+        "th": "ทีมปฏิบัติงาน"
+      },
+      {
+        "word": "作業中止",
+        "kana": "さぎょうちゅうし",
+        "romaji": "sagyou chuushi",
+        "id": "Penghentian pekerjaan",
+        "en": "Work stoppage",
+        "ja": "危険などのため作業を止めること",
+        "my": "အန္တရာယ် စသည်ကြောင့် အလုပ်ရပ်နားခြင်း",
+        "th": "การหยุดงานเพื่อความปลอดภัย"
+      },
+      {
+        "word": "危険予知",
+        "kana": "きけんよち",
+        "romaji": "kiken yochi",
+        "id": "Antisipasi bahaya",
+        "en": "Hazard prediction",
+        "ja": "作業に潜む危険を事前に見つけること",
+        "my": "အလုပ်အတွင်း အန္တရာယ်ကို ကြိုတင်သိရှိခြင်း",
+        "th": "การคาดการณ์อันตรายล่วงหน้า"
       }
     ],
     "titles": {
-      "id": "Tegakan, pemeliharaan hutan dan alat kerja",
-      "en": "Forest stands, tending and work equipment",
-      "ja": "林分・森林の手入れ・作業機械",
-      "my": "သစ်တောအစုအဝေး၊ ထိန်းသိမ်းမှုနှင့် လုပ်ငန်းသုံးစက်",
-      "th": "หมู่ไม้ การดูแลป่า และเครื่องจักรป่าไม้"
-    }
+      "id": "Area ujian · Keselamatan, alat dan kesehatan",
+      "en": "Exam area · Safety, tools and health",
+      "ja": "試験範囲・安全衛生",
+      "my": "စာမေးပွဲနယ်ပယ် · ဘေးကင်းရေးနှင့် ကျန်းမာရေး",
+      "th": "ขอบเขตสอบ · ความปลอดภัยและสุขภาพ"
+    },
+    "explicitChapterLabel": true
   },
   {
-    "title": "Kondisi tegakan, pertumbuhan, medan dan bahaya kerja",
+    "title": "Tema tambahan · Ekologi dan sumber daya hutan",
     "cards": [
+      {
+        "word": "森林",
+        "kana": "しんりん",
+        "romaji": "shinrin",
+        "id": "hutan",
+        "en": "forest",
+        "ja": "樹木が広い範囲に生育する場所",
+        "my": "သစ်ပင်များ ကျယ်ပြန့်စွာ ပေါက်ရောက်သည့် နေရာ",
+        "th": "ป่าไม้"
+      },
+      {
+        "word": "樹種",
+        "kana": "じゅしゅ",
+        "romaji": "jushu",
+        "id": "jenis pohon",
+        "en": "tree species",
+        "ja": "樹木の種類",
+        "my": "သစ်ပင်အမျိုးအစား",
+        "th": "ชนิดพันธุ์ไม้"
+      },
+      {
+        "word": "人工林",
+        "kana": "じんこうりん",
+        "romaji": "jinkōrin",
+        "id": "hutan tanaman",
+        "en": "planted forest",
+        "ja": "主に人が木を植えて造成した森林",
+        "my": "လူတို့ အဓိက စိုက်ပျိုးတည်ထောင်သည့် သစ်တော",
+        "th": "ป่าปลูก"
+      },
+      {
+        "word": "天然林",
+        "kana": "てんねんりん",
+        "romaji": "tennenrin",
+        "id": "hutan yang tumbuh alami",
+        "en": "naturally regenerated forest",
+        "ja": "主に自然の更新によって成立した森林",
+        "my": "သဘာဝအလျောက် ပေါက်ပွားတည်ရှိသော သစ်တော",
+        "th": "ป่าที่ฟื้นตัวตามธรรมชาติ"
+      },
+      {
+        "word": "林齢",
+        "kana": "りんれい",
+        "romaji": "rinrei",
+        "id": "umur tegakan hutan",
+        "en": "stand age",
+        "ja": "森林の主な樹木の年齢",
+        "my": "သစ်တောရှိ အဓိကသစ်ပင်များ၏ အသက်",
+        "th": "อายุหมู่ไม้"
+      },
+      {
+        "word": "林班",
+        "kana": "りんぱん",
+        "romaji": "rinpan",
+        "id": "petak administrasi hutan",
+        "en": "forest compartment",
+        "ja": "森林管理のために区分された区域",
+        "my": "သစ်တောစီမံခန့်ခွဲရန် ခွဲသတ်မှတ်ထားသော ဧရိယာ",
+        "th": "เขตแบ่งแปลงจัดการป่า"
+      },
+      {
+        "word": "土壌侵食",
+        "kana": "どじょうしんしょく",
+        "romaji": "dojō shinshoku",
+        "id": "erosi tanah",
+        "en": "soil erosion",
+        "ja": "雨水や風などによって土壌が失われること",
+        "my": "မိုးရေနှင့် လေကြောင့် မြေဆီလွှာ တိုက်စားဆုံးရှုံးခြင်း",
+        "th": "การชะล้างพังทลายของดิน"
+      },
+      {
+        "word": "落葉",
+        "kana": "らくよう",
+        "romaji": "rakuyō",
+        "id": "gugurnya daun",
+        "en": "leaf fall",
+        "ja": "樹木の葉が落ちること",
+        "my": "သစ်ပင်မှ အရွက်ကြွေခြင်း",
+        "th": "การร่วงของใบไม้"
+      },
+      {
+        "word": "樹冠",
+        "kana": "じゅかん",
+        "romaji": "jukan",
+        "id": "tajuk pohon",
+        "en": "tree crown",
+        "ja": "幹の上部で枝や葉が広がる部分",
+        "my": "ပင်စည်အပေါ်ဘက်တွင် ကိုင်းနှင့် အရွက် ပျံ့နှံ့နေသော အပိုင်း",
+        "th": "เรือนยอดต้นไม้"
+      },
+      {
+        "word": "林床",
+        "kana": "りんしょう",
+        "romaji": "rinshō",
+        "id": "lantai hutan",
+        "en": "forest floor",
+        "ja": "森林の地表付近",
+        "my": "သစ်တောရှိ မြေမျက်နှာပြင်အနီး",
+        "th": "พื้นป่า"
+      },
       {
         "word": "林分",
         "kana": "りんぶん",
@@ -616,178 +1160,6 @@
         "my": "အရှေ့ အနောက် တောင် မြောက် စသည်ဖြင့် ပြသသော ဦးတည်ချက်",
         "th": "ทิศตามเข็มทิศ"
       },
-      {
-        "word": "林分密度",
-        "kana": "りんぶんみつど",
-        "romaji": "rinbun mitsudo",
-        "id": "Kepadatan pohon per satuan luas",
-        "en": "Tree density",
-        "ja": "単位面積にある木の本数などの程度",
-        "my": "ဧရိယာတစ်ယူနစ်အတွင်း ရှိသော သစ်ပင်အရေအတွက်အဆင့်",
-        "th": "ความหนาแน่นของต้นไม้ต่อหน่วยพื้นที่"
-      },
-      {
-        "word": "植栽間隔",
-        "kana": "しょくさいかんかく",
-        "romaji": "shokusai kankaku",
-        "id": "Jarak antar bibit saat penanaman",
-        "en": "Planting spacing",
-        "ja": "植え付けた苗木の間の距離",
-        "my": "စိုက်ထားသော ပျိုးပင်များကြား အကွာအဝေး",
-        "th": "ระยะห่างระหว่างกล้าไม้ที่ปลูก"
-      },
-      {
-        "word": "成長量",
-        "kana": "せいちょうりょう",
-        "romaji": "seichōryō",
-        "id": "Besarnya pertambahan pertumbuhan pohon",
-        "en": "Tree growth increment",
-        "ja": "一定期間に樹木が成長した量",
-        "my": "သတ်မှတ်ကာလအတွင်း သစ်ပင် ကြီးထွားလာသော ပမာဏ",
-        "th": "ปริมาณการเติบโตของต้นไม้ในช่วงเวลาหนึ่ง"
-      },
-      {
-        "word": "枯死",
-        "kana": "こし",
-        "romaji": "koshi",
-        "id": "Kematian pohon atau tanaman",
-        "en": "Plant mortality",
-        "ja": "樹木などが枯れて死ぬこと",
-        "my": "သစ်ပင်စသည် ညှိုးနွမ်း၍ သေဆုံးခြင်း",
-        "th": "การตายของต้นไม้หรือพืช"
-      },
-      {
-        "word": "実生",
-        "kana": "みしょう",
-        "romaji": "mishō",
-        "id": "Tanaman yang tumbuh dari biji",
-        "en": "Seed-grown plant",
-        "ja": "種子から発芽して育った植物",
-        "my": "မျိုးစေ့မှ အပင်ပေါက်၍ ကြီးထွားသော အပင်",
-        "th": "ต้นพืชที่งอกจากเมล็ด"
-      },
-      {
-        "word": "挿し木",
-        "kana": "さしき",
-        "romaji": "sashiki",
-        "id": "Perbanyakan tanaman dengan stek",
-        "en": "Propagation from cuttings",
-        "ja": "枝などを利用して新しい植物を育てる方法",
-        "my": "အကိုင်းအခက်ကို အသုံးပြု၍ အပင်အသစ် ပျိုးထောင်ခြင်း",
-        "th": "การขยายพันธุ์พืชด้วยกิ่งปักชำ"
-      },
-      {
-        "word": "雑草木",
-        "kana": "ざっそうぼく",
-        "romaji": "zassōboku",
-        "id": "Tumbuhan semak atau gulma yang tumbuh liar",
-        "en": "Unwanted woody and herbaceous vegetation",
-        "ja": "目的の樹木の周囲などに生える草木",
-        "my": "ရည်ရွယ်စိုက်ထားသော သစ်ပင်အနီးတွင် ပေါက်သော မြက်နှင့် ချုံပင်များ",
-        "th": "วัชพืชและไม้พุ่มที่ขึ้นรอบต้นไม้เป้าหมาย"
-      },
-      {
-        "word": "根返り",
-        "kana": "ねがえり",
-        "romaji": "negaeri",
-        "id": "Pohon tumbang beserta akar",
-        "en": "Uprooting of a tree",
-        "ja": "根が地面から抜けて木が倒れること",
-        "my": "အမြစ် မြေပြင်မှ လွတ်ထွက်၍ သစ်ပင်လဲခြင်း",
-        "th": "ต้นไม้ล้มพร้อมรากที่หลุดจากพื้นดิน"
-      },
-      {
-        "word": "風倒木",
-        "kana": "ふうとうぼく",
-        "romaji": "fūtōboku",
-        "id": "Pohon tumbang akibat angin",
-        "en": "Windthrown tree",
-        "ja": "強い風によって倒れた木",
-        "my": "လေပြင်းကြောင့် လဲကျသော သစ်ပင်",
-        "th": "ต้นไม้ที่ล้มจากแรงลม"
-      },
-      {
-        "word": "かかり木",
-        "kana": "かかりぎ",
-        "romaji": "kakarigi",
-        "id": "Pohon yang tersangkut pada pohon lain",
-        "en": "Hung-up tree",
-        "ja": "倒れずに他の木などに引っかかった木",
-        "my": "အခြားသစ်ပင်တွင် ငြိကပ်နေပြီး အပြည့်အဝမလဲကျသော သစ်ပင်",
-        "th": "ต้นไม้ที่ค้างหรือพาดติดกับต้นไม้อื่น"
-      },
-      {
-        "word": "切り株",
-        "kana": "きりかぶ",
-        "romaji": "kirikabu",
-        "id": "Tunggul yang tersisa setelah penebangan",
-        "en": "Tree stump",
-        "ja": "木を伐った後に地面に残る根元部分",
-        "my": "ဖြတ်လှဲပြီးနောက် မြေပြင်တွင် ကျန်သော သစ်ငုတ်",
-        "th": "ตอไม้ที่เหลือหลังตัดต้นไม้"
-      },
-      {
-        "word": "検知",
-        "kana": "けんち",
-        "romaji": "kenchi",
-        "id": "Pengukuran volume atau ukuran kayu bulat",
-        "en": "Log scaling",
-        "ja": "丸太の長さや径などを測って数量を確認すること",
-        "my": "သစ်လုံး၏ အရှည်နှင့် အချင်းကို တိုင်း၍ ပမာဏစစ်ဆေးခြင်း",
-        "th": "การวัดความยาวและเส้นผ่านศูนย์กลางไม้ซุงเพื่อหาปริมาณ"
-      },
-      {
-        "word": "土場",
-        "kana": "どば",
-        "romaji": "doba",
-        "id": "Tempat penampungan sementara kayu",
-        "en": "Log landing area",
-        "ja": "集めた木材を一時的に置く場所",
-        "my": "စုဆောင်းထားသော သစ်လုံးများ ယာယီထားရှိရာနေရာ",
-        "th": "ลานพักไม้ซุงชั่วคราว"
-      },
-      {
-        "word": "地滑り",
-        "kana": "じすべり",
-        "romaji": "jisuberi",
-        "id": "Longsor berupa pergeseran massa tanah",
-        "en": "Landslide",
-        "ja": "斜面の地盤がまとまって移動する現象",
-        "my": "တောင်စောင်း မြေထုအစုလိုက် ရွေ့လျားကျဆင်းခြင်း",
-        "th": "ปรากฏการณ์มวลดินบนลาดเขาเคลื่อนตัว"
-      },
-      {
-        "word": "落石",
-        "kana": "らくせき",
-        "romaji": "rakuseki",
-        "id": "Batu yang jatuh dari lereng",
-        "en": "Rockfall",
-        "ja": "斜面などから石が落ちてくること",
-        "my": "တောင်စောင်းမှ ကျောက်တုံးများ ကျလာခြင်း",
-        "th": "หินที่ตกลงมาจากพื้นที่ลาดชัน"
-      },
-      {
-        "word": "防護ズボン",
-        "kana": "ぼうごズボン",
-        "romaji": "bōgo zubon",
-        "id": "Celana pelindung kerja kehutanan",
-        "en": "Protective forestry trousers",
-        "ja": "林業作業などで脚を守る保護用のズボン",
-        "my": "သစ်တောလုပ်ငန်းတွင် ခြေထောက်ကို ကာကွယ်သည့် ဘောင်းဘီ",
-        "th": "กางเกงป้องกันอันตรายต่อขาในงานป่าไม้"
-      }
-    ],
-    "titles": {
-      "id": "Kondisi tegakan, pertumbuhan, medan dan bahaya kerja",
-      "en": "Forest stand conditions, growth, terrain and hazards",
-      "ja": "林分・樹木の成長・地形・作業の危険",
-      "my": "သစ်တောအစုအခြေအနေ၊ ကြီးထွားမှု၊ မြေမျက်နှာသွင်ပြင်နှင့် အန္တရာယ်များ",
-      "th": "สภาพหมู่ไม้ การเจริญเติบโต ภูมิประเทศ และอันตรายในการทำงาน"
-    }
-  },
-  {
-    "title": "Habitat hutan, alat dan keselamatan kerja",
-    "cards": [
       {
         "word": "針葉樹",
         "kana": "しんようじゅ",
@@ -899,16 +1271,6 @@
         "th": "พืชพรรณ"
       },
       {
-        "word": "林内照度",
-        "kana": "りんないしょうど",
-        "romaji": "rinnai shōdo",
-        "id": "tingkat pencahayaan dalam hutan",
-        "en": "forest interior illuminance",
-        "ja": "林内で測る明るさ",
-        "my": "သစ်တောအတွင်း တိုင်းတာသည့် အလင်းရောင်အဆင့်",
-        "th": "ระดับความสว่างในป่า"
-      },
-      {
         "word": "樹皮",
         "kana": "じゅひ",
         "romaji": "juhi",
@@ -939,118 +1301,6 @@
         "th": "การผุของไม้"
       },
       {
-        "word": "森林火災",
-        "kana": "しんりんかさい",
-        "romaji": "shinrin kasai",
-        "id": "kebakaran hutan",
-        "en": "forest fire",
-        "ja": "森林で発生する火災",
-        "my": "သစ်တောတွင် ဖြစ်ပေါ်သည့် မီးလောင်မှု",
-        "th": "ไฟป่า"
-      },
-      {
-        "word": "防火帯",
-        "kana": "ぼうかたい",
-        "romaji": "bōkatai",
-        "id": "jalur pemisah kebakaran",
-        "en": "firebreak",
-        "ja": "火災の延焼を防ぐため設ける帯状の区域",
-        "my": "မီးကူးစက်မှု ကာကွယ်ရန် သတ်မှတ်ထားသော အကန့်ဧရိယာ",
-        "th": "แนวกันไฟ"
-      },
-      {
-        "word": "刃物",
-        "kana": "はもの",
-        "romaji": "hamono",
-        "id": "alat bermata tajam",
-        "en": "cutting tool",
-        "ja": "物を切るための刃のある道具",
-        "my": "ဖြတ်ရန် ဓားသွားပါသည့်ကိရိယာ",
-        "th": "เครื่องมือตัดที่มีคม"
-      },
-      {
-        "word": "目立て",
-        "kana": "めたて",
-        "romaji": "metate",
-        "id": "pengasahan gigi gergaji",
-        "en": "saw tooth sharpening",
-        "ja": "のこぎりなどの刃を整えて研ぐこと",
-        "my": "လွှသွားများကို ချိန်ညှိပြီး သွေးခြင်း",
-        "th": "การลับฟันเลื่อย"
-      },
-      {
-        "word": "ガイドバー",
-        "kana": "がいどばー",
-        "romaji": "gaidobā",
-        "id": "bilah pemandu gergaji rantai",
-        "en": "chainsaw guide bar",
-        "ja": "ソーチェーンを案内する板状の部品",
-        "my": "ချိန်းဆော သံကြိုးကို လမ်းညွှန်သည့် ပြားပုံ အစိတ်အပိုင်း",
-        "th": "บาร์นำโซ่เลื่อย"
-      },
-      {
-        "word": "ソーチェーン",
-        "kana": "そーちぇーん",
-        "romaji": "sōchēn",
-        "id": "rantai mata gergaji",
-        "en": "saw chain",
-        "ja": "チェーンソーで切断を行う刃付きチェーン",
-        "my": "ချိန်းဆောတွင် ဖြတ်တောက်ရန် သွားပါသည့် ကြိုး",
-        "th": "โซ่เลื่อย"
-      },
-      {
-        "word": "手袋",
-        "kana": "てぶくろ",
-        "romaji": "tebukuro",
-        "id": "sarung tangan",
-        "en": "gloves",
-        "ja": "手を保護するために着けるもの",
-        "my": "လက်ကို ကာကွယ်ရန် ဝတ်သည့် လက်အိတ်",
-        "th": "ถุงมือ"
-      },
-      {
-        "word": "安全靴",
-        "kana": "あんぜんぐつ",
-        "romaji": "anzengutsu",
-        "id": "sepatu keselamatan",
-        "en": "safety boots",
-        "ja": "足を落下物などから守る作業靴",
-        "my": "ခြေထောက်ကို ပစ္စည်းပြုတ်ကျမှု စသည်မှ ကာကွယ်သည့် ဖိနပ်",
-        "th": "รองเท้านิรภัย"
-      },
-      {
-        "word": "救急箱",
-        "kana": "きゅうきゅうばこ",
-        "romaji": "kyūkyūbako",
-        "id": "kotak P3K",
-        "en": "first aid kit",
-        "ja": "応急手当用品を入れる箱",
-        "my": "ရှေးဦးသူနာပြု ပစ္စည်းများ ထည့်သည့်ဘူး",
-        "th": "กล่องปฐมพยาบาล"
-      },
-      {
-        "word": "作業前点検",
-        "kana": "さぎょうまえてんけん",
-        "romaji": "sagyō mae tenken",
-        "id": "pemeriksaan sebelum bekerja",
-        "en": "pre-work inspection",
-        "ja": "作業を始める前に機材などを確認すること",
-        "my": "အလုပ်မစမီ စက်ကိရိယာများ စစ်ဆေးခြင်း",
-        "th": "การตรวจสอบก่อนเริ่มงาน"
-      }
-    ],
-    "titles": {
-      "id": "Habitat hutan, alat dan keselamatan kerja",
-      "en": "Forest habitat, tools and work safety",
-      "ja": "森林環境・工具・作業安全",
-      "my": "သစ်တော ပတ်ဝန်းကျင်၊ ကိရိယာများနှင့် အလုပ်ဘေးကင်းရေး",
-      "th": "สภาพแวดล้อมป่า เครื่องมือ และความปลอดภัย"
-    }
-  },
-  {
-    "title": "Pemeliharaan hutan, penataan kayu dan keselamatan",
-    "cards": [
-      {
         "word": "森林資源",
         "kana": "しんりんしげん",
         "romaji": "shinrin shigen",
@@ -1059,116 +1309,6 @@
         "ja": "森林がもつ木材や水などの資源",
         "my": "သစ်တောမှ ရရှိသော သစ်သား၊ ရေ စသည့်အရင်းအမြစ်",
         "th": "ทรัพยากรป่าไม้"
-      },
-      {
-        "word": "施業",
-        "kana": "せぎょう",
-        "romaji": "segyou",
-        "id": "Pengelolaan pekerjaan kehutanan",
-        "en": "Forestry operations",
-        "ja": "森林の育成や伐採などの管理作業",
-        "my": "သစ်တောပြုစုခြင်းနှင့် ခုတ်ယူခြင်း စီမံလုပ်ငန်း",
-        "th": "การดำเนินงานจัดการป่าไม้"
-      },
-      {
-        "word": "皆伐",
-        "kana": "かいばつ",
-        "romaji": "kaibatsu",
-        "id": "Tebang habis",
-        "en": "Clear-cutting",
-        "ja": "一定の区域の立木をまとめて伐採すること",
-        "my": "သတ်မှတ်ဧရိယာရှိ သစ်ပင်များ အကုန်ခုတ်ယူခြင်း",
-        "th": "การตัดไม้หมดพื้นที่ที่กำหนด"
-      },
-      {
-        "word": "択伐",
-        "kana": "たくばつ",
-        "romaji": "takubatsu",
-        "id": "Tebang pilih",
-        "en": "Selective cutting",
-        "ja": "林分の一部の木を選んで伐採すること",
-        "my": "သစ်တောအတွင်း သစ်ပင်အချို့ ရွေးချယ်ခုတ်ယူခြင်း",
-        "th": "การคัดเลือกตัดต้นไม้บางต้น"
-      },
-      {
-        "word": "天然更新",
-        "kana": "てんねんこうしん",
-        "romaji": "tennen koushin",
-        "id": "Regenerasi alami",
-        "en": "Natural regeneration",
-        "ja": "自然に発芽した木などによって森林を更新すること",
-        "my": "သဘာဝအလျောက် ပေါက်လာသည့်သစ်ပင်များဖြင့် သစ်တောပြန်လည်ဖြစ်ထွန်းခြင်း",
-        "th": "การฟื้นฟูป่าด้วยต้นไม้ที่เกิดเองตามธรรมชาติ"
-      },
-      {
-        "word": "育苗",
-        "kana": "いくびょう",
-        "romaji": "ikubyou",
-        "id": "Pembibitan pohon",
-        "en": "Raising seedlings",
-        "ja": "植栽に使う苗を育てること",
-        "my": "စိုက်ရန် ပျိုးပင်များ ပြုစုပျိုးထောင်ခြင်း",
-        "th": "การเพาะเลี้ยงกล้าไม้"
-      },
-      {
-        "word": "裸苗",
-        "kana": "はだかなえ",
-        "romaji": "hadakanae",
-        "id": "Bibit akar terbuka",
-        "en": "Bare-root seedling",
-        "ja": "根に土の塊が付いていない苗",
-        "my": "အမြစ်တွင် မြေတုံးမပါသည့် ပျိုးပင်",
-        "th": "กล้าไม้รากเปลือย"
-      },
-      {
-        "word": "コンテナ苗",
-        "kana": "こんてななえ",
-        "romaji": "kontena nae",
-        "id": "Bibit dalam wadah",
-        "en": "Container-grown seedling",
-        "ja": "容器で根鉢を形成させて育てた苗",
-        "my": "အိုးအတွင်း အမြစ်မြေတုံးဖွဲ့စေ၍ မွေးမြူထားသောပျိုးပင်",
-        "th": "กล้าไม้ที่เพาะในภาชนะ"
-      },
-      {
-        "word": "根鉢",
-        "kana": "ねばち",
-        "romaji": "nebachi",
-        "id": "Bola akar dengan tanah",
-        "en": "Root ball",
-        "ja": "苗の根とその周りの土がまとまったもの",
-        "my": "ပျိုးပင်အမြစ်နှင့် ပတ်လည်ရှိ မြေတုံး",
-        "th": "ก้อนดินหุ้มราก"
-      },
-      {
-        "word": "植穴",
-        "kana": "うえあな",
-        "romaji": "ueana",
-        "id": "Lubang tanam",
-        "en": "Planting hole",
-        "ja": "苗を植えるために掘った穴",
-        "my": "ပျိုးပင်စိုက်ရန် တူးထားသောအပေါက်",
-        "th": "หลุมปลูกต้นไม้"
-      },
-      {
-        "word": "支柱",
-        "kana": "しちゅう",
-        "romaji": "shichuu",
-        "id": "Ajir penyangga bibit",
-        "en": "Seedling support stake",
-        "ja": "苗木などを支える柱",
-        "my": "ပျိုးပင်ကို ထောက်ပံ့သည့်တိုင်",
-        "th": "หลักค้ำกล้าไม้"
-      },
-      {
-        "word": "枯損",
-        "kana": "こそん",
-        "romaji": "koson",
-        "id": "Kerugian akibat kematian pohon",
-        "en": "Tree mortality loss",
-        "ja": "木が枯れることによる損失",
-        "my": "သစ်ပင်ခြောက်သေခြင်းကြောင့် ဆုံးရှုံးမှု",
-        "th": "ความสูญเสียจากต้นไม้ตาย"
       },
       {
         "word": "林冠",
@@ -1199,114 +1339,15 @@
         "ja": "雨水などが地表を流れ出すこと",
         "my": "မိုးရေ စသည် မြေမျက်နှာပြင်ပေါ် စီးထွက်ခြင်း",
         "th": "การไหลบ่าบนผิวดิน"
-      },
-      {
-        "word": "作業班",
-        "kana": "さぎょうはん",
-        "romaji": "sagyouhan",
-        "id": "Regu pekerja",
-        "en": "Work crew",
-        "ja": "共同で作業を行う人員のまとまり",
-        "my": "အတူတကွ အလုပ်လုပ်သည့် လုပ်သားအဖွဲ့",
-        "th": "ทีมปฏิบัติงาน"
-      },
-      {
-        "word": "伐倒方向",
-        "kana": "ばっとうほうこう",
-        "romaji": "battou houkou",
-        "id": "Arah pohon rebah",
-        "en": "Felling direction",
-        "ja": "伐倒する木が倒れる方向",
-        "my": "ခုတ်ယူသော သစ်ပင် လဲကျမည့်ဦးတည်ရာ",
-        "th": "ทิศทางการล้มของต้นไม้"
-      },
-      {
-        "word": "受け口",
-        "kana": "うけくち",
-        "romaji": "ukekuchi",
-        "id": "Takik arah rebah",
-        "en": "Felling notch",
-        "ja": "伐倒方向などを定めるため木に作る切り口",
-        "my": "သစ်ပင်လဲကျမည့်ဦးတည်ရာ သတ်မှတ်ရန် ဖြတ်ထားသောအချိုင့်",
-        "th": "รอยบากกำหนดทิศทางโค่น"
-      },
-      {
-        "word": "追い口",
-        "kana": "おいくち",
-        "romaji": "oikuchi",
-        "id": "Potongan belakang penebangan",
-        "en": "Back cut",
-        "ja": "伐倒時に受け口の反対側から入れる切り口",
-        "my": "သစ်ပင်ခုတ်ချရာတွင် လဲကျဘက်အချိုင့်နှင့် ဆန့်ကျင်ဘက် ဖြတ်ထားသောနေရာ",
-        "th": "รอยตัดด้านหลังเพื่อโค่นต้นไม้"
-      },
-      {
-        "word": "つる",
-        "kana": "つる",
-        "romaji": "tsuru",
-        "id": "Kayu engsel yang tersisa",
-        "en": "Hinge wood",
-        "ja": "伐倒時に木の倒れる動きを制御するため残す部分",
-        "my": "သစ်ပင်လဲကျမှု ထိန်းရန် ချန်ထားသည့် သစ်သားအပိုင်း",
-        "th": "เนื้อไม้บานพับที่เหลือไว้ขณะโค่น"
-      },
-      {
-        "word": "末口径",
-        "kana": "すえくちけい",
-        "romaji": "suekuchi kei",
-        "id": "Diameter ujung kecil gelondongan",
-        "en": "Small-end diameter",
-        "ja": "丸太の先端側の切り口の直径",
-        "my": "သစ်လုံးထိပ်ဘက် ဖြတ်မျက်နှာပြင်အချင်း",
-        "th": "เส้นผ่านศูนย์กลางด้านปลายเล็กของท่อนไม้"
-      },
-      {
-        "word": "元口径",
-        "kana": "もとくちけい",
-        "romaji": "motokuchi kei",
-        "id": "Diameter pangkal gelondongan",
-        "en": "Butt-end diameter",
-        "ja": "丸太の根元側の切り口の直径",
-        "my": "သစ်လုံးအရင်းဘက် ဖြတ်မျက်နှာပြင်အချင်း",
-        "th": "เส้นผ่านศูนย์กลางด้านโคนท่อนไม้"
-      },
-      {
-        "word": "丸太積み",
-        "kana": "まるたづみ",
-        "romaji": "marutazumi",
-        "id": "Penumpukan gelondongan kayu",
-        "en": "Log stacking",
-        "ja": "丸太を積み重ねて置く作業",
-        "my": "သစ်လုံးများ ထပ်ဆင့်စီပုံခြင်း",
-        "th": "การกองท่อนไม้"
-      },
-      {
-        "word": "作業中止",
-        "kana": "さぎょうちゅうし",
-        "romaji": "sagyou chuushi",
-        "id": "Penghentian pekerjaan",
-        "en": "Work stoppage",
-        "ja": "危険などのため作業を止めること",
-        "my": "အန္တရာယ် စသည်ကြောင့် အလုပ်ရပ်နားခြင်း",
-        "th": "การหยุดงานเพื่อความปลอดภัย"
-      },
-      {
-        "word": "危険予知",
-        "kana": "きけんよち",
-        "romaji": "kiken yochi",
-        "id": "Antisipasi bahaya",
-        "en": "Hazard prediction",
-        "ja": "作業に潜む危険を事前に見つけること",
-        "my": "အလုပ်အတွင်း အန္တရာယ်ကို ကြိုတင်သိရှိခြင်း",
-        "th": "การคาดการณ์อันตรายล่วงหน้า"
       }
     ],
     "titles": {
-      "id": "Pemeliharaan hutan, penataan kayu dan keselamatan",
-      "en": "Forest management, timber handling and safety",
-      "ja": "森林管理・木材取扱い・安全作業",
-      "my": "သစ်တောစီမံထိန်းသိမ်းမှု၊ သစ်သားကိုင်တွယ်မှုနှင့် ဘေးကင်းရေး",
-      "th": "การจัดการป่าไม้ การจัดการไม้ และความปลอดภัย"
-    }
+      "id": "Tema tambahan · Ekologi dan sumber daya hutan",
+      "en": "Supplementary topic · Forest ecology and resources",
+      "ja": "補足テーマ・森林生態と資源",
+      "my": "ဖြည့်စွက် · သစ်တောဂေဟစနစ်နှင့် သယံဇာတ",
+      "th": "หัวข้อเสริม · นิเวศป่าไม้และทรัพยากร"
+    },
+    "explicitChapterLabel": true
   }
 ]

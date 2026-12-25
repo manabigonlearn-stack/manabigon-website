@@ -1,6 +1,6 @@
 [
   {
-    "title": "Kosakata umum pengolahan limbah",
+    "title": "Tema umum · Jenis limbah dan sumber daya",
     "cards": [
       {
         "word": "廃棄物",
@@ -21,106 +21,6 @@
         "ja": "資源を回収し繰り返し活用すること",
         "my": "သယံဇာတများကို ပြန်လည်စုဆောင်း အသုံးချခြင်း",
         "th": "การหมุนเวียนทรัพยากร"
-      },
-      {
-        "word": "中間処理",
-        "kana": "ちゅうかんしょり",
-        "romaji": "chūkan shori",
-        "id": "Pengolahan limbah tahap antara",
-        "en": "intermediate waste treatment",
-        "ja": "再資源化や最終処分の前に行う処理",
-        "my": "ပြန်လည်အသုံးချခြင်း သို့မဟုတ် နောက်ဆုံးစွန့်ပစ်ခြင်း မတိုင်မီ ပြုပြင်မှု",
-        "th": "การบำบัดของเสียขั้นกลาง"
-      },
-      {
-        "word": "受入れ",
-        "kana": "うけいれ",
-        "romaji": "ukeire",
-        "id": "penerimaan limbah di fasilitas",
-        "en": "waste reception",
-        "ja": "搬入された廃棄物を施設で受け取ること",
-        "my": "စက်ရုံသို့ ဝင်လာသော စွန့်ပစ်ပစ္စည်း လက်ခံခြင်း",
-        "th": "การรับของเสียเข้าสถานที่"
-      },
-      {
-        "word": "搬入",
-        "kana": "はんにゅう",
-        "romaji": "hannyū",
-        "id": "pengangkutan masuk",
-        "en": "bringing materials in",
-        "ja": "施設などへ物を運び入れること",
-        "my": "စက်ရုံထဲသို့ ပစ္စည်းသယ်သွင်းခြင်း",
-        "th": "การขนวัสดุเข้าสถานที่"
-      },
-      {
-        "word": "搬出",
-        "kana": "はんしゅつ",
-        "romaji": "hanshutsu",
-        "id": "pengangkutan keluar",
-        "en": "carrying materials out",
-        "ja": "施設などから物を運び出すこと",
-        "my": "စက်ရုံမှ ပစ္စည်းသယ်ထုတ်ခြင်း",
-        "th": "การขนวัสดุออกจากสถานที่"
-      },
-      {
-        "word": "計量",
-        "kana": "けいりょう",
-        "romaji": "keiryō",
-        "id": "penimbangan",
-        "en": "weighing",
-        "ja": "物の重さなどを測ること",
-        "my": "ပစ္စည်း အလေးချိန် စသည့် အတိုင်းအတာ တိုင်းတာခြင်း",
-        "th": "การชั่งวัด"
-      },
-      {
-        "word": "分別",
-        "kana": "ぶんべつ",
-        "romaji": "bunbetsu",
-        "id": "pemilahan menurut jenis",
-        "en": "separation by type",
-        "ja": "廃棄物を材質や種類ごとに分けること",
-        "my": "စွန့်ပစ်ပစ္စည်းကို အမျိုးအစားအလိုက် ခွဲခြားခြင်း",
-        "th": "การคัดแยกตามประเภท"
-      },
-      {
-        "word": "選別機",
-        "kana": "せんべつき",
-        "romaji": "senbetsuki",
-        "id": "mesin penyortir",
-        "en": "sorting machine",
-        "ja": "材料を種類などによって分ける機械",
-        "my": "ပစ္စည်းအမျိုးအစားအလိုက် ခွဲထုတ်သည့် စက်",
-        "th": "เครื่องคัดแยก"
-      },
-      {
-        "word": "破砕",
-        "kana": "はさい",
-        "romaji": "hasai",
-        "id": "penghancuran menjadi potongan",
-        "en": "crushing or shredding",
-        "ja": "廃棄物などを細かく砕くこと",
-        "my": "စွန့်ပစ်ပစ္စည်းများကို သေးငယ်စွာ ချေဖျက်ခြင်း",
-        "th": "การบดหรือย่อยวัสดุ"
-      },
-      {
-        "word": "圧縮",
-        "kana": "あっしゅく",
-        "romaji": "asshuku",
-        "id": "pemadatan",
-        "en": "compaction",
-        "ja": "圧力をかけて体積を小さくすること",
-        "my": "ဖိအားဖြင့် ထုထည် လျှော့ချခြင်း",
-        "th": "การอัดลดปริมาตร"
-      },
-      {
-        "word": "梱包",
-        "kana": "こんぽう",
-        "romaji": "konpō",
-        "id": "pengemasan",
-        "en": "packaging",
-        "ja": "輸送などのために物を包むこと",
-        "my": "သယ်ယူပို့ဆောင်ရန် ပစ္စည်းထုပ်ပိုးခြင်း",
-        "th": "การบรรจุหีบห่อ"
       },
       {
         "word": "再資源化",
@@ -172,98 +72,6 @@
         "my": "စွန့်ပစ်ဖန်သား အပိုင်းအစများ",
         "th": "เศษแก้ว"
       },
-      {
-        "word": "混入物",
-        "kana": "こんにゅうぶつ",
-        "romaji": "konnyūbutsu",
-        "id": "benda yang tercampur",
-        "en": "mixed-in material",
-        "ja": "対象の材料に混ざっている別の物",
-        "my": "သတ်မှတ်ပစ္စည်းထဲ ရောနှောပါဝင်နေသော အခြားပစ္စည်း",
-        "th": "วัสดุอื่นที่ปะปนอยู่"
-      },
-      {
-        "word": "異物除去",
-        "kana": "いぶつじょきょ",
-        "romaji": "ibutsu jokyo",
-        "id": "pembuangan benda asing",
-        "en": "foreign material removal",
-        "ja": "混ざり込んだ不要な物を取り除くこと",
-        "my": "ရောနှောပါဝင်နေသော မလိုအပ်သည့် ပစ္စည်း ဖယ်ရှားခြင်း",
-        "th": "การกำจัดสิ่งแปลกปลอม"
-      },
-      {
-        "word": "ベルトコンベヤー",
-        "kana": "べるとこんべやー",
-        "romaji": "beruto konbeyā",
-        "id": "konveyor sabuk",
-        "en": "belt conveyor",
-        "ja": "動くベルトで物を運ぶ設備",
-        "my": "ရွေ့လျားသော ခါးပတ်ဖြင့် ပစ္စည်းသယ်သည့် စက်",
-        "th": "สายพานลำเลียง"
-      },
-      {
-        "word": "粉じん",
-        "kana": "ふんじん",
-        "romaji": "funjin",
-        "id": "debu partikulat",
-        "en": "particulate dust",
-        "ja": "空気中に漂う微細な固体粒子",
-        "my": "လေထဲတွင် ပျံ့နှံ့နေသော အမှုန်အမွှား",
-        "th": "ฝุ่นละอองจากอนุภาคของแข็ง"
-      },
-      {
-        "word": "防じんマスク",
-        "kana": "ぼうじんますく",
-        "romaji": "bōjin masuku",
-        "id": "masker pelindung debu",
-        "en": "dust respirator",
-        "ja": "粉じんの吸入を防ぐ保護具",
-        "my": "ဖုန်မှုန့် ရှူမိခြင်းမှ ကာကွယ်သည့် နှာခေါင်းစည်း",
-        "th": "หน้ากากป้องกันฝุ่น"
-      },
-      {
-        "word": "保守点検",
-        "kana": "ほしゅてんけん",
-        "romaji": "hoshu tenken",
-        "id": "pemeliharaan dan pemeriksaan mesin",
-        "en": "maintenance inspection",
-        "ja": "設備を良い状態に維持するための点検",
-        "my": "စက်ပစ္စည်းများ ကောင်းမွန်နေစေရန် စစ်ဆေးထိန်းသိမ်းခြင်း",
-        "th": "การตรวจบำรุงรักษาอุปกรณ์"
-      },
-      {
-        "word": "非常停止",
-        "kana": "ひじょうていし",
-        "romaji": "hijō teishi",
-        "id": "penghentian darurat",
-        "en": "emergency stop",
-        "ja": "危険時に設備の動作を止めること",
-        "my": "အန္တရာယ်ရှိချိန် စက်လုပ်ဆောင်မှုကို ရပ်တန့်ခြင်း",
-        "th": "การหยุดเครื่องฉุกเฉิน"
-      },
-      {
-        "word": "保管場所",
-        "kana": "ほかんばしょ",
-        "romaji": "hokan basho",
-        "id": "tempat penyimpanan",
-        "en": "storage area",
-        "ja": "処理前後の物を置いて管理する場所",
-        "my": "ပြုပြင်မှုမတိုင်မီနှင့် ပြီးနောက် ပစ္စည်းထားသိုရာနေရာ",
-        "th": "พื้นที่จัดเก็บวัสดุ"
-      }
-    ],
-    "titles": {
-      "id": "Kosakata umum pengolahan limbah",
-      "en": "General waste processing vocabulary",
-      "ja": "廃棄物処理の一般語彙",
-      "my": "စွန့်ပစ်ပစ္စည်း ပြုပြင်မှု အထွေထွေဝေါဟာရ",
-      "th": "คำศัพท์ทั่วไปด้านการจัดการของเสีย"
-    }
-  },
-  {
-    "title": "Kosakata kerja umum: jenis limbah, daur ulang dan keselamatan",
-    "cards": [
       {
         "word": "一般廃棄物",
         "kana": "いっぱんはいきぶつ",
@@ -425,108 +233,6 @@
         "th": "ถ่านไฟฉายและแบตเตอรี่ที่ทิ้งแล้ว"
       },
       {
-        "word": "磁力選別",
-        "kana": "じりょくせんべつ",
-        "romaji": "jiryoku senbetsu",
-        "id": "pemisahan magnetik",
-        "en": "magnetic separation",
-        "ja": "磁石などを利用して磁性のある物を分けること",
-        "my": "သံလိုက်အားဖြင့် သံလိုက်စွဲနိုင်သော ပစ္စည်းများကို ခွဲထုတ်ခြင်း",
-        "th": "การคัดแยกด้วยแรงแม่เหล็ก"
-      },
-      {
-        "word": "風力選別",
-        "kana": "ふうりょくせんべつ",
-        "romaji": "fūryoku senbetsu",
-        "id": "pemisahan dengan aliran udara",
-        "en": "air separation",
-        "ja": "空気の流れを利用して物を分けること",
-        "my": "လေစီးဆင်းမှုကို အသုံးပြု၍ ပစ္စည်းများ ခွဲခြားခြင်း",
-        "th": "การคัดแยกด้วยกระแสลม"
-      },
-      {
-        "word": "ふるい分け",
-        "kana": "ふるいわけ",
-        "romaji": "furuiwake",
-        "id": "pengayakan berdasarkan ukuran",
-        "en": "screening by size",
-        "ja": "網などを使い物を大きさによって分けること",
-        "my": "ဆန်ခါ စသည်ဖြင့် ပစ္စည်းများ အရွယ်အစားအလိုက် ခွဲခြားခြင်း",
-        "th": "การร่อนคัดแยกตามขนาด"
-      },
-      {
-        "word": "洗浄",
-        "kana": "せんじょう",
-        "romaji": "senjō",
-        "id": "pencucian material",
-        "en": "material washing",
-        "ja": "水などで材料の汚れを洗い落とすこと",
-        "my": "ရေ စသည်ဖြင့် ပစ္စည်းပေါ်မှ အညစ်အကြေး ဆေးကြောခြင်း",
-        "th": "การล้างวัสดุ"
-      },
-      {
-        "word": "水切り",
-        "kana": "みずきり",
-        "romaji": "mizukiri",
-        "id": "penirisan air",
-        "en": "draining",
-        "ja": "材料に付いた余分な水を取り除くこと",
-        "my": "ပစ္စည်းပေါ်ရှိ ပိုလျှံရေကို ဖယ်ရှားခြင်း",
-        "th": "การสะเด็ดน้ำ"
-      },
-      {
-        "word": "飛散",
-        "kana": "ひさん",
-        "romaji": "hisan",
-        "id": "berhambur atau tersebar",
-        "en": "scattering",
-        "ja": "粉じんや破片などが周囲へ飛び散ること",
-        "my": "အမှုန်နှင့် အပိုင်းအစများ ပတ်ဝန်းကျင်သို့ လွင့်စင်ခြင်း",
-        "th": "การฟุ้งกระจายของฝุ่นหรือเศษวัสดุ"
-      },
-      {
-        "word": "悪臭",
-        "kana": "あくしゅう",
-        "romaji": "akushū",
-        "id": "bau tidak sedap",
-        "en": "offensive odor",
-        "ja": "人が不快に感じるにおい",
-        "my": "မနှစ်မြို့ဖွယ် အနံ့",
-        "th": "กลิ่นเหม็นรบกวน"
-      },
-      {
-        "word": "保護手袋",
-        "kana": "ほごてぶくろ",
-        "romaji": "hogo tebukuro",
-        "id": "sarung tangan pelindung",
-        "en": "protective gloves",
-        "ja": "手を危険や汚れなどから守る手袋",
-        "my": "လက်ကို အန္တရာယ်နှင့် အညစ်အကြေးမှ ကာကွယ်သည့် လက်အိတ်",
-        "th": "ถุงมือป้องกัน"
-      },
-      {
-        "word": "処理記録",
-        "kana": "しょりきろく",
-        "romaji": "shori kiroku",
-        "id": "catatan pengolahan limbah",
-        "en": "waste treatment record",
-        "ja": "処理した物や作業内容などの記録",
-        "my": "ကိုင်တွယ်ပြုပြင်ခဲ့သော ပစ္စည်းနှင့် လုပ်ငန်းမှတ်တမ်း",
-        "th": "บันทึกการจัดการของเสีย"
-      }
-    ],
-    "titles": {
-      "id": "Kosakata kerja umum: jenis limbah, daur ulang dan keselamatan",
-      "en": "General workplace terms: waste types, recycling and safety",
-      "ja": "一般作業用語：廃棄物の種類・循環利用・安全",
-      "my": "ယေဘုယျလုပ်ငန်းသုံး စကားလုံးများ：စွန့်ပစ်ပစ္စည်းအမျိုးအစား၊ ပြန်လည်အသုံးချမှုနှင့် ဘေးကင်းရေး",
-      "th": "คำศัพท์การทำงานทั่วไป: ประเภทของเสีย การรีไซเคิล และความปลอดภัย"
-    }
-  },
-  {
-    "title": "Kosakata umum: bahan daur ulang, penyortiran dan lingkungan kerja",
-    "cards": [
-      {
         "word": "再生原料",
         "kana": "さいせいげんりょう",
         "romaji": "saisei genryō",
@@ -627,16 +333,6 @@
         "th": "โฟมพอลิสไตรีน"
       },
       {
-        "word": "樹脂識別表示",
-        "kana": "じゅししきべつひょうじ",
-        "romaji": "jushi shikibetsu hyōji",
-        "id": "Tanda identifikasi jenis resin plastik",
-        "en": "Plastic resin identification marking",
-        "ja": "プラスチックの樹脂の種類を示す表示",
-        "my": "ပလတ်စတစ် ရက်ဇင်အမျိုးအစား ဖော်ပြသည့် အမှတ်အသား",
-        "th": "เครื่องหมายระบุชนิดเรซินพลาสติก"
-      },
-      {
         "word": "汚泥",
         "kana": "おでい",
         "romaji": "odei",
@@ -645,358 +341,6 @@
         "ja": "処理工程などで生じる泥状の物質",
         "my": "ပြုပြင်စီမံမှုလုပ်ငန်းမှ ဖြစ်ပေါ်သည့် နုန်းပစ္စည်း",
         "th": "ตะกอนเลนที่เกิดจากกระบวนการบำบัด"
-      },
-      {
-        "word": "脱水",
-        "kana": "だっすい",
-        "romaji": "dassui",
-        "id": "Pengurangan kandungan air dari material atau lumpur",
-        "en": "Dewatering",
-        "ja": "汚泥などに含まれる水分を取り除くこと",
-        "my": "နုန်းစသည့် ပစ္စည်းများထဲရှိ ရေကို ဖယ်ရှားခြင်း",
-        "th": "การแยกน้ำออกจากตะกอนหรือวัสดุ"
-      },
-      {
-        "word": "手選別",
-        "kana": "てせんべつ",
-        "romaji": "tesenbetsu",
-        "id": "Penyortiran secara manual",
-        "en": "Manual sorting",
-        "ja": "人の手で物を種類ごとに分けること",
-        "my": "လူ၏ လက်ဖြင့် ပစ္စည်းများကို အမျိုးအစားအလိုက် ခွဲခြားခြင်း",
-        "th": "การคัดแยกวัสดุด้วยมือ"
-      },
-      {
-        "word": "比重選別",
-        "kana": "ひじゅうせんべつ",
-        "romaji": "hijū senbetsu",
-        "id": "Pemisahan berdasarkan berat jenis",
-        "en": "Specific gravity sorting",
-        "ja": "物の比重の違いを使って選別すること",
-        "my": "ပစ္စည်းတို့၏ နှိုင်းရသိပ်သည်းမှု ကွာခြားချက်ဖြင့် ခွဲခြားခြင်း",
-        "th": "การคัดแยกตามความถ่วงจำเพาะ"
-      },
-      {
-        "word": "光学選別",
-        "kana": "こうがくせんべつ",
-        "romaji": "kōgaku senbetsu",
-        "id": "Pemisahan dengan sensor optik",
-        "en": "Optical sorting",
-        "ja": "光の性質などを利用して物を選別すること",
-        "my": "အလင်း၏ ဂုဏ်သတ္တိများ အသုံးပြု၍ ပစ္စည်းများ ခွဲခြားခြင်း",
-        "th": "การคัดแยกวัสดุโดยใช้คุณสมบัติของแสง"
-      },
-      {
-        "word": "圧縮梱包機",
-        "kana": "あっしゅくこんぽうき",
-        "romaji": "asshuku konpōki",
-        "id": "Mesin pemadat dan pengikat bal",
-        "en": "Baling machine",
-        "ja": "材料を圧縮してまとめる機械",
-        "my": "ပစ္စည်းများကို ဖိသိပ်၍ စည်းထုပ်ပြုလုပ်သည့် စက်",
-        "th": "เครื่องอัดและมัดวัสดุเป็นก้อน"
-      },
-      {
-        "word": "破砕片",
-        "kana": "はさいへん",
-        "romaji": "hasaihen",
-        "id": "Pecahan kecil hasil penghancuran",
-        "en": "Shredded or crushed fragments",
-        "ja": "破砕によって生じた小さな破片",
-        "my": "ကြိတ်ခွဲခြင်းမှ ထွက်လာသော အပိုင်းအစငယ်များ",
-        "th": "ชิ้นส่วนเล็ก ๆ ที่ได้จากการบดหรือย่อย"
-      },
-      {
-        "word": "粒径",
-        "kana": "りゅうけい",
-        "romaji": "ryūkei",
-        "id": "Ukuran partikel",
-        "en": "Particle size",
-        "ja": "粒の大きさを表す径",
-        "my": "အမှုန်၏ အရွယ်အစားဖော်ပြသည့် အချင်း",
-        "th": "ขนาดเส้นผ่านศูนย์กลางของอนุภาค"
-      },
-      {
-        "word": "保管容器",
-        "kana": "ほかんようき",
-        "romaji": "hokan yōki",
-        "id": "Wadah penyimpanan material",
-        "en": "Storage container",
-        "ja": "資材や廃棄物などを保管する容器",
-        "my": "ကုန်ကြမ်း သို့မဟုတ် စွန့်ပစ်ပစ္စည်း သိမ်းဆည်းသည့် ဘူး",
-        "th": "ภาชนะเก็บวัสดุหรือของเสีย"
-      },
-      {
-        "word": "排水",
-        "kana": "はいすい",
-        "romaji": "haisui",
-        "id": "Air buangan dari fasilitas",
-        "en": "Facility wastewater",
-        "ja": "施設などから排出される水",
-        "my": "လုပ်ငန်းခွင်မှ ထုတ်လွှတ်သော ရေ",
-        "th": "น้ำที่ระบายออกจากสถานประกอบการ"
-      },
-      {
-        "word": "排水処理",
-        "kana": "はいすいしょり",
-        "romaji": "haisui shori",
-        "id": "Pengolahan air buangan",
-        "en": "Wastewater treatment",
-        "ja": "排水中の汚れを取り除く処理",
-        "my": "စွန့်ထုတ်ရေမှ ညစ်ညမ်းမှု ဖယ်ရှားခြင်း",
-        "th": "การบำบัดน้ำทิ้ง"
-      },
-      {
-        "word": "騒音",
-        "kana": "そうおん",
-        "romaji": "sōon",
-        "id": "Kebisingan",
-        "en": "Noise",
-        "ja": "作業機械などから出るうるさい音",
-        "my": "လုပ်ငန်းသုံးစက်များမှ ထွက်သော ဆူညံသံ",
-        "th": "เสียงดังรบกวนจากเครื่องจักร"
-      },
-      {
-        "word": "発熱",
-        "kana": "はつねつ",
-        "romaji": "hatsunetsu",
-        "id": "Timbulnya panas",
-        "en": "Heat generation",
-        "ja": "物質や機械などが熱を発すること",
-        "my": "ပစ္စည်း သို့မဟုတ် စက်မှ အပူထွက်ခြင်း",
-        "th": "การเกิดความร้อนจากวัสดุหรือเครื่องจักร"
-      },
-      {
-        "word": "保護眼鏡",
-        "kana": "ほごめがね",
-        "romaji": "hogo megane",
-        "id": "Kacamata pelindung",
-        "en": "Safety glasses",
-        "ja": "作業中の目を守る眼鏡",
-        "my": "လုပ်ငန်းခွင်တွင် မျက်လုံးကို ကာကွယ်သော မျက်မှန်",
-        "th": "แว่นตานิรภัย"
-      }
-    ],
-    "titles": {
-      "id": "Kosakata umum: bahan daur ulang, penyortiran dan lingkungan kerja",
-      "en": "General vocabulary: recycled materials, sorting and workplace environment",
-      "ja": "一般用語：再生資源・選別・作業環境",
-      "my": "ယေဘုယျဝေါဟာရ၊ ပြန်လည်အသုံးချကုန်ကြမ်း၊ ခွဲခြားခြင်းနှင့် လုပ်ငန်းပတ်ဝန်းကျင်",
-      "th": "คำศัพท์ทั่วไป: วัสดุรีไซเคิล การคัดแยก และสภาพแวดล้อมงาน"
-    }
-  },
-  {
-    "title": "Penanganan bahan dan keselamatan (kosakata kerja umum)",
-    "cards": [
-      {
-        "word": "収集車",
-        "kana": "しゅうしゅうしゃ",
-        "romaji": "shūshūsha",
-        "id": "kendaraan pengumpul sampah",
-        "en": "waste collection vehicle",
-        "ja": "廃棄物を集めて運ぶ車両",
-        "my": "စွန့်ပစ်ပစ္စည်းများ စုဆောင်းသယ်ယူသည့် ယာဉ်",
-        "th": "รถเก็บขยะ"
-      },
-      {
-        "word": "積込口",
-        "kana": "つみこみぐち",
-        "romaji": "tsumikomiguchi",
-        "id": "mulut pemuatan",
-        "en": "loading opening",
-        "ja": "物を積み込むための開口部",
-        "my": "ပစ္စည်းတင်သွင်းရန် အပေါက်",
-        "th": "ช่องบรรทุก"
-      },
-      {
-        "word": "投入ホッパー",
-        "kana": "とうにゅうほっぱー",
-        "romaji": "tōnyū hoppā",
-        "id": "hopper pemasukan",
-        "en": "feed hopper",
-        "ja": "材料を機械に供給するための受け口",
-        "my": "စက်ထဲသို့ ပစ္စည်း ထည့်ပေးသည့် ခံခွက်",
-        "th": "ถังป้อนวัสดุ"
-      },
-      {
-        "word": "計量票",
-        "kana": "けいりょうひょう",
-        "romaji": "keiryōhyō",
-        "id": "bukti penimbangan",
-        "en": "weighing slip",
-        "ja": "計量結果を記載した票",
-        "my": "အလေးချိန်တိုင်းတာမှု မှတ်တမ်းစာရွက်",
-        "th": "ใบชั่งน้ำหนัก"
-      },
-      {
-        "word": "風袋重量",
-        "kana": "ふうたいじゅうりょう",
-        "romaji": "fūtai jūryō",
-        "id": "berat wadah (tara)",
-        "en": "tare weight",
-        "ja": "容器や包装の重量",
-        "my": "ထည့်စရာဘူးနှင့် ထုပ်ပိုးပစ္စည်း အလေးချိန်",
-        "th": "น้ำหนักภาชนะเปล่า"
-      },
-      {
-        "word": "正味重量",
-        "kana": "しょうみじゅうりょう",
-        "romaji": "shōmi jūryō",
-        "id": "berat bersih",
-        "en": "net weight",
-        "ja": "容器などを除いた中身の重量",
-        "my": "ဘူး စသည်တို့ မပါသည့် ပစ္စည်းအလေးချိန်",
-        "th": "น้ำหนักสุทธิ"
-      },
-      {
-        "word": "積替え保管",
-        "kana": "つみかえほかん",
-        "romaji": "tsumikae hokan",
-        "id": "penyimpanan sementara saat pemindahan muatan",
-        "en": "transfer storage",
-        "ja": "運搬途中で積み替えるために保管すること",
-        "my": "သယ်ယူစဉ် ပြောင်းတင်ရန် ယာယီသိုလှောင်ခြင်း",
-        "th": "การพักเก็บเพื่อเปลี่ยนถ่าย"
-      },
-      {
-        "word": "分別表示",
-        "kana": "ぶんべつひょうじ",
-        "romaji": "bunbetsu hyōji",
-        "id": "label pemilahan",
-        "en": "sorting label",
-        "ja": "分別区分を示す表示",
-        "my": "ခွဲခြားအမျိုးအစား ပြသချက်",
-        "th": "ป้ายแยกประเภท"
-      },
-      {
-        "word": "混合防止",
-        "kana": "こんごうぼうし",
-        "romaji": "kongō bōshi",
-        "id": "pencegahan tercampurnya bahan",
-        "en": "mixing prevention",
-        "ja": "異なる材料が混ざるのを防ぐこと",
-        "my": "ပစ္စည်းအမျိုးမျိုး ရောနှောမှု ကာကွယ်ခြင်း",
-        "th": "การป้องกันการปะปน"
-      },
-      {
-        "word": "金属探知機",
-        "kana": "きんぞくたんちき",
-        "romaji": "kinzoku tanchiki",
-        "id": "detektor logam",
-        "en": "metal detector",
-        "ja": "金属の存在を検知する機器",
-        "my": "သတ္တု ရှိမရှိ စစ်သည့် စက်",
-        "th": "เครื่องตรวจจับโลหะ"
-      },
-      {
-        "word": "集じん装置",
-        "kana": "しゅうじんそうち",
-        "romaji": "shūjin sōchi",
-        "id": "alat pengumpul debu",
-        "en": "dust collection device",
-        "ja": "空気中の粉じんを集める設備",
-        "my": "လေထဲရှိ ဖုန်မှုန့် စုသည့်စက်",
-        "th": "เครื่องดักฝุ่น"
-      },
-      {
-        "word": "散水",
-        "kana": "さんすい",
-        "romaji": "sansui",
-        "id": "penyiraman air",
-        "en": "water spraying",
-        "ja": "水をまくこと",
-        "my": "ရေဖြန်းခြင်း",
-        "th": "การฉีดพรมน้ำ"
-      },
-      {
-        "word": "防音壁",
-        "kana": "ぼうおんへき",
-        "romaji": "bōonheki",
-        "id": "dinding peredam suara",
-        "en": "noise barrier",
-        "ja": "音の伝わりを抑える壁",
-        "my": "အသံ ပျံ့နှံ့မှု တားသည့် နံရံ",
-        "th": "กำแพงกันเสียง"
-      },
-      {
-        "word": "漏出",
-        "kana": "ろうしゅつ",
-        "romaji": "rōshutsu",
-        "id": "keluarnya cairan atau gas",
-        "en": "leakage",
-        "ja": "液体や気体などが外に漏れること",
-        "my": "အရည် သို့မဟုတ် ဓာတ်ငွေ့ အပြင်သို့ ယိုထွက်ခြင်း",
-        "th": "การรั่วไหล"
-      },
-      {
-        "word": "吸着材",
-        "kana": "きゅうちゃくざい",
-        "romaji": "kyūchakuzai",
-        "id": "bahan adsorben",
-        "en": "adsorbent",
-        "ja": "物質を表面に付着させて捕らえる材料",
-        "my": "မျက်နှာပြင်ပေါ်တွင် ပစ္စည်းများ စုပ်ကပ်ဖမ်းယူသည့်ပစ္စည်း",
-        "th": "วัสดุดูดซับที่ผิว"
-      },
-      {
-        "word": "保護柵",
-        "kana": "ほごさく",
-        "romaji": "hogosaku",
-        "id": "pagar pelindung",
-        "en": "protective guard fence",
-        "ja": "危険箇所への接近を防ぐ柵",
-        "my": "အန္တရာယ်ရှိ နေရာသို့ မချဉ်းကပ်စေရန် ခြံစည်းရိုး",
-        "th": "รั้วป้องกัน"
-      },
-      {
-        "word": "回転部",
-        "kana": "かいてんぶ",
-        "romaji": "kaitenbu",
-        "id": "bagian mesin berputar",
-        "en": "rotating part",
-        "ja": "機械の回転する部分",
-        "my": "စက်၏ လည်ပတ်သော အစိတ်အပိုင်း",
-        "th": "ส่วนหมุนของเครื่องจักร"
-      },
-      {
-        "word": "巻き込まれ",
-        "kana": "まきこまれ",
-        "romaji": "makikomare",
-        "id": "terseret masuk ke mesin",
-        "en": "entanglement hazard",
-        "ja": "機械などに体や衣服が巻き込まれること",
-        "my": "စက်ထဲသို့ ကိုယ်ခန္ဓာ သို့မဟုတ် အဝတ် ဆွဲဝင်ခြင်း",
-        "th": "การถูกเครื่องจักรดึงพัน"
-      },
-      {
-        "word": "挟まれ",
-        "kana": "はさまれ",
-        "romaji": "hasamare",
-        "id": "terjepit",
-        "en": "caught-between hazard",
-        "ja": "物と物の間に体が挟まれること",
-        "my": "ပစ္စည်းနှစ်ခုကြား ကိုယ်ခန္ဓာ ညပ်ခြင်း",
-        "th": "การถูกหนีบ"
-      },
-      {
-        "word": "滑り止め",
-        "kana": "すべりどめ",
-        "romaji": "suberidome",
-        "id": "pencegah selip",
-        "en": "anti-slip measure",
-        "ja": "滑りを防ぐもの",
-        "my": "ချော်လဲမှုကို ကာကွယ်သည့် ပစ္စည်း",
-        "th": "อุปกรณ์กันลื่น"
-      },
-      {
-        "word": "耐切創手袋",
-        "kana": "たいせっそうてぶくろ",
-        "romaji": "taisessō tebukuro",
-        "id": "sarung tangan tahan sayatan",
-        "en": "cut-resistant gloves",
-        "ja": "刃などによる切り傷を防ぐ手袋",
-        "my": "ချွန်ထက်သောပစ္စည်း မှ ပြတ်ရှဒဏ်ရာ ကာကွယ်သည့် လက်အိတ်",
-        "th": "ถุงมือกันบาด"
       },
       {
         "word": "感染性廃棄物",
@@ -1029,28 +373,6 @@
         "th": "เครื่องใช้ไฟฟ้าในบ้านที่ทิ้งแล้ว"
       },
       {
-        "word": "マニフェスト",
-        "kana": "まにふぇすと",
-        "romaji": "manifesuto",
-        "id": "dokumen pelacakan limbah industri",
-        "en": "industrial waste manifest",
-        "ja": "産業廃棄物の処理経路を確認する管理票",
-        "my": "စက်မှုစွန့်ပစ်ပစ္စည်း ကိုင်တွယ်လမ်းကြောင်း စစ်ဆေးသည့် စာရွက်",
-        "th": "เอกสารกำกับการขนส่งและกำจัดของเสียอุตสาหกรรม"
-      }
-    ],
-    "titles": {
-      "id": "Penanganan bahan dan keselamatan (kosakata kerja umum)",
-      "en": "Material handling and safety (general occupational vocabulary)",
-      "ja": "資材取扱い・安全（一般職場用語）",
-      "my": "ပစ္စည်း ကိုင်တွယ်မှုနှင့် ဘေးကင်းရေး (အထွေထွေလုပ်ငန်းဝေါဟာရ)",
-      "th": "การจัดการวัสดุและความปลอดภัย (คำศัพท์งานทั่วไป)"
-    }
-  },
-  {
-    "title": "Kosakata kerja umum: material dan pengendalian proses daur ulang",
-    "cards": [
-      {
         "word": "回収拠点",
         "kana": "かいしゅうきょてん",
         "romaji": "kaishuu kyoten",
@@ -1069,26 +391,6 @@
         "ja": "再利用や再資源化が可能なごみ",
         "my": "ပြန်လည်အသုံးချနိုင်သော အမှိုက်",
         "th": "ขยะที่นำกลับมาใช้เป็นทรัพยากรได้"
-      },
-      {
-        "word": "回収率",
-        "kana": "かいしゅうりつ",
-        "romaji": "kaishuuritsu",
-        "id": "Tingkat pengumpulan",
-        "en": "Collection rate",
-        "ja": "対象物のうち回収された割合",
-        "my": "သတ်မှတ်ပစ္စည်းထဲမှ စုဆောင်းရရှိသည့် အချိုး",
-        "th": "อัตราการเก็บรวบรวม"
-      },
-      {
-        "word": "異物混入率",
-        "kana": "いぶつこんにゅうりつ",
-        "romaji": "ibutsu konnyuuritsu",
-        "id": "Tingkat campuran benda asing",
-        "en": "Contamination rate",
-        "ja": "対象資源に異物が混ざっている割合",
-        "my": "သတ်မှတ်ပစ္စည်းထဲ မသက်ဆိုင်သောပစ္စည်း ရောနှောပါဝင်မှုနှုန်း",
-        "th": "อัตราสิ่งปนเปื้อน"
       },
       {
         "word": "再生ペレット",
@@ -1209,6 +511,169 @@
         "ja": "商品を入れたり包んだりするもの",
         "my": "ကုန်ပစ္စည်းထည့်ရန်နှင့် ထုပ်ပိုးရန် ပစ္စည်း",
         "th": "ภาชนะและบรรจุภัณฑ์"
+      }
+    ],
+    "titles": {
+      "id": "Tema umum · Jenis limbah dan sumber daya",
+      "en": "General topic · Waste and resources",
+      "ja": "一般テーマ · 廃棄物と資源",
+      "my": "အထွေထွေ ခေါင်းစဉ် · စွန့်ပစ်ပစ္စည်းနှင့် သယံဇာတ",
+      "th": "หัวข้อทั่วไป · ของเสียและทรัพยากร"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Tema umum · Penerimaan dan penyimpanan",
+    "cards": [
+      {
+        "word": "受入れ",
+        "kana": "うけいれ",
+        "romaji": "ukeire",
+        "id": "penerimaan limbah di fasilitas",
+        "en": "waste reception",
+        "ja": "搬入された廃棄物を施設で受け取ること",
+        "my": "စက်ရုံသို့ ဝင်လာသော စွန့်ပစ်ပစ္စည်း လက်ခံခြင်း",
+        "th": "การรับของเสียเข้าสถานที่"
+      },
+      {
+        "word": "搬入",
+        "kana": "はんにゅう",
+        "romaji": "hannyū",
+        "id": "pengangkutan masuk",
+        "en": "bringing materials in",
+        "ja": "施設などへ物を運び入れること",
+        "my": "စက်ရုံထဲသို့ ပစ္စည်းသယ်သွင်းခြင်း",
+        "th": "การขนวัสดุเข้าสถานที่"
+      },
+      {
+        "word": "搬出",
+        "kana": "はんしゅつ",
+        "romaji": "hanshutsu",
+        "id": "pengangkutan keluar",
+        "en": "carrying materials out",
+        "ja": "施設などから物を運び出すこと",
+        "my": "စက်ရုံမှ ပစ္စည်းသယ်ထုတ်ခြင်း",
+        "th": "การขนวัสดุออกจากสถานที่"
+      },
+      {
+        "word": "計量",
+        "kana": "けいりょう",
+        "romaji": "keiryō",
+        "id": "penimbangan",
+        "en": "weighing",
+        "ja": "物の重さなどを測ること",
+        "my": "ပစ္စည်း အလေးချိန် စသည့် အတိုင်းအတာ တိုင်းတာခြင်း",
+        "th": "การชั่งวัด"
+      },
+      {
+        "word": "保管場所",
+        "kana": "ほかんばしょ",
+        "romaji": "hokan basho",
+        "id": "tempat penyimpanan",
+        "en": "storage area",
+        "ja": "処理前後の物を置いて管理する場所",
+        "my": "ပြုပြင်မှုမတိုင်မီနှင့် ပြီးနောက် ပစ္စည်းထားသိုရာနေရာ",
+        "th": "พื้นที่จัดเก็บวัสดุ"
+      },
+      {
+        "word": "処理記録",
+        "kana": "しょりきろく",
+        "romaji": "shori kiroku",
+        "id": "catatan pengolahan limbah",
+        "en": "waste treatment record",
+        "ja": "処理した物や作業内容などの記録",
+        "my": "ကိုင်တွယ်ပြုပြင်ခဲ့သော ပစ္စည်းနှင့် လုပ်ငန်းမှတ်တမ်း",
+        "th": "บันทึกการจัดการของเสีย"
+      },
+      {
+        "word": "保管容器",
+        "kana": "ほかんようき",
+        "romaji": "hokan yōki",
+        "id": "Wadah penyimpanan material",
+        "en": "Storage container",
+        "ja": "資材や廃棄物などを保管する容器",
+        "my": "ကုန်ကြမ်း သို့မဟုတ် စွန့်ပစ်ပစ္စည်း သိမ်းဆည်းသည့် ဘူး",
+        "th": "ภาชนะเก็บวัสดุหรือของเสีย"
+      },
+      {
+        "word": "収集車",
+        "kana": "しゅうしゅうしゃ",
+        "romaji": "shūshūsha",
+        "id": "kendaraan pengumpul sampah",
+        "en": "waste collection vehicle",
+        "ja": "廃棄物を集めて運ぶ車両",
+        "my": "စွန့်ပစ်ပစ္စည်းများ စုဆောင်းသယ်ယူသည့် ယာဉ်",
+        "th": "รถเก็บขยะ"
+      },
+      {
+        "word": "積込口",
+        "kana": "つみこみぐち",
+        "romaji": "tsumikomiguchi",
+        "id": "mulut pemuatan",
+        "en": "loading opening",
+        "ja": "物を積み込むための開口部",
+        "my": "ပစ္စည်းတင်သွင်းရန် အပေါက်",
+        "th": "ช่องบรรทุก"
+      },
+      {
+        "word": "計量票",
+        "kana": "けいりょうひょう",
+        "romaji": "keiryōhyō",
+        "id": "bukti penimbangan",
+        "en": "weighing slip",
+        "ja": "計量結果を記載した票",
+        "my": "အလေးချိန်တိုင်းတာမှု မှတ်တမ်းစာရွက်",
+        "th": "ใบชั่งน้ำหนัก"
+      },
+      {
+        "word": "風袋重量",
+        "kana": "ふうたいじゅうりょう",
+        "romaji": "fūtai jūryō",
+        "id": "berat wadah (tara)",
+        "en": "tare weight",
+        "ja": "容器や包装の重量",
+        "my": "ထည့်စရာဘူးနှင့် ထုပ်ပိုးပစ္စည်း အလေးချိန်",
+        "th": "น้ำหนักภาชนะเปล่า"
+      },
+      {
+        "word": "正味重量",
+        "kana": "しょうみじゅうりょう",
+        "romaji": "shōmi jūryō",
+        "id": "berat bersih",
+        "en": "net weight",
+        "ja": "容器などを除いた中身の重量",
+        "my": "ဘူး စသည်တို့ မပါသည့် ပစ္စည်းအလေးချိန်",
+        "th": "น้ำหนักสุทธิ"
+      },
+      {
+        "word": "積替え保管",
+        "kana": "つみかえほかん",
+        "romaji": "tsumikae hokan",
+        "id": "penyimpanan sementara saat pemindahan muatan",
+        "en": "transfer storage",
+        "ja": "運搬途中で積み替えるために保管すること",
+        "my": "သယ်ယူစဉ် ပြောင်းတင်ရန် ယာယီသိုလှောင်ခြင်း",
+        "th": "การพักเก็บเพื่อเปลี่ยนถ่าย"
+      },
+      {
+        "word": "マニフェスト",
+        "kana": "まにふぇすと",
+        "romaji": "manifesuto",
+        "id": "dokumen pelacakan limbah industri",
+        "en": "industrial waste manifest",
+        "ja": "産業廃棄物の処理経路を確認する管理票",
+        "my": "စက်မှုစွန့်ပစ်ပစ္စည်း ကိုင်တွယ်လမ်းကြောင်း စစ်ဆေးသည့် စာရွက်",
+        "th": "เอกสารกำกับการขนส่งและกำจัดของเสียอุตสาหกรรม"
+      },
+      {
+        "word": "回収率",
+        "kana": "かいしゅうりつ",
+        "romaji": "kaishuuritsu",
+        "id": "Tingkat pengumpulan",
+        "en": "Collection rate",
+        "ja": "対象物のうち回収された割合",
+        "my": "သတ်မှတ်ပစ္စည်းထဲမှ စုဆောင်းရရှိသည့် အချိုး",
+        "th": "อัตราการเก็บรวบรวม"
       },
       {
         "word": "荷下ろし場",
@@ -1239,6 +704,532 @@
         "ja": "設備などが処理できる量や速度",
         "my": "စက်ပစ္စည်း ကိုင်တွယ်နိုင်သည့် ပမာဏနှင့် နှုန်း",
         "th": "กำลังการแปรรูป"
+      }
+    ],
+    "titles": {
+      "id": "Tema umum · Penerimaan dan penyimpanan",
+      "en": "General topic · Receipt and storage",
+      "ja": "一般テーマ · 受入れと保管",
+      "my": "အထွေထွေ ခေါင်းစဉ် · လက်ခံသိုလှောင်မှု",
+      "th": "หัวข้อทั่วไป · รับเข้าและจัดเก็บ"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Tema umum · Pemilahan dan pemrosesan",
+    "cards": [
+      {
+        "word": "中間処理",
+        "kana": "ちゅうかんしょり",
+        "romaji": "chūkan shori",
+        "id": "Pengolahan limbah tahap antara",
+        "en": "intermediate waste treatment",
+        "ja": "再資源化や最終処分の前に行う処理",
+        "my": "ပြန်လည်အသုံးချခြင်း သို့မဟုတ် နောက်ဆုံးစွန့်ပစ်ခြင်း မတိုင်မီ ပြုပြင်မှု",
+        "th": "การบำบัดของเสียขั้นกลาง"
+      },
+      {
+        "word": "分別",
+        "kana": "ぶんべつ",
+        "romaji": "bunbetsu",
+        "id": "pemilahan menurut jenis",
+        "en": "separation by type",
+        "ja": "廃棄物を材質や種類ごとに分けること",
+        "my": "စွန့်ပစ်ပစ္စည်းကို အမျိုးအစားအလိုက် ခွဲခြားခြင်း",
+        "th": "การคัดแยกตามประเภท"
+      },
+      {
+        "word": "選別機",
+        "kana": "せんべつき",
+        "romaji": "senbetsuki",
+        "id": "mesin penyortir",
+        "en": "sorting machine",
+        "ja": "材料を種類などによって分ける機械",
+        "my": "ပစ္စည်းအမျိုးအစားအလိုက် ခွဲထုတ်သည့် စက်",
+        "th": "เครื่องคัดแยก"
+      },
+      {
+        "word": "破砕",
+        "kana": "はさい",
+        "romaji": "hasai",
+        "id": "penghancuran menjadi potongan",
+        "en": "crushing or shredding",
+        "ja": "廃棄物などを細かく砕くこと",
+        "my": "စွန့်ပစ်ပစ္စည်းများကို သေးငယ်စွာ ချေဖျက်ခြင်း",
+        "th": "การบดหรือย่อยวัสดุ"
+      },
+      {
+        "word": "圧縮",
+        "kana": "あっしゅく",
+        "romaji": "asshuku",
+        "id": "pemadatan",
+        "en": "compaction",
+        "ja": "圧力をかけて体積を小さくすること",
+        "my": "ဖိအားဖြင့် ထုထည် လျှော့ချခြင်း",
+        "th": "การอัดลดปริมาตร"
+      },
+      {
+        "word": "梱包",
+        "kana": "こんぽう",
+        "romaji": "konpō",
+        "id": "pengemasan",
+        "en": "packaging",
+        "ja": "輸送などのために物を包むこと",
+        "my": "သယ်ယူပို့ဆောင်ရန် ပစ္စည်းထုပ်ပိုးခြင်း",
+        "th": "การบรรจุหีบห่อ"
+      },
+      {
+        "word": "混入物",
+        "kana": "こんにゅうぶつ",
+        "romaji": "konnyūbutsu",
+        "id": "benda yang tercampur",
+        "en": "mixed-in material",
+        "ja": "対象の材料に混ざっている別の物",
+        "my": "သတ်မှတ်ပစ္စည်းထဲ ရောနှောပါဝင်နေသော အခြားပစ္စည်း",
+        "th": "วัสดุอื่นที่ปะปนอยู่"
+      },
+      {
+        "word": "異物除去",
+        "kana": "いぶつじょきょ",
+        "romaji": "ibutsu jokyo",
+        "id": "pembuangan benda asing",
+        "en": "foreign material removal",
+        "ja": "混ざり込んだ不要な物を取り除くこと",
+        "my": "ရောနှောပါဝင်နေသော မလိုအပ်သည့် ပစ္စည်း ဖယ်ရှားခြင်း",
+        "th": "การกำจัดสิ่งแปลกปลอม"
+      },
+      {
+        "word": "ベルトコンベヤー",
+        "kana": "べるとこんべやー",
+        "romaji": "beruto konbeyā",
+        "id": "konveyor sabuk",
+        "en": "belt conveyor",
+        "ja": "動くベルトで物を運ぶ設備",
+        "my": "ရွေ့လျားသော ခါးပတ်ဖြင့် ပစ္စည်းသယ်သည့် စက်",
+        "th": "สายพานลำเลียง"
+      },
+      {
+        "word": "磁力選別",
+        "kana": "じりょくせんべつ",
+        "romaji": "jiryoku senbetsu",
+        "id": "pemisahan magnetik",
+        "en": "magnetic separation",
+        "ja": "磁石などを利用して磁性のある物を分けること",
+        "my": "သံလိုက်အားဖြင့် သံလိုက်စွဲနိုင်သော ပစ္စည်းများကို ခွဲထုတ်ခြင်း",
+        "th": "การคัดแยกด้วยแรงแม่เหล็ก"
+      },
+      {
+        "word": "風力選別",
+        "kana": "ふうりょくせんべつ",
+        "romaji": "fūryoku senbetsu",
+        "id": "pemisahan dengan aliran udara",
+        "en": "air separation",
+        "ja": "空気の流れを利用して物を分けること",
+        "my": "လေစီးဆင်းမှုကို အသုံးပြု၍ ပစ္စည်းများ ခွဲခြားခြင်း",
+        "th": "การคัดแยกด้วยกระแสลม"
+      },
+      {
+        "word": "ふるい分け",
+        "kana": "ふるいわけ",
+        "romaji": "furuiwake",
+        "id": "pengayakan berdasarkan ukuran",
+        "en": "screening by size",
+        "ja": "網などを使い物を大きさによって分けること",
+        "my": "ဆန်ခါ စသည်ဖြင့် ပစ္စည်းများ အရွယ်အစားအလိုက် ခွဲခြားခြင်း",
+        "th": "การร่อนคัดแยกตามขนาด"
+      },
+      {
+        "word": "洗浄",
+        "kana": "せんじょう",
+        "romaji": "senjō",
+        "id": "pencucian material",
+        "en": "material washing",
+        "ja": "水などで材料の汚れを洗い落とすこと",
+        "my": "ရေ စသည်ဖြင့် ပစ္စည်းပေါ်မှ အညစ်အကြေး ဆေးကြောခြင်း",
+        "th": "การล้างวัสดุ"
+      },
+      {
+        "word": "水切り",
+        "kana": "みずきり",
+        "romaji": "mizukiri",
+        "id": "penirisan air",
+        "en": "draining",
+        "ja": "材料に付いた余分な水を取り除くこと",
+        "my": "ပစ္စည်းပေါ်ရှိ ပိုလျှံရေကို ဖယ်ရှားခြင်း",
+        "th": "การสะเด็ดน้ำ"
+      },
+      {
+        "word": "樹脂識別表示",
+        "kana": "じゅししきべつひょうじ",
+        "romaji": "jushi shikibetsu hyōji",
+        "id": "Tanda identifikasi jenis resin plastik",
+        "en": "Plastic resin identification marking",
+        "ja": "プラスチックの樹脂の種類を示す表示",
+        "my": "ပလတ်စတစ် ရက်ဇင်အမျိုးအစား ဖော်ပြသည့် အမှတ်အသား",
+        "th": "เครื่องหมายระบุชนิดเรซินพลาสติก"
+      },
+      {
+        "word": "脱水",
+        "kana": "だっすい",
+        "romaji": "dassui",
+        "id": "Pengurangan kandungan air dari material atau lumpur",
+        "en": "Dewatering",
+        "ja": "汚泥などに含まれる水分を取り除くこと",
+        "my": "နုန်းစသည့် ပစ္စည်းများထဲရှိ ရေကို ဖယ်ရှားခြင်း",
+        "th": "การแยกน้ำออกจากตะกอนหรือวัสดุ"
+      },
+      {
+        "word": "手選別",
+        "kana": "てせんべつ",
+        "romaji": "tesenbetsu",
+        "id": "Penyortiran secara manual",
+        "en": "Manual sorting",
+        "ja": "人の手で物を種類ごとに分けること",
+        "my": "လူ၏ လက်ဖြင့် ပစ္စည်းများကို အမျိုးအစားအလိုက် ခွဲခြားခြင်း",
+        "th": "การคัดแยกวัสดุด้วยมือ"
+      },
+      {
+        "word": "比重選別",
+        "kana": "ひじゅうせんべつ",
+        "romaji": "hijū senbetsu",
+        "id": "Pemisahan berdasarkan berat jenis",
+        "en": "Specific gravity sorting",
+        "ja": "物の比重の違いを使って選別すること",
+        "my": "ပစ္စည်းတို့၏ နှိုင်းရသိပ်သည်းမှု ကွာခြားချက်ဖြင့် ခွဲခြားခြင်း",
+        "th": "การคัดแยกตามความถ่วงจำเพาะ"
+      },
+      {
+        "word": "光学選別",
+        "kana": "こうがくせんべつ",
+        "romaji": "kōgaku senbetsu",
+        "id": "Pemisahan dengan sensor optik",
+        "en": "Optical sorting",
+        "ja": "光の性質などを利用して物を選別すること",
+        "my": "အလင်း၏ ဂုဏ်သတ္တိများ အသုံးပြု၍ ပစ္စည်းများ ခွဲခြားခြင်း",
+        "th": "การคัดแยกวัสดุโดยใช้คุณสมบัติของแสง"
+      },
+      {
+        "word": "圧縮梱包機",
+        "kana": "あっしゅくこんぽうき",
+        "romaji": "asshuku konpōki",
+        "id": "Mesin pemadat dan pengikat bal",
+        "en": "Baling machine",
+        "ja": "材料を圧縮してまとめる機械",
+        "my": "ပစ္စည်းများကို ဖိသိပ်၍ စည်းထုပ်ပြုလုပ်သည့် စက်",
+        "th": "เครื่องอัดและมัดวัสดุเป็นก้อน"
+      },
+      {
+        "word": "破砕片",
+        "kana": "はさいへん",
+        "romaji": "hasaihen",
+        "id": "Pecahan kecil hasil penghancuran",
+        "en": "Shredded or crushed fragments",
+        "ja": "破砕によって生じた小さな破片",
+        "my": "ကြိတ်ခွဲခြင်းမှ ထွက်လာသော အပိုင်းအစငယ်များ",
+        "th": "ชิ้นส่วนเล็ก ๆ ที่ได้จากการบดหรือย่อย"
+      },
+      {
+        "word": "粒径",
+        "kana": "りゅうけい",
+        "romaji": "ryūkei",
+        "id": "Ukuran partikel",
+        "en": "Particle size",
+        "ja": "粒の大きさを表す径",
+        "my": "အမှုန်၏ အရွယ်အစားဖော်ပြသည့် အချင်း",
+        "th": "ขนาดเส้นผ่านศูนย์กลางของอนุภาค"
+      },
+      {
+        "word": "投入ホッパー",
+        "kana": "とうにゅうほっぱー",
+        "romaji": "tōnyū hoppā",
+        "id": "hopper pemasukan",
+        "en": "feed hopper",
+        "ja": "材料を機械に供給するための受け口",
+        "my": "စက်ထဲသို့ ပစ္စည်း ထည့်ပေးသည့် ခံခွက်",
+        "th": "ถังป้อนวัสดุ"
+      },
+      {
+        "word": "分別表示",
+        "kana": "ぶんべつひょうじ",
+        "romaji": "bunbetsu hyōji",
+        "id": "label pemilahan",
+        "en": "sorting label",
+        "ja": "分別区分を示す表示",
+        "my": "ခွဲခြားအမျိုးအစား ပြသချက်",
+        "th": "ป้ายแยกประเภท"
+      },
+      {
+        "word": "混合防止",
+        "kana": "こんごうぼうし",
+        "romaji": "kongō bōshi",
+        "id": "pencegahan tercampurnya bahan",
+        "en": "mixing prevention",
+        "ja": "異なる材料が混ざるのを防ぐこと",
+        "my": "ပစ္စည်းအမျိုးမျိုး ရောနှောမှု ကာကွယ်ခြင်း",
+        "th": "การป้องกันการปะปน"
+      },
+      {
+        "word": "金属探知機",
+        "kana": "きんぞくたんちき",
+        "romaji": "kinzoku tanchiki",
+        "id": "detektor logam",
+        "en": "metal detector",
+        "ja": "金属の存在を検知する機器",
+        "my": "သတ္တု ရှိမရှိ စစ်သည့် စက်",
+        "th": "เครื่องตรวจจับโลหะ"
+      },
+      {
+        "word": "異物混入率",
+        "kana": "いぶつこんにゅうりつ",
+        "romaji": "ibutsu konnyuuritsu",
+        "id": "Tingkat campuran benda asing",
+        "en": "Contamination rate",
+        "ja": "対象資源に異物が混ざっている割合",
+        "my": "သတ်မှတ်ပစ္စည်းထဲ မသက်ဆိုင်သောပစ္စည်း ရောနှောပါဝင်မှုနှုန်း",
+        "th": "อัตราสิ่งปนเปื้อน"
+      }
+    ],
+    "titles": {
+      "id": "Tema umum · Pemilahan dan pemrosesan",
+      "en": "General topic · Sorting and treatment",
+      "ja": "一般テーマ · 分別と処理",
+      "my": "အထွေထွေ ခေါင်းစဉ် · ခွဲခြားစီမံခြင်း",
+      "th": "หัวข้อทั่วไป · คัดแยกและแปรรูป"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Tema umum · Lingkungan dan keselamatan",
+    "cards": [
+      {
+        "word": "粉じん",
+        "kana": "ふんじん",
+        "romaji": "funjin",
+        "id": "debu partikulat",
+        "en": "particulate dust",
+        "ja": "空気中に漂う微細な固体粒子",
+        "my": "လေထဲတွင် ပျံ့နှံ့နေသော အမှုန်အမွှား",
+        "th": "ฝุ่นละอองจากอนุภาคของแข็ง"
+      },
+      {
+        "word": "防じんマスク",
+        "kana": "ぼうじんますく",
+        "romaji": "bōjin masuku",
+        "id": "masker pelindung debu",
+        "en": "dust respirator",
+        "ja": "粉じんの吸入を防ぐ保護具",
+        "my": "ဖုန်မှုန့် ရှူမိခြင်းမှ ကာကွယ်သည့် နှာခေါင်းစည်း",
+        "th": "หน้ากากป้องกันฝุ่น"
+      },
+      {
+        "word": "保守点検",
+        "kana": "ほしゅてんけん",
+        "romaji": "hoshu tenken",
+        "id": "pemeliharaan dan pemeriksaan mesin",
+        "en": "maintenance inspection",
+        "ja": "設備を良い状態に維持するための点検",
+        "my": "စက်ပစ္စည်းများ ကောင်းမွန်နေစေရန် စစ်ဆေးထိန်းသိမ်းခြင်း",
+        "th": "การตรวจบำรุงรักษาอุปกรณ์"
+      },
+      {
+        "word": "非常停止",
+        "kana": "ひじょうていし",
+        "romaji": "hijō teishi",
+        "id": "penghentian darurat",
+        "en": "emergency stop",
+        "ja": "危険時に設備の動作を止めること",
+        "my": "အန္တရာယ်ရှိချိန် စက်လုပ်ဆောင်မှုကို ရပ်တန့်ခြင်း",
+        "th": "การหยุดเครื่องฉุกเฉิน"
+      },
+      {
+        "word": "飛散",
+        "kana": "ひさん",
+        "romaji": "hisan",
+        "id": "berhambur atau tersebar",
+        "en": "scattering",
+        "ja": "粉じんや破片などが周囲へ飛び散ること",
+        "my": "အမှုန်နှင့် အပိုင်းအစများ ပတ်ဝန်းကျင်သို့ လွင့်စင်ခြင်း",
+        "th": "การฟุ้งกระจายของฝุ่นหรือเศษวัสดุ"
+      },
+      {
+        "word": "悪臭",
+        "kana": "あくしゅう",
+        "romaji": "akushū",
+        "id": "bau tidak sedap",
+        "en": "offensive odor",
+        "ja": "人が不快に感じるにおい",
+        "my": "မနှစ်မြို့ဖွယ် အနံ့",
+        "th": "กลิ่นเหม็นรบกวน"
+      },
+      {
+        "word": "保護手袋",
+        "kana": "ほごてぶくろ",
+        "romaji": "hogo tebukuro",
+        "id": "sarung tangan pelindung",
+        "en": "protective gloves",
+        "ja": "手を危険や汚れなどから守る手袋",
+        "my": "လက်ကို အန္တရာယ်နှင့် အညစ်အကြေးမှ ကာကွယ်သည့် လက်အိတ်",
+        "th": "ถุงมือป้องกัน"
+      },
+      {
+        "word": "排水",
+        "kana": "はいすい",
+        "romaji": "haisui",
+        "id": "Air buangan dari fasilitas",
+        "en": "Facility wastewater",
+        "ja": "施設などから排出される水",
+        "my": "လုပ်ငန်းခွင်မှ ထုတ်လွှတ်သော ရေ",
+        "th": "น้ำที่ระบายออกจากสถานประกอบการ"
+      },
+      {
+        "word": "排水処理",
+        "kana": "はいすいしょり",
+        "romaji": "haisui shori",
+        "id": "Pengolahan air buangan",
+        "en": "Wastewater treatment",
+        "ja": "排水中の汚れを取り除く処理",
+        "my": "စွန့်ထုတ်ရေမှ ညစ်ညမ်းမှု ဖယ်ရှားခြင်း",
+        "th": "การบำบัดน้ำทิ้ง"
+      },
+      {
+        "word": "騒音",
+        "kana": "そうおん",
+        "romaji": "sōon",
+        "id": "Kebisingan",
+        "en": "Noise",
+        "ja": "作業機械などから出るうるさい音",
+        "my": "လုပ်ငန်းသုံးစက်များမှ ထွက်သော ဆူညံသံ",
+        "th": "เสียงดังรบกวนจากเครื่องจักร"
+      },
+      {
+        "word": "発熱",
+        "kana": "はつねつ",
+        "romaji": "hatsunetsu",
+        "id": "Timbulnya panas",
+        "en": "Heat generation",
+        "ja": "物質や機械などが熱を発すること",
+        "my": "ပစ္စည်း သို့မဟုတ် စက်မှ အပူထွက်ခြင်း",
+        "th": "การเกิดความร้อนจากวัสดุหรือเครื่องจักร"
+      },
+      {
+        "word": "保護眼鏡",
+        "kana": "ほごめがね",
+        "romaji": "hogo megane",
+        "id": "Kacamata pelindung",
+        "en": "Safety glasses",
+        "ja": "作業中の目を守る眼鏡",
+        "my": "လုပ်ငန်းခွင်တွင် မျက်လုံးကို ကာကွယ်သော မျက်မှန်",
+        "th": "แว่นตานิรภัย"
+      },
+      {
+        "word": "集じん装置",
+        "kana": "しゅうじんそうち",
+        "romaji": "shūjin sōchi",
+        "id": "alat pengumpul debu",
+        "en": "dust collection device",
+        "ja": "空気中の粉じんを集める設備",
+        "my": "လေထဲရှိ ဖုန်မှုန့် စုသည့်စက်",
+        "th": "เครื่องดักฝุ่น"
+      },
+      {
+        "word": "散水",
+        "kana": "さんすい",
+        "romaji": "sansui",
+        "id": "penyiraman air",
+        "en": "water spraying",
+        "ja": "水をまくこと",
+        "my": "ရေဖြန်းခြင်း",
+        "th": "การฉีดพรมน้ำ"
+      },
+      {
+        "word": "防音壁",
+        "kana": "ぼうおんへき",
+        "romaji": "bōonheki",
+        "id": "dinding peredam suara",
+        "en": "noise barrier",
+        "ja": "音の伝わりを抑える壁",
+        "my": "အသံ ပျံ့နှံ့မှု တားသည့် နံရံ",
+        "th": "กำแพงกันเสียง"
+      },
+      {
+        "word": "漏出",
+        "kana": "ろうしゅつ",
+        "romaji": "rōshutsu",
+        "id": "keluarnya cairan atau gas",
+        "en": "leakage",
+        "ja": "液体や気体などが外に漏れること",
+        "my": "အရည် သို့မဟုတ် ဓာတ်ငွေ့ အပြင်သို့ ယိုထွက်ခြင်း",
+        "th": "การรั่วไหล"
+      },
+      {
+        "word": "吸着材",
+        "kana": "きゅうちゃくざい",
+        "romaji": "kyūchakuzai",
+        "id": "bahan adsorben",
+        "en": "adsorbent",
+        "ja": "物質を表面に付着させて捕らえる材料",
+        "my": "မျက်နှာပြင်ပေါ်တွင် ပစ္စည်းများ စုပ်ကပ်ဖမ်းယူသည့်ပစ္စည်း",
+        "th": "วัสดุดูดซับที่ผิว"
+      },
+      {
+        "word": "保護柵",
+        "kana": "ほごさく",
+        "romaji": "hogosaku",
+        "id": "pagar pelindung",
+        "en": "protective guard fence",
+        "ja": "危険箇所への接近を防ぐ柵",
+        "my": "အန္တရာယ်ရှိ နေရာသို့ မချဉ်းကပ်စေရန် ခြံစည်းရိုး",
+        "th": "รั้วป้องกัน"
+      },
+      {
+        "word": "回転部",
+        "kana": "かいてんぶ",
+        "romaji": "kaitenbu",
+        "id": "bagian mesin berputar",
+        "en": "rotating part",
+        "ja": "機械の回転する部分",
+        "my": "စက်၏ လည်ပတ်သော အစိတ်အပိုင်း",
+        "th": "ส่วนหมุนของเครื่องจักร"
+      },
+      {
+        "word": "巻き込まれ",
+        "kana": "まきこまれ",
+        "romaji": "makikomare",
+        "id": "terseret masuk ke mesin",
+        "en": "entanglement hazard",
+        "ja": "機械などに体や衣服が巻き込まれること",
+        "my": "စက်ထဲသို့ ကိုယ်ခန္ဓာ သို့မဟုတ် အဝတ် ဆွဲဝင်ခြင်း",
+        "th": "การถูกเครื่องจักรดึงพัน"
+      },
+      {
+        "word": "挟まれ",
+        "kana": "はさまれ",
+        "romaji": "hasamare",
+        "id": "terjepit",
+        "en": "caught-between hazard",
+        "ja": "物と物の間に体が挟まれること",
+        "my": "ပစ္စည်းနှစ်ခုကြား ကိုယ်ခန္ဓာ ညပ်ခြင်း",
+        "th": "การถูกหนีบ"
+      },
+      {
+        "word": "滑り止め",
+        "kana": "すべりどめ",
+        "romaji": "suberidome",
+        "id": "pencegah selip",
+        "en": "anti-slip measure",
+        "ja": "滑りを防ぐもの",
+        "my": "ချော်လဲမှုကို ကာကွယ်သည့် ပစ္စည်း",
+        "th": "อุปกรณ์กันลื่น"
+      },
+      {
+        "word": "耐切創手袋",
+        "kana": "たいせっそうてぶくろ",
+        "romaji": "taisessō tebukuro",
+        "id": "sarung tangan tahan sayatan",
+        "en": "cut-resistant gloves",
+        "ja": "刃などによる切り傷を防ぐ手袋",
+        "my": "ချွန်ထက်သောပစ္စည်း မှ ပြတ်ရှဒဏ်ရာ ကာကွယ်သည့် လက်အိတ်",
+        "th": "ถุงมือกันบาด"
       },
       {
         "word": "停止中表示",
@@ -1302,11 +1293,12 @@
       }
     ],
     "titles": {
-      "id": "Kosakata kerja umum: material dan pengendalian proses daur ulang",
-      "en": "General workplace vocabulary: materials and recycling process control",
-      "ja": "一般職場用語：資材・再資源化工程の管理",
-      "my": "အထွေထွေလုပ်ငန်းဝေါဟာရ — ပစ္စည်းနှင့် ပြန်လည်အသုံးချမှုလုပ်ငန်းစဉ်ထိန်းချုပ်ခြင်း",
-      "th": "คำศัพท์งานทั่วไป: วัสดุและการควบคุมกระบวนการรีไซเคิล"
-    }
+      "id": "Tema umum · Lingkungan dan keselamatan",
+      "en": "General topic · Environment and safety",
+      "ja": "一般テーマ · 環境と安全",
+      "my": "အထွေထွေ ခေါင်းစဉ် · ပတ်ဝန်းကျင်နှင့် ဘေးကင်းရေး",
+      "th": "หัวข้อทั่วไป · สิ่งแวดล้อมและความปลอดภัย"
+    },
+    "explicitChapterLabel": true
   }
 ]
