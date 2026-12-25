@@ -1,11 +1,11 @@
 /* Sector-specific MANABIGON flashcards; independent of existing CBT decks. */
 (() => {
  const L={
- id:{head:'Flashcard Kosakata',desc:'Pelajari kosakata penting bidang ini.',open:'Buka Flashcard',close:'Tutup',chapter:'Pilih bab',front:'Ketuk untuk melihat bacaan dan arti',back:'Ketuk untuk membalik',prev:'Sebelumnya',next:'Berikutnya',restart:'Ulangi',loading:'Memuat kosakata…',error:'Kosakata belum dapat dimuat. Silakan coba lagi.',retry:'Coba lagi'},
- en:{head:'Vocabulary flashcards',desc:'Learn the key vocabulary for this field.',open:'Open flashcards',close:'Close',chapter:'Choose a chapter',front:'Tap to reveal reading and meaning',back:'Tap to flip',prev:'Previous',next:'Next',restart:'Restart',loading:'Loading vocabulary…',error:'Unable to load vocabulary. Please try again.',retry:'Retry'},
- ja:{head:'単語カード',desc:'この分野の重要な語彙を学びましょう。',open:'単語カードを開く',close:'閉じる',chapter:'章を選択',front:'タップして読み方と意味を表示',back:'タップして戻す',prev:'前へ',next:'次へ',restart:'最初へ',loading:'語彙を読み込んでいます…',error:'読み込みに失敗しました。もう一度お試しください。',retry:'再試行'},
- my:{head:'ဝေါဟာရကတ်များ',desc:'ဤလုပ်ငန်းကဏ္ဍ၏ အရေးကြီးသော ဝေါဟာရများကို လေ့လာပါ။',open:'ဝေါဟာရကတ် ဖွင့်ရန်',close:'ပိတ်ပါ',chapter:'အခန်းရွေးပါ',front:'ဖတ်ပုံနှင့် အဓိပ္ပါယ် ကြည့်ရန် နှိပ်ပါ',back:'ပြန်လှန်ရန် နှိပ်ပါ',prev:'နောက်သို့',next:'ရှေ့သို့',restart:'ပြန်စပါ',loading:'ဝေါဟာရများ ရယူနေသည်…',error:'ဝေါဟာရ ရယူ၍မရပါ။ ထပ်မံကြိုးစားပါ။',retry:'ထပ်ကြိုးစားပါ'},
- th:{head:'แฟลชการ์ดคำศัพท์',desc:'เรียนรู้คำศัพท์สำคัญสำหรับสาขานี้',open:'เปิดแฟลชการ์ด',close:'ปิด',chapter:'เลือกบท',front:'แตะเพื่อดูคำอ่านและความหมาย',back:'แตะเพื่อพลิกกลับ',prev:'ก่อนหน้า',next:'ถัดไป',restart:'เริ่มใหม่',loading:'กำลังโหลดคำศัพท์…',error:'โหลดคำศัพท์ไม่สำเร็จ โปรดลองอีกครั้ง',retry:'ลองอีกครั้ง'}
+ id:{head:'Flashcard Kosakata',desc:'Pelajari kosakata penting bidang ini.',open:'Buka Flashcard',close:'Tutup',chapter:'Pilih bab',topic:'Pilih bab/tema',front:'Ketuk untuk melihat bacaan dan arti',back:'Ketuk untuk membalik',prev:'Sebelumnya',next:'Berikutnya',restart:'Ulangi',loading:'Memuat kosakata…',error:'Kosakata belum dapat dimuat. Silakan coba lagi.',retry:'Coba lagi'},
+ en:{head:'Vocabulary flashcards',desc:'Learn the key vocabulary for this field.',open:'Open flashcards',close:'Close',chapter:'Choose a chapter',topic:'Choose a chapter/topic',front:'Tap to reveal reading and meaning',back:'Tap to flip',prev:'Previous',next:'Next',restart:'Restart',loading:'Loading vocabulary…',error:'Unable to load vocabulary. Please try again.',retry:'Retry'},
+ ja:{head:'単語カード',desc:'この分野の重要な語彙を学びましょう。',open:'単語カードを開く',close:'閉じる',chapter:'章を選択',topic:'章・テーマを選択',front:'タップして読み方と意味を表示',back:'タップして戻す',prev:'前へ',next:'次へ',restart:'最初へ',loading:'語彙を読み込んでいます…',error:'読み込みに失敗しました。もう一度お試しください。',retry:'再試行'},
+ my:{head:'ဝေါဟာရကတ်များ',desc:'ဤလုပ်ငန်းကဏ္ဍ၏ အရေးကြီးသော ဝေါဟာရများကို လေ့လာပါ။',open:'ဝေါဟာရကတ် ဖွင့်ရန်',close:'ပိတ်ပါ',chapter:'အခန်းရွေးပါ',topic:'အခန်း သို့မဟုတ် ခေါင်းစဉ်ရွေးပါ',front:'ဖတ်ပုံနှင့် အဓိပ္ပါယ် ကြည့်ရန် နှိပ်ပါ',back:'ပြန်လှန်ရန် နှိပ်ပါ',prev:'နောက်သို့',next:'ရှေ့သို့',restart:'ပြန်စပါ',loading:'ဝေါဟာရများ ရယူနေသည်…',error:'ဝေါဟာရ ရယူ၍မရပါ။ ထပ်မံကြိုးစားပါ။',retry:'ထပ်ကြိုးစားပါ'},
+ th:{head:'แฟลชการ์ดคำศัพท์',desc:'เรียนรู้คำศัพท์สำคัญสำหรับสาขานี้',open:'เปิดแฟลชการ์ด',close:'ปิด',chapter:'เลือกบท',topic:'เลือกบทหรือหัวข้อ',front:'แตะเพื่อดูคำอ่านและความหมาย',back:'แตะเพื่อพลิกกลับ',prev:'ก่อนหน้า',next:'ถัดไป',restart:'เริ่มใหม่',loading:'กำลังโหลดคำศัพท์…',error:'โหลดคำศัพท์ไม่สำเร็จ โปรดลองอีกครั้ง',retry:'ลองอีกครั้ง'}
  };
  for(const section of document.querySelectorAll('[data-tg-vocab]')){
    const slug=section.dataset.tgVocab;
@@ -21,9 +21,9 @@
    const locale=()=>L[document.documentElement.lang]?document.documentElement.lang:'id';
    function localize(){
      const l=L[locale()];section.querySelector('[data-vocab-title]').textContent=l.head;section.querySelector('[data-vocab-desc]').textContent=l.desc;trigger.textContent=l.open;
-     $('#vocab-title').textContent=l.head;$('.close').textContent=l.close;$('.chapter-label').textContent=l.chapter;$('.retry').textContent=l.retry;
+     $('#vocab-title').textContent=l.head;$('.close').textContent=l.close;$('.chapter-label').textContent=chapters?.some(c=>c.explicitChapterLabel)?l.topic:l.chapter;$('.retry').textContent=l.retry;
      if(loading||failed)$('.status').textContent=loading?l.loading:l.error;
-     if(chapters){const keep=select.value;select.replaceChildren(...chapters.map((c,i)=>new Option((i+1)+' · '+(c.titles?.[locale()]||c.title)+' ('+c.cards.length+')',String(i))));select.value=keep||'0';}
+     if(chapters){const keep=select.value;select.replaceChildren(...chapters.map((c,i)=>new Option((c.explicitChapterLabel?'':(i+1)+' · ')+(c.titles?.[locale()]||c.title)+' ('+c.cards.length+')',String(i))));select.value=keep||'0';}
      if(cards.length)render();
    }
    function render(){const c=cards[idx],l=L[locale()];const chapter=chapters[Number(select.value)];$('.chapter-detail').textContent=(chapter.titles?.[locale()]||chapter.title)+' ('+chapter.cards.length+')';$('.word').textContent=c.word;$('.reading').textContent=flipped?c.kana:'';$('.roman').textContent=flipped?c.romaji:'';$('.meaning').textContent=flipped?c[locale()]:'';$('.meaning').lang=locale();$('.face').setAttribute('aria-pressed',String(flipped));$('.hint').textContent=flipped?l.back:l.front;$('.count').textContent=(idx+1)+' / '+cards.length;$('.prev').disabled=idx===0;$('.prev').textContent='← '+l.prev;$('.next').textContent=idx===cards.length-1?l.restart+' ↺':l.next+' →';}

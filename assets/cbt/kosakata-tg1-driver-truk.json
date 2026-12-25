@@ -1,6 +1,6 @@
 [
   {
-    "title": "Angkutan barang dan keselamatan",
+    "title": "Dasar pengemudi truk",
     "cards": [
       {
         "word": "貨物",
@@ -12,6 +12,750 @@
         "my": "သယ်ယူပို့ဆောင်သည့် ကုန်ပစ္စည်း",
         "th": "สินค้าขนส่ง"
       },
+      {
+        "word": "荷台",
+        "kana": "にだい",
+        "romaji": "nidai",
+        "id": "bak muatan truk",
+        "en": "truck cargo bed",
+        "ja": "車両の荷物を載せる部分",
+        "my": "ယာဉ်၏ ကုန်တင်ခုံ",
+        "th": "กระบะบรรทุกสินค้า"
+      },
+      {
+        "word": "最大積載量",
+        "kana": "さいだいせきさいりょう",
+        "romaji": "saidai sekisairyō",
+        "id": "kapasitas muatan maksimum",
+        "en": "max payload",
+        "ja": "車両に積める荷物の最大重量",
+        "my": "တင်ဆောင်နိုင်သည့် အများဆုံးကုန်အလေးချိန်",
+        "th": "น้ำหนักบรรทุกสูงสุด"
+      },
+      {
+        "word": "車両総重量",
+        "kana": "しゃりょうそうじゅうりょう",
+        "romaji": "sharyō sōjūryō",
+        "id": "berat total kendaraan bermuatan",
+        "en": "gross vehicle weight",
+        "ja": "車両と乗員・積載物を合わせた重量",
+        "my": "ယာဉ်၊ လူနှင့် ကုန်ပစ္စည်း စုစုပေါင်းအလေးချိန်",
+        "th": "น้ำหนักรวมของรถ ผู้โดยสาร และสินค้า"
+      },
+      {
+        "word": "点呼",
+        "kana": "てんこ",
+        "romaji": "tenko",
+        "id": "pemeriksaan kesiapan pengemudi",
+        "en": "driver roll call and checks",
+        "ja": "運転者の健康状態などを確認すること",
+        "my": "ယာဉ်မောင်း၏ ကျန်းမာရေးနှင့် အသင့်ဖြစ်မှု စစ်ဆေးခြင်း",
+        "th": "การตรวจความพร้อมของคนขับ"
+      },
+      {
+        "word": "運行管理者",
+        "kana": "うんこうかんりしゃ",
+        "romaji": "unkō kanrisha",
+        "id": "petugas pengelola operasional angkutan",
+        "en": "transport operations manager",
+        "ja": "安全な運行を管理する担当者",
+        "my": "ဘေးကင်းသော ယာဉ်ပြေးဆွဲမှုကို ကြီးကြပ်သူ",
+        "th": "ผู้จัดการควบคุมการเดินรถ"
+      },
+      {
+        "word": "長距離輸送",
+        "kana": "ちょうきょりゆそう",
+        "romaji": "chōkyori yusō",
+        "id": "pengangkutan jarak jauh",
+        "en": "long-distance transport",
+        "ja": "遠い場所まで貨物を運ぶこと",
+        "my": "ဝေးလံသည့်နေရာသို့ ကုန်ပို့ခြင်း",
+        "th": "การขนส่งสินค้าระยะไกล"
+      },
+      {
+        "word": "運転日報",
+        "kana": "うんてんにっぽう",
+        "romaji": "unten nippō",
+        "id": "laporan harian mengemudi",
+        "en": "daily driving report",
+        "ja": "運転や運行の内容を記録する日報",
+        "my": "နေ့စဉ် ယာဉ်မောင်းနှင်မှု အစီရင်ခံစာ",
+        "th": "รายงานการขับรถประจำวัน"
+      },
+      {
+        "word": "休憩",
+        "kana": "きゅうけい",
+        "romaji": "kyūkei",
+        "id": "istirahat",
+        "en": "rest break",
+        "ja": "仕事の途中で休む時間",
+        "my": "အလုပ်အတွင်း အနားယူချိန်",
+        "th": "เวลาพักระหว่างทำงาน"
+      },
+      {
+        "word": "運行",
+        "kana": "うんこう",
+        "romaji": "unkō",
+        "id": "Pengoperasian kendaraan angkutan",
+        "en": "Vehicle operation",
+        "ja": "計画などに従って車両を走らせること",
+        "my": "အစီအစဉ်အတိုင်း ယာဉ်ပြေးဆွဲခြင်း",
+        "th": "การเดินรถ"
+      },
+      {
+        "word": "アルコール検知器",
+        "kana": "あるこーるけんちき",
+        "romaji": "arukōru kenchiki",
+        "id": "Alat pendeteksi alkohol",
+        "en": "Alcohol detector",
+        "ja": "呼気などのアルコールを検知する器具",
+        "my": "အသက်ရှူထုတ်လေတွင် အရက်ဓာတ် ရှိမရှိ သိရှိသည့် ကိရိယာ",
+        "th": "เครื่องตรวจวัดแอลกอฮอล์"
+      },
+      {
+        "word": "疲労",
+        "kana": "ひろう",
+        "romaji": "hirō",
+        "id": "Kelelahan",
+        "en": "Fatigue",
+        "ja": "活動などによって体や心の力が低下した状態",
+        "my": "အလုပ်လုပ်ခြင်း စသည်ကြောင့် ကိုယ်စိတ် ပင်ပန်းနွမ်းနယ်ခြင်း",
+        "th": "ความเหนื่อยล้า"
+      },
+      {
+        "word": "運転記録計",
+        "kana": "うんてんきろくけい",
+        "romaji": "unten kirokukei",
+        "id": "Alat pencatat perjalanan kendaraan (takograf)",
+        "en": "Tachograph",
+        "ja": "走行速度や時間などを記録する機器",
+        "my": "မောင်းနှင်နှုန်းနှင့် အချိန် စသည်ကို မှတ်တမ်းတင်သည့် ကိရိယာ",
+        "th": "เครื่องบันทึกความเร็วและเวลาเดินรถ"
+      },
+      {
+        "word": "箱車",
+        "kana": "はこしゃ",
+        "romaji": "hakosha",
+        "id": "Truk dengan bak tertutup berbentuk kotak",
+        "en": "Box truck",
+        "ja": "箱型の荷室を備えたトラック",
+        "my": "သေတ္တာပုံ ကုန်ခန်းပါသော ထရပ်ကား",
+        "th": "รถบรรทุกตู้ทึบ"
+      },
+      {
+        "word": "平ボディ",
+        "kana": "ひらボディ",
+        "romaji": "hira bodi",
+        "id": "Truk bak datar terbuka",
+        "en": "Flatbed truck",
+        "ja": "屋根のない平らな荷台のトラック",
+        "my": "အမိုးမပါဘဲ ပြားသော ကုန်တင်ခုံရှိ ထရပ်ကား",
+        "th": "รถบรรทุกพื้นเรียบไม่มีหลังคา"
+      },
+      {
+        "word": "冷蔵車",
+        "kana": "れいぞうしゃ",
+        "romaji": "reizōsha",
+        "id": "Kendaraan angkutan berpendingin",
+        "en": "Refrigerated vehicle",
+        "ja": "荷室を冷やして貨物を運ぶ車",
+        "my": "ကုန်ခန်းကို အအေးပေး၍ သယ်ယူသောယာဉ်",
+        "th": "รถขนส่งห้องเย็น"
+      },
+      {
+        "word": "荷主",
+        "kana": "にぬし",
+        "romaji": "ninushi",
+        "id": "Pihak pemilik atau pengirim muatan",
+        "en": "Shipper or cargo owner",
+        "ja": "貨物の輸送を依頼する人や企業",
+        "my": "ကုန်ပစ္စည်း ပို့ဆောင်ရန် အပ်နှံသည့် လူ သို့မဟုတ် လုပ်ငန်း",
+        "th": "ผู้ว่าจ้างขนส่งสินค้าหรือเจ้าของสินค้า"
+      },
+      {
+        "word": "運転席",
+        "kana": "うんてんせき",
+        "romaji": "untenseki",
+        "id": "Tempat duduk pengemudi",
+        "en": "Driver’s seat",
+        "ja": "車両を運転する人の席",
+        "my": "ယာဉ်မောင်းသူ၏ ထိုင်ခုံ",
+        "th": "ที่นั่งคนขับ"
+      },
+      {
+        "word": "車高",
+        "kana": "しゃこう",
+        "romaji": "shakō",
+        "id": "Tinggi kendaraan",
+        "en": "Vehicle height",
+        "ja": "車両の地面から上端までの高さ",
+        "my": "မြေပြင်မှ ယာဉ်ထိပ်အထိ အမြင့်",
+        "th": "ความสูงรถ"
+      },
+      {
+        "word": "車幅",
+        "kana": "しゃはば",
+        "romaji": "shahaba",
+        "id": "Lebar kendaraan",
+        "en": "Vehicle width",
+        "ja": "車両の左右方向の幅",
+        "my": "ယာဉ်၏ ဘယ်ညာ အကျယ်",
+        "th": "ความกว้างรถ"
+      },
+      {
+        "word": "配車",
+        "kana": "はいしゃ",
+        "romaji": "haisha",
+        "id": "Penugasan kendaraan",
+        "en": "Vehicle dispatch",
+        "ja": "運送に必要な車両を割り当てること",
+        "my": "သယ်ယူပို့ဆောင်မှုအတွက် ယာဉ်ခွဲဝေသတ်မှတ်ခြင်း",
+        "th": "การจัดรถขนส่ง"
+      },
+      {
+        "word": "居眠り運転",
+        "kana": "いねむりうんてん",
+        "romaji": "inemuri unten",
+        "id": "Mengemudi sambil mengantuk hingga tertidur",
+        "en": "Driving while dozing off",
+        "ja": "運転中に居眠りすること",
+        "my": "အိပ်ငိုက်၍ သတိလျော့နည်းနေစဉ် ယာဉ်မောင်းခြင်း",
+        "th": "การขับรถขณะง่วงจนเผลอหลับ"
+      },
+      {
+        "word": "飲酒運転",
+        "kana": "いんしゅうんてん",
+        "romaji": "inshu unten",
+        "id": "Mengemudi setelah minum alkohol",
+        "en": "Drunk driving",
+        "ja": "酒を飲んだ状態で車両を運転すること",
+        "my": "အရက်သောက်ထားစဉ် ယာဉ်မောင်းခြင်း",
+        "th": "การขับรถหลังดื่มแอลกอฮอล์"
+      },
+      {
+        "word": "車検証",
+        "kana": "しゃけんしょう",
+        "romaji": "shakenshou",
+        "id": "Sertifikat pemeriksaan kendaraan",
+        "en": "Vehicle inspection certificate",
+        "ja": "自動車検査証の略称",
+        "my": "ယာဉ်စစ်ဆေးလက်မှတ်",
+        "th": "ใบรับรองการตรวจสภาพรถ"
+      }
+    ],
+    "titles": {
+      "id": "Dasar pengemudi truk",
+      "en": "Truck driver fundamentals",
+      "ja": "トラック運転者の基本",
+      "my": "ကုန်တင်ယာဉ်မောင်း အခြေခံ",
+      "th": "พื้นฐานคนขับรถบรรทุก"
+    }
+  },
+  {
+    "title": "Operasi perjalanan",
+    "cards": [
+      {
+        "word": "日常点検",
+        "kana": "にちじょうてんけん",
+        "romaji": "nichijō tenken",
+        "id": "pemeriksaan harian kendaraan",
+        "en": "daily vehicle inspection",
+        "ja": "日常的に車両の状態を確認すること",
+        "my": "ယာဉ်အခြေအနေကို နေ့စဉ်စစ်ဆေးခြင်း",
+        "th": "การตรวจสภาพรถประจำวัน"
+      },
+      {
+        "word": "車間距離",
+        "kana": "しゃかんきょり",
+        "romaji": "shakan kyori",
+        "id": "jarak antar kendaraan",
+        "en": "following distance",
+        "ja": "前の車との間隔",
+        "my": "ရှေ့ယာဉ်နှင့် အကွာအဝေး",
+        "th": "ระยะห่างจากรถคันหน้า"
+      },
+      {
+        "word": "制動距離",
+        "kana": "せいどうきょり",
+        "romaji": "seidō kyori",
+        "id": "jarak pengereman",
+        "en": "braking distance",
+        "ja": "ブレーキが効き始めてから停止するまでの距離",
+        "my": "ဘရိတ် စတင်အလုပ်လုပ်ချိန်မှ ရပ်တန့်ချိန်အထိ အကွာအဝေး",
+        "th": "ระยะทางตั้งแต่เบรกเริ่มทำงานจนรถหยุด"
+      },
+      {
+        "word": "運行指示書",
+        "kana": "うんこうしじしょ",
+        "romaji": "unkō shijisho",
+        "id": "Dokumen instruksi perjalanan",
+        "en": "Trip instruction sheet",
+        "ja": "運行に関する必要な指示を記した文書",
+        "my": "ယာဉ်ပြေးဆွဲမှု ညွှန်ကြားချက်များ ရေးထားသော စာရွက်",
+        "th": "เอกสารคำสั่งเดินรถ"
+      },
+      {
+        "word": "後退",
+        "kana": "こうたい",
+        "romaji": "kōtai",
+        "id": "Mundur",
+        "en": "Reversing",
+        "ja": "車両を後ろへ動かすこと",
+        "my": "ယာဉ်ကို နောက်သို့ ရွှေ့ခြင်း",
+        "th": "การถอยรถ"
+      },
+      {
+        "word": "方向指示器",
+        "kana": "ほうこうしじき",
+        "romaji": "hōkō shijiki",
+        "id": "Lampu sein",
+        "en": "Turn signal",
+        "ja": "曲がる方向などを知らせる装置",
+        "my": "ကွေ့မည့်ဘက်ကို အချက်ပြသည့် ကိရိယာ",
+        "th": "ไฟเลี้ยว"
+      },
+      {
+        "word": "制動灯",
+        "kana": "せいどうとう",
+        "romaji": "seidōtō",
+        "id": "Lampu rem",
+        "en": "Brake light",
+        "ja": "ブレーキをかけたことを後方に知らせる灯火",
+        "my": "ဘရိတ်အုပ်ထားကြောင်း နောက်ယာဉ်ကို ပြသသည့် မီး",
+        "th": "ไฟเบรก"
+      },
+      {
+        "word": "空気圧",
+        "kana": "くうきあつ",
+        "romaji": "kūkiatsu",
+        "id": "Tekanan udara dalam ban",
+        "en": "Tyre pressure",
+        "ja": "タイヤ内部の空気の圧力",
+        "my": "တာယာအတွင်း လေဖိအား",
+        "th": "แรงดันลมยาง"
+      },
+      {
+        "word": "溝の深さ",
+        "kana": "みぞのふかさ",
+        "romaji": "mizo no fukasa",
+        "id": "Kedalaman alur tapak ban",
+        "en": "Tyre tread depth",
+        "ja": "タイヤ表面の溝の深さ",
+        "my": "တာယာမျက်နှာပြင် အမြောင်းအနက်",
+        "th": "ความลึกร่องดอกยาง"
+      },
+      {
+        "word": "燃料",
+        "kana": "ねんりょう",
+        "romaji": "nenryō",
+        "id": "Bahan bakar",
+        "en": "Fuel",
+        "ja": "エンジンなどを動かすためのエネルギー源となる物質",
+        "my": "အင်ဂျင်မောင်းနှင်ရန် သုံးသော လောင်စာ",
+        "th": "เชื้อเพลิง"
+      },
+      {
+        "word": "給油",
+        "kana": "きゅうゆ",
+        "romaji": "kyūyu",
+        "id": "Pengisian bahan bakar",
+        "en": "Refuelling",
+        "ja": "車両に燃料を補給すること",
+        "my": "ယာဉ်ထဲသို့ လောင်စာ ထပ်ဖြည့်ခြင်း",
+        "th": "การเติมเชื้อเพลิง"
+      },
+      {
+        "word": "停車",
+        "kana": "ていしゃ",
+        "romaji": "teisha",
+        "id": "Menghentikan kendaraan",
+        "en": "Stopping a vehicle",
+        "ja": "車両を止めること",
+        "my": "ယာဉ်ကို ရပ်ခြင်း",
+        "th": "การหยุดรถ"
+      },
+      {
+        "word": "路肩",
+        "kana": "ろかた",
+        "romaji": "rokata",
+        "id": "Bahu jalan",
+        "en": "Road shoulder",
+        "ja": "車道の外側に設けられた部分",
+        "my": "ယာဉ်သွားလမ်း၏ ဘေးအပိုင်း",
+        "th": "ไหล่ทาง"
+      },
+      {
+        "word": "徐行",
+        "kana": "じょこう",
+        "romaji": "jokō",
+        "id": "Melaju sangat pelan agar dapat segera berhenti",
+        "en": "Driving at a speed permitting immediate stopping",
+        "ja": "すぐに停止できるような速度で進むこと",
+        "my": "ချက်ချင်းရပ်နိုင်သည့် နှုန်းဖြင့် ဖြည်းဖြည်းမောင်းခြင်း",
+        "th": "ขับช้าในความเร็วที่หยุดได้ทันที"
+      },
+      {
+        "word": "一時停止",
+        "kana": "いちじていし",
+        "romaji": "ichiji teishi",
+        "id": "Berhenti sepenuhnya sesaat",
+        "en": "Full temporary stop",
+        "ja": "車両を一時的に完全に止めること",
+        "my": "ယာဉ်ကို ခေတ္တအပြည့်အဝ ရပ်တန့်ခြင်း",
+        "th": "การหยุดรถให้สนิทชั่วคราว"
+      },
+      {
+        "word": "左折",
+        "kana": "させつ",
+        "romaji": "sasetsu",
+        "id": "Belok kiri",
+        "en": "Left turn",
+        "ja": "左の方向へ曲がること",
+        "my": "ဘယ်ဘက်သို့ ကွေ့ခြင်း",
+        "th": "การเลี้ยวซ้าย"
+      },
+      {
+        "word": "右折",
+        "kana": "うせつ",
+        "romaji": "usetsu",
+        "id": "Belok kanan",
+        "en": "Right turn",
+        "ja": "右の方向へ曲がること",
+        "my": "ညာဘက်သို့ ကွေ့ခြင်း",
+        "th": "การเลี้ยวขวา"
+      },
+      {
+        "word": "追越し",
+        "kana": "おいこし",
+        "romaji": "oikoshi",
+        "id": "Mendahului kendaraan dengan mengubah lintasan",
+        "en": "Overtaking",
+        "ja": "進路を変えて前の車の前方へ出ること",
+        "my": "ရှေ့ယာဉ်ကို လမ်းကြောင်းပြောင်း၍ ကျော်တက်ခြင်း",
+        "th": "การเปลี่ยนแนวทางเพื่อแซงรถคันหน้า"
+      },
+      {
+        "word": "駐車ブレーキ",
+        "kana": "ちゅうしゃブレーキ",
+        "romaji": "chūsha burēki",
+        "id": "Rem parkir",
+        "en": "Parking brake",
+        "ja": "停車した車両を動かないよう保つ装置",
+        "my": "ရပ်ထားသောယာဉ် မရွေ့စေရန် ထိန်းသည့်ဘရိတ်",
+        "th": "เบรกจอดรถ"
+      },
+      {
+        "word": "冷却水",
+        "kana": "れいきゃくすい",
+        "romaji": "reikyakusui",
+        "id": "Cairan pendingin mesin",
+        "en": "Engine coolant",
+        "ja": "エンジンの熱を逃がすための液体",
+        "my": "အင်ဂျင်အပူကို လျှော့ချရန် အသုံးပြုသော အရည်",
+        "th": "น้ำหล่อเย็นเครื่องยนต์"
+      },
+      {
+        "word": "警告灯",
+        "kana": "けいこくとう",
+        "romaji": "keikokutō",
+        "id": "Lampu peringatan kendaraan",
+        "en": "Vehicle warning light",
+        "ja": "異常などを運転者に知らせるランプ",
+        "my": "ယာဉ်မောင်းအား ပုံမမှန်မှု သတိပေးသောမီး",
+        "th": "ไฟเตือนความผิดปกติของรถ"
+      },
+      {
+        "word": "故障",
+        "kana": "こしょう",
+        "romaji": "koshō",
+        "id": "Kerusakan kendaraan",
+        "en": "Breakdown",
+        "ja": "車や機械が正常に働かなくなること",
+        "my": "ယာဉ် သို့မဟုတ် စက် ပုံမှန်မလုပ်ဆောင်နိုင်တော့ခြင်း",
+        "th": "การขัดข้องของรถหรือเครื่องจักร"
+      },
+      {
+        "word": "道路標識",
+        "kana": "どうろひょうしき",
+        "romaji": "dōro hyōshiki",
+        "id": "Rambu lalu lintas",
+        "en": "Road sign",
+        "ja": "交通の規制や案内などを示す標識",
+        "my": "ယာဉ်စည်းကမ်းနှင့် လမ်းညွှန်ချက်ကို ပြသသည့် ဆိုင်းဘုတ်",
+        "th": "ป้ายจราจร"
+      },
+      {
+        "word": "出庫",
+        "kana": "しゅっこ",
+        "romaji": "shukko",
+        "id": "Keluar dari garasi atau depot",
+        "en": "Departure from depot",
+        "ja": "車両が車庫から出ること",
+        "my": "ယာဉ်ဂိုဒေါင်မှ ထွက်ခွာခြင်း",
+        "th": "การนำรถออกจากอู่"
+      },
+      {
+        "word": "帰庫",
+        "kana": "きこ",
+        "romaji": "kiko",
+        "id": "Kembali ke garasi atau depot",
+        "en": "Return to depot",
+        "ja": "運行を終えて車庫に戻ること",
+        "my": "ယာဉ်ပြေးဆွဲပြီးနောက် ဂိုဒေါင်သို့ ပြန်လာခြင်း",
+        "th": "การนำรถกลับอู่"
+      },
+      {
+        "word": "迂回路",
+        "kana": "うかいろ",
+        "romaji": "ukairo",
+        "id": "Jalur memutar",
+        "en": "Detour route",
+        "ja": "通行できない区間などを避けるための道",
+        "my": "ဖြတ်သန်းမရသော လမ်းပိုင်းကို ရှောင်ရန် အခြားလမ်းကြောင်း",
+        "th": "เส้นทางเลี่ยง"
+      },
+      {
+        "word": "通行止め",
+        "kana": "つうこうどめ",
+        "romaji": "tsūkōdome",
+        "id": "Penutupan jalan",
+        "en": "Road closure",
+        "ja": "一定の場所で車などの通行を止めること",
+        "my": "သတ်မှတ်နေရာတွင် ယာဉ်များ ဖြတ်သန်းခွင့်ပိတ်ခြင်း",
+        "th": "การปิดการจราจร"
+      },
+      {
+        "word": "踏切",
+        "kana": "ふみきり",
+        "romaji": "fumikiri",
+        "id": "Perlintasan kereta api",
+        "en": "Railway level crossing",
+        "ja": "道路と線路が平面で交わる場所",
+        "my": "လမ်းနှင့် ရထားလမ်း တစ်ပြင်တည်း ဖြတ်ဆုံရာနေရာ",
+        "th": "ทางข้ามทางรถไฟ"
+      },
+      {
+        "word": "横断歩道",
+        "kana": "おうだんほどう",
+        "romaji": "ōdan hodō",
+        "id": "Penyeberangan pejalan kaki",
+        "en": "Pedestrian crossing",
+        "ja": "歩行者が道路を横断するための場所",
+        "my": "လမ်းလျှောက်သူများ လမ်းဖြတ်ကူးရန် သတ်မှတ်နေရာ",
+        "th": "ทางม้าลาย"
+      },
+      {
+        "word": "優先道路",
+        "kana": "ゆうせんどうろ",
+        "romaji": "yūsen dōro",
+        "id": "Jalan yang mendapat prioritas",
+        "en": "Priority road",
+        "ja": "交差点などで通行が優先される道路",
+        "my": "လမ်းဆုံတွင် ယာဉ်သွားလာမှု ဦးစားပေးထားသောလမ်း",
+        "th": "ทางเอกที่มีสิทธิ์ผ่านก่อน"
+      },
+      {
+        "word": "合流",
+        "kana": "ごうりゅう",
+        "romaji": "gōryū",
+        "id": "Bergabung ke arus lalu lintas",
+        "en": "Merging",
+        "ja": "別の進路から交通の流れに入ること",
+        "my": "အခြားလမ်းကြောင်းမှ ယာဉ်စီးဆင်းမှုအတွင်း ဝင်ရောက်ခြင်း",
+        "th": "การรวมเข้าสู่กระแสจราจร"
+      },
+      {
+        "word": "車線変更",
+        "kana": "しゃせんへんこう",
+        "romaji": "shasen henkō",
+        "id": "Perpindahan lajur",
+        "en": "Lane change",
+        "ja": "走行する車線を変えること",
+        "my": "မောင်းနှင်နေသော ယာဉ်လမ်းကြောင်း ပြောင်းခြင်း",
+        "th": "การเปลี่ยนช่องจราจร"
+      },
+      {
+        "word": "安全確認",
+        "kana": "あんぜんかくにん",
+        "romaji": "anzen kakunin",
+        "id": "Konfirmasi keselamatan",
+        "en": "Safety check",
+        "ja": "周囲などを確認し安全か確かめること",
+        "my": "ပတ်ဝန်းကျင်ကို စစ်ဆေး၍ လုံခြုံမှု အတည်ပြုခြင်း",
+        "th": "การตรวจสอบความปลอดภัย"
+      },
+      {
+        "word": "速度超過",
+        "kana": "そくどちょうか",
+        "romaji": "sokudo chōka",
+        "id": "Melampaui batas kecepatan",
+        "en": "Speeding",
+        "ja": "定められた速度を超えて走ること",
+        "my": "သတ်မှတ်အမြန်နှုန်းထက် ကျော်လွန်၍ မောင်းနှင်ခြင်း",
+        "th": "การขับรถเร็วเกินกำหนด"
+      },
+      {
+        "word": "タイヤチェーン",
+        "kana": "たいやちぇーん",
+        "romaji": "taiya chēn",
+        "id": "Rantai ban",
+        "en": "Tire chain",
+        "ja": "雪道などでタイヤの滑りを抑えるための鎖",
+        "my": "နှင်းဖုံးလမ်းတွင် တာယာချော်မှု လျော့စေရန် အသုံးပြုသည့် သံကြိုး",
+        "th": "โซ่พันยางสำหรับทางหิมะ"
+      },
+      {
+        "word": "排気ブレーキ",
+        "kana": "はいきぶれーき",
+        "romaji": "haiki burēki",
+        "id": "Rem gas buang",
+        "en": "Exhaust brake",
+        "ja": "排気の流れを制限してエンジンの抵抗を利用する補助ブレーキ",
+        "my": "အိတ်ဇောဓာတ်ငွေ့စီးဆင်းမှုကို ကန့်သတ်၍ အင်ဂျင်ခုခံအား အသုံးပြုသော အပိုဘရိတ်",
+        "th": "เบรกไอเสีย"
+      },
+      {
+        "word": "発炎筒",
+        "kana": "はつえんとう",
+        "romaji": "hatsu'entō",
+        "id": "Suar sinyal darurat",
+        "en": "Emergency signal flare",
+        "ja": "事故や故障などを周囲に知らせる発炎器具",
+        "my": "ယာဉ်တိုက်မှု သို့မဟုတ် ပျက်စီးမှုကို အနီးပတ်ဝန်းကျင်သို့ အသိပေးသော မီးအချက်ပြကိရိယာ",
+        "th": "อุปกรณ์จุดสัญญาณไฟฉุกเฉิน"
+      },
+      {
+        "word": "ブレーキ液",
+        "kana": "ぶれーきえき",
+        "romaji": "bureeki eki",
+        "id": "Minyak rem",
+        "en": "Brake fluid",
+        "ja": "油圧式ブレーキの力を伝える液体",
+        "my": "ဘရိတ်ဆီ",
+        "th": "น้ำมันเบรก"
+      },
+      {
+        "word": "エンジンオイル",
+        "kana": "えんじんおいる",
+        "romaji": "enjin oiru",
+        "id": "Oli mesin",
+        "en": "Engine oil",
+        "ja": "エンジン内部を潤滑する油",
+        "my": "အင်ဂျင်ဝိုင်",
+        "th": "น้ำมันเครื่อง"
+      },
+      {
+        "word": "ベルトの緩み",
+        "kana": "べるとのゆるみ",
+        "romaji": "beruto no yurumi",
+        "id": "Kekenduran sabuk mesin",
+        "en": "Drive belt looseness",
+        "ja": "駆動用ベルトの張りが不足している状態",
+        "my": "စက်မောင်းခါးပတ် လျော့ရဲခြင်း",
+        "th": "สายพานหย่อน"
+      },
+      {
+        "word": "ホイールナット",
+        "kana": "ほいーるなっと",
+        "romaji": "hoiiru natto",
+        "id": "Mur roda",
+        "en": "Wheel nut",
+        "ja": "車輪を固定するナット",
+        "my": "ဘီးတပ်နတ်ခေါင်း",
+        "th": "น็อตล้อ"
+      },
+      {
+        "word": "ワイパー",
+        "kana": "わいぱー",
+        "romaji": "waipaa",
+        "id": "Wiper kaca",
+        "en": "Windscreen wiper",
+        "ja": "窓ガラスの雨滴などを拭き取る装置",
+        "my": "ကားမှန်သုတ်တံ",
+        "th": "ที่ปัดน้ำฝน"
+      },
+      {
+        "word": "前照灯",
+        "kana": "ぜんしょうとう",
+        "romaji": "zenshoutou",
+        "id": "Lampu depan",
+        "en": "Headlight",
+        "ja": "車両前方を照らす灯火",
+        "my": "ရှေ့မီးကြီး",
+        "th": "ไฟหน้า"
+      },
+      {
+        "word": "非常点滅表示灯",
+        "kana": "ひじょうてんめつひょうじとう",
+        "romaji": "hijou tenmetsu hyoujitou",
+        "id": "Lampu hazard",
+        "en": "Hazard warning lights",
+        "ja": "非常時などに左右の方向指示器を同時に点滅させる灯火",
+        "my": "အရေးပေါ်အချက်ပြ မီးမှိတ်များ",
+        "th": "ไฟฉุกเฉิน"
+      },
+      {
+        "word": "路面標示",
+        "kana": "ろめんひょうじ",
+        "romaji": "romen hyouji",
+        "id": "Marka permukaan jalan",
+        "en": "Road marking",
+        "ja": "道路の表面に描かれた線や記号",
+        "my": "လမ်းမျက်နှာပြင် အမှတ်အသား",
+        "th": "เครื่องหมายบนผิวทาง"
+      },
+      {
+        "word": "中央分離帯",
+        "kana": "ちゅうおうぶんりたい",
+        "romaji": "chuuou bunritai",
+        "id": "Median pemisah jalan",
+        "en": "Central median",
+        "ja": "道路の対向する交通を分ける帯状部分",
+        "my": "လမ်းအလယ် ယာဉ်ကြောခွဲအပိုင်း",
+        "th": "เกาะกลางถนน"
+      },
+      {
+        "word": "緊急車両",
+        "kana": "きんきゅうしゃりょう",
+        "romaji": "kinkyuu sharyou",
+        "id": "Kendaraan darurat",
+        "en": "Emergency vehicle",
+        "ja": "救急車や消防車などの緊急走行を行う車両",
+        "my": "အရေးပေါ်ယာဉ်",
+        "th": "รถฉุกเฉิน"
+      },
+      {
+        "word": "交通事故",
+        "kana": "こうつうじこ",
+        "romaji": "koutsuu jiko",
+        "id": "Kecelakaan lalu lintas",
+        "en": "Traffic accident",
+        "ja": "道路交通で起こる事故",
+        "my": "ယာဉ်မတော်တဆမှု",
+        "th": "อุบัติเหตุจราจร"
+      },
+      {
+        "word": "停止表示器材",
+        "kana": "ていしひょうじきざい",
+        "romaji": "teishi hyouji kizai",
+        "id": "Alat tanda kendaraan berhenti",
+        "en": "Warning triangle or stopping indicator",
+        "ja": "故障などで停止したことを後続車に示す器材",
+        "my": "ရပ်ထားသောယာဉ်အတွက် သတိပေးကိရိယာ",
+        "th": "อุปกรณ์เตือนรถที่หยุดจอด"
+      }
+    ],
+    "titles": {
+      "id": "Operasi perjalanan",
+      "en": "Driving operations",
+      "ja": "運行業務",
+      "my": "မောင်းနှင်မှု လုပ်ငန်း",
+      "th": "การปฏิบัติงานเดินรถ"
+    }
+  },
+  {
+    "title": "Pemuatan dan penanganan barang",
+    "cards": [
       {
         "word": "荷役",
         "kana": "にやく",
@@ -53,16 +797,6 @@
         "th": "การจัดวางสินค้าในรถ"
       },
       {
-        "word": "荷崩れ",
-        "kana": "にくずれ",
-        "romaji": "nikuzure",
-        "id": "muatan bergeser atau runtuh",
-        "en": "cargo shifting or collapse",
-        "ja": "積んだ荷物の配置が崩れること",
-        "my": "စီတင်ထားသော ကုန်ပစ္စည်း ရွေ့လျားပြိုကျခြင်း",
-        "th": "สินค้าที่จัดวางเลื่อนหรือพังลงมา"
-      },
-      {
         "word": "固縛",
         "kana": "こばく",
         "romaji": "kobaku",
@@ -71,26 +805,6 @@
         "ja": "荷物を動かないように固定すること",
         "my": "ကုန်ပစ္စည်းကို မရွေ့အောင် ချည်နှောင်ခြင်း",
         "th": "การผูกยึดสินค้าไม่ให้เคลื่อน"
-      },
-      {
-        "word": "荷台",
-        "kana": "にだい",
-        "romaji": "nidai",
-        "id": "bak muatan truk",
-        "en": "truck cargo bed",
-        "ja": "車両の荷物を載せる部分",
-        "my": "ယာဉ်၏ ကုန်တင်ခုံ",
-        "th": "กระบะบรรทุกสินค้า"
-      },
-      {
-        "word": "最大積載量",
-        "kana": "さいだいせきさいりょう",
-        "romaji": "saidai sekisairyō",
-        "id": "kapasitas muatan maksimum",
-        "en": "max payload",
-        "ja": "車両に積める荷物の最大重量",
-        "my": "တင်ဆောင်နိုင်သည့် အများဆုံးကုန်အလေးချိန်",
-        "th": "น้ำหนักบรรทุกสูงสุด"
       },
       {
         "word": "過積載",
@@ -113,106 +827,6 @@
         "th": "การกระจายน้ำหนักไม่สมดุล"
       },
       {
-        "word": "車両総重量",
-        "kana": "しゃりょうそうじゅうりょう",
-        "romaji": "sharyō sōjūryō",
-        "id": "berat total kendaraan bermuatan",
-        "en": "gross vehicle weight",
-        "ja": "車両と乗員・積載物を合わせた重量",
-        "my": "ယာဉ်၊ လူနှင့် ကုန်ပစ္စည်း စုစုပေါင်းအလေးချိန်",
-        "th": "น้ำหนักรวมของรถ ผู้โดยสาร และสินค้า"
-      },
-      {
-        "word": "点呼",
-        "kana": "てんこ",
-        "romaji": "tenko",
-        "id": "pemeriksaan kesiapan pengemudi",
-        "en": "driver roll call and checks",
-        "ja": "運転者の健康状態などを確認すること",
-        "my": "ယာဉ်မောင်း၏ ကျန်းမာရေးနှင့် အသင့်ဖြစ်မှု စစ်ဆေးခြင်း",
-        "th": "การตรวจความพร้อมของคนขับ"
-      },
-      {
-        "word": "運行管理者",
-        "kana": "うんこうかんりしゃ",
-        "romaji": "unkō kanrisha",
-        "id": "petugas pengelola operasional angkutan",
-        "en": "transport operations manager",
-        "ja": "安全な運行を管理する担当者",
-        "my": "ဘေးကင်းသော ယာဉ်ပြေးဆွဲမှုကို ကြီးကြပ်သူ",
-        "th": "ผู้จัดการควบคุมการเดินรถ"
-      },
-      {
-        "word": "日常点検",
-        "kana": "にちじょうてんけん",
-        "romaji": "nichijō tenken",
-        "id": "pemeriksaan harian kendaraan",
-        "en": "daily vehicle inspection",
-        "ja": "日常的に車両の状態を確認すること",
-        "my": "ယာဉ်အခြေအနေကို နေ့စဉ်စစ်ဆေးခြင်း",
-        "th": "การตรวจสภาพรถประจำวัน"
-      },
-      {
-        "word": "死角",
-        "kana": "しかく",
-        "romaji": "shikaku",
-        "id": "titik buta pandangan",
-        "en": "blind spot",
-        "ja": "運転席から見えない範囲",
-        "my": "ယာဉ်မောင်းထိုင်ခုံမှ မမြင်ရသော နေရာ",
-        "th": "จุดบอดจากที่นั่งคนขับ"
-      },
-      {
-        "word": "内輪差",
-        "kana": "ないりんさ",
-        "romaji": "nairinsa",
-        "id": "selisih lintasan roda depan dan belakang bagian dalam",
-        "en": "inner wheel track difference",
-        "ja": "曲がる際の内側の前輪と後輪の軌跡の差",
-        "my": "ကွေ့ရာတွင် အတွင်းဘက် ရှေ့ဘီးနှင့် နောက်ဘီး လမ်းကြောင်းကွာခြားမှု",
-        "th": "ความต่างของแนวล้อหน้ากับล้อหลังด้านในขณะเลี้ยว"
-      },
-      {
-        "word": "車間距離",
-        "kana": "しゃかんきょり",
-        "romaji": "shakan kyori",
-        "id": "jarak antar kendaraan",
-        "en": "following distance",
-        "ja": "前の車との間隔",
-        "my": "ရှေ့ယာဉ်နှင့် အကွာအဝေး",
-        "th": "ระยะห่างจากรถคันหน้า"
-      },
-      {
-        "word": "制動距離",
-        "kana": "せいどうきょり",
-        "romaji": "seidō kyori",
-        "id": "jarak pengereman",
-        "en": "braking distance",
-        "ja": "ブレーキが効き始めてから停止するまでの距離",
-        "my": "ဘရိတ် စတင်အလုပ်လုပ်ချိန်မှ ရပ်တန့်ချိန်အထိ အကွာအဝေး",
-        "th": "ระยะทางตั้งแต่เบรกเริ่มทำงานจนรถหยุด"
-      },
-      {
-        "word": "急制動",
-        "kana": "きゅうせいどう",
-        "romaji": "kyū seidō",
-        "id": "pengereman mendadak",
-        "en": "sudden braking",
-        "ja": "急に強くブレーキをかけること",
-        "my": "ရုတ်တရက် ပြင်းပြင်းဘရိတ်အုပ်ခြင်း",
-        "th": "การเบรกกะทันหัน"
-      },
-      {
-        "word": "長距離輸送",
-        "kana": "ちょうきょりゆそう",
-        "romaji": "chōkyori yusō",
-        "id": "pengangkutan jarak jauh",
-        "en": "long-distance transport",
-        "ja": "遠い場所まで貨物を運ぶこと",
-        "my": "ဝေးလံသည့်နေရာသို့ ကုန်ပို့ခြင်း",
-        "th": "การขนส่งสินค้าระยะไกล"
-      },
-      {
         "word": "配送先",
         "kana": "はいそうさき",
         "romaji": "haisōsaki",
@@ -231,58 +845,6 @@
         "ja": "荷物を受け取った証明書",
         "my": "ကုန်လက်ခံရရှိကြောင်း အထောက်အထား",
         "th": "เอกสารรับสินค้า"
-      },
-      {
-        "word": "運転日報",
-        "kana": "うんてんにっぽう",
-        "romaji": "unten nippō",
-        "id": "laporan harian mengemudi",
-        "en": "daily driving report",
-        "ja": "運転や運行の内容を記録する日報",
-        "my": "နေ့စဉ် ယာဉ်မောင်းနှင်မှု အစီရင်ခံစာ",
-        "th": "รายงานการขับรถประจำวัน"
-      },
-      {
-        "word": "休憩",
-        "kana": "きゅうけい",
-        "romaji": "kyūkei",
-        "id": "istirahat",
-        "en": "rest break",
-        "ja": "仕事の途中で休む時間",
-        "my": "အလုပ်အတွင်း အနားယူချိန်",
-        "th": "เวลาพักระหว่างทำงาน"
-      }
-    ],
-    "titles": {
-      "id": "Angkutan barang dan keselamatan",
-      "en": "Freight transport and safety",
-      "ja": "貨物輸送と安全",
-      "my": "ကုန်စည်ပို့ဆောင်ရေးနှင့် ဘေးကင်းရေး",
-      "th": "การขนส่งสินค้าและความปลอดภัย"
-    }
-  },
-  {
-    "title": "Dokumen angkutan, peralatan muatan dan kendaraan",
-    "cards": [
-      {
-        "word": "運行",
-        "kana": "うんこう",
-        "romaji": "unkō",
-        "id": "Pengoperasian kendaraan angkutan",
-        "en": "Vehicle operation",
-        "ja": "計画などに従って車両を走らせること",
-        "my": "အစီအစဉ်အတိုင်း ယာဉ်ပြေးဆွဲခြင်း",
-        "th": "การเดินรถ"
-      },
-      {
-        "word": "運行指示書",
-        "kana": "うんこうしじしょ",
-        "romaji": "unkō shijisho",
-        "id": "Dokumen instruksi perjalanan",
-        "en": "Trip instruction sheet",
-        "ja": "運行に関する必要な指示を記した文書",
-        "my": "ယာဉ်ပြေးဆွဲမှု ညွှန်ကြားချက်များ ရေးထားသော စာရွက်",
-        "th": "เอกสารคำสั่งเดินรถ"
       },
       {
         "word": "配送伝票",
@@ -395,168 +957,6 @@
         "th": "ลิ่มหนุนล้อ"
       },
       {
-        "word": "後退",
-        "kana": "こうたい",
-        "romaji": "kōtai",
-        "id": "Mundur",
-        "en": "Reversing",
-        "ja": "車両を後ろへ動かすこと",
-        "my": "ယာဉ်ကို နောက်သို့ ရွှေ့ခြင်း",
-        "th": "การถอยรถ"
-      },
-      {
-        "word": "誘導員",
-        "kana": "ゆうどういん",
-        "romaji": "yūdōin",
-        "id": "Petugas pemberi arahan",
-        "en": "Vehicle guide",
-        "ja": "車両の移動などを誘導する人",
-        "my": "ယာဉ်ရွှေ့လျားမှုကို လမ်းညွှန်ပေးသူ",
-        "th": "ผู้ให้สัญญาณนำทางรถ"
-      },
-      {
-        "word": "方向指示器",
-        "kana": "ほうこうしじき",
-        "romaji": "hōkō shijiki",
-        "id": "Lampu sein",
-        "en": "Turn signal",
-        "ja": "曲がる方向などを知らせる装置",
-        "my": "ကွေ့မည့်ဘက်ကို အချက်ပြသည့် ကိရိယာ",
-        "th": "ไฟเลี้ยว"
-      },
-      {
-        "word": "制動灯",
-        "kana": "せいどうとう",
-        "romaji": "seidōtō",
-        "id": "Lampu rem",
-        "en": "Brake light",
-        "ja": "ブレーキをかけたことを後方に知らせる灯火",
-        "my": "ဘရိတ်အုပ်ထားကြောင်း နောက်ယာဉ်ကို ပြသသည့် မီး",
-        "th": "ไฟเบรก"
-      },
-      {
-        "word": "空気圧",
-        "kana": "くうきあつ",
-        "romaji": "kūkiatsu",
-        "id": "Tekanan udara dalam ban",
-        "en": "Tyre pressure",
-        "ja": "タイヤ内部の空気の圧力",
-        "my": "တာယာအတွင်း လေဖိအား",
-        "th": "แรงดันลมยาง"
-      },
-      {
-        "word": "溝の深さ",
-        "kana": "みぞのふかさ",
-        "romaji": "mizo no fukasa",
-        "id": "Kedalaman alur tapak ban",
-        "en": "Tyre tread depth",
-        "ja": "タイヤ表面の溝の深さ",
-        "my": "တာယာမျက်နှာပြင် အမြောင်းအနက်",
-        "th": "ความลึกร่องดอกยาง"
-      },
-      {
-        "word": "燃料",
-        "kana": "ねんりょう",
-        "romaji": "nenryō",
-        "id": "Bahan bakar",
-        "en": "Fuel",
-        "ja": "エンジンなどを動かすためのエネルギー源となる物質",
-        "my": "အင်ဂျင်မောင်းနှင်ရန် သုံးသော လောင်စာ",
-        "th": "เชื้อเพลิง"
-      },
-      {
-        "word": "給油",
-        "kana": "きゅうゆ",
-        "romaji": "kyūyu",
-        "id": "Pengisian bahan bakar",
-        "en": "Refuelling",
-        "ja": "車両に燃料を補給すること",
-        "my": "ယာဉ်ထဲသို့ လောင်စာ ထပ်ဖြည့်ခြင်း",
-        "th": "การเติมเชื้อเพลิง"
-      },
-      {
-        "word": "アルコール検知器",
-        "kana": "あるこーるけんちき",
-        "romaji": "arukōru kenchiki",
-        "id": "Alat pendeteksi alkohol",
-        "en": "Alcohol detector",
-        "ja": "呼気などのアルコールを検知する器具",
-        "my": "အသက်ရှူထုတ်လေတွင် အရက်ဓာတ် ရှိမရှိ သိရှိသည့် ကိရိယာ",
-        "th": "เครื่องตรวจวัดแอลกอฮอล์"
-      },
-      {
-        "word": "疲労",
-        "kana": "ひろう",
-        "romaji": "hirō",
-        "id": "Kelelahan",
-        "en": "Fatigue",
-        "ja": "活動などによって体や心の力が低下した状態",
-        "my": "အလုပ်လုပ်ခြင်း စသည်ကြောင့် ကိုယ်စိတ် ပင်ပန်းနွမ်းနယ်ခြင်း",
-        "th": "ความเหนื่อยล้า"
-      },
-      {
-        "word": "停車",
-        "kana": "ていしゃ",
-        "romaji": "teisha",
-        "id": "Menghentikan kendaraan",
-        "en": "Stopping a vehicle",
-        "ja": "車両を止めること",
-        "my": "ယာဉ်ကို ရပ်ခြင်း",
-        "th": "การหยุดรถ"
-      },
-      {
-        "word": "運転記録計",
-        "kana": "うんてんきろくけい",
-        "romaji": "unten kirokukei",
-        "id": "Alat pencatat perjalanan kendaraan (takograf)",
-        "en": "Tachograph",
-        "ja": "走行速度や時間などを記録する機器",
-        "my": "မောင်းနှင်နှုန်းနှင့် အချိန် စသည်ကို မှတ်တမ်းတင်သည့် ကိရိယာ",
-        "th": "เครื่องบันทึกความเร็วและเวลาเดินรถ"
-      }
-    ],
-    "titles": {
-      "id": "Dokumen angkutan, peralatan muatan dan kendaraan",
-      "en": "Transport paperwork, cargo equipment and vehicle checks",
-      "ja": "運送書類・荷役用具・車両確認",
-      "my": "ကုန်သယ်ယူပို့ဆောင်ရေး စာရွက်စာတမ်း၊ ကုန်တင်ကိရိယာနှင့် ယာဉ်စစ်ဆေးမှု",
-      "th": "เอกสารขนส่ง อุปกรณ์บรรทุก และการตรวจรถ"
-    }
-  },
-  {
-    "title": "Jenis kendaraan, pengiriman dan keselamatan berkendara",
-    "cards": [
-      {
-        "word": "箱車",
-        "kana": "はこしゃ",
-        "romaji": "hakosha",
-        "id": "Truk dengan bak tertutup berbentuk kotak",
-        "en": "Box truck",
-        "ja": "箱型の荷室を備えたトラック",
-        "my": "သေတ္တာပုံ ကုန်ခန်းပါသော ထရပ်ကား",
-        "th": "รถบรรทุกตู้ทึบ"
-      },
-      {
-        "word": "平ボディ",
-        "kana": "ひらボディ",
-        "romaji": "hira bodi",
-        "id": "Truk bak datar terbuka",
-        "en": "Flatbed truck",
-        "ja": "屋根のない平らな荷台のトラック",
-        "my": "အမိုးမပါဘဲ ပြားသော ကုန်တင်ခုံရှိ ထရပ်ကား",
-        "th": "รถบรรทุกพื้นเรียบไม่มีหลังคา"
-      },
-      {
-        "word": "冷蔵車",
-        "kana": "れいぞうしゃ",
-        "romaji": "reizōsha",
-        "id": "Kendaraan angkutan berpendingin",
-        "en": "Refrigerated vehicle",
-        "ja": "荷室を冷やして貨物を運ぶ車",
-        "my": "ကုန်ခန်းကို အအေးပေး၍ သယ်ယူသောယာဉ်",
-        "th": "รถขนส่งห้องเย็น"
-      },
-      {
         "word": "集荷",
         "kana": "しゅうか",
         "romaji": "shūka",
@@ -575,16 +975,6 @@
         "ja": "注文された品物を届けること",
         "my": "မှာယူထားသော ပစ္စည်းကို ပေးပို့ခြင်း",
         "th": "การส่งมอบสินค้าที่สั่ง"
-      },
-      {
-        "word": "荷主",
-        "kana": "にぬし",
-        "romaji": "ninushi",
-        "id": "Pihak pemilik atau pengirim muatan",
-        "en": "Shipper or cargo owner",
-        "ja": "貨物の輸送を依頼する人や企業",
-        "my": "ကုန်ပစ္စည်း ပို့ဆောင်ရန် အပ်နှံသည့် လူ သို့မဟုတ် လုပ်ငန်း",
-        "th": "ผู้ว่าจ้างขนส่งสินค้าหรือเจ้าของสินค้า"
       },
       {
         "word": "荷待ち",
@@ -615,198 +1005,6 @@
         "ja": "貨物を入れる車両の区画",
         "my": "ကုန်ပစ္စည်း ထည့်ထားသော ယာဉ်၏အခန်း",
         "th": "ห้องเก็บสินค้าของรถ"
-      },
-      {
-        "word": "運転席",
-        "kana": "うんてんせき",
-        "romaji": "untenseki",
-        "id": "Tempat duduk pengemudi",
-        "en": "Driver’s seat",
-        "ja": "車両を運転する人の席",
-        "my": "ယာဉ်မောင်းသူ၏ ထိုင်ခုံ",
-        "th": "ที่นั่งคนขับ"
-      },
-      {
-        "word": "車高",
-        "kana": "しゃこう",
-        "romaji": "shakō",
-        "id": "Tinggi kendaraan",
-        "en": "Vehicle height",
-        "ja": "車両の地面から上端までの高さ",
-        "my": "မြေပြင်မှ ယာဉ်ထိပ်အထိ အမြင့်",
-        "th": "ความสูงรถ"
-      },
-      {
-        "word": "車幅",
-        "kana": "しゃはば",
-        "romaji": "shahaba",
-        "id": "Lebar kendaraan",
-        "en": "Vehicle width",
-        "ja": "車両の左右方向の幅",
-        "my": "ယာဉ်၏ ဘယ်ညာ အကျယ်",
-        "th": "ความกว้างรถ"
-      },
-      {
-        "word": "路肩",
-        "kana": "ろかた",
-        "romaji": "rokata",
-        "id": "Bahu jalan",
-        "en": "Road shoulder",
-        "ja": "車道の外側に設けられた部分",
-        "my": "ယာဉ်သွားလမ်း၏ ဘေးအပိုင်း",
-        "th": "ไหล่ทาง"
-      },
-      {
-        "word": "徐行",
-        "kana": "じょこう",
-        "romaji": "jokō",
-        "id": "Melaju sangat pelan agar dapat segera berhenti",
-        "en": "Driving at a speed permitting immediate stopping",
-        "ja": "すぐに停止できるような速度で進むこと",
-        "my": "ချက်ချင်းရပ်နိုင်သည့် နှုန်းဖြင့် ဖြည်းဖြည်းမောင်းခြင်း",
-        "th": "ขับช้าในความเร็วที่หยุดได้ทันที"
-      },
-      {
-        "word": "一時停止",
-        "kana": "いちじていし",
-        "romaji": "ichiji teishi",
-        "id": "Berhenti sepenuhnya sesaat",
-        "en": "Full temporary stop",
-        "ja": "車両を一時的に完全に止めること",
-        "my": "ယာဉ်ကို ခေတ္တအပြည့်အဝ ရပ်တန့်ခြင်း",
-        "th": "การหยุดรถให้สนิทชั่วคราว"
-      },
-      {
-        "word": "左折",
-        "kana": "させつ",
-        "romaji": "sasetsu",
-        "id": "Belok kiri",
-        "en": "Left turn",
-        "ja": "左の方向へ曲がること",
-        "my": "ဘယ်ဘက်သို့ ကွေ့ခြင်း",
-        "th": "การเลี้ยวซ้าย"
-      },
-      {
-        "word": "右折",
-        "kana": "うせつ",
-        "romaji": "usetsu",
-        "id": "Belok kanan",
-        "en": "Right turn",
-        "ja": "右の方向へ曲がること",
-        "my": "ညာဘက်သို့ ကွေ့ခြင်း",
-        "th": "การเลี้ยวขวา"
-      },
-      {
-        "word": "追越し",
-        "kana": "おいこし",
-        "romaji": "oikoshi",
-        "id": "Mendahului kendaraan dengan mengubah lintasan",
-        "en": "Overtaking",
-        "ja": "進路を変えて前の車の前方へ出ること",
-        "my": "ရှေ့ယာဉ်ကို လမ်းကြောင်းပြောင်း၍ ကျော်တက်ခြင်း",
-        "th": "การเปลี่ยนแนวทางเพื่อแซงรถคันหน้า"
-      },
-      {
-        "word": "横風",
-        "kana": "よこかぜ",
-        "romaji": "yokokaze",
-        "id": "Angin samping",
-        "en": "Crosswind",
-        "ja": "車の横方向から吹く風",
-        "my": "ယာဉ်ဘေးဘက်မှ တိုက်ခတ်သောလေ",
-        "th": "ลมด้านข้าง"
-      },
-      {
-        "word": "路面凍結",
-        "kana": "ろめんとうけつ",
-        "romaji": "romen tōketsu",
-        "id": "Pembekuan permukaan jalan",
-        "en": "Road surface icing",
-        "ja": "道路の表面に水分が凍りつくこと",
-        "my": "လမ်းမျက်နှာပြင်တွင် ရေခဲကပ်ခြင်း",
-        "th": "การเกิดน้ำแข็งบนผิวถนน"
-      },
-      {
-        "word": "駐車ブレーキ",
-        "kana": "ちゅうしゃブレーキ",
-        "romaji": "chūsha burēki",
-        "id": "Rem parkir",
-        "en": "Parking brake",
-        "ja": "停車した車両を動かないよう保つ装置",
-        "my": "ရပ်ထားသောယာဉ် မရွေ့စေရန် ထိန်းသည့်ဘရိတ်",
-        "th": "เบรกจอดรถ"
-      },
-      {
-        "word": "冷却水",
-        "kana": "れいきゃくすい",
-        "romaji": "reikyakusui",
-        "id": "Cairan pendingin mesin",
-        "en": "Engine coolant",
-        "ja": "エンジンの熱を逃がすための液体",
-        "my": "အင်ဂျင်အပူကို လျှော့ချရန် အသုံးပြုသော အရည်",
-        "th": "น้ำหล่อเย็นเครื่องยนต์"
-      },
-      {
-        "word": "警告灯",
-        "kana": "けいこくとう",
-        "romaji": "keikokutō",
-        "id": "Lampu peringatan kendaraan",
-        "en": "Vehicle warning light",
-        "ja": "異常などを運転者に知らせるランプ",
-        "my": "ယာဉ်မောင်းအား ပုံမမှန်မှု သတိပေးသောမီး",
-        "th": "ไฟเตือนความผิดปกติของรถ"
-      },
-      {
-        "word": "故障",
-        "kana": "こしょう",
-        "romaji": "koshō",
-        "id": "Kerusakan kendaraan",
-        "en": "Breakdown",
-        "ja": "車や機械が正常に働かなくなること",
-        "my": "ယာဉ် သို့မဟုတ် စက် ပုံမှန်မလုပ်ဆောင်နိုင်တော့ခြင်း",
-        "th": "การขัดข้องของรถหรือเครื่องจักร"
-      },
-      {
-        "word": "道路標識",
-        "kana": "どうろひょうしき",
-        "romaji": "dōro hyōshiki",
-        "id": "Rambu lalu lintas",
-        "en": "Road sign",
-        "ja": "交通の規制や案内などを示す標識",
-        "my": "ယာဉ်စည်းကမ်းနှင့် လမ်းညွှန်ချက်ကို ပြသသည့် ဆိုင်းဘုတ်",
-        "th": "ป้ายจราจร"
-      }
-    ],
-    "titles": {
-      "id": "Jenis kendaraan, pengiriman dan keselamatan berkendara",
-      "en": "Vehicle types, freight delivery and driving safety",
-      "ja": "車種・貨物輸送・運転安全",
-      "my": "ယာဉ်အမျိုးအစား၊ ကုန်စည်ပို့ဆောင်ရေးနှင့် မောင်းနှင်မှုဘေးကင်းရေး",
-      "th": "ประเภทรถ การส่งสินค้า และความปลอดภัยในการขับขี่"
-    }
-  },
-  {
-    "title": "Keselamatan berkendara dan pengelolaan muatan",
-    "cards": [
-      {
-        "word": "出庫",
-        "kana": "しゅっこ",
-        "romaji": "shukko",
-        "id": "Keluar dari garasi atau depot",
-        "en": "Departure from depot",
-        "ja": "車両が車庫から出ること",
-        "my": "ယာဉ်ဂိုဒေါင်မှ ထွက်ခွာခြင်း",
-        "th": "การนำรถออกจากอู่"
-      },
-      {
-        "word": "帰庫",
-        "kana": "きこ",
-        "romaji": "kiko",
-        "id": "Kembali ke garasi atau depot",
-        "en": "Return to depot",
-        "ja": "運行を終えて車庫に戻ること",
-        "my": "ယာဉ်ပြေးဆွဲပြီးနောက် ဂိုဒေါင်သို့ ပြန်လာခြင်း",
-        "th": "การนำรถกลับอู่"
       },
       {
         "word": "積載重量",
@@ -878,178 +1076,6 @@
         "my": "ပို့ဆောင်သော ကုန်ပစ္စည်းကို လက်ခံသူ သို့မဟုတ် ကုမ္ပဏီ",
         "th": "ผู้รับสินค้า"
       },
-      {
-        "word": "配車",
-        "kana": "はいしゃ",
-        "romaji": "haisha",
-        "id": "Penugasan kendaraan",
-        "en": "Vehicle dispatch",
-        "ja": "運送に必要な車両を割り当てること",
-        "my": "သယ်ယူပို့ဆောင်မှုအတွက် ယာဉ်ခွဲဝေသတ်မှတ်ခြင်း",
-        "th": "การจัดรถขนส่ง"
-      },
-      {
-        "word": "迂回路",
-        "kana": "うかいろ",
-        "romaji": "ukairo",
-        "id": "Jalur memutar",
-        "en": "Detour route",
-        "ja": "通行できない区間などを避けるための道",
-        "my": "ဖြတ်သန်းမရသော လမ်းပိုင်းကို ရှောင်ရန် အခြားလမ်းကြောင်း",
-        "th": "เส้นทางเลี่ยง"
-      },
-      {
-        "word": "通行止め",
-        "kana": "つうこうどめ",
-        "romaji": "tsūkōdome",
-        "id": "Penutupan jalan",
-        "en": "Road closure",
-        "ja": "一定の場所で車などの通行を止めること",
-        "my": "သတ်မှတ်နေရာတွင် ယာဉ်များ ဖြတ်သန်းခွင့်ပိတ်ခြင်း",
-        "th": "การปิดการจราจร"
-      },
-      {
-        "word": "踏切",
-        "kana": "ふみきり",
-        "romaji": "fumikiri",
-        "id": "Perlintasan kereta api",
-        "en": "Railway level crossing",
-        "ja": "道路と線路が平面で交わる場所",
-        "my": "လမ်းနှင့် ရထားလမ်း တစ်ပြင်တည်း ဖြတ်ဆုံရာနေရာ",
-        "th": "ทางข้ามทางรถไฟ"
-      },
-      {
-        "word": "横断歩道",
-        "kana": "おうだんほどう",
-        "romaji": "ōdan hodō",
-        "id": "Penyeberangan pejalan kaki",
-        "en": "Pedestrian crossing",
-        "ja": "歩行者が道路を横断するための場所",
-        "my": "လမ်းလျှောက်သူများ လမ်းဖြတ်ကူးရန် သတ်မှတ်နေရာ",
-        "th": "ทางม้าลาย"
-      },
-      {
-        "word": "優先道路",
-        "kana": "ゆうせんどうろ",
-        "romaji": "yūsen dōro",
-        "id": "Jalan yang mendapat prioritas",
-        "en": "Priority road",
-        "ja": "交差点などで通行が優先される道路",
-        "my": "လမ်းဆုံတွင် ယာဉ်သွားလာမှု ဦးစားပေးထားသောလမ်း",
-        "th": "ทางเอกที่มีสิทธิ์ผ่านก่อน"
-      },
-      {
-        "word": "合流",
-        "kana": "ごうりゅう",
-        "romaji": "gōryū",
-        "id": "Bergabung ke arus lalu lintas",
-        "en": "Merging",
-        "ja": "別の進路から交通の流れに入ること",
-        "my": "အခြားလမ်းကြောင်းမှ ယာဉ်စီးဆင်းမှုအတွင်း ဝင်ရောက်ခြင်း",
-        "th": "การรวมเข้าสู่กระแสจราจร"
-      },
-      {
-        "word": "車線変更",
-        "kana": "しゃせんへんこう",
-        "romaji": "shasen henkō",
-        "id": "Perpindahan lajur",
-        "en": "Lane change",
-        "ja": "走行する車線を変えること",
-        "my": "မောင်းနှင်နေသော ယာဉ်လမ်းကြောင်း ပြောင်းခြင်း",
-        "th": "การเปลี่ยนช่องจราจร"
-      },
-      {
-        "word": "安全確認",
-        "kana": "あんぜんかくにん",
-        "romaji": "anzen kakunin",
-        "id": "Konfirmasi keselamatan",
-        "en": "Safety check",
-        "ja": "周囲などを確認し安全か確かめること",
-        "my": "ပတ်ဝန်းကျင်ကို စစ်ဆေး၍ လုံခြုံမှု အတည်ပြုခြင်း",
-        "th": "การตรวจสอบความปลอดภัย"
-      },
-      {
-        "word": "速度超過",
-        "kana": "そくどちょうか",
-        "romaji": "sokudo chōka",
-        "id": "Melampaui batas kecepatan",
-        "en": "Speeding",
-        "ja": "定められた速度を超えて走ること",
-        "my": "သတ်မှတ်အမြန်နှုန်းထက် ကျော်လွန်၍ မောင်းနှင်ခြင်း",
-        "th": "การขับรถเร็วเกินกำหนด"
-      },
-      {
-        "word": "急ハンドル",
-        "kana": "きゅうはんどる",
-        "romaji": "kyū handoru",
-        "id": "Membelokkan setir secara mendadak",
-        "en": "Sudden steering",
-        "ja": "ハンドルを急に大きく操作すること",
-        "my": "စတီယာရင်ကို ရုတ်တရက် အများကြီးလှည့်ခြင်း",
-        "th": "การหักพวงมาลัยกะทันหัน"
-      },
-      {
-        "word": "居眠り運転",
-        "kana": "いねむりうんてん",
-        "romaji": "inemuri unten",
-        "id": "Mengemudi sambil mengantuk hingga tertidur",
-        "en": "Driving while dozing off",
-        "ja": "運転中に居眠りすること",
-        "my": "အိပ်ငိုက်၍ သတိလျော့နည်းနေစဉ် ယာဉ်မောင်းခြင်း",
-        "th": "การขับรถขณะง่วงจนเผลอหลับ"
-      },
-      {
-        "word": "飲酒運転",
-        "kana": "いんしゅうんてん",
-        "romaji": "inshu unten",
-        "id": "Mengemudi setelah minum alkohol",
-        "en": "Drunk driving",
-        "ja": "酒を飲んだ状態で車両を運転すること",
-        "my": "အရက်သောက်ထားစဉ် ယာဉ်မောင်းခြင်း",
-        "th": "การขับรถหลังดื่มแอลกอฮอล์"
-      },
-      {
-        "word": "タイヤチェーン",
-        "kana": "たいやちぇーん",
-        "romaji": "taiya chēn",
-        "id": "Rantai ban",
-        "en": "Tire chain",
-        "ja": "雪道などでタイヤの滑りを抑えるための鎖",
-        "my": "နှင်းဖုံးလမ်းတွင် တာယာချော်မှု လျော့စေရန် အသုံးပြုသည့် သံကြိုး",
-        "th": "โซ่พันยางสำหรับทางหิมะ"
-      },
-      {
-        "word": "排気ブレーキ",
-        "kana": "はいきぶれーき",
-        "romaji": "haiki burēki",
-        "id": "Rem gas buang",
-        "en": "Exhaust brake",
-        "ja": "排気の流れを制限してエンジンの抵抗を利用する補助ブレーキ",
-        "my": "အိတ်ဇောဓာတ်ငွေ့စီးဆင်းမှုကို ကန့်သတ်၍ အင်ဂျင်ခုခံအား အသုံးပြုသော အပိုဘရိတ်",
-        "th": "เบรกไอเสีย"
-      },
-      {
-        "word": "発炎筒",
-        "kana": "はつえんとう",
-        "romaji": "hatsu'entō",
-        "id": "Suar sinyal darurat",
-        "en": "Emergency signal flare",
-        "ja": "事故や故障などを周囲に知らせる発炎器具",
-        "my": "ယာဉ်တိုက်မှု သို့မဟုတ် ပျက်စီးမှုကို အနီးပတ်ဝန်းကျင်သို့ အသိပေးသော မီးအချက်ပြကိရိယာ",
-        "th": "อุปกรณ์จุดสัญญาณไฟฉุกเฉิน"
-      }
-    ],
-    "titles": {
-      "id": "Keselamatan berkendara dan pengelolaan muatan",
-      "en": "Driving safety and cargo management",
-      "ja": "安全運転と貨物管理",
-      "my": "ဘေးကင်းစွာ ယာဉ်မောင်းခြင်းနှင့် ကုန်စည်စီမံမှု",
-      "th": "ความปลอดภัยในการขับขี่และการจัดการสินค้า"
-    }
-  },
-  {
-    "title": "Pengiriman, pemeriksaan kendaraan dan keselamatan jalan",
-    "cards": [
       {
         "word": "受取拒否",
         "kana": "うけとりきょひ",
@@ -1149,86 +1175,98 @@
         "ja": "一つの車軸を通して路面にかかる荷重",
         "my": "ယာဉ်ဘီးဝင်ရိုးတစ်ခုအပေါ်သက်ရောက်သော ဝန်",
         "th": "น้ำหนักลงเพลา"
+      }
+    ],
+    "titles": {
+      "id": "Pemuatan dan penanganan barang",
+      "en": "Cargo handling",
+      "ja": "荷役業務",
+      "my": "ကုန်ပစ္စည်း တင်ချမှု",
+      "th": "การขนถ่ายสินค้า"
+    }
+  },
+  {
+    "title": "Antisipasi bahaya (KYT)",
+    "cards": [
+      {
+        "word": "荷崩れ",
+        "kana": "にくずれ",
+        "romaji": "nikuzure",
+        "id": "muatan bergeser atau runtuh",
+        "en": "cargo shifting or collapse",
+        "ja": "積んだ荷物の配置が崩れること",
+        "my": "စီတင်ထားသော ကုန်ပစ္စည်း ရွေ့လျားပြိုကျခြင်း",
+        "th": "สินค้าที่จัดวางเลื่อนหรือพังลงมา"
       },
       {
-        "word": "車検証",
-        "kana": "しゃけんしょう",
-        "romaji": "shakenshou",
-        "id": "Sertifikat pemeriksaan kendaraan",
-        "en": "Vehicle inspection certificate",
-        "ja": "自動車検査証の略称",
-        "my": "ယာဉ်စစ်ဆေးလက်မှတ်",
-        "th": "ใบรับรองการตรวจสภาพรถ"
+        "word": "死角",
+        "kana": "しかく",
+        "romaji": "shikaku",
+        "id": "titik buta pandangan",
+        "en": "blind spot",
+        "ja": "運転席から見えない範囲",
+        "my": "ယာဉ်မောင်းထိုင်ခုံမှ မမြင်ရသော နေရာ",
+        "th": "จุดบอดจากที่นั่งคนขับ"
       },
       {
-        "word": "ブレーキ液",
-        "kana": "ぶれーきえき",
-        "romaji": "bureeki eki",
-        "id": "Minyak rem",
-        "en": "Brake fluid",
-        "ja": "油圧式ブレーキの力を伝える液体",
-        "my": "ဘရိတ်ဆီ",
-        "th": "น้ำมันเบรก"
+        "word": "内輪差",
+        "kana": "ないりんさ",
+        "romaji": "nairinsa",
+        "id": "selisih lintasan roda depan dan belakang bagian dalam",
+        "en": "inner wheel track difference",
+        "ja": "曲がる際の内側の前輪と後輪の軌跡の差",
+        "my": "ကွေ့ရာတွင် အတွင်းဘက် ရှေ့ဘီးနှင့် နောက်ဘီး လမ်းကြောင်းကွာခြားမှု",
+        "th": "ความต่างของแนวล้อหน้ากับล้อหลังด้านในขณะเลี้ยว"
       },
       {
-        "word": "エンジンオイル",
-        "kana": "えんじんおいる",
-        "romaji": "enjin oiru",
-        "id": "Oli mesin",
-        "en": "Engine oil",
-        "ja": "エンジン内部を潤滑する油",
-        "my": "အင်ဂျင်ဝိုင်",
-        "th": "น้ำมันเครื่อง"
+        "word": "急制動",
+        "kana": "きゅうせいどう",
+        "romaji": "kyū seidō",
+        "id": "pengereman mendadak",
+        "en": "sudden braking",
+        "ja": "急に強くブレーキをかけること",
+        "my": "ရုတ်တရက် ပြင်းပြင်းဘရိတ်အုပ်ခြင်း",
+        "th": "การเบรกกะทันหัน"
       },
       {
-        "word": "ベルトの緩み",
-        "kana": "べるとのゆるみ",
-        "romaji": "beruto no yurumi",
-        "id": "Kekenduran sabuk mesin",
-        "en": "Drive belt looseness",
-        "ja": "駆動用ベルトの張りが不足している状態",
-        "my": "စက်မောင်းခါးပတ် လျော့ရဲခြင်း",
-        "th": "สายพานหย่อน"
+        "word": "誘導員",
+        "kana": "ゆうどういん",
+        "romaji": "yūdōin",
+        "id": "Petugas pemberi arahan",
+        "en": "Vehicle guide",
+        "ja": "車両の移動などを誘導する人",
+        "my": "ယာဉ်ရွှေ့လျားမှုကို လမ်းညွှန်ပေးသူ",
+        "th": "ผู้ให้สัญญาณนำทางรถ"
       },
       {
-        "word": "ホイールナット",
-        "kana": "ほいーるなっと",
-        "romaji": "hoiiru natto",
-        "id": "Mur roda",
-        "en": "Wheel nut",
-        "ja": "車輪を固定するナット",
-        "my": "ဘီးတပ်နတ်ခေါင်း",
-        "th": "น็อตล้อ"
+        "word": "横風",
+        "kana": "よこかぜ",
+        "romaji": "yokokaze",
+        "id": "Angin samping",
+        "en": "Crosswind",
+        "ja": "車の横方向から吹く風",
+        "my": "ယာဉ်ဘေးဘက်မှ တိုက်ခတ်သောလေ",
+        "th": "ลมด้านข้าง"
       },
       {
-        "word": "ワイパー",
-        "kana": "わいぱー",
-        "romaji": "waipaa",
-        "id": "Wiper kaca",
-        "en": "Windscreen wiper",
-        "ja": "窓ガラスの雨滴などを拭き取る装置",
-        "my": "ကားမှန်သုတ်တံ",
-        "th": "ที่ปัดน้ำฝน"
+        "word": "路面凍結",
+        "kana": "ろめんとうけつ",
+        "romaji": "romen tōketsu",
+        "id": "Pembekuan permukaan jalan",
+        "en": "Road surface icing",
+        "ja": "道路の表面に水分が凍りつくこと",
+        "my": "လမ်းမျက်နှာပြင်တွင် ရေခဲကပ်ခြင်း",
+        "th": "การเกิดน้ำแข็งบนผิวถนน"
       },
       {
-        "word": "前照灯",
-        "kana": "ぜんしょうとう",
-        "romaji": "zenshoutou",
-        "id": "Lampu depan",
-        "en": "Headlight",
-        "ja": "車両前方を照らす灯火",
-        "my": "ရှေ့မီးကြီး",
-        "th": "ไฟหน้า"
-      },
-      {
-        "word": "非常点滅表示灯",
-        "kana": "ひじょうてんめつひょうじとう",
-        "romaji": "hijou tenmetsu hyoujitou",
-        "id": "Lampu hazard",
-        "en": "Hazard warning lights",
-        "ja": "非常時などに左右の方向指示器を同時に点滅させる灯火",
-        "my": "အရေးပေါ်အချက်ပြ မီးမှိတ်များ",
-        "th": "ไฟฉุกเฉิน"
+        "word": "急ハンドル",
+        "kana": "きゅうはんどる",
+        "romaji": "kyū handoru",
+        "id": "Membelokkan setir secara mendadak",
+        "en": "Sudden steering",
+        "ja": "ハンドルを急に大きく操作すること",
+        "my": "စတီယာရင်ကို ရုတ်တရက် အများကြီးလှည့်ခြင်း",
+        "th": "การหักพวงมาลัยกะทันหัน"
       },
       {
         "word": "積雪",
@@ -1249,64 +1287,14 @@
         "ja": "周囲が見えにくい状態",
         "my": "မြင်ကွင်းမရှင်းလင်းမှု",
         "th": "ทัศนวิสัยไม่ดี"
-      },
-      {
-        "word": "路面標示",
-        "kana": "ろめんひょうじ",
-        "romaji": "romen hyouji",
-        "id": "Marka permukaan jalan",
-        "en": "Road marking",
-        "ja": "道路の表面に描かれた線や記号",
-        "my": "လမ်းမျက်နှာပြင် အမှတ်အသား",
-        "th": "เครื่องหมายบนผิวทาง"
-      },
-      {
-        "word": "中央分離帯",
-        "kana": "ちゅうおうぶんりたい",
-        "romaji": "chuuou bunritai",
-        "id": "Median pemisah jalan",
-        "en": "Central median",
-        "ja": "道路の対向する交通を分ける帯状部分",
-        "my": "လမ်းအလယ် ယာဉ်ကြောခွဲအပိုင်း",
-        "th": "เกาะกลางถนน"
-      },
-      {
-        "word": "緊急車両",
-        "kana": "きんきゅうしゃりょう",
-        "romaji": "kinkyuu sharyou",
-        "id": "Kendaraan darurat",
-        "en": "Emergency vehicle",
-        "ja": "救急車や消防車などの緊急走行を行う車両",
-        "my": "အရေးပေါ်ယာဉ်",
-        "th": "รถฉุกเฉิน"
-      },
-      {
-        "word": "交通事故",
-        "kana": "こうつうじこ",
-        "romaji": "koutsuu jiko",
-        "id": "Kecelakaan lalu lintas",
-        "en": "Traffic accident",
-        "ja": "道路交通で起こる事故",
-        "my": "ယာဉ်မတော်တဆမှု",
-        "th": "อุบัติเหตุจราจร"
-      },
-      {
-        "word": "停止表示器材",
-        "kana": "ていしひょうじきざい",
-        "romaji": "teishi hyouji kizai",
-        "id": "Alat tanda kendaraan berhenti",
-        "en": "Warning triangle or stopping indicator",
-        "ja": "故障などで停止したことを後続車に示す器材",
-        "my": "ရပ်ထားသောယာဉ်အတွက် သတိပေးကိရိယာ",
-        "th": "อุปกรณ์เตือนรถที่หยุดจอด"
       }
     ],
     "titles": {
-      "id": "Pengiriman, pemeriksaan kendaraan dan keselamatan jalan",
-      "en": "Delivery, vehicle checks and road safety",
-      "ja": "配送・車両点検・道路安全",
-      "my": "ကုန်ပို့ခြင်း၊ ယာဉ်စစ်ဆေးခြင်းနှင့် လမ်းအန္တရာယ်ကင်းရှင်းရေး",
-      "th": "การส่งสินค้า การตรวจรถ และความปลอดภัยทางถนน"
+      "id": "Antisipasi bahaya (KYT)",
+      "en": "Hazard prediction (KYT)",
+      "ja": "危険予知トレーニング",
+      "my": "အန္တရာယ် ကြိုတင်ခန့်မှန်းမှု",
+      "th": "การคาดการณ์อันตราย"
     }
   }
 ]

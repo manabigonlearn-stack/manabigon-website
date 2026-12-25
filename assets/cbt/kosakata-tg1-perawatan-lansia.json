@@ -1,6 +1,6 @@
 [
   {
-    "title": "Dasar perawatan dan aktivitas sehari-hari",
+    "title": "Bagian 1 · Bab 1: Martabat dan kemandirian",
     "cards": [
       {
         "word": "介護",
@@ -53,308 +53,6 @@
         "th": "ศักดิ์ศรีความเป็นมนุษย์"
       },
       {
-        "word": "声かけ",
-        "kana": "こえかけ",
-        "romaji": "koekake",
-        "id": "Menyapa atau memberi arahan verbal",
-        "en": "Verbal communication and prompting",
-        "ja": "声をかけて伝えること",
-        "my": "စကားပြော၍ အသိပေးကူညီခြင်း",
-        "th": "การพูดบอกหรือชวนให้ทำ"
-      },
-      {
-        "word": "見守り",
-        "kana": "みまもり",
-        "romaji": "mimamori",
-        "id": "Mengawasi untuk menjaga keselamatan",
-        "en": "Safety observation",
-        "ja": "安全を確認しながら見守ること",
-        "my": "ဘေးကင်းရေးအတွက် စောင့်ကြည့်ခြင်း",
-        "th": "การเฝ้าดูแลเพื่อความปลอดภัย"
-      },
-      {
-        "word": "移動",
-        "kana": "いどう",
-        "romaji": "idō",
-        "id": "Berpindah tempat",
-        "en": "Moving from place to place",
-        "ja": "場所を移ること",
-        "my": "တစ်နေရာမှ တစ်နေရာသို့ ရွှေ့ပြောင်းခြင်း",
-        "th": "การเคลื่อนที่"
-      },
-      {
-        "word": "移乗",
-        "kana": "いじょう",
-        "romaji": "ijō",
-        "id": "Berpindah dari tempat tidur ke kursi roda atau sebaliknya",
-        "en": "Transfer between surfaces",
-        "ja": "ベッドなどから別の場所へ乗り移ること",
-        "my": "ကုတင်နှင့် ဘီးတပ်ကုလားထိုင် စသည့် နေရာများအကြား ပြောင်းရွှေ့ခြင်း",
-        "th": "การย้ายตัวระหว่างเตียงกับรถเข็นหรือพื้นผิวอื่น"
-      },
-      {
-        "word": "車いす",
-        "kana": "くるまいす",
-        "romaji": "kurumaisu",
-        "id": "Kursi roda",
-        "en": "Wheelchair",
-        "ja": "移動を助ける車輪付きのいす",
-        "my": "ဘီးတပ်ကုလားထိုင်",
-        "th": "รถเข็นผู้ป่วย"
-      },
-      {
-        "word": "歩行",
-        "kana": "ほこう",
-        "romaji": "hokō",
-        "id": "Berjalan kaki",
-        "en": "Walking",
-        "ja": "足で歩くこと",
-        "my": "လမ်းလျှောက်ခြင်း",
-        "th": "การเดิน"
-      },
-      {
-        "word": "体位変換",
-        "kana": "たいいへんかん",
-        "romaji": "taii henkan",
-        "id": "Mengubah posisi tubuh",
-        "en": "Repositioning the body",
-        "ja": "からだの姿勢を変えること",
-        "my": "ခန္ဓာကိုယ်အနေအထား ပြောင်းပေးခြင်း",
-        "th": "การเปลี่ยนท่าทางของร่างกาย"
-      },
-      {
-        "word": "仰臥位",
-        "kana": "ぎょうがい",
-        "romaji": "gyōgai",
-        "id": "Posisi telentang",
-        "en": "Supine position",
-        "ja": "あおむけの姿勢",
-        "my": "ပက်လက်အနေအထား",
-        "th": "ท่านอนหงาย"
-      },
-      {
-        "word": "側臥位",
-        "kana": "そくがい",
-        "romaji": "sokugai",
-        "id": "Posisi berbaring miring",
-        "en": "Side-lying position",
-        "ja": "横向きに寝た姿勢",
-        "my": "ဘေးစောင်းလဲလျောင်းသည့်အနေအထား",
-        "th": "ท่านอนตะแคง"
-      },
-      {
-        "word": "座位",
-        "kana": "ざい",
-        "romaji": "zai",
-        "id": "Posisi duduk",
-        "en": "Sitting position",
-        "ja": "座っている姿勢",
-        "my": "ထိုင်နေသည့်အနေအထား",
-        "th": "ท่านั่ง"
-      },
-      {
-        "word": "食事介助",
-        "kana": "しょくじかいじょ",
-        "romaji": "shokuji kaijo",
-        "id": "Bantuan saat makan",
-        "en": "Eating assistance",
-        "ja": "食事を手助けすること",
-        "my": "အစာစားရာတွင် ကူညီပေးခြင်း",
-        "th": "การช่วยเหลือขณะรับประทานอาหาร"
-      },
-      {
-        "word": "嚥下",
-        "kana": "えんげ",
-        "romaji": "enge",
-        "id": "Menelan",
-        "en": "Swallowing",
-        "ja": "食べ物や飲み物を飲み込むこと",
-        "my": "အစာနှင့် အရည်ကို မျိုချခြင်း",
-        "th": "การกลืน"
-      },
-      {
-        "word": "むせ",
-        "kana": "むせ",
-        "romaji": "muse",
-        "id": "Tersedak disertai batuk",
-        "en": "Coughing or choking during swallowing",
-        "ja": "飲食時などにせき込むこと",
-        "my": "မျိုချစဉ် အစာရေ ဝင်၍ ချောင်းဆိုးခြင်း",
-        "th": "อาการสำลักและไอ"
-      },
-      {
-        "word": "口腔ケア",
-        "kana": "こうくうけあ",
-        "romaji": "kōkū kea",
-        "id": "Perawatan kebersihan mulut",
-        "en": "Oral care",
-        "ja": "口の中を清潔に保つケア",
-        "my": "ခံတွင်းသန့်ရှင်းရေး စောင့်ရှောက်မှု",
-        "th": "การดูแลสุขอนามัยช่องปาก"
-      },
-      {
-        "word": "排泄",
-        "kana": "はいせつ",
-        "romaji": "haisetsu",
-        "id": "Buang air kecil atau besar",
-        "en": "Elimination of urine or stool",
-        "ja": "尿や便を体外に出すこと",
-        "my": "ဆီးနှင့် ဝမ်း စွန့်ထုတ်ခြင်း",
-        "th": "การขับถ่ายปัสสาวะและอุจจาระ"
-      },
-      {
-        "word": "おむつ",
-        "kana": "おむつ",
-        "romaji": "omutsu",
-        "id": "Popok",
-        "en": "Diaper",
-        "ja": "尿や便を受け止める用品",
-        "my": "အနှီး",
-        "th": "ผ้าอ้อม"
-      },
-      {
-        "word": "入浴",
-        "kana": "にゅうよく",
-        "romaji": "nyūyoku",
-        "id": "Mandi",
-        "en": "Bathing",
-        "ja": "風呂に入ること",
-        "my": "ရေချိုးခြင်း",
-        "th": "การอาบน้ำ"
-      },
-      {
-        "word": "清拭",
-        "kana": "せいしき",
-        "romaji": "seishiki",
-        "id": "Membersihkan tubuh dengan lap basah",
-        "en": "Wiping the body clean",
-        "ja": "ぬらした布などで体を拭くこと",
-        "my": "စိုစွတ်သောအဝတ်ဖြင့် ခန္ဓာကိုယ်ကို သုတ်၍ သန့်ရှင်းပေးခြင်း",
-        "th": "การเช็ดทำความสะอาดร่างกาย"
-      },
-      {
-        "word": "着脱",
-        "kana": "ちゃくだつ",
-        "romaji": "chakudatsu",
-        "id": "Mengenakan dan melepas pakaian",
-        "en": "Dressing and undressing",
-        "ja": "衣服を着たり脱いだりすること",
-        "my": "အဝတ်အစား ဝတ်ခြင်းနှင့် ချွတ်ခြင်း",
-        "th": "การสวมและถอดเสื้อผ้า"
-      },
-      {
-        "word": "感染予防",
-        "kana": "かんせんよぼう",
-        "romaji": "kansen yobō",
-        "id": "Pencegahan penularan infeksi",
-        "en": "Infection prevention",
-        "ja": "感染を防ぐこと",
-        "my": "ရောဂါကူးစက်မှု ကာကွယ်ခြင်း",
-        "th": "การป้องกันการติดเชื้อ"
-      }
-    ],
-    "titles": {
-      "id": "Dasar perawatan dan aktivitas sehari-hari",
-      "en": "Care basics and daily activities",
-      "ja": "介護の基本と日常生活",
-      "my": "အခြေခံပြုစုစောင့်ရှောက်မှုနှင့် နေ့စဉ်လုပ်ငန်းများ",
-      "th": "พื้นฐานการดูแลและกิจกรรมประจำวัน"
-    }
-  },
-  {
-    "title": "Komunikasi, kondisi kesehatan dan pencatatan perawatan",
-    "cards": [
-      {
-        "word": "認知症",
-        "kana": "にんちしょう",
-        "romaji": "ninchishō",
-        "id": "Demensia",
-        "en": "Dementia",
-        "ja": "認知機能が低下し生活に支障が出る状態",
-        "my": "မှတ်ဉာဏ်နှင့် သိမြင်နိုင်စွမ်း ကျဆင်း၍ နေ့စဉ်ဘဝကို ထိခိုက်သောအခြေအနေ",
-        "th": "ภาวะสมองเสื่อม"
-      },
-      {
-        "word": "記憶",
-        "kana": "きおく",
-        "romaji": "kioku",
-        "id": "Ingatan",
-        "en": "Memory",
-        "ja": "経験や情報を覚えておく働き",
-        "my": "အတွေ့အကြုံနှင့် အချက်အလက်ကို မှတ်မိထားနိုင်စွမ်း",
-        "th": "ความจำ"
-      },
-      {
-        "word": "見当識",
-        "kana": "けんとうしき",
-        "romaji": "kentōshiki",
-        "id": "Orientasi waktu, tempat dan orang",
-        "en": "Orientation to time, place and person",
-        "ja": "時間や場所、人などを正しく認識する働き",
-        "my": "အချိန်၊ နေရာနှင့် လူကို မှန်ကန်စွာ သိမြင်နိုင်စွမ်း",
-        "th": "การรับรู้เวลา สถานที่ และบุคคล"
-      },
-      {
-        "word": "意思表示",
-        "kana": "いしひょうじ",
-        "romaji": "ishi hyōji",
-        "id": "Menyatakan kehendak",
-        "en": "Expressing one's wishes",
-        "ja": "自分の考えや希望を伝えること",
-        "my": "မိမိ၏ဆန္ဒနှင့် အတွေးကို ဖော်ပြခြင်း",
-        "th": "การแสดงเจตนา"
-      },
-      {
-        "word": "傾聴",
-        "kana": "けいちょう",
-        "romaji": "keichō",
-        "id": "Mendengarkan secara saksama",
-        "en": "Attentive listening",
-        "ja": "相手の話を丁寧に聴くこと",
-        "my": "တစ်ဖက်လူ ပြောသမျှကို ဂရုတစိုက် နားထောင်ခြင်း",
-        "th": "การตั้งใจรับฟัง"
-      },
-      {
-        "word": "表情",
-        "kana": "ひょうじょう",
-        "romaji": "hyōjō",
-        "id": "Ekspresi wajah",
-        "en": "Facial expression",
-        "ja": "顔に表れる気持ちなどの様子",
-        "my": "မျက်နှာပေါ်တွင် ပေါ်လွင်သော ခံစားချက်",
-        "th": "สีหน้า"
-      },
-      {
-        "word": "安心",
-        "kana": "あんしん",
-        "romaji": "anshin",
-        "id": "Rasa tenang dan aman",
-        "en": "Peace of mind",
-        "ja": "心配がなく落ち着いた気持ち",
-        "my": "စိတ်ပူပန်မှုမရှိဘဲ စိတ်အေးချမ်းခြင်း",
-        "th": "ความรู้สึกสบายใจและปลอดภัย"
-      },
-      {
-        "word": "不安",
-        "kana": "ふあん",
-        "romaji": "fuan",
-        "id": "Kecemasan",
-        "en": "Anxiety",
-        "ja": "心配で落ち着かない気持ち",
-        "my": "စိုးရိမ်ပူပန်၍ စိတ်မအေးနိုင်ခြင်း",
-        "th": "ความวิตกกังวล"
-      },
-      {
-        "word": "拒否",
-        "kana": "きょひ",
-        "romaji": "kyohi",
-        "id": "Penolakan",
-        "en": "Refusal",
-        "ja": "受け入れない意思を示すこと",
-        "my": "လက်မခံလိုကြောင်း ဖော်ပြခြင်း",
-        "th": "การปฏิเสธ"
-      },
-      {
         "word": "個別ケア",
         "kana": "こべつけあ",
         "romaji": "kobetsu kea",
@@ -385,64 +83,120 @@
         "th": "พฤติกรรมการใช้ชีวิตประจำวัน"
       },
       {
-        "word": "水分補給",
-        "kana": "すいぶんほきゅう",
-        "romaji": "suibun hokyū",
-        "id": "Pemenuhan cairan tubuh",
-        "en": "Hydration",
-        "ja": "体に必要な水分を補うこと",
-        "my": "ခန္ဓာကိုယ်လိုအပ်သော ရေဓာတ်ကို ဖြည့်တင်းခြင်း",
-        "th": "การเติมน้ำให้ร่างกาย"
+        "word": "自己決定",
+        "kana": "じこけってい",
+        "romaji": "jiko kettei",
+        "id": "pengambilan keputusan sendiri",
+        "en": "self-determination",
+        "ja": "本人が自分の意思で選び決めること",
+        "my": "ကိုယ်တိုင် မိမိဆန္ဒဖြင့် ရွေးချယ် ဆုံးဖြတ်ခြင်း",
+        "th": "การตัดสินใจด้วยตนเอง"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 1 · Bab 1: Martabat dan kemandirian",
+      "en": "Part 1 · Ch. 1: Dignity and independence",
+      "ja": "PART 1 第1章 尊厳と自立",
+      "my": "အပိုင်း ၁ · အခန်း ၁: ဂုဏ်သိက္ခာနှင့် ကိုယ်တိုင်ရပ်တည်နိုင်မှု",
+      "th": "ส่วน 1 · บท 1: ศักดิ์ศรีและการพึ่งพาตนเอง"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 1 · Bab 2: Peran dan etika profesi",
+    "cards": [
+      {
+        "word": "身体介護",
+        "kana": "しんたいかいご",
+        "romaji": "shintai kaigo",
+        "id": "perawatan fisik langsung",
+        "en": "personal care",
+        "ja": "食事や排泄など身体に直接関わる介護",
+        "my": "စားသောက်မှုနှင့် စွန့်ထုတ်မှု စသည့် ကိုယ်ခန္ဓာကို တိုက်ရိုက်စောင့်ရှောက်မှု",
+        "th": "การดูแลร่างกายโดยตรง"
       },
       {
-        "word": "脱水",
-        "kana": "だっすい",
-        "romaji": "dassui",
-        "id": "Dehidrasi",
-        "en": "Dehydration",
-        "ja": "体内の水分が不足した状態",
-        "my": "ခန္ဓာကိုယ်တွင် ရေဓာတ်မလုံလောက်သော အခြေအနေ",
-        "th": "ภาวะขาดน้ำ"
+        "word": "生活支援",
+        "kana": "せいかつしえん",
+        "romaji": "seikatsu shien",
+        "id": "dukungan kehidupan sehari-hari",
+        "en": "daily living support",
+        "ja": "日常生活を営むために必要な援助",
+        "my": "နေ့စဉ်ဘဝ နေထိုင်ရန် လိုအပ်သော အကူအညီ",
+        "th": "การสนับสนุนการดำเนินชีวิตประจำวัน"
       },
       {
-        "word": "食欲",
-        "kana": "しょくよく",
-        "romaji": "shokuyoku",
-        "id": "Nafsu makan",
-        "en": "Appetite",
-        "ja": "食べたいという欲求",
-        "my": "အစာစားလိုစိတ်",
-        "th": "ความอยากอาหาร"
+        "word": "羞恥心",
+        "kana": "しゅうちしん",
+        "romaji": "shūchishin",
+        "id": "rasa malu terkait privasi",
+        "en": "sense of embarrassment",
+        "ja": "恥ずかしいと感じる気持ち",
+        "my": "ရှက်ရွံ့သည်ဟု ခံစားရသော စိတ်",
+        "th": "ความรู้สึกอับอายหรือเขินอาย"
       },
       {
-        "word": "便秘",
-        "kana": "べんぴ",
-        "romaji": "benpi",
-        "id": "Sembelit",
-        "en": "Constipation",
-        "ja": "便が出にくい状態",
-        "my": "ဝမ်းသွားရန် ခက်ခဲခြင်း",
-        "th": "อาการท้องผูก"
+        "word": "同意",
+        "kana": "どうい",
+        "romaji": "dōi",
+        "id": "Persetujuan",
+        "en": "Consent",
+        "ja": "内容を理解し承諾すること",
+        "my": "သဘောတူညီခြင်း",
+        "th": "ความยินยอม"
       },
       {
-        "word": "尿意",
-        "kana": "にょうい",
-        "romaji": "nyōi",
-        "id": "Keinginan buang air kecil",
-        "en": "Urge to urinate",
-        "ja": "尿を出したい感覚",
-        "my": "ဆီးသွားလိုသော ခံစားချက်",
-        "th": "ความรู้สึกอยากปัสสาวะ"
+        "word": "プライバシー",
+        "kana": "ぷらいばしー",
+        "romaji": "puraibashī",
+        "id": "Privasi",
+        "en": "Privacy",
+        "ja": "個人の生活や情報を守ることに関わる権利",
+        "my": "ကိုယ်ရေးကိုယ်တာ လုံခြုံခွင့်",
+        "th": "สิทธิความเป็นส่วนตัว"
       },
       {
-        "word": "便意",
-        "kana": "べんい",
-        "romaji": "ben'i",
-        "id": "Keinginan buang air besar",
-        "en": "Urge to defecate",
-        "ja": "便を出したい感覚",
-        "my": "ဝမ်းသွားလိုသော ခံစားချက်",
-        "th": "ความรู้สึกอยากถ่ายอุจจาระ"
+        "word": "守秘義務",
+        "kana": "しゅひぎむ",
+        "romaji": "shuhi gimu",
+        "id": "Kewajiban menjaga kerahasiaan",
+        "en": "Duty of confidentiality",
+        "ja": "業務で知った秘密を守る義務",
+        "my": "လုပ်ငန်းမှ သိရှိသော လျှို့ဝှက်ချက်ကို ထိန်းသိမ်းရန် တာဝန်",
+        "th": "หน้าที่รักษาความลับ"
+      },
+      {
+        "word": "職業倫理",
+        "kana": "しょくぎょうりんり",
+        "romaji": "shokugyou rinri",
+        "id": "Etika profesi",
+        "en": "Professional ethics",
+        "ja": "職業上守るべき倫理",
+        "my": "လုပ်ငန်းဆိုင်ရာ ကျင့်ဝတ်",
+        "th": "จริยธรรมวิชาชีพ"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 1 · Bab 2: Peran dan etika profesi",
+      "en": "Part 1 · Ch. 2: Professional roles and ethics",
+      "ja": "PART 1 第2章 介護職の役割・職業倫理",
+      "my": "အပိုင်း ၁ · အခန်း ၂: ပြုစုစောင့်ရှောက်ရေးဝန်ထမ်း၏ တာဝန်နှင့် ကျင့်ဝတ်",
+      "th": "ส่วน 1 · บท 2: บทบาทและจริยธรรมของผู้ดูแล"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 1 · Bab 3: Keselamatan dan manajemen risiko",
+    "cards": [
+      {
+        "word": "感染予防",
+        "kana": "かんせんよぼう",
+        "romaji": "kansen yobō",
+        "id": "Pencegahan penularan infeksi",
+        "en": "Infection prevention",
+        "ja": "感染を防ぐこと",
+        "my": "ရောဂါကူးစက်မှု ကာကွယ်ခြင်း",
+        "th": "การป้องกันการติดเชื้อ"
       },
       {
         "word": "転倒",
@@ -475,6 +229,49 @@
         "th": "แผลกดทับ"
       },
       {
+        "word": "皮膚観察",
+        "kana": "ひふかんさつ",
+        "romaji": "hifu kansatsu",
+        "id": "pengamatan kondisi kulit",
+        "en": "skin observation",
+        "ja": "皮膚の色や変化などを確認すること",
+        "my": "အရေပြား အရောင်နှင့် ပြောင်းလဲမှုများ စောင့်ကြည့်ခြင်း",
+        "th": "การสังเกตสภาพผิวหนัง"
+      },
+      {
+        "word": "緊急連絡先",
+        "kana": "きんきゅうれんらくさき",
+        "romaji": "kinkyuu renrakusaki",
+        "id": "kontak darurat",
+        "en": "emergency contact",
+        "ja": "緊急時に連絡する相手や番号",
+        "my": "အရေးပေါ် ဆက်သွယ်ရန်လူ သို့မဟုတ် နံပါတ်",
+        "th": "ผู้ติดต่อหรือหมายเลขฉุกเฉิน"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 1 · Bab 3: Keselamatan dan manajemen risiko",
+      "en": "Part 1 · Ch. 3: Safety and risk management",
+      "ja": "PART 1 第3章 安全確保とリスク管理",
+      "my": "အပိုင်း ၁ · အခန်း ၃: ဘေးကင်းရေးနှင့် အန္တရာယ်စီမံခန့်ခွဲမှု",
+      "th": "ส่วน 1 · บท 3: ความปลอดภัยและการจัดการความเสี่ยง"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 2 · Bab 1: Mekanisme mental dan tubuh",
+    "cards": [
+      {
+        "word": "脱水",
+        "kana": "だっすい",
+        "romaji": "dassui",
+        "id": "Dehidrasi",
+        "en": "Dehydration",
+        "ja": "体内の水分が不足した状態",
+        "my": "ခန္ဓာကိုယ်တွင် ရေဓာတ်မလုံလောက်သော အခြေအနေ",
+        "th": "ภาวะขาดน้ำ"
+      },
+      {
         "word": "拘縮",
         "kana": "こうしゅく",
         "romaji": "kōshuku",
@@ -495,138 +292,6 @@
         "th": "อุณหภูมิร่างกาย"
       },
       {
-        "word": "報告",
-        "kana": "ほうこく",
-        "romaji": "hōkoku",
-        "id": "Pelaporan",
-        "en": "Reporting",
-        "ja": "観察したことや結果を関係者に伝えること",
-        "my": "တွေ့ရှိချက်နှင့် ရလဒ်ကို သက်ဆိုင်သူထံ တင်ပြခြင်း",
-        "th": "การรายงานสิ่งที่สังเกตหรือผล"
-      },
-      {
-        "word": "申し送り",
-        "kana": "もうしおくり",
-        "romaji": "mōshiokuri",
-        "id": "Serah terima informasi antarpetugas",
-        "en": "Shift handover",
-        "ja": "交代する職員に必要な情報を伝えること",
-        "my": "တာဝန်လွှဲပြောင်းစဉ် လိုအပ်သောအချက်အလက်ကို ပေးပို့ခြင်း",
-        "th": "การส่งมอบข้อมูลระหว่างกะ"
-      }
-    ],
-    "titles": {
-      "id": "Komunikasi, kondisi kesehatan dan pencatatan perawatan",
-      "en": "Communication, health observation and care reporting",
-      "ja": "コミュニケーション・健康観察・介護記録",
-      "my": "ဆက်သွယ်ပြောဆိုမှု၊ ကျန်းမာရေး စောင့်ကြည့်မှုနှင့် ပြုစုမှု မှတ်တမ်း",
-      "th": "การสื่อสาร การสังเกตสุขภาพ และบันทึกการดูแล"
-    }
-  },
-  {
-    "title": "Alat bantu, postur, makan dan kebutuhan pribadi",
-    "cards": [
-      {
-        "word": "身体介護",
-        "kana": "しんたいかいご",
-        "romaji": "shintai kaigo",
-        "id": "perawatan fisik langsung",
-        "en": "personal care",
-        "ja": "食事や排泄など身体に直接関わる介護",
-        "my": "စားသောက်မှုနှင့် စွန့်ထုတ်မှု စသည့် ကိုယ်ခန္ဓာကို တိုက်ရိုက်စောင့်ရှောက်မှု",
-        "th": "การดูแลร่างกายโดยตรง"
-      },
-      {
-        "word": "生活支援",
-        "kana": "せいかつしえん",
-        "romaji": "seikatsu shien",
-        "id": "dukungan kehidupan sehari-hari",
-        "en": "daily living support",
-        "ja": "日常生活を営むために必要な援助",
-        "my": "နေ့စဉ်ဘဝ နေထိုင်ရန် လိုအပ်သော အကူအညီ",
-        "th": "การสนับสนุนการดำเนินชีวิตประจำวัน"
-      },
-      {
-        "word": "福祉用具",
-        "kana": "ふくしようぐ",
-        "romaji": "fukushi yōgu",
-        "id": "alat bantu kesejahteraan atau disabilitas",
-        "en": "assistive care equipment",
-        "ja": "生活や介護を助けるための用具",
-        "my": "နေထိုင်မှုနှင့် စောင့်ရှောက်မှုအတွက် အထောက်အကူပြုကိရိယာ",
-        "th": "อุปกรณ์ช่วยเหลือในการดำเนินชีวิตและการดูแล"
-      },
-      {
-        "word": "歩行器",
-        "kana": "ほこうき",
-        "romaji": "hokōki",
-        "id": "alat bantu jalan",
-        "en": "walking frame",
-        "ja": "歩行を支えるための器具",
-        "my": "လမ်းလျှောက်ရာတွင် ထောက်ကူပေးသော ကိရိယာ",
-        "th": "อุปกรณ์ช่วยเดิน"
-      },
-      {
-        "word": "杖",
-        "kana": "つえ",
-        "romaji": "tsue",
-        "id": "tongkat bantu jalan",
-        "en": "walking cane",
-        "ja": "歩行時などに体を支える棒",
-        "my": "လမ်းလျှောက်စဉ် ခန္ဓာကိုယ် ထောက်ပံ့ရန် တုတ်",
-        "th": "ไม้เท้าช่วยเดิน"
-      },
-      {
-        "word": "手すり",
-        "kana": "てすり",
-        "romaji": "tesuri",
-        "id": "pegangan tangan",
-        "en": "handrail",
-        "ja": "移動や立ち上がりなどを支えるために握る設備",
-        "my": "ရွေ့လျားမှုနှင့် ထရာတွင် ကိုင်၍ ထောက်ကူသော လက်ရန်း",
-        "th": "ราวจับเพื่อพยุงตัว"
-      },
-      {
-        "word": "段差",
-        "kana": "だんさ",
-        "romaji": "dansa",
-        "id": "perbedaan ketinggian lantai",
-        "en": "difference in floor level",
-        "ja": "床や地面などの高さの違い",
-        "my": "ကြမ်းပြင် သို့မဟုတ် မြေပြင် အမြင့်ကွာခြားမှု",
-        "th": "ความต่างระดับของพื้น"
-      },
-      {
-        "word": "立ち上がり",
-        "kana": "たちあがり",
-        "romaji": "tachiagari",
-        "id": "gerakan berdiri",
-        "en": "standing up",
-        "ja": "座った状態などから立つ動作",
-        "my": "ထိုင်နေရာမှ မတ်တပ်ရပ်သည့် လှုပ်ရှားမှု",
-        "th": "การลุกขึ้นยืน"
-      },
-      {
-        "word": "端座位",
-        "kana": "たんざい",
-        "romaji": "tanzai",
-        "id": "posisi duduk di tepi tempat tidur",
-        "en": "edge-of-bed sitting",
-        "ja": "ベッドなどの端に腰掛けた姿勢",
-        "my": "အိပ်ရာအစွန်းတွင် ထိုင်ထားသော ကိုယ်ဟန်အနေအထား",
-        "th": "ท่านั่งห้อยขาที่ขอบเตียง"
-      },
-      {
-        "word": "姿勢",
-        "kana": "しせい",
-        "romaji": "shisei",
-        "id": "postur tubuh",
-        "en": "body posture",
-        "ja": "身体の位置や構え",
-        "my": "ခန္ဓာကိုယ် အနေအထား",
-        "th": "ท่าทางของร่างกาย"
-      },
-      {
         "word": "可動域",
         "kana": "かどういき",
         "romaji": "kadōiki",
@@ -635,26 +300,6 @@
         "ja": "関節などを動かせる範囲",
         "my": "အဆစ် စသည်ဖြင့် လှုပ်ရှားနိုင်သော အတိုင်းအတာ",
         "th": "ช่วงการเคลื่อนไหวของข้อต่อ"
-      },
-      {
-        "word": "麻痺",
-        "kana": "まひ",
-        "romaji": "mahi",
-        "id": "kelumpuhan",
-        "en": "paralysis",
-        "ja": "神経などの障害で運動や感覚の機能が失われたり弱まったりする状態",
-        "my": "အာရုံကြောချို့ယွင်းမှုကြောင့် လှုပ်ရှားမှု သို့မဟုတ် အာရုံခံမှု အားနည်းဆုံးရှုံးခြင်း",
-        "th": "ภาวะสูญเสียหรือบกพร่องด้านการเคลื่อนไหวหรือความรู้สึก"
-      },
-      {
-        "word": "片麻痺",
-        "kana": "かたまひ",
-        "romaji": "katamahi",
-        "id": "kelumpuhan satu sisi tubuh",
-        "en": "hemiplegia",
-        "ja": "身体の片側に麻痺がある状態",
-        "my": "ကိုယ်ခန္ဓာ တစ်ဖက်ခြမ်းတွင် လှုပ်ရှားမှု သို့မဟုတ် အာရုံခံမှု ချို့ယွင်းခြင်း",
-        "th": "ภาวะอัมพาตครึ่งซีก"
       },
       {
         "word": "利き手",
@@ -666,128 +311,6 @@
         "my": "ပုံမှန် အလွယ်တကူ အများဆုံးသုံးသည့် လက်",
         "th": "มือข้างถนัด"
       },
-      {
-        "word": "食形態",
-        "kana": "しょくけいたい",
-        "romaji": "shoku keitai",
-        "id": "bentuk atau tekstur makanan",
-        "en": "food texture and form",
-        "ja": "食べる人の状態に応じた食事の形や硬さなど",
-        "my": "စားသုံးသူ အခြေအနေအလိုက် အစားအစာ ပုံစံနှင့် အမာအပျော့",
-        "th": "รูปแบบและเนื้อสัมผัสอาหารตามสภาพผู้รับประทาน"
-      },
-      {
-        "word": "刻み食",
-        "kana": "きざみしょく",
-        "romaji": "kizamishoku",
-        "id": "makanan yang dicincang",
-        "en": "chopped food",
-        "ja": "小さく刻んだ食事",
-        "my": "သေးသေးလှီးဖြတ်ထားသော အစားအစာ",
-        "th": "อาหารสับเป็นชิ้นเล็ก"
-      },
-      {
-        "word": "とろみ",
-        "kana": "とろみ",
-        "romaji": "toromi",
-        "id": "kekentalan cairan atau makanan",
-        "en": "thickened consistency",
-        "ja": "液体などに粘りがあり流れにくい状態",
-        "my": "အရည် စသည်ဖြင့် ပျစ်၍ စီးဆင်းရခက်သော အခြေအနေ",
-        "th": "ความข้นหนืดของของเหลวหรืออาหาร"
-      },
-      {
-        "word": "誤嚥",
-        "kana": "ごえん",
-        "romaji": "goen",
-        "id": "aspirasi, masuknya zat ke saluran napas",
-        "en": "aspiration",
-        "ja": "飲食物や唾液などが気道に入ること",
-        "my": "အစားအစာ အရည် သို့မဟုတ် တံတွေး အသက်ရှူလမ်းကြောင်းထဲ ဝင်ခြင်း",
-        "th": "ภาวะสำลักที่สิ่งต่าง ๆ เข้าสู่ทางเดินหายใจ"
-      },
-      {
-        "word": "義歯",
-        "kana": "ぎし",
-        "romaji": "gishi",
-        "id": "gigi palsu",
-        "en": "denture",
-        "ja": "失った歯を補う人工の歯",
-        "my": "ဆုံးရှုံးသွားသော သွားကို အစားထိုးသည့် သွားတု",
-        "th": "ฟันเทียม"
-      },
-      {
-        "word": "排便",
-        "kana": "はいべん",
-        "romaji": "haiben",
-        "id": "buang air besar",
-        "en": "bowel movement",
-        "ja": "便を体外へ出すこと",
-        "my": "မစင်ကို ခန္ဓာကိုယ်အပြင်သို့ ထုတ်ခြင်း",
-        "th": "การถ่ายอุจจาระ"
-      },
-      {
-        "word": "排尿",
-        "kana": "はいにょう",
-        "romaji": "hainyō",
-        "id": "buang air kecil",
-        "en": "urination",
-        "ja": "尿を体外へ出すこと",
-        "my": "ဆီးကို ခန္ဓာကိုယ်အပြင်သို့ ထုတ်ခြင်း",
-        "th": "การปัสสาวะ"
-      },
-      {
-        "word": "更衣",
-        "kana": "こうい",
-        "romaji": "kōi",
-        "id": "mengganti pakaian",
-        "en": "changing clothes",
-        "ja": "衣服を着替えること",
-        "my": "အဝတ်အစား လဲလှယ်ခြင်း",
-        "th": "การเปลี่ยนเสื้อผ้า"
-      },
-      {
-        "word": "皮膚観察",
-        "kana": "ひふかんさつ",
-        "romaji": "hifu kansatsu",
-        "id": "pengamatan kondisi kulit",
-        "en": "skin observation",
-        "ja": "皮膚の色や変化などを確認すること",
-        "my": "အရေပြား အရောင်နှင့် ပြောင်းလဲမှုများ စောင့်ကြည့်ခြင်း",
-        "th": "การสังเกตสภาพผิวหนัง"
-      },
-      {
-        "word": "羞恥心",
-        "kana": "しゅうちしん",
-        "romaji": "shūchishin",
-        "id": "rasa malu terkait privasi",
-        "en": "sense of embarrassment",
-        "ja": "恥ずかしいと感じる気持ち",
-        "my": "ရှက်ရွံ့သည်ဟု ခံစားရသော စိတ်",
-        "th": "ความรู้สึกอับอายหรือเขินอาย"
-      },
-      {
-        "word": "自己決定",
-        "kana": "じこけってい",
-        "romaji": "jiko kettei",
-        "id": "pengambilan keputusan sendiri",
-        "en": "self-determination",
-        "ja": "本人が自分の意思で選び決めること",
-        "my": "ကိုယ်တိုင် မိမိဆန္ဒဖြင့် ရွေးချယ် ဆုံးဖြတ်ခြင်း",
-        "th": "การตัดสินใจด้วยตนเอง"
-      }
-    ],
-    "titles": {
-      "id": "Alat bantu, postur, makan dan kebutuhan pribadi",
-      "en": "Assistive equipment, posture, meals and personal needs",
-      "ja": "福祉用具・姿勢・食事・身の回りの介護",
-      "my": "အထောက်အကူပြုပစ္စည်း၊ ကိုယ်ဟန်အနေအထား၊ အစားအစာနှင့် ကိုယ်ရေးကိစ္စ စောင့်ရှောက်မှု",
-      "th": "อุปกรณ์ช่วยเหลือ ท่าทาง การรับประทานอาหาร และการดูแลส่วนบุคคล"
-    }
-  },
-  {
-    "title": "Kondisi tubuh, komunikasi dan dukungan hidup",
-    "cards": [
       {
         "word": "脈拍",
         "kana": "みゃくはく",
@@ -889,84 +412,213 @@
         "th": "การตื่นระหว่างกลางคืน"
       },
       {
-        "word": "失禁",
-        "kana": "しっきん",
-        "romaji": "shikkin",
-        "id": "Inkontinensia",
-        "en": "Incontinence",
-        "ja": "尿や便を意図せず漏らすこと",
-        "my": "ဆီး သို့မဟုတ် ဝမ်း မထိန်းနိုင်ခြင်း",
-        "th": "ภาวะกลั้นปัสสาวะหรืออุจจาระไม่ได้"
+        "word": "筋力",
+        "kana": "きんりょく",
+        "romaji": "kinryoku",
+        "id": "kekuatan otot",
+        "en": "muscle strength",
+        "ja": "筋肉が力を出す能力",
+        "my": "ကြွက်သားအား",
+        "th": "กำลังกล้ามเนื้อ"
       },
       {
-        "word": "便座",
-        "kana": "べんざ",
-        "romaji": "benza",
-        "id": "Dudukan toilet",
-        "en": "Toilet seat",
-        "ja": "便器に座る部分",
-        "my": "အိမ်သာထိုင်ခုံ",
-        "th": "ฝารองนั่งชักโครก"
+        "word": "関節",
+        "kana": "かんせつ",
+        "romaji": "kansetsu",
+        "id": "sendi",
+        "en": "joint",
+        "ja": "骨と骨がつながる部分",
+        "my": "အရိုးဆက်အဆစ်",
+        "th": "ข้อต่อ"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 2 · Bab 1: Mekanisme mental dan tubuh",
+      "en": "Part 2 · Ch. 1: Mind and body mechanisms",
+      "ja": "PART 2 第1章 こころとからだのしくみ",
+      "my": "အပိုင်း ၂ · အခန်း ၁: စိတ်နှင့် ကိုယ်ခန္ဓာ၏ လုပ်ဆောင်ပုံ",
+      "th": "ส่วน 2 · บท 1: กลไกของจิตใจและร่างกาย"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 2 · Bab 2: Penuaan, disabilitas dan demensia",
+    "cards": [
+      {
+        "word": "認知症",
+        "kana": "にんちしょう",
+        "romaji": "ninchishō",
+        "id": "Demensia",
+        "en": "Dementia",
+        "ja": "認知機能が低下し生活に支障が出る状態",
+        "my": "မှတ်ဉာဏ်နှင့် သိမြင်နိုင်စွမ်း ကျဆင်း၍ နေ့စဉ်ဘဝကို ထိခိုက်သောအခြေအနေ",
+        "th": "ภาวะสมองเสื่อม"
       },
       {
-        "word": "ポータブルトイレ",
-        "kana": "ぽーたぶるといれ",
-        "romaji": "pōtaburu toire",
-        "id": "Toilet portabel",
-        "en": "Portable commode",
-        "ja": "持ち運びできる便器",
-        "my": "ရွှေ့ပြောင်းနိုင်သော အိမ်သာထိုင်ခုံ",
-        "th": "เก้าอี้นั่งขับถ่ายแบบเคลื่อนย้ายได้"
+        "word": "記憶",
+        "kana": "きおく",
+        "romaji": "kioku",
+        "id": "Ingatan",
+        "en": "Memory",
+        "ja": "経験や情報を覚えておく働き",
+        "my": "အတွေ့အကြုံနှင့် အချက်အလက်ကို မှတ်မိထားနိုင်စွမ်း",
+        "th": "ความจำ"
       },
       {
-        "word": "浴槽",
-        "kana": "よくそう",
-        "romaji": "yokusō",
-        "id": "Bak mandi",
-        "en": "Bathtub",
-        "ja": "湯をためて入浴する容器",
-        "my": "ရေချိုးကန်",
-        "th": "อ่างอาบน้ำ"
+        "word": "見当識",
+        "kana": "けんとうしき",
+        "romaji": "kentōshiki",
+        "id": "Orientasi waktu, tempat dan orang",
+        "en": "Orientation to time, place and person",
+        "ja": "時間や場所、人などを正しく認識する働き",
+        "my": "အချိန်၊ နေရာနှင့် လူကို မှန်ကန်စွာ သိမြင်နိုင်စွမ်း",
+        "th": "การรับรู้เวลา สถานที่ และบุคคล"
       },
       {
-        "word": "シャワーチェア",
-        "kana": "しゃわーちぇあ",
-        "romaji": "shawā chea",
-        "id": "Kursi mandi",
-        "en": "Shower chair",
-        "ja": "洗身時に座るための椅子",
-        "my": "ရေချိုးနေစဉ် ထိုင်သည့်ကုလားထိုင်",
-        "th": "เก้าอี้อาบน้ำ"
+        "word": "麻痺",
+        "kana": "まひ",
+        "romaji": "mahi",
+        "id": "kelumpuhan",
+        "en": "paralysis",
+        "ja": "神経などの障害で運動や感覚の機能が失われたり弱まったりする状態",
+        "my": "အာရုံကြောချို့ယွင်းမှုကြောင့် လှုပ်ရှားမှု သို့မဟုတ် အာရုံခံမှု အားနည်းဆုံးရှုံးခြင်း",
+        "th": "ภาวะสูญเสียหรือบกพร่องด้านการเคลื่อนไหวหรือความรู้สึก"
       },
       {
-        "word": "洗髪",
-        "kana": "せんぱつ",
-        "romaji": "senpatsu",
-        "id": "Mencuci rambut",
-        "en": "Hair washing",
-        "ja": "髪や頭皮を洗うこと",
-        "my": "ဆံပင်နှင့် ဦးရေပြား ဆေးကြောခြင်း",
-        "th": "การสระผม"
+        "word": "片麻痺",
+        "kana": "かたまひ",
+        "romaji": "katamahi",
+        "id": "kelumpuhan satu sisi tubuh",
+        "en": "hemiplegia",
+        "ja": "身体の片側に麻痺がある状態",
+        "my": "ကိုယ်ခန္ဓာ တစ်ဖက်ခြမ်းတွင် လှုပ်ရှားမှု သို့မဟုတ် အာရုံခံမှု ချို့ယွင်းခြင်း",
+        "th": "ภาวะอัมพาตครึ่งซีก"
       },
       {
-        "word": "洗顔",
-        "kana": "せんがん",
-        "romaji": "sengan",
-        "id": "Mencuci wajah",
-        "en": "Face washing",
-        "ja": "顔を洗うこと",
-        "my": "မျက်နှာသစ်ခြင်း",
-        "th": "การล้างหน้า"
+        "word": "残存機能",
+        "kana": "ざんぞんきのう",
+        "romaji": "zanzon kinou",
+        "id": "fungsi tubuh yang masih tersisa",
+        "en": "remaining functional ability",
+        "ja": "障害があっても残っている身体などの機能",
+        "my": "ချို့ယွင်းမှုရှိသော်လည်း ကျန်ရစ်သည့် လုပ်ဆောင်နိုင်စွမ်း",
+        "th": "ความสามารถที่ยังคงเหลืออยู่"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 2 · Bab 2: Penuaan, disabilitas dan demensia",
+      "en": "Part 2 · Ch. 2: Ageing, disability and dementia",
+      "ja": "PART 2 第2章 老化・障害・認知症の理解",
+      "my": "အပိုင်း ၂ · အခန်း ၂: အသက်အရွယ်ကြီးရင့်မှု၊ မသန်စွမ်းမှုနှင့် စိတ်မေ့ရောဂါ",
+      "th": "ส่วน 2 · บท 2: ความชรา ความพิการ และภาวะสมองเสื่อม"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 3 · Bab 1: Dasar komunikasi",
+    "cards": [
+      {
+        "word": "意思表示",
+        "kana": "いしひょうじ",
+        "romaji": "ishi hyōji",
+        "id": "Menyatakan kehendak",
+        "en": "Expressing one's wishes",
+        "ja": "自分の考えや希望を伝えること",
+        "my": "မိမိ၏ဆန္ဒနှင့် အတွေးကို ဖော်ပြခြင်း",
+        "th": "การแสดงเจตนา"
       },
       {
-        "word": "整容",
-        "kana": "せいよう",
-        "romaji": "seiyō",
-        "id": "Merapikan penampilan diri",
-        "en": "Personal grooming",
-        "ja": "髪や身だしなみを整えること",
-        "my": "ဆံပင်နှင့် ကိုယ်ပိုင်အသွင်အပြင် သပ်ရပ်စေခြင်း",
-        "th": "การดูแลความเรียบร้อยของรูปลักษณ์"
+        "word": "傾聴",
+        "kana": "けいちょう",
+        "romaji": "keichō",
+        "id": "Mendengarkan secara saksama",
+        "en": "Attentive listening",
+        "ja": "相手の話を丁寧に聴くこと",
+        "my": "တစ်ဖက်လူ ပြောသမျှကို ဂရုတစိုက် နားထောင်ခြင်း",
+        "th": "การตั้งใจรับฟัง"
+      },
+      {
+        "word": "表情",
+        "kana": "ひょうじょう",
+        "romaji": "hyōjō",
+        "id": "Ekspresi wajah",
+        "en": "Facial expression",
+        "ja": "顔に表れる気持ちなどの様子",
+        "my": "မျက်နှာပေါ်တွင် ပေါ်လွင်သော ခံစားချက်",
+        "th": "สีหน้า"
+      },
+      {
+        "word": "安心",
+        "kana": "あんしん",
+        "romaji": "anshin",
+        "id": "Rasa tenang dan aman",
+        "en": "Peace of mind",
+        "ja": "心配がなく落ち着いた気持ち",
+        "my": "စိတ်ပူပန်မှုမရှိဘဲ စိတ်အေးချမ်းခြင်း",
+        "th": "ความรู้สึกสบายใจและปลอดภัย"
+      },
+      {
+        "word": "不安",
+        "kana": "ふあん",
+        "romaji": "fuan",
+        "id": "Kecemasan",
+        "en": "Anxiety",
+        "ja": "心配で落ち着かない気持ち",
+        "my": "စိုးရိမ်ပူပန်၍ စိတ်မအေးနိုင်ခြင်း",
+        "th": "ความวิตกกังวล"
+      },
+      {
+        "word": "意思疎通",
+        "kana": "いしそつう",
+        "romaji": "ishi sotsuu",
+        "id": "komunikasi dua arah",
+        "en": "mutual communication",
+        "ja": "互いの考えや気持ちを伝え合うこと",
+        "my": "အတွေးနှင့်ခံစားချက်များ အပြန်အလှန် ဆက်သွယ်ခြင်း",
+        "th": "การสื่อสารให้เข้าใจกัน"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 3 · Bab 1: Dasar komunikasi",
+      "en": "Part 3 · Ch. 1: Communication fundamentals",
+      "ja": "PART 3 第1章 コミュニケーションの基本",
+      "my": "အပိုင်း ၃ · အခန်း ၁: ဆက်သွယ်ပြောဆိုမှု အခြေခံ",
+      "th": "ส่วน 3 · บท 1: พื้นฐานการสื่อสาร"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 3 · Bab 2: Komunikasi dengan pengguna layanan",
+    "cards": [
+      {
+        "word": "声かけ",
+        "kana": "こえかけ",
+        "romaji": "koekake",
+        "id": "Menyapa atau memberi arahan verbal",
+        "en": "Verbal communication and prompting",
+        "ja": "声をかけて伝えること",
+        "my": "စကားပြော၍ အသိပေးကူညီခြင်း",
+        "th": "การพูดบอกหรือชวนให้ทำ"
+      },
+      {
+        "word": "見守り",
+        "kana": "みまもり",
+        "romaji": "mimamori",
+        "id": "Mengawasi untuk menjaga keselamatan",
+        "en": "Safety observation",
+        "ja": "安全を確認しながら見守ること",
+        "my": "ဘေးကင်းရေးအတွက် စောင့်ကြည့်ခြင်း",
+        "th": "การเฝ้าดูแลเพื่อความปลอดภัย"
+      },
+      {
+        "word": "拒否",
+        "kana": "きょひ",
+        "romaji": "kyohi",
+        "id": "Penolakan",
+        "en": "Refusal",
+        "ja": "受け入れない意思を示すこと",
+        "my": "လက်မခံလိုကြောင်း ဖော်ပြခြင်း",
+        "th": "การปฏิเสธ"
       },
       {
         "word": "難聴",
@@ -1007,26 +659,39 @@
         "ja": "文字を書いて意思を伝え合うこと",
         "my": "စာရေး၍ ဆက်သွယ်ခြင်း",
         "th": "การสื่อสารด้วยการเขียน"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 3 · Bab 2: Komunikasi dengan pengguna layanan",
+      "en": "Part 3 · Ch. 2: Communication with care recipients",
+      "ja": "PART 3 第2章 利用者とのコミュニケーション",
+      "my": "အပိုင်း ၃ · အခန်း ၂: စောင့်ရှောက်မှုခံယူသူနှင့် ဆက်သွယ်ပြောဆိုခြင်း",
+      "th": "ส่วน 3 · บท 2: การสื่อสารกับผู้รับบริการ"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 3 · Bab 3: Komunikasi tim",
+    "cards": [
+      {
+        "word": "報告",
+        "kana": "ほうこく",
+        "romaji": "hōkoku",
+        "id": "Pelaporan",
+        "en": "Reporting",
+        "ja": "観察したことや結果を関係者に伝えること",
+        "my": "တွေ့ရှိချက်နှင့် ရလဒ်ကို သက်ဆိုင်သူထံ တင်ပြခြင်း",
+        "th": "การรายงานสิ่งที่สังเกตหรือผล"
       },
       {
-        "word": "同意",
-        "kana": "どうい",
-        "romaji": "dōi",
-        "id": "Persetujuan",
-        "en": "Consent",
-        "ja": "内容を理解し承諾すること",
-        "my": "သဘောတူညီခြင်း",
-        "th": "ความยินยอม"
-      },
-      {
-        "word": "プライバシー",
-        "kana": "ぷらいばしー",
-        "romaji": "puraibashī",
-        "id": "Privasi",
-        "en": "Privacy",
-        "ja": "個人の生活や情報を守ることに関わる権利",
-        "my": "ကိုယ်ရေးကိုယ်တာ လုံခြုံခွင့်",
-        "th": "สิทธิความเป็นส่วนตัว"
+        "word": "申し送り",
+        "kana": "もうしおくり",
+        "romaji": "mōshiokuri",
+        "id": "Serah terima informasi antarpetugas",
+        "en": "Shift handover",
+        "ja": "交代する職員に必要な情報を伝えること",
+        "my": "တာဝန်လွှဲပြောင်းစဉ် လိုအပ်သောအချက်အလက်ကို ပေးပို့ခြင်း",
+        "th": "การส่งมอบข้อมูลระหว่างกะ"
       },
       {
         "word": "介護記録",
@@ -1037,19 +702,190 @@
         "ja": "利用者の状態や介護内容を記したもの",
         "my": "ပြုစုစောင့်ရှောက်မှု မှတ်တမ်း",
         "th": "บันทึกการดูแล"
+      },
+      {
+        "word": "家族支援",
+        "kana": "かぞくしえん",
+        "romaji": "kazoku shien",
+        "id": "dukungan kepada keluarga",
+        "en": "family support",
+        "ja": "利用者の家族を支えること",
+        "my": "သုံးစွဲသူ၏မိသားစုကို ကူညီထောက်ပံ့ခြင်း",
+        "th": "การสนับสนุนครอบครัว"
       }
     ],
     "titles": {
-      "id": "Kondisi tubuh, komunikasi dan dukungan hidup",
-      "en": "Physical condition, communication and daily support",
-      "ja": "身体の状態・意思疎通・生活支援",
-      "my": "ကိုယ်ခန္ဓာအခြေအနေ၊ ဆက်သွယ်မှုနှင့် နေ့စဉ်ဘဝအကူအညီ",
-      "th": "สภาพร่างกาย การสื่อสาร และการช่วยเหลือชีวิตประจำวัน"
-    }
+      "id": "Bagian 3 · Bab 3: Komunikasi tim",
+      "en": "Part 3 · Ch. 3: Team communication",
+      "ja": "PART 3 第3章 チームのコミュニケーション",
+      "my": "အပိုင်း ၃ · အခန်း ၃: အဖွဲ့လိုက် ဆက်သွယ်ပြောဆိုမှု",
+      "th": "ส่วน 3 · บท 3: การสื่อสารในทีม"
+    },
+    "explicitChapterLabel": true
   },
   {
-    "title": "Alat bantu perawatan, fungsi tubuh dan dukungan",
+    "title": "Bagian 4 · Bab 1: Bantuan mobilitas",
     "cards": [
+      {
+        "word": "移動",
+        "kana": "いどう",
+        "romaji": "idō",
+        "id": "Berpindah tempat",
+        "en": "Moving from place to place",
+        "ja": "場所を移ること",
+        "my": "တစ်နေရာမှ တစ်နေရာသို့ ရွှေ့ပြောင်းခြင်း",
+        "th": "การเคลื่อนที่"
+      },
+      {
+        "word": "移乗",
+        "kana": "いじょう",
+        "romaji": "ijō",
+        "id": "Berpindah dari tempat tidur ke kursi roda atau sebaliknya",
+        "en": "Transfer between surfaces",
+        "ja": "ベッドなどから別の場所へ乗り移ること",
+        "my": "ကုတင်နှင့် ဘီးတပ်ကုလားထိုင် စသည့် နေရာများအကြား ပြောင်းရွှေ့ခြင်း",
+        "th": "การย้ายตัวระหว่างเตียงกับรถเข็นหรือพื้นผิวอื่น"
+      },
+      {
+        "word": "車いす",
+        "kana": "くるまいす",
+        "romaji": "kurumaisu",
+        "id": "Kursi roda",
+        "en": "Wheelchair",
+        "ja": "移動を助ける車輪付きのいす",
+        "my": "ဘီးတပ်ကုလားထိုင်",
+        "th": "รถเข็นผู้ป่วย"
+      },
+      {
+        "word": "歩行",
+        "kana": "ほこう",
+        "romaji": "hokō",
+        "id": "Berjalan kaki",
+        "en": "Walking",
+        "ja": "足で歩くこと",
+        "my": "လမ်းလျှောက်ခြင်း",
+        "th": "การเดิน"
+      },
+      {
+        "word": "体位変換",
+        "kana": "たいいへんかん",
+        "romaji": "taii henkan",
+        "id": "Mengubah posisi tubuh",
+        "en": "Repositioning the body",
+        "ja": "からだの姿勢を変えること",
+        "my": "ခန္ဓာကိုယ်အနေအထား ပြောင်းပေးခြင်း",
+        "th": "การเปลี่ยนท่าทางของร่างกาย"
+      },
+      {
+        "word": "仰臥位",
+        "kana": "ぎょうがい",
+        "romaji": "gyōgai",
+        "id": "Posisi telentang",
+        "en": "Supine position",
+        "ja": "あおむけの姿勢",
+        "my": "ပက်လက်အနေအထား",
+        "th": "ท่านอนหงาย"
+      },
+      {
+        "word": "側臥位",
+        "kana": "そくがい",
+        "romaji": "sokugai",
+        "id": "Posisi berbaring miring",
+        "en": "Side-lying position",
+        "ja": "横向きに寝た姿勢",
+        "my": "ဘေးစောင်းလဲလျောင်းသည့်အနေအထား",
+        "th": "ท่านอนตะแคง"
+      },
+      {
+        "word": "座位",
+        "kana": "ざい",
+        "romaji": "zai",
+        "id": "Posisi duduk",
+        "en": "Sitting position",
+        "ja": "座っている姿勢",
+        "my": "ထိုင်နေသည့်အနေအထား",
+        "th": "ท่านั่ง"
+      },
+      {
+        "word": "福祉用具",
+        "kana": "ふくしようぐ",
+        "romaji": "fukushi yōgu",
+        "id": "alat bantu kesejahteraan atau disabilitas",
+        "en": "assistive care equipment",
+        "ja": "生活や介護を助けるための用具",
+        "my": "နေထိုင်မှုနှင့် စောင့်ရှောက်မှုအတွက် အထောက်အကူပြုကိရိယာ",
+        "th": "อุปกรณ์ช่วยเหลือในการดำเนินชีวิตและการดูแล"
+      },
+      {
+        "word": "歩行器",
+        "kana": "ほこうき",
+        "romaji": "hokōki",
+        "id": "alat bantu jalan",
+        "en": "walking frame",
+        "ja": "歩行を支えるための器具",
+        "my": "လမ်းလျှောက်ရာတွင် ထောက်ကူပေးသော ကိရိယာ",
+        "th": "อุปกรณ์ช่วยเดิน"
+      },
+      {
+        "word": "杖",
+        "kana": "つえ",
+        "romaji": "tsue",
+        "id": "tongkat bantu jalan",
+        "en": "walking cane",
+        "ja": "歩行時などに体を支える棒",
+        "my": "လမ်းလျှောက်စဉ် ခန္ဓာကိုယ် ထောက်ပံ့ရန် တုတ်",
+        "th": "ไม้เท้าช่วยเดิน"
+      },
+      {
+        "word": "手すり",
+        "kana": "てすり",
+        "romaji": "tesuri",
+        "id": "pegangan tangan",
+        "en": "handrail",
+        "ja": "移動や立ち上がりなどを支えるために握る設備",
+        "my": "ရွေ့လျားမှုနှင့် ထရာတွင် ကိုင်၍ ထောက်ကူသော လက်ရန်း",
+        "th": "ราวจับเพื่อพยุงตัว"
+      },
+      {
+        "word": "段差",
+        "kana": "だんさ",
+        "romaji": "dansa",
+        "id": "perbedaan ketinggian lantai",
+        "en": "difference in floor level",
+        "ja": "床や地面などの高さの違い",
+        "my": "ကြမ်းပြင် သို့မဟုတ် မြေပြင် အမြင့်ကွာခြားမှု",
+        "th": "ความต่างระดับของพื้น"
+      },
+      {
+        "word": "立ち上がり",
+        "kana": "たちあがり",
+        "romaji": "tachiagari",
+        "id": "gerakan berdiri",
+        "en": "standing up",
+        "ja": "座った状態などから立つ動作",
+        "my": "ထိုင်နေရာမှ မတ်တပ်ရပ်သည့် လှုပ်ရှားမှု",
+        "th": "การลุกขึ้นยืน"
+      },
+      {
+        "word": "端座位",
+        "kana": "たんざい",
+        "romaji": "tanzai",
+        "id": "posisi duduk di tepi tempat tidur",
+        "en": "edge-of-bed sitting",
+        "ja": "ベッドなどの端に腰掛けた姿勢",
+        "my": "အိပ်ရာအစွန်းတွင် ထိုင်ထားသော ကိုယ်ဟန်အနေအထား",
+        "th": "ท่านั่งห้อยขาที่ขอบเตียง"
+      },
+      {
+        "word": "姿勢",
+        "kana": "しせい",
+        "romaji": "shisei",
+        "id": "postur tubuh",
+        "en": "body posture",
+        "ja": "身体の位置や構え",
+        "my": "ခန္ဓာကိုယ် အနေအထား",
+        "th": "ท่าทางของร่างกาย"
+      },
       {
         "word": "歩行ベルト",
         "kana": "ほこうベルト",
@@ -1131,26 +967,6 @@
         "th": "ท่ากึ่งนั่ง"
       },
       {
-        "word": "筋力",
-        "kana": "きんりょく",
-        "romaji": "kinryoku",
-        "id": "kekuatan otot",
-        "en": "muscle strength",
-        "ja": "筋肉が力を出す能力",
-        "my": "ကြွက်သားအား",
-        "th": "กำลังกล้ามเนื้อ"
-      },
-      {
-        "word": "関節",
-        "kana": "かんせつ",
-        "romaji": "kansetsu",
-        "id": "sendi",
-        "en": "joint",
-        "ja": "骨と骨がつながる部分",
-        "my": "အရိုးဆက်အဆစ်",
-        "th": "ข้อต่อ"
-      },
-      {
         "word": "健側",
         "kana": "けんそく",
         "romaji": "kensoku",
@@ -1171,16 +987,6 @@
         "th": "ด้านร่างกายที่บกพร่อง"
       },
       {
-        "word": "残存機能",
-        "kana": "ざんぞんきのう",
-        "romaji": "zanzon kinou",
-        "id": "fungsi tubuh yang masih tersisa",
-        "en": "remaining functional ability",
-        "ja": "障害があっても残っている身体などの機能",
-        "my": "ချို့ယွင်းမှုရှိသော်လည်း ကျန်ရစ်သည့် လုပ်ဆောင်နိုင်စွမ်း",
-        "th": "ความสามารถที่ยังคงเหลืออยู่"
-      },
-      {
         "word": "起居動作",
         "kana": "ききょどうさ",
         "romaji": "kikyo dousa",
@@ -1199,6 +1005,315 @@
         "ja": "横になった状態で身体の向きを変えること",
         "my": "လှဲနေစဉ် ကိုယ်ခန္ဓာတစ်ဖက်သို့ လှည့်ခြင်း",
         "th": "การพลิกตัวบนเตียง"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 4 · Bab 1: Bantuan mobilitas",
+      "en": "Part 4 · Ch. 1: Mobility assistance",
+      "ja": "PART 4 第1章 移動の介護",
+      "my": "အပိုင်း ၄ · အခန်း ၁: သွားလာရွေ့လျားမှုကို ကူညီခြင်း",
+      "th": "ส่วน 4 · บท 1: การช่วยเคลื่อนย้าย"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 4 · Bab 2: Bantuan makan",
+    "cards": [
+      {
+        "word": "食事介助",
+        "kana": "しょくじかいじょ",
+        "romaji": "shokuji kaijo",
+        "id": "Bantuan saat makan",
+        "en": "Eating assistance",
+        "ja": "食事を手助けすること",
+        "my": "အစာစားရာတွင် ကူညီပေးခြင်း",
+        "th": "การช่วยเหลือขณะรับประทานอาหาร"
+      },
+      {
+        "word": "嚥下",
+        "kana": "えんげ",
+        "romaji": "enge",
+        "id": "Menelan",
+        "en": "Swallowing",
+        "ja": "食べ物や飲み物を飲み込むこと",
+        "my": "အစာနှင့် အရည်ကို မျိုချခြင်း",
+        "th": "การกลืน"
+      },
+      {
+        "word": "むせ",
+        "kana": "むせ",
+        "romaji": "muse",
+        "id": "Tersedak disertai batuk",
+        "en": "Coughing or choking during swallowing",
+        "ja": "飲食時などにせき込むこと",
+        "my": "မျိုချစဉ် အစာရေ ဝင်၍ ချောင်းဆိုးခြင်း",
+        "th": "อาการสำลักและไอ"
+      },
+      {
+        "word": "水分補給",
+        "kana": "すいぶんほきゅう",
+        "romaji": "suibun hokyū",
+        "id": "Pemenuhan cairan tubuh",
+        "en": "Hydration",
+        "ja": "体に必要な水分を補うこと",
+        "my": "ခန္ဓာကိုယ်လိုအပ်သော ရေဓာတ်ကို ဖြည့်တင်းခြင်း",
+        "th": "การเติมน้ำให้ร่างกาย"
+      },
+      {
+        "word": "食欲",
+        "kana": "しょくよく",
+        "romaji": "shokuyoku",
+        "id": "Nafsu makan",
+        "en": "Appetite",
+        "ja": "食べたいという欲求",
+        "my": "အစာစားလိုစိတ်",
+        "th": "ความอยากอาหาร"
+      },
+      {
+        "word": "食形態",
+        "kana": "しょくけいたい",
+        "romaji": "shoku keitai",
+        "id": "bentuk atau tekstur makanan",
+        "en": "food texture and form",
+        "ja": "食べる人の状態に応じた食事の形や硬さなど",
+        "my": "စားသုံးသူ အခြေအနေအလိုက် အစားအစာ ပုံစံနှင့် အမာအပျော့",
+        "th": "รูปแบบและเนื้อสัมผัสอาหารตามสภาพผู้รับประทาน"
+      },
+      {
+        "word": "刻み食",
+        "kana": "きざみしょく",
+        "romaji": "kizamishoku",
+        "id": "makanan yang dicincang",
+        "en": "chopped food",
+        "ja": "小さく刻んだ食事",
+        "my": "သေးသေးလှီးဖြတ်ထားသော အစားအစာ",
+        "th": "อาหารสับเป็นชิ้นเล็ก"
+      },
+      {
+        "word": "とろみ",
+        "kana": "とろみ",
+        "romaji": "toromi",
+        "id": "kekentalan cairan atau makanan",
+        "en": "thickened consistency",
+        "ja": "液体などに粘りがあり流れにくい状態",
+        "my": "အရည် စသည်ဖြင့် ပျစ်၍ စီးဆင်းရခက်သော အခြေအနေ",
+        "th": "ความข้นหนืดของของเหลวหรืออาหาร"
+      },
+      {
+        "word": "誤嚥",
+        "kana": "ごえん",
+        "romaji": "goen",
+        "id": "aspirasi, masuknya zat ke saluran napas",
+        "en": "aspiration",
+        "ja": "飲食物や唾液などが気道に入ること",
+        "my": "အစားအစာ အရည် သို့မဟုတ် တံတွေး အသက်ရှူလမ်းကြောင်းထဲ ဝင်ခြင်း",
+        "th": "ภาวะสำลักที่สิ่งต่าง ๆ เข้าสู่ทางเดินหายใจ"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 4 · Bab 2: Bantuan makan",
+      "en": "Part 4 · Ch. 2: Meal assistance",
+      "ja": "PART 4 第2章 食事の介護",
+      "my": "အပိုင်း ၄ · အခန်း ၂: အစာစားသောက်ရာတွင် ကူညီခြင်း",
+      "th": "ส่วน 4 · บท 2: การช่วยรับประทานอาหาร"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 4 · Bab 3: Bantuan eliminasi",
+    "cards": [
+      {
+        "word": "排泄",
+        "kana": "はいせつ",
+        "romaji": "haisetsu",
+        "id": "Buang air kecil atau besar",
+        "en": "Elimination of urine or stool",
+        "ja": "尿や便を体外に出すこと",
+        "my": "ဆီးနှင့် ဝမ်း စွန့်ထုတ်ခြင်း",
+        "th": "การขับถ่ายปัสสาวะและอุจจาระ"
+      },
+      {
+        "word": "おむつ",
+        "kana": "おむつ",
+        "romaji": "omutsu",
+        "id": "Popok",
+        "en": "Diaper",
+        "ja": "尿や便を受け止める用品",
+        "my": "အနှီး",
+        "th": "ผ้าอ้อม"
+      },
+      {
+        "word": "便秘",
+        "kana": "べんぴ",
+        "romaji": "benpi",
+        "id": "Sembelit",
+        "en": "Constipation",
+        "ja": "便が出にくい状態",
+        "my": "ဝမ်းသွားရန် ခက်ခဲခြင်း",
+        "th": "อาการท้องผูก"
+      },
+      {
+        "word": "尿意",
+        "kana": "にょうい",
+        "romaji": "nyōi",
+        "id": "Keinginan buang air kecil",
+        "en": "Urge to urinate",
+        "ja": "尿を出したい感覚",
+        "my": "ဆီးသွားလိုသော ခံစားချက်",
+        "th": "ความรู้สึกอยากปัสสาวะ"
+      },
+      {
+        "word": "便意",
+        "kana": "べんい",
+        "romaji": "ben'i",
+        "id": "Keinginan buang air besar",
+        "en": "Urge to defecate",
+        "ja": "便を出したい感覚",
+        "my": "ဝမ်းသွားလိုသော ခံစားချက်",
+        "th": "ความรู้สึกอยากถ่ายอุจจาระ"
+      },
+      {
+        "word": "排便",
+        "kana": "はいべん",
+        "romaji": "haiben",
+        "id": "buang air besar",
+        "en": "bowel movement",
+        "ja": "便を体外へ出すこと",
+        "my": "မစင်ကို ခန္ဓာကိုယ်အပြင်သို့ ထုတ်ခြင်း",
+        "th": "การถ่ายอุจจาระ"
+      },
+      {
+        "word": "排尿",
+        "kana": "はいにょう",
+        "romaji": "hainyō",
+        "id": "buang air kecil",
+        "en": "urination",
+        "ja": "尿を体外へ出すこと",
+        "my": "ဆီးကို ခန္ဓာကိုယ်အပြင်သို့ ထုတ်ခြင်း",
+        "th": "การปัสสาวะ"
+      },
+      {
+        "word": "失禁",
+        "kana": "しっきん",
+        "romaji": "shikkin",
+        "id": "Inkontinensia",
+        "en": "Incontinence",
+        "ja": "尿や便を意図せず漏らすこと",
+        "my": "ဆီး သို့မဟုတ် ဝမ်း မထိန်းနိုင်ခြင်း",
+        "th": "ภาวะกลั้นปัสสาวะหรืออุจจาระไม่ได้"
+      },
+      {
+        "word": "便座",
+        "kana": "べんざ",
+        "romaji": "benza",
+        "id": "Dudukan toilet",
+        "en": "Toilet seat",
+        "ja": "便器に座る部分",
+        "my": "အိမ်သာထိုင်ခုံ",
+        "th": "ฝารองนั่งชักโครก"
+      },
+      {
+        "word": "ポータブルトイレ",
+        "kana": "ぽーたぶるといれ",
+        "romaji": "pōtaburu toire",
+        "id": "Toilet portabel",
+        "en": "Portable commode",
+        "ja": "持ち運びできる便器",
+        "my": "ရွှေ့ပြောင်းနိုင်သော အိမ်သာထိုင်ခုံ",
+        "th": "เก้าอี้นั่งขับถ่ายแบบเคลื่อนย้ายได้"
+      },
+      {
+        "word": "便の性状",
+        "kana": "べんのせいじょう",
+        "romaji": "ben no seijou",
+        "id": "karakteristik feses",
+        "en": "stool characteristics",
+        "ja": "便の硬さや色などの状態",
+        "my": "ဝမ်း၏အရောင်နှင့် မာပျော့မှု အခြေအနေ",
+        "th": "ลักษณะอุจจาระ"
+      },
+      {
+        "word": "尿量",
+        "kana": "にょうりょう",
+        "romaji": "nyouryou",
+        "id": "jumlah urine",
+        "en": "urine volume",
+        "ja": "排出された尿の量",
+        "my": "ထွက်ရှိသော ဆီးပမာဏ",
+        "th": "ปริมาณปัสสาวะ"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 4 · Bab 3: Bantuan eliminasi",
+      "en": "Part 4 · Ch. 3: Toileting assistance",
+      "ja": "PART 4 第3章 排泄の介護",
+      "my": "အပိုင်း ၄ · အခန်း ၃: ဆီးဝမ်းသွားရာတွင် ကူညီခြင်း",
+      "th": "ส่วน 4 · บท 3: การช่วยขับถ่าย"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 4 · Bab 4: Berpakaian dan merapikan diri",
+    "cards": [
+      {
+        "word": "口腔ケア",
+        "kana": "こうくうけあ",
+        "romaji": "kōkū kea",
+        "id": "Perawatan kebersihan mulut",
+        "en": "Oral care",
+        "ja": "口の中を清潔に保つケア",
+        "my": "ခံတွင်းသန့်ရှင်းရေး စောင့်ရှောက်မှု",
+        "th": "การดูแลสุขอนามัยช่องปาก"
+      },
+      {
+        "word": "着脱",
+        "kana": "ちゃくだつ",
+        "romaji": "chakudatsu",
+        "id": "Mengenakan dan melepas pakaian",
+        "en": "Dressing and undressing",
+        "ja": "衣服を着たり脱いだりすること",
+        "my": "အဝတ်အစား ဝတ်ခြင်းနှင့် ချွတ်ခြင်း",
+        "th": "การสวมและถอดเสื้อผ้า"
+      },
+      {
+        "word": "義歯",
+        "kana": "ぎし",
+        "romaji": "gishi",
+        "id": "gigi palsu",
+        "en": "denture",
+        "ja": "失った歯を補う人工の歯",
+        "my": "ဆုံးရှုံးသွားသော သွားကို အစားထိုးသည့် သွားတု",
+        "th": "ฟันเทียม"
+      },
+      {
+        "word": "更衣",
+        "kana": "こうい",
+        "romaji": "kōi",
+        "id": "mengganti pakaian",
+        "en": "changing clothes",
+        "ja": "衣服を着替えること",
+        "my": "အဝတ်အစား လဲလှယ်ခြင်း",
+        "th": "การเปลี่ยนเสื้อผ้า"
+      },
+      {
+        "word": "洗顔",
+        "kana": "せんがん",
+        "romaji": "sengan",
+        "id": "Mencuci wajah",
+        "en": "Face washing",
+        "ja": "顔を洗うこと",
+        "my": "မျက်နှာသစ်ခြင်း",
+        "th": "การล้างหน้า"
+      },
+      {
+        "word": "整容",
+        "kana": "せいよう",
+        "romaji": "seiyō",
+        "id": "Merapikan penampilan diri",
+        "en": "Personal grooming",
+        "ja": "髪や身だしなみを整えること",
+        "my": "ဆံပင်နှင့် ကိုယ်ပိုင်အသွင်အပြင် သပ်ရပ်စေခြင်း",
+        "th": "การดูแลความเรียบร้อยของรูปลักษณ์"
       },
       {
         "word": "義歯洗浄剤",
@@ -1229,26 +1344,69 @@
         "ja": "口の中に分泌される液体",
         "my": "တံတွေး",
         "th": "น้ำลาย"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 4 · Bab 4: Berpakaian dan merapikan diri",
+      "en": "Part 4 · Ch. 4: Dressing and grooming",
+      "ja": "PART 4 第4章 みじたくの介護",
+      "my": "အပိုင်း ၄ · အခန်း ၄: အဝတ်အစားဝတ်ဆင်ခြင်းနှင့် ကိုယ်ရည်သန့်ရှင်းရေး ကူညီမှု",
+      "th": "ส่วน 4 · บท 4: การช่วยแต่งกายและดูแลบุคลิกภาพ"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 4 · Bab 5: Mandi dan kebersihan tubuh",
+    "cards": [
+      {
+        "word": "入浴",
+        "kana": "にゅうよく",
+        "romaji": "nyūyoku",
+        "id": "Mandi",
+        "en": "Bathing",
+        "ja": "風呂に入ること",
+        "my": "ရေချိုးခြင်း",
+        "th": "การอาบน้ำ"
       },
       {
-        "word": "便の性状",
-        "kana": "べんのせいじょう",
-        "romaji": "ben no seijou",
-        "id": "karakteristik feses",
-        "en": "stool characteristics",
-        "ja": "便の硬さや色などの状態",
-        "my": "ဝမ်း၏အရောင်နှင့် မာပျော့မှု အခြေအနေ",
-        "th": "ลักษณะอุจจาระ"
+        "word": "清拭",
+        "kana": "せいしき",
+        "romaji": "seishiki",
+        "id": "Membersihkan tubuh dengan lap basah",
+        "en": "Wiping the body clean",
+        "ja": "ぬらした布などで体を拭くこと",
+        "my": "စိုစွတ်သောအဝတ်ဖြင့် ခန္ဓာကိုယ်ကို သုတ်၍ သန့်ရှင်းပေးခြင်း",
+        "th": "การเช็ดทำความสะอาดร่างกาย"
       },
       {
-        "word": "尿量",
-        "kana": "にょうりょう",
-        "romaji": "nyouryou",
-        "id": "jumlah urine",
-        "en": "urine volume",
-        "ja": "排出された尿の量",
-        "my": "ထွက်ရှိသော ဆီးပမာဏ",
-        "th": "ปริมาณปัสสาวะ"
+        "word": "浴槽",
+        "kana": "よくそう",
+        "romaji": "yokusō",
+        "id": "Bak mandi",
+        "en": "Bathtub",
+        "ja": "湯をためて入浴する容器",
+        "my": "ရေချိုးကန်",
+        "th": "อ่างอาบน้ำ"
+      },
+      {
+        "word": "シャワーチェア",
+        "kana": "しゃわーちぇあ",
+        "romaji": "shawā chea",
+        "id": "Kursi mandi",
+        "en": "Shower chair",
+        "ja": "洗身時に座るための椅子",
+        "my": "ရေချိုးနေစဉ် ထိုင်သည့်ကုလားထိုင်",
+        "th": "เก้าอี้อาบน้ำ"
+      },
+      {
+        "word": "洗髪",
+        "kana": "せんぱつ",
+        "romaji": "senpatsu",
+        "id": "Mencuci rambut",
+        "en": "Hair washing",
+        "ja": "髪や頭皮を洗うこと",
+        "my": "ဆံပင်နှင့် ဦးရေပြား ဆေးကြောခြင်း",
+        "th": "การสระผม"
       },
       {
         "word": "皮膚の乾燥",
@@ -1269,44 +1427,78 @@
         "ja": "身体などを清潔な状態に保つこと",
         "my": "ခန္ဓာကိုယ်စသည်ကို သန့်ရှင်းစွာ ထိန်းသိမ်းခြင်း",
         "th": "การรักษาความสะอาด"
-      },
-      {
-        "word": "意思疎通",
-        "kana": "いしそつう",
-        "romaji": "ishi sotsuu",
-        "id": "komunikasi dua arah",
-        "en": "mutual communication",
-        "ja": "互いの考えや気持ちを伝え合うこと",
-        "my": "အတွေးနှင့်ခံစားချက်များ အပြန်အလှန် ဆက်သွယ်ခြင်း",
-        "th": "การสื่อสารให้เข้าใจกัน"
-      },
-      {
-        "word": "家族支援",
-        "kana": "かぞくしえん",
-        "romaji": "kazoku shien",
-        "id": "dukungan kepada keluarga",
-        "en": "family support",
-        "ja": "利用者の家族を支えること",
-        "my": "သုံးစွဲသူ၏မိသားစုကို ကူညီထောက်ပံ့ခြင်း",
-        "th": "การสนับสนุนครอบครัว"
-      },
-      {
-        "word": "緊急連絡先",
-        "kana": "きんきゅうれんらくさき",
-        "romaji": "kinkyuu renrakusaki",
-        "id": "kontak darurat",
-        "en": "emergency contact",
-        "ja": "緊急時に連絡する相手や番号",
-        "my": "အရေးပေါ် ဆက်သွယ်ရန်လူ သို့မဟုတ် နံပါတ်",
-        "th": "ผู้ติดต่อหรือหมายเลขฉุกเฉิน"
       }
     ],
     "titles": {
-      "id": "Alat bantu perawatan, fungsi tubuh dan dukungan",
-      "en": "Care aids, bodily functions and support",
-      "ja": "介護用具・身体機能・支援",
-      "my": "ပြုစုစောင့်ရှောက်ရေးကိရိယာ၊ ကိုယ်ခန္ဓာလုပ်ဆောင်ချက်နှင့် အထောက်အပံ့",
-      "th": "อุปกรณ์ดูแล การทำงานของร่างกายและการช่วยเหลือ"
-    }
+      "id": "Bagian 4 · Bab 5: Mandi dan kebersihan tubuh",
+      "en": "Part 4 · Ch. 5: Bathing and personal hygiene",
+      "ja": "PART 4 第5章 入浴・清潔保持の介護",
+      "my": "အပိုင်း ၄ · အခန်း ၅: ရေချိုးခြင်းနှင့် ကိုယ်ခန္ဓာသန့်ရှင်းရေး ကူညီမှု",
+      "th": "ส่วน 4 · บท 5: การช่วยอาบน้ำและรักษาความสะอาดร่างกาย"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bagian 4 · Bab 6: Bantuan pekerjaan rumah tangga",
+    "cards": [
+      {
+        "word": "洗濯",
+        "kana": "せんたく",
+        "romaji": "sentaku",
+        "id": "Mencuci pakaian",
+        "en": "Laundry",
+        "ja": "衣類などを洗うこと",
+        "my": "အဝတ်လျှော်ခြင်း",
+        "th": "การซักผ้า"
+      },
+      {
+        "word": "掃除",
+        "kana": "そうじ",
+        "romaji": "souji",
+        "id": "Membersihkan ruangan",
+        "en": "Cleaning",
+        "ja": "部屋などの汚れを取り除くこと",
+        "my": "အခန်းသန့်ရှင်းရေး လုပ်ခြင်း",
+        "th": "การทำความสะอาด"
+      },
+      {
+        "word": "調理",
+        "kana": "ちょうり",
+        "romaji": "chouri",
+        "id": "Mengolah atau memasak makanan",
+        "en": "Food preparation and cooking",
+        "ja": "食材を食べられるように加工すること",
+        "my": "အစားအစာ ပြင်ဆင်ချက်ပြုတ်ခြင်း",
+        "th": "การเตรียมและปรุงอาหาร"
+      },
+      {
+        "word": "買い物",
+        "kana": "かいもの",
+        "romaji": "kaimono",
+        "id": "Berbelanja",
+        "en": "Shopping",
+        "ja": "必要な品物を買うこと",
+        "my": "ဈေးဝယ်ခြင်း",
+        "th": "การซื้อของ"
+      },
+      {
+        "word": "寝具",
+        "kana": "しんぐ",
+        "romaji": "shingu",
+        "id": "Perlengkapan tidur",
+        "en": "Bedding",
+        "ja": "寝るときに使う布団や枕など",
+        "my": "အိပ်ရာအသုံးအဆောင်များ",
+        "th": "เครื่องนอน"
+      }
+    ],
+    "titles": {
+      "id": "Bagian 4 · Bab 6: Bantuan pekerjaan rumah tangga",
+      "en": "Part 4 · Ch. 6: Household assistance",
+      "ja": "PART 4 第6章 家事の介護",
+      "my": "အပိုင်း ၄ · အခန်း ၆: အိမ်မှုကိစ္စများ ကူညီခြင်း",
+      "th": "ส่วน 4 · บท 6: การช่วยงานบ้าน"
+    },
+    "explicitChapterLabel": true
   }
 ]

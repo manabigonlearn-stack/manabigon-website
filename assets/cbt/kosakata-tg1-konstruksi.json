@@ -1,6 +1,72 @@
 [
   {
-    "title": "Dasar konstruksi dan keselamatan",
+    "title": "Umum Bab 1 · Kebiasaan tempat kerja",
+    "cards": [
+      {
+        "word": "現場",
+        "kana": "げんば",
+        "romaji": "genba",
+        "id": "Lokasi pekerjaan",
+        "en": "Worksite",
+        "ja": "実際に工事を行う場所",
+        "my": "လုပ်ငန်းခွင်",
+        "th": "หน้างานก่อสร้าง"
+      },
+      {
+        "word": "整理整頓",
+        "kana": "せいりせいとん",
+        "romaji": "seiri seiton",
+        "id": "Pemilahan dan penataan tempat kerja",
+        "en": "Sorting and organizing",
+        "ja": "不要な物を除き、必要な物を使いやすく配置すること",
+        "my": "မလိုအပ်သောပစ္စည်းများ ဖယ်ရှား၍ လိုအပ်သောပစ္စည်းများကို အသုံးပြုရလွယ်ကူအောင် စနစ်တကျ စီထားခြင်း",
+        "th": "การคัดแยกและจัดระเบียบ"
+      },
+      {
+        "word": "指差し呼称",
+        "kana": "ゆびさしこしょう",
+        "romaji": "yubisashi koshō",
+        "id": "Konfirmasi dengan menunjuk dan menyebut",
+        "en": "Pointing and calling",
+        "ja": "対象を指差し名前や状態を声に出して確認すること",
+        "my": "အရာဝတ္ထုကို လက်ညှိုးထိုး၍ အမည် သို့မဟုတ် အခြေအနေကို အသံထွက် အတည်ပြုခြင်း",
+        "th": "การชี้นิ้วและขานยืนยัน"
+      }
+    ],
+    "titles": {
+      "id": "Umum Bab 1 · Kebiasaan tempat kerja",
+      "en": "Common Ch. 1 · Workplace practices",
+      "ja": "共通 第1章 · 日本の建設現場で大切なこと",
+      "my": "အထွေထွေ အခန်း 1 · အလုပ်ခွင် ဓလေ့ထုံးစံ",
+      "th": "ทั่วไป บท 1 · หลักปฏิบัติในที่ทำงาน"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Umum Bab 2 · Hukum dan peraturan",
+    "cards": [
+      {
+        "word": "労働安全衛生法",
+        "kana": "ろうどうあんぜんえいせいほう",
+        "romaji": "rōdō anzen eiseihō",
+        "id": "Undang-undang keselamatan dan kesehatan kerja",
+        "en": "Industrial Safety and Health Act",
+        "ja": "労働者の安全と健康を守る法律",
+        "my": "အလုပ်သမားဘေးကင်းကျန်းမာရေးဥပဒေ",
+        "th": "กฎหมายความปลอดภัยและอาชีวอนามัย"
+      }
+    ],
+    "titles": {
+      "id": "Umum Bab 2 · Hukum dan peraturan",
+      "en": "Common Ch. 2 · Laws and rules",
+      "ja": "共通 第2章 · 法令",
+      "my": "အထွေထွေ အခန်း 2 · ဥပဒေစည်းမျဉ်း",
+      "th": "ทั่วไป บท 2 · กฎหมายและข้อบังคับ"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Umum Bab 3 · Jenis pekerjaan konstruksi",
     "cards": [
       {
         "word": "建設",
@@ -11,16 +77,6 @@
         "ja": "建物や構造物を造ること",
         "my": "ဆောက်လုပ်ရေး",
         "th": "การก่อสร้าง"
-      },
-      {
-        "word": "現場",
-        "kana": "げんば",
-        "romaji": "genba",
-        "id": "Lokasi pekerjaan",
-        "en": "Worksite",
-        "ja": "実際に工事を行う場所",
-        "my": "လုပ်ငန်းခွင်",
-        "th": "หน้างานก่อสร้าง"
       },
       {
         "word": "土木",
@@ -63,95 +119,28 @@
         "th": "งานก่อสร้าง"
       },
       {
-        "word": "足場",
-        "kana": "あしば",
-        "romaji": "ashiba",
-        "id": "Perancah",
-        "en": "Scaffolding",
-        "ja": "高い場所での作業を支える仮設構造",
-        "my": "ငြမ်း",
-        "th": "นั่งร้าน"
-      },
-      {
-        "word": "型枠",
-        "kana": "かたわく",
-        "romaji": "katawaku",
-        "id": "Bekisting beton",
-        "en": "Concrete formwork",
-        "ja": "コンクリートを所定の形にする枠",
-        "my": "ကွန်ကရစ်ပုံသွင်းဘောင်",
-        "th": "แบบหล่อคอนกรีต"
-      },
-      {
-        "word": "鉄筋",
-        "kana": "てっきん",
-        "romaji": "tekkin",
-        "id": "Besi tulangan beton",
-        "en": "Reinforcing steel bar",
-        "ja": "コンクリートを補強する鋼材",
-        "my": "ကွန်ကရစ်အားဖြည့် သံချောင်း",
-        "th": "เหล็กเสริมคอนกรีต"
-      },
-      {
-        "word": "コンクリート",
-        "kana": "こんくりーと",
-        "romaji": "konkurīto",
-        "id": "Beton",
-        "en": "Concrete",
-        "ja": "セメント、水、砂、砂利などを混ぜて固めた材料",
-        "my": "ကွန်ကရစ်",
-        "th": "คอนกรีต"
-      },
-      {
-        "word": "掘削",
-        "kana": "くっさく",
-        "romaji": "kussaku",
-        "id": "Penggalian tanah",
-        "en": "Excavation",
-        "ja": "地面などを掘ること",
-        "my": "မြေတူးဖော်ခြင်း",
-        "th": "การขุดดิน"
-      },
-      {
-        "word": "埋戻し",
-        "kana": "うめもどし",
-        "romaji": "umemodoshi",
-        "id": "Penimbunan kembali",
-        "en": "Backfilling",
-        "ja": "掘った部分を土などで埋め直すこと",
-        "my": "တူးထားသောနေရာကို ပြန်ဖို့ခြင်း",
-        "th": "การถมกลับ"
-      },
-      {
-        "word": "配管",
-        "kana": "はいかん",
-        "romaji": "haikan",
-        "id": "Pemasangan pipa",
-        "en": "Piping",
-        "ja": "水などを通す管を設置すること",
-        "my": "ပိုက်လိုင်း တပ်ဆင်ခြင်း",
-        "th": "การติดตั้งท่อ"
-      },
-      {
-        "word": "断熱材",
-        "kana": "だんねつざい",
-        "romaji": "dannetsuzai",
-        "id": "Bahan insulasi panas",
-        "en": "Thermal insulation",
-        "ja": "熱の移動を抑える材料",
-        "my": "အပူကာပစ္စည်း",
-        "th": "วัสดุฉนวนกันความร้อน"
-      },
-      {
-        "word": "防水",
-        "kana": "ぼうすい",
-        "romaji": "bōsui",
-        "id": "Pelapisan atau pekerjaan kedap air",
-        "en": "Waterproofing",
-        "ja": "水の侵入を防ぐこと",
-        "my": "ရေမဝင်အောင် ကာကွယ်ခြင်း",
-        "th": "การกันซึม"
-      },
+        "word": "左官",
+        "kana": "さかん",
+        "romaji": "sakan",
+        "id": "Pekerjaan plester",
+        "en": "Plastering trade",
+        "ja": "壁や床に材料を塗って仕上げる仕事",
+        "my": "အင်္ဂတေချောလုပ်ငန်း",
+        "th": "งานฉาบปูน"
+      }
+    ],
+    "titles": {
+      "id": "Umum Bab 3 · Jenis pekerjaan konstruksi",
+      "en": "Common Ch. 3 · Types of construction work",
+      "ja": "共通 第3章 · 建設工事の種類と仕事内容",
+      "my": "အထွေထွေ အခန်း 3 · ဆောက်လုပ်ရေး အလုပ်အမျိုးအစား",
+      "th": "ทั่วไป บท 3 · ประเภทงานก่อสร้าง"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Umum Bab 4 · Istilah dan komunikasi lapangan",
+    "cards": [
       {
         "word": "墨出し",
         "kana": "すみだし",
@@ -183,6 +172,79 @@
         "th": "แนวดิ่ง"
       },
       {
+        "word": "合図",
+        "kana": "あいず",
+        "romaji": "aizu",
+        "id": "Isyarat kerja",
+        "en": "Signal",
+        "ja": "動作の開始や停止などを伝える知らせ",
+        "my": "အလုပ်စတင်ရန် သို့မဟုတ် ရပ်ရန် အချက်ပြခြင်း",
+        "th": "สัญญาณ"
+      },
+      {
+        "word": "誘導員",
+        "kana": "ゆうどういん",
+        "romaji": "yūdōin",
+        "id": "Petugas pemandu pergerakan kendaraan atau alat berat",
+        "en": "Traffic or equipment guide",
+        "ja": "車両や機械の動きを安全に誘導する人",
+        "my": "ယာဉ်နှင့် စက်ကိရိယာများ၏ လှုပ်ရှားမှုကို ဘေးကင်းစွာ လမ်းညွှန်သူ",
+        "th": "ผู้ให้สัญญาณนำทางรถหรือเครื่องจักร"
+      },
+      {
+        "word": "測量",
+        "kana": "そくりょう",
+        "romaji": "sokuryō",
+        "id": "Pengukuran survei",
+        "en": "Surveying",
+        "ja": "土地などの位置や高さを測ること",
+        "my": "မြေနေရာနှင့် အမြင့်ကို တိုင်းတာခြင်း",
+        "th": "การสำรวจรังวัด"
+      },
+      {
+        "word": "基準点",
+        "kana": "きじゅんてん",
+        "romaji": "kijunten",
+        "id": "Titik acuan",
+        "en": "Reference point",
+        "ja": "位置や高さを測る基準となる点",
+        "my": "နေရာနှင့် အမြင့်တိုင်းတာရာ အခြေခံမှတ်",
+        "th": "จุดอ้างอิง"
+      },
+      {
+        "word": "標高",
+        "kana": "ひょうこう",
+        "romaji": "hyōkō",
+        "id": "Elevasi terhadap permukaan laut",
+        "en": "Elevation above sea level",
+        "ja": "基準となる海面からの高さ",
+        "my": "ပင်လယ်ရေမျက်နှာပြင်မှ အမြင့်",
+        "th": "ระดับความสูงเหนือระดับน้ำทะเล"
+      },
+      {
+        "word": "勾配",
+        "kana": "こうばい",
+        "romaji": "kōbai",
+        "id": "Kemiringan",
+        "en": "Slope or gradient",
+        "ja": "水平面に対する傾き",
+        "my": "အလျားလိုက်မျက်နှာပြင်နှင့် နှိုင်းယှဉ်သော စောင်းထောင့်",
+        "th": "ความลาดชัน"
+      }
+    ],
+    "titles": {
+      "id": "Umum Bab 4 · Istilah dan komunikasi lapangan",
+      "en": "Common Ch. 4 · Site terminology and communication",
+      "ja": "共通 第4章 · 現場の用語・コミュニケーション",
+      "my": "အထွေထွေ အခန်း 4 · လုပ်ငန်းခွင် ဝေါဟာရနှင့် ဆက်သွယ်မှု",
+      "th": "ทั่วไป บท 4 · คำศัพท์และการสื่อสารหน้างาน"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Umum Bab 5 · Alat, mesin, bahan dan pengukuran",
+    "cards": [
+      {
         "word": "工具",
         "kana": "こうぐ",
         "romaji": "kōgu",
@@ -211,128 +273,6 @@
         "ja": "物を別の場所へ運ぶこと",
         "my": "ပစ္စည်း သယ်ယူခြင်း",
         "th": "การขนย้ายวัสดุ"
-      },
-      {
-        "word": "整理整頓",
-        "kana": "せいりせいとん",
-        "romaji": "seiri seiton",
-        "id": "Pemilahan dan penataan tempat kerja",
-        "en": "Sorting and organizing",
-        "ja": "不要な物を除き、必要な物を使いやすく配置すること",
-        "my": "မလိုအပ်သောပစ္စည်းများ ဖယ်ရှား၍ လိုအပ်သောပစ္စည်းများကို အသုံးပြုရလွယ်ကူအောင် စနစ်တကျ စီထားခြင်း",
-        "th": "การคัดแยกและจัดระเบียบ"
-      },
-      {
-        "word": "保護帽",
-        "kana": "ほごぼう",
-        "romaji": "hogobō",
-        "id": "Helm pelindung",
-        "en": "Safety helmet",
-        "ja": "頭を守るための帽子",
-        "my": "လုံခြုံရေး ဦးထုပ်",
-        "th": "หมวกนิรภัย"
-      },
-      {
-        "word": "墜落制止用器具",
-        "kana": "ついらくせいしようきぐ",
-        "romaji": "tsuiraku seishi yō kigu",
-        "id": "Perangkat pelindung jatuh dari ketinggian",
-        "en": "Fall arrest equipment",
-        "ja": "作業者の墜落を制止するための器具",
-        "my": "အမြင့်မှ ပြုတ်ကျမှုကို တားဆီးသည့် ကိရိယာ",
-        "th": "อุปกรณ์ยับยั้งการตกจากที่สูง"
-      },
-      {
-        "word": "立入禁止",
-        "kana": "たちいりきんし",
-        "romaji": "tachiiri kinshi",
-        "id": "Dilarang masuk",
-        "en": "No entry",
-        "ja": "許可のない立入りを禁止する表示",
-        "my": "ဝင်ရောက်ခွင့်မပြု",
-        "th": "ห้ามเข้า"
-      }
-    ],
-    "titles": {
-      "id": "Dasar konstruksi dan keselamatan",
-      "en": "Construction and safety basics",
-      "ja": "建設と安全の基本",
-      "my": "ဆောက်လုပ်ရေးနှင့် ဘေးကင်းရေး အခြေခံ",
-      "th": "พื้นฐานการก่อสร้างและความปลอดภัย"
-    }
-  },
-  {
-    "title": "Struktur, pekerjaan beton dan keselamatan",
-    "cards": [
-      {
-        "word": "基礎",
-        "kana": "きそ",
-        "romaji": "kiso",
-        "id": "Fondasi",
-        "en": "Foundation",
-        "ja": "建物などの荷重を地盤に伝える部分",
-        "my": "အဆောက်အအုံ၏ ဝန်အားကို မြေပြင်သို့ သယ်ပို့ပေးသော အခြေခံပိုင်း",
-        "th": "ฐานราก"
-      },
-      {
-        "word": "地盤",
-        "kana": "じばん",
-        "romaji": "jiban",
-        "id": "Tanah penopang konstruksi",
-        "en": "Ground or subsoil",
-        "ja": "構造物を支える地面や地中の層",
-        "my": "အဆောက်အအုံကို ထောက်ပံ့ပေးသည့် မြေပြင်နှင့် မြေလွှာ",
-        "th": "ชั้นดินรองรับโครงสร้าง"
-      },
-      {
-        "word": "柱",
-        "kana": "はしら",
-        "romaji": "hashira",
-        "id": "Kolom atau tiang",
-        "en": "Column",
-        "ja": "建物などを垂直に支える部材",
-        "my": "အဆောက်အအုံကို ဒေါင်လိုက် ထောက်ပံ့သော တိုင်",
-        "th": "เสา"
-      },
-      {
-        "word": "梁",
-        "kana": "はり",
-        "romaji": "hari",
-        "id": "Balok struktur",
-        "en": "Beam",
-        "ja": "柱などの間に渡して荷重を支える部材",
-        "my": "တိုင်များကြား တင်၍ ဝန်အားကို ခံသည့် ထုပ်",
-        "th": "คาน"
-      },
-      {
-        "word": "床",
-        "kana": "ゆか",
-        "romaji": "yuka",
-        "id": "Lantai",
-        "en": "Floor",
-        "ja": "人が歩いたり物を置いたりする面",
-        "my": "လူသွားလာရန်နှင့် ပစ္စည်းတင်ရန် ကြမ်းပြင်",
-        "th": "พื้น"
-      },
-      {
-        "word": "壁",
-        "kana": "かべ",
-        "romaji": "kabe",
-        "id": "Dinding",
-        "en": "Wall",
-        "ja": "空間を区切ったり囲ったりする面",
-        "my": "နေရာကို ပိုင်းခြား သို့မဟုတ် ကာရံသော နံရံ",
-        "th": "ผนัง"
-      },
-      {
-        "word": "屋根",
-        "kana": "やね",
-        "romaji": "yane",
-        "id": "Atap",
-        "en": "Roof",
-        "ja": "建物の上部を覆う部分",
-        "my": "အဆောက်အအုံ အပေါ်ဘက်ကို ဖုံးအုပ်သော အမိုး",
-        "th": "หลังคา"
       },
       {
         "word": "砕石",
@@ -375,36 +315,6 @@
         "th": "มอร์ตาร์ผสมปูนซีเมนต์ ทราย และน้ำ"
       },
       {
-        "word": "打設",
-        "kana": "だせつ",
-        "romaji": "dasetsu",
-        "id": "Pengecoran beton",
-        "en": "Concrete placing",
-        "ja": "コンクリートを所定の場所に入れて施工すること",
-        "my": "ကွန်ကရစ်ကို သတ်မှတ်နေရာတွင် လောင်းထည့်ခြင်း",
-        "th": "การเทคอนกรีต"
-      },
-      {
-        "word": "締固め",
-        "kana": "しめかため",
-        "romaji": "shimekatame",
-        "id": "Pemadatan",
-        "en": "Compaction",
-        "ja": "材料の空隙を減らして密にすること",
-        "my": "ပစ္စည်းအတွင်း လွတ်နေရာများကို လျှော့၍ သိပ်သည်းစေခြင်း",
-        "th": "การบดอัดให้แน่น"
-      },
-      {
-        "word": "養生",
-        "kana": "ようじょう",
-        "romaji": "yōjō",
-        "id": "Perlindungan material atau perawatan beton",
-        "en": "Protection or curing",
-        "ja": "施工物を保護したりコンクリートの硬化に必要な条件を保ったりすること",
-        "my": "ဆောက်လုပ်ထားသောပစ္စည်းကို ကာကွယ်ခြင်း သို့မဟုတ် ကွန်ကရစ်မာကျောရန် အခြေအနေထိန်းခြင်း",
-        "th": "การปกป้องงานหรือบ่มคอนกรีต"
-      },
-      {
         "word": "水平器",
         "kana": "すいへいき",
         "romaji": "suiheiki",
@@ -435,97 +345,248 @@
         "th": "บันไดทรงเอ"
       },
       {
-        "word": "手すり",
-        "kana": "てすり",
-        "romaji": "tesuri",
-        "id": "Pagar atau pegangan pengaman",
-        "en": "Guardrail or handrail",
-        "ja": "つかんだり転落を防いだりするための設備",
-        "my": "ကိုင်ရန် သို့မဟုတ် ပြုတ်ကျမှုကာကွယ်ရန် လက်ရန်း",
-        "th": "ราวจับหรือราวกันตก"
+        "word": "玉掛け",
+        "kana": "たまかけ",
+        "romaji": "tamakake",
+        "id": "Pemasangan dan pelepasan pengikat beban pada alat angkat",
+        "en": "Slinging and unslinging loads",
+        "ja": "クレーンなどの荷をつり具に掛けたり外したりする作業",
+        "my": "ကရိန်းဖြင့် မြှောက်မည့်ဝန်ကို မြှောက်တင်ကိရိယာတွင် ချိတ်ခြင်းနှင့် ဖြုတ်ခြင်း",
+        "th": "งานผูกยึดและปลดวัสดุจากอุปกรณ์ยก"
       },
       {
-        "word": "開口部",
-        "kana": "かいこうぶ",
-        "romaji": "kaikōbu",
-        "id": "Bukaan atau lubang pada struktur",
-        "en": "Opening",
-        "ja": "壁や床などに設けられた開いた部分",
-        "my": "နံရံ သို့မဟုတ် ကြမ်းပြင်ရှိ ဖွင့်ထားသော အပေါက်",
-        "th": "ช่องเปิด"
+        "word": "吊り荷",
+        "kana": "つりに",
+        "romaji": "tsurini",
+        "id": "Beban yang sedang diangkat atau tergantung",
+        "en": "Suspended load",
+        "ja": "クレーンなどにつられた荷物",
+        "my": "ကရိန်းစသည့် ကိရိယာဖြင့် ချိတ်ဆွဲထားသော ဝန်",
+        "th": "สัมภาระที่แขวนอยู่กับอุปกรณ์ยก"
       },
       {
-        "word": "飛来",
-        "kana": "ひらい",
-        "romaji": "hirai",
-        "id": "Benda yang terlempar atau melayang datang",
-        "en": "Flying objects",
-        "ja": "物が飛んでくること",
-        "my": "ပစ္စည်းများ လွင့်ပျံလာခြင်း",
-        "th": "วัตถุกระเด็นมา"
+        "word": "重機",
+        "kana": "じゅうき",
+        "romaji": "jūki",
+        "id": "Alat berat konstruksi",
+        "en": "Heavy construction machinery",
+        "ja": "掘削などに使う大型の作業機械",
+        "my": "တူးဖော်ခြင်းစသည့် လုပ်ငန်းများတွင် သုံးသော စက်ကြီးများ",
+        "th": "เครื่องจักรหนักสำหรับงานก่อสร้าง"
       },
       {
-        "word": "落下",
-        "kana": "らっか",
-        "romaji": "rakka",
-        "id": "Jatuhnya benda",
-        "en": "Falling",
-        "ja": "物などが上から下へ落ちること",
-        "my": "ပစ္စည်း အပေါ်မှ အောက်သို့ ပြုတ်ကျခြင်း",
-        "th": "การตกหล่น"
+        "word": "防じんマスク",
+        "kana": "ぼうじんますく",
+        "romaji": "bōjin masuku",
+        "id": "Masker pelindung debu",
+        "en": "Dust respirator",
+        "ja": "粉じんを吸い込まないようにするマスク",
+        "my": "ဖုန်မှုန့် မရှူမိစေရန် ကာကွယ်သည့်မျက်နှာဖုံး",
+        "th": "หน้ากากป้องกันฝุ่น"
       },
       {
-        "word": "感電",
-        "kana": "かんでん",
-        "romaji": "kanden",
-        "id": "Sengatan listrik",
-        "en": "Electric shock",
-        "ja": "人体に電流が流れること",
-        "my": "လူ့ခန္ဓာကိုယ်ထဲ လျှပ်စစ်စီးဝင်ခြင်း",
-        "th": "ไฟฟ้าช็อต"
+        "word": "作業半径",
+        "kana": "さぎょうはんけい",
+        "romaji": "sagyō hankei",
+        "id": "Radius kerja mesin",
+        "en": "Working radius",
+        "ja": "機械などが作業できる範囲の半径",
+        "my": "စက်ကိရိယာ အလုပ်လုပ်နိုင်သည့် နယ်ပယ်၏ အချင်းဝက်",
+        "th": "รัศมีการทำงาน"
       },
       {
-        "word": "合図",
-        "kana": "あいず",
-        "romaji": "aizu",
-        "id": "Isyarat kerja",
-        "en": "Signal",
-        "ja": "動作の開始や停止などを伝える知らせ",
-        "my": "အလုပ်စတင်ရန် သို့မဟုတ် ရပ်ရန် အချက်ပြခြင်း",
-        "th": "สัญญาณ"
+        "word": "ボルト",
+        "kana": "ぼると",
+        "romaji": "boruto",
+        "id": "Baut",
+        "en": "Bolt",
+        "ja": "ナットなどと組み合わせる締結部品",
+        "my": "ဘော့လ်တံ",
+        "th": "สลักเกลียว"
       },
       {
-        "word": "作業通路",
-        "kana": "さぎょうつうろ",
-        "romaji": "sagyō tsūro",
-        "id": "Jalur lalu lintas pekerja",
-        "en": "Work passageway",
-        "ja": "作業者が移動するための通路",
-        "my": "လုပ်သားများ သွားလာရာ လမ်းကြောင်း",
-        "th": "ทางเดินปฏิบัติงาน"
+        "word": "ナット",
+        "kana": "なっと",
+        "romaji": "natto",
+        "id": "Mur",
+        "en": "Nut",
+        "ja": "ボルトにねじ込む締結部品",
+        "my": "နတ်ခေါင်း",
+        "th": "แป้นเกลียว"
       },
       {
-        "word": "安全確認",
-        "kana": "あんぜんかくにん",
-        "romaji": "anzen kakunin",
-        "id": "Pemeriksaan keselamatan",
-        "en": "Safety check",
-        "ja": "危険がないかを確かめること",
-        "my": "အန္တရာယ် ရှိမရှိ စစ်ဆေးခြင်း",
-        "th": "การตรวจสอบความปลอดภัย"
+        "word": "座金",
+        "kana": "ざがね",
+        "romaji": "zagane",
+        "id": "Ring baut",
+        "en": "Washer",
+        "ja": "ボルトやナットの下に入れる部品",
+        "my": "ဘော့လ်အောက်ခံကွင်း",
+        "th": "แหวนรอง"
+      },
+      {
+        "word": "差し金",
+        "kana": "さしがね",
+        "romaji": "sashigane",
+        "id": "Penggaris siku",
+        "en": "Carpenter's square",
+        "ja": "直角や寸法を測るL字形の工具",
+        "my": "ထောင့်မှန်ပေတံ",
+        "th": "ฉากช่างไม้"
+      },
+      {
+        "word": "水糸",
+        "kana": "みずいと",
+        "romaji": "mizuito",
+        "id": "Benang acuan",
+        "en": "Mason's line",
+        "ja": "位置や高さの基準を示す糸",
+        "my": "အဆင့်နှင့် နေရာသတ်မှတ်ကြိုး",
+        "th": "เอ็นขึงแนว"
+      },
+      {
+        "word": "バール",
+        "kana": "ばーる",
+        "romaji": "baaru",
+        "id": "Linggis",
+        "en": "Pry bar",
+        "ja": "物をこじ開けたり外したりする工具",
+        "my": "သံတူးတံ",
+        "th": "ชะแลง"
+      },
+      {
+        "word": "ハンマー",
+        "kana": "はんまー",
+        "romaji": "hanmaa",
+        "id": "Palu",
+        "en": "Hammer",
+        "ja": "物を打つための工具",
+        "my": "တူ",
+        "th": "ค้อน"
+      },
+      {
+        "word": "電動ドリル",
+        "kana": "でんどうどりる",
+        "romaji": "dendou doriru",
+        "id": "Bor listrik",
+        "en": "Power drill",
+        "ja": "電力で穴を開ける工具",
+        "my": "လျှပ်စစ်ဖောက်စက်",
+        "th": "สว่านไฟฟ้า"
+      },
+      {
+        "word": "切断機",
+        "kana": "せつだんき",
+        "romaji": "setsudanki",
+        "id": "Mesin potong",
+        "en": "Cutting machine",
+        "ja": "材料を切るための機械",
+        "my": "ဖြတ်စက်",
+        "th": "เครื่องตัด"
+      },
+      {
+        "word": "集じん機",
+        "kana": "しゅうじんき",
+        "romaji": "shuujinki",
+        "id": "Alat pengumpul debu",
+        "en": "Dust collector",
+        "ja": "作業で発生する粉じんを集める機械",
+        "my": "ဖုန်စုပ်စုစက်",
+        "th": "เครื่องเก็บฝุ่น"
+      },
+      {
+        "word": "こて",
+        "kana": "こて",
+        "romaji": "kote",
+        "id": "Roskam",
+        "en": "Trowel",
+        "ja": "モルタルなどを塗り広げる工具",
+        "my": "အင်္ဂတေညှိကိရိယာ",
+        "th": "เกรียง"
+      },
+      {
+        "word": "接着剤",
+        "kana": "せっちゃくざい",
+        "romaji": "setchakuzai",
+        "id": "Perekat",
+        "en": "Adhesive",
+        "ja": "材料同士を貼り合わせる物質",
+        "my": "ကော်",
+        "th": "กาวยึดติด"
+      },
+      {
+        "word": "養生シート",
+        "kana": "ようじょうしーと",
+        "romaji": "youjou shiito",
+        "id": "Lembaran pelindung kerja",
+        "en": "Protective sheet",
+        "ja": "工事中の汚れや損傷などを防ぐシート",
+        "my": "ဆောက်လုပ်ရာတွင် ကာကွယ်သည့်အခင်း",
+        "th": "แผ่นคลุมป้องกัน"
+      },
+      {
+        "word": "立馬",
+        "kana": "たちうま",
+        "romaji": "tachiuma",
+        "id": "Pijakan kerja lipat",
+        "en": "Portable work platform",
+        "ja": "低い場所の作業に用いる可搬式作業台",
+        "my": "ရွှေ့ပြောင်းနိုင်သော အလုပ်စင်",
+        "th": "แท่นทำงานเคลื่อนย้ายได้"
       }
     ],
     "titles": {
-      "id": "Struktur, pekerjaan beton dan keselamatan",
-      "en": "Structures, concrete work and safety",
-      "ja": "構造部材・コンクリート作業・安全",
-      "my": "တည်ဆောက်ပုံ၊ ကွန်ကရစ်လုပ်ငန်းနှင့် ဘေးကင်းရေး",
-      "th": "โครงสร้าง งานคอนกรีต และความปลอดภัย"
-    }
+      "id": "Umum Bab 5 · Alat, mesin, bahan dan pengukuran",
+      "en": "Common Ch. 5 · Tools, machines, materials and measurement",
+      "ja": "共通 第5章 · 工具・機械・材料・測定器",
+      "my": "အထွေထွေ အခန်း 5 · ကိရိယာ စက် ပစ္စည်းနှင့် တိုင်းတာမှု",
+      "th": "ทั่วไป บท 5 · เครื่องมือ เครื่องจักร วัสดุและการวัด"
+    },
+    "explicitChapterLabel": true
   },
   {
-    "title": "Struktur, pekerjaan jalan, penyelesaian dan pengangkatan",
+    "title": "Sipil (Doboku) Bab 6 · Pelaksanaan konstruksi sipil",
     "cards": [
+      {
+        "word": "掘削",
+        "kana": "くっさく",
+        "romaji": "kussaku",
+        "id": "Penggalian tanah",
+        "en": "Excavation",
+        "ja": "地面などを掘ること",
+        "my": "မြေတူးဖော်ခြင်း",
+        "th": "การขุดดิน"
+      },
+      {
+        "word": "埋戻し",
+        "kana": "うめもどし",
+        "romaji": "umemodoshi",
+        "id": "Penimbunan kembali",
+        "en": "Backfilling",
+        "ja": "掘った部分を土などで埋め直すこと",
+        "my": "တူးထားသောနေရာကို ပြန်ဖို့ခြင်း",
+        "th": "การถมกลับ"
+      },
+      {
+        "word": "地盤",
+        "kana": "じばん",
+        "romaji": "jiban",
+        "id": "Tanah penopang konstruksi",
+        "en": "Ground or subsoil",
+        "ja": "構造物を支える地面や地中の層",
+        "my": "အဆောက်အအုံကို ထောက်ပံ့ပေးသည့် မြေပြင်နှင့် မြေလွှာ",
+        "th": "ชั้นดินรองรับโครงสร้าง"
+      },
+      {
+        "word": "締固め",
+        "kana": "しめかため",
+        "romaji": "shimekatame",
+        "id": "Pemadatan",
+        "en": "Compaction",
+        "ja": "材料の空隙を減らして密にすること",
+        "my": "ပစ္စည်းအတွင်း လွတ်နေရာများကို လျှော့၍ သိပ်သည်းစေခြင်း",
+        "th": "การบดอัดให้แน่น"
+      },
       {
         "word": "杭",
         "kana": "くい",
@@ -607,6 +668,209 @@
         "th": "ดินส่วนเกินจากการขุด"
       },
       {
+        "word": "法面",
+        "kana": "のりめん",
+        "romaji": "norimen",
+        "id": "Lereng hasil pekerjaan tanah",
+        "en": "Cut or fill slope",
+        "ja": "切土や盛土によりできた斜面",
+        "my": "မြေဖြတ်ခြင်း သို့မဟုတ် မြေဖို့ခြင်းကြောင့် ဖြစ်လာသော စောင်းမျက်နှာပြင်",
+        "th": "ลาดดินตัดหรือดินถม"
+      },
+      {
+        "word": "切土",
+        "kana": "きりど",
+        "romaji": "kirido",
+        "id": "Galian untuk merendahkan permukaan tanah",
+        "en": "Cut earthwork",
+        "ja": "地盤を削って低くすること",
+        "my": "မြေပြင်ကို နိမ့်စေရန် တူးဖြတ်ခြင်း",
+        "th": "งานตัดดิน"
+      },
+      {
+        "word": "盛土",
+        "kana": "もりど",
+        "romaji": "morido",
+        "id": "Timbunan untuk meninggikan lahan",
+        "en": "Fill earthwork",
+        "ja": "土を盛って地盤を高くすること",
+        "my": "မြေပြင်မြင့်စေရန် မြေဖို့ခြင်း",
+        "th": "งานถมดิน"
+      },
+      {
+        "word": "転圧",
+        "kana": "てんあつ",
+        "romaji": "ten'atsu",
+        "id": "Pemadatan menggunakan alat gilas",
+        "en": "Roller compaction",
+        "ja": "ローラーなどで土や舗装材を押し固めること",
+        "my": "ရိုလာစက်ဖြင့် မြေ သို့မဟုတ် လမ်းခင်းပစ္စည်း ဖိသိပ်ခြင်း",
+        "th": "การบดอัดด้วยลูกกลิ้ง"
+      },
+      {
+        "word": "擁壁",
+        "kana": "ようへき",
+        "romaji": "yōheki",
+        "id": "Dinding penahan tanah",
+        "en": "Retaining wall",
+        "ja": "土圧を受けて土砂の崩れを防ぐ壁",
+        "my": "မြေဖိအားခံ၍ မြေပြိုမှုကာကွယ်သော နံရံ",
+        "th": "กำแพงกันดิน"
+      }
+    ],
+    "titles": {
+      "id": "Sipil (Doboku) Bab 6 · Pelaksanaan konstruksi sipil",
+      "en": "Civil (Doboku) Ch. 6 · Civil-work execution",
+      "ja": "土木 第6章 · 土木施工",
+      "my": "မြို့ပြအင်ဂျင်နီယာ အခန်း 6 · မြို့ပြ ဆောက်လုပ်ရေး",
+      "th": "โยธา บท 6 · การก่อสร้างโยธา"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Bangunan (Kenchiku) Bab 6 · Pelaksanaan konstruksi bangunan",
+    "cards": [
+      {
+        "word": "足場",
+        "kana": "あしば",
+        "romaji": "ashiba",
+        "id": "Perancah",
+        "en": "Scaffolding",
+        "ja": "高い場所での作業を支える仮設構造",
+        "my": "ငြမ်း",
+        "th": "นั่งร้าน"
+      },
+      {
+        "word": "型枠",
+        "kana": "かたわく",
+        "romaji": "katawaku",
+        "id": "Bekisting beton",
+        "en": "Concrete formwork",
+        "ja": "コンクリートを所定の形にする枠",
+        "my": "ကွန်ကရစ်ပုံသွင်းဘောင်",
+        "th": "แบบหล่อคอนกรีต"
+      },
+      {
+        "word": "鉄筋",
+        "kana": "てっきん",
+        "romaji": "tekkin",
+        "id": "Besi tulangan beton",
+        "en": "Reinforcing steel bar",
+        "ja": "コンクリートを補強する鋼材",
+        "my": "ကွန်ကရစ်အားဖြည့် သံချောင်း",
+        "th": "เหล็กเสริมคอนกรีต"
+      },
+      {
+        "word": "コンクリート",
+        "kana": "こんくりーと",
+        "romaji": "konkurīto",
+        "id": "Beton",
+        "en": "Concrete",
+        "ja": "セメント、水、砂、砂利などを混ぜて固めた材料",
+        "my": "ကွန်ကရစ်",
+        "th": "คอนกรีต"
+      },
+      {
+        "word": "断熱材",
+        "kana": "だんねつざい",
+        "romaji": "dannetsuzai",
+        "id": "Bahan insulasi panas",
+        "en": "Thermal insulation",
+        "ja": "熱の移動を抑える材料",
+        "my": "အပူကာပစ္စည်း",
+        "th": "วัสดุฉนวนกันความร้อน"
+      },
+      {
+        "word": "防水",
+        "kana": "ぼうすい",
+        "romaji": "bōsui",
+        "id": "Pelapisan atau pekerjaan kedap air",
+        "en": "Waterproofing",
+        "ja": "水の侵入を防ぐこと",
+        "my": "ရေမဝင်အောင် ကာကွယ်ခြင်း",
+        "th": "การกันซึม"
+      },
+      {
+        "word": "基礎",
+        "kana": "きそ",
+        "romaji": "kiso",
+        "id": "Fondasi",
+        "en": "Foundation",
+        "ja": "建物などの荷重を地盤に伝える部分",
+        "my": "အဆောက်အအုံ၏ ဝန်အားကို မြေပြင်သို့ သယ်ပို့ပေးသော အခြေခံပိုင်း",
+        "th": "ฐานราก"
+      },
+      {
+        "word": "柱",
+        "kana": "はしら",
+        "romaji": "hashira",
+        "id": "Kolom atau tiang",
+        "en": "Column",
+        "ja": "建物などを垂直に支える部材",
+        "my": "အဆောက်အအုံကို ဒေါင်လိုက် ထောက်ပံ့သော တိုင်",
+        "th": "เสา"
+      },
+      {
+        "word": "梁",
+        "kana": "はり",
+        "romaji": "hari",
+        "id": "Balok struktur",
+        "en": "Beam",
+        "ja": "柱などの間に渡して荷重を支える部材",
+        "my": "တိုင်များကြား တင်၍ ဝန်အားကို ခံသည့် ထုပ်",
+        "th": "คาน"
+      },
+      {
+        "word": "床",
+        "kana": "ゆか",
+        "romaji": "yuka",
+        "id": "Lantai",
+        "en": "Floor",
+        "ja": "人が歩いたり物を置いたりする面",
+        "my": "လူသွားလာရန်နှင့် ပစ္စည်းတင်ရန် ကြမ်းပြင်",
+        "th": "พื้น"
+      },
+      {
+        "word": "壁",
+        "kana": "かべ",
+        "romaji": "kabe",
+        "id": "Dinding",
+        "en": "Wall",
+        "ja": "空間を区切ったり囲ったりする面",
+        "my": "နေရာကို ပိုင်းခြား သို့မဟုတ် ကာရံသော နံရံ",
+        "th": "ผนัง"
+      },
+      {
+        "word": "屋根",
+        "kana": "やね",
+        "romaji": "yane",
+        "id": "Atap",
+        "en": "Roof",
+        "ja": "建物の上部を覆う部分",
+        "my": "အဆောက်အအုံ အပေါ်ဘက်ကို ဖုံးအုပ်သော အမိုး",
+        "th": "หลังคา"
+      },
+      {
+        "word": "打設",
+        "kana": "だせつ",
+        "romaji": "dasetsu",
+        "id": "Pengecoran beton",
+        "en": "Concrete placing",
+        "ja": "コンクリートを所定の場所に入れて施工すること",
+        "my": "ကွန်ကရစ်ကို သတ်မှတ်နေရာတွင် လောင်းထည့်ခြင်း",
+        "th": "การเทคอนกรีต"
+      },
+      {
+        "word": "養生",
+        "kana": "ようじょう",
+        "romaji": "yōjō",
+        "id": "Perlindungan material atau perawatan beton",
+        "en": "Protection or curing",
+        "ja": "施工物を保護したりコンクリートの硬化に必要な条件を保ったりすること",
+        "my": "ဆောက်လုပ်ထားသောပစ္စည်းကို ကာကွယ်ခြင်း သို့မဟုတ် ကွန်ကရစ်မာကျောရန် အခြေအနေထိန်းခြင်း",
+        "th": "การปกป้องงานหรือบ่มคอนกรีต"
+      },
+      {
         "word": "鉄骨",
         "kana": "てっこつ",
         "romaji": "tekkotsu",
@@ -615,16 +879,6 @@
         "ja": "建物の骨組みとなる鋼材",
         "my": "အဆောက်အအုံ၏ အရိုးစုဖြစ်သော သံမဏိ",
         "th": "โครงเหล็กรับน้ำหนักอาคาร"
-      },
-      {
-        "word": "継手",
-        "kana": "つぎて",
-        "romaji": "tsugite",
-        "id": "Sambungan antarbagian konstruksi atau pipa",
-        "en": "Joint or coupling",
-        "ja": "部材や管をつなぐ部分や部品",
-        "my": "အစိတ်အပိုင်း သို့မဟုတ် ပိုက်များ ဆက်သွယ်သည့် အပိုင်း",
-        "th": "ข้อต่อระหว่างชิ้นส่วนหรือท่อ"
       },
       {
         "word": "結束線",
@@ -717,6 +971,119 @@
         "th": "องค์ประกอบช่องเปิด เช่น ประตูและหน้าต่าง"
       },
       {
+        "word": "アンカーボルト",
+        "kana": "あんかーぼると",
+        "romaji": "ankā boruto",
+        "id": "Baut angkur",
+        "en": "Anchor bolt",
+        "ja": "構造物などをコンクリート等に固定するボルト",
+        "my": "ဖွဲ့စည်းပုံကို ကွန်ကရစ်ပေါ် ခိုင်ခံ့စေရန် ချိတ်ဆက်သော ဘို့လုံး",
+        "th": "สลักเกลียวฝังยึด"
+      },
+      {
+        "word": "スペーサー",
+        "kana": "すぺーさー",
+        "romaji": "supēsā",
+        "id": "Pengatur jarak",
+        "en": "Spacer",
+        "ja": "鉄筋などの位置や間隔を保つ部材",
+        "my": "သံချောင်းများ၏ နေရာနှင့် အကွာအဝေးကို ထိန်းပေးသော အပိုပစ္စည်း",
+        "th": "ตัวเว้นระยะ"
+      },
+      {
+        "word": "溶接",
+        "kana": "ようせつ",
+        "romaji": "yousetsu",
+        "id": "Pengelasan",
+        "en": "Welding",
+        "ja": "金属などを接合する加工",
+        "my": "ဂဟေဆော်ခြင်း",
+        "th": "การเชื่อมโลหะ"
+      },
+      {
+        "word": "タイル",
+        "kana": "たいる",
+        "romaji": "tairu",
+        "id": "Ubin",
+        "en": "Tile",
+        "ja": "壁や床などに張る板状の材料",
+        "my": "ကြွေပြား",
+        "th": "กระเบื้อง"
+      },
+      {
+        "word": "シーリング材",
+        "kana": "しーりんぐざい",
+        "romaji": "shiiringuzai",
+        "id": "Bahan sealant",
+        "en": "Sealant",
+        "ja": "隙間を埋めて水や空気の侵入を防ぐ材料",
+        "my": "အပေါက်ပိတ်ပစ္စည်း",
+        "th": "วัสดุยาแนวกันรั่ว"
+      },
+      {
+        "word": "石こうボード",
+        "kana": "せっこうぼーど",
+        "romaji": "sekkou boodo",
+        "id": "Papan gipsum",
+        "en": "Gypsum board",
+        "ja": "石こうを芯材とする建築用板材",
+        "my": "ဂျစ်ပဆမ်ဘုတ်",
+        "th": "แผ่นยิปซัม"
+      },
+      {
+        "word": "胴縁",
+        "kana": "どうぶち",
+        "romaji": "doubuchi",
+        "id": "Rangka reng dinding",
+        "en": "Wall furring strip",
+        "ja": "壁の仕上げ材を取り付ける下地材",
+        "my": "နံရံအပြင်ပြား တပ်ဆင်ရန်ခံတန်း",
+        "th": "คร่าวผนัง"
+      },
+      {
+        "word": "筋かい",
+        "kana": "すじかい",
+        "romaji": "sujikai",
+        "id": "Pengaku diagonal",
+        "en": "Diagonal brace",
+        "ja": "構造の変形を防ぐ斜めの部材",
+        "my": "ထောင့်ဖြတ်ထောက်တန်း",
+        "th": "ไม้ค้ำยันแนวทแยง"
+      }
+    ],
+    "titles": {
+      "id": "Bangunan (Kenchiku) Bab 6 · Pelaksanaan konstruksi bangunan",
+      "en": "Building (Kenchiku) Ch. 6 · Building construction execution",
+      "ja": "建築 第6章 · 建築施工",
+      "my": "အဆောက်အဦ အခန်း 6 · အဆောက်အဦ ဆောက်လုပ်ရေး",
+      "th": "อาคาร บท 6 · การก่อสร้างอาคาร"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Lifeline/Instalasi Bab 6 · Pelaksanaan instalasi dan fasilitas",
+    "cards": [
+      {
+        "word": "配管",
+        "kana": "はいかん",
+        "romaji": "haikan",
+        "id": "Pemasangan pipa",
+        "en": "Piping",
+        "ja": "水などを通す管を設置すること",
+        "my": "ပိုက်လိုင်း တပ်ဆင်ခြင်း",
+        "th": "การติดตั้งท่อ"
+      },
+      {
+        "word": "継手",
+        "kana": "つぎて",
+        "romaji": "tsugite",
+        "id": "Sambungan antarbagian konstruksi atau pipa",
+        "en": "Joint or coupling",
+        "ja": "部材や管をつなぐ部分や部品",
+        "my": "အစိတ်အပိုင်း သို့မဟုတ် ပိုက်များ ဆက်သွယ်သည့် အပိုင်း",
+        "th": "ข้อต่อระหว่างชิ้นส่วนหรือท่อ"
+      },
+      {
         "word": "電線管",
         "kana": "でんせんかん",
         "romaji": "densenkan",
@@ -725,158 +1092,6 @@
         "ja": "電線を通して保護する管",
         "my": "လျှပ်စစ်ဝါယာကြိုးကို ထည့်သွင်းကာကွယ်သော ပိုက်",
         "th": "ท่อร้อยสายไฟ"
-      },
-      {
-        "word": "玉掛け",
-        "kana": "たまかけ",
-        "romaji": "tamakake",
-        "id": "Pemasangan dan pelepasan pengikat beban pada alat angkat",
-        "en": "Slinging and unslinging loads",
-        "ja": "クレーンなどの荷をつり具に掛けたり外したりする作業",
-        "my": "ကရိန်းဖြင့် မြှောက်မည့်ဝန်ကို မြှောက်တင်ကိရိယာတွင် ချိတ်ခြင်းနှင့် ဖြုတ်ခြင်း",
-        "th": "งานผูกยึดและปลดวัสดุจากอุปกรณ์ยก"
-      },
-      {
-        "word": "吊り荷",
-        "kana": "つりに",
-        "romaji": "tsurini",
-        "id": "Beban yang sedang diangkat atau tergantung",
-        "en": "Suspended load",
-        "ja": "クレーンなどにつられた荷物",
-        "my": "ကရိန်းစသည့် ကိရိယာဖြင့် ချိတ်ဆွဲထားသော ဝန်",
-        "th": "สัมภาระที่แขวนอยู่กับอุปกรณ์ยก"
-      },
-      {
-        "word": "重機",
-        "kana": "じゅうき",
-        "romaji": "jūki",
-        "id": "Alat berat konstruksi",
-        "en": "Heavy construction machinery",
-        "ja": "掘削などに使う大型の作業機械",
-        "my": "တူးဖော်ခြင်းစသည့် လုပ်ငန်းများတွင် သုံးသော စက်ကြီးများ",
-        "th": "เครื่องจักรหนักสำหรับงานก่อสร้าง"
-      },
-      {
-        "word": "誘導員",
-        "kana": "ゆうどういん",
-        "romaji": "yūdōin",
-        "id": "Petugas pemandu pergerakan kendaraan atau alat berat",
-        "en": "Traffic or equipment guide",
-        "ja": "車両や機械の動きを安全に誘導する人",
-        "my": "ယာဉ်နှင့် စက်ကိရိယာများ၏ လှုပ်ရှားမှုကို ဘေးကင်းစွာ လမ်းညွှန်သူ",
-        "th": "ผู้ให้สัญญาณนำทางรถหรือเครื่องจักร"
-      },
-      {
-        "word": "保護具",
-        "kana": "ほごぐ",
-        "romaji": "hogogu",
-        "id": "Perlengkapan pelindung diri",
-        "en": "Protective equipment",
-        "ja": "作業者の体を危険から守る器具や服装",
-        "my": "လုပ်သား၏ ကိုယ်ခန္ဓာကို အန္တရာယ်မှကာကွယ်သော ကိရိယာနှင့် အဝတ်အစား",
-        "th": "อุปกรณ์หรือเครื่องแต่งกายป้องกันอันตรายแก่ผู้ปฏิบัติงาน"
-      }
-    ],
-    "titles": {
-      "id": "Struktur, pekerjaan jalan, penyelesaian dan pengangkatan",
-      "en": "Structures, roadworks, finishing and lifting",
-      "ja": "構造・道路工事・仕上げ・つり上げ",
-      "my": "ဖွဲ့စည်းပုံ၊ လမ်းဆောက်လုပ်ရေး၊ အချောသတ်ခြင်းနှင့် မြှောက်တင်ခြင်း",
-      "th": "โครงสร้าง งานถนน งานตกแต่ง และงานยก"
-    }
-  },
-  {
-    "title": "Pelaksanaan pekerjaan dan pengamanan lokasi",
-    "cards": [
-      {
-        "word": "測量",
-        "kana": "そくりょう",
-        "romaji": "sokuryō",
-        "id": "Pengukuran survei",
-        "en": "Surveying",
-        "ja": "土地などの位置や高さを測ること",
-        "my": "မြေနေရာနှင့် အမြင့်ကို တိုင်းတာခြင်း",
-        "th": "การสำรวจรังวัด"
-      },
-      {
-        "word": "基準点",
-        "kana": "きじゅんてん",
-        "romaji": "kijunten",
-        "id": "Titik acuan",
-        "en": "Reference point",
-        "ja": "位置や高さを測る基準となる点",
-        "my": "နေရာနှင့် အမြင့်တိုင်းတာရာ အခြေခံမှတ်",
-        "th": "จุดอ้างอิง"
-      },
-      {
-        "word": "標高",
-        "kana": "ひょうこう",
-        "romaji": "hyōkō",
-        "id": "Elevasi terhadap permukaan laut",
-        "en": "Elevation above sea level",
-        "ja": "基準となる海面からの高さ",
-        "my": "ပင်လယ်ရေမျက်နှာပြင်မှ အမြင့်",
-        "th": "ระดับความสูงเหนือระดับน้ำทะเล"
-      },
-      {
-        "word": "勾配",
-        "kana": "こうばい",
-        "romaji": "kōbai",
-        "id": "Kemiringan",
-        "en": "Slope or gradient",
-        "ja": "水平面に対する傾き",
-        "my": "အလျားလိုက်မျက်နှာပြင်နှင့် နှိုင်းယှဉ်သော စောင်းထောင့်",
-        "th": "ความลาดชัน"
-      },
-      {
-        "word": "法面",
-        "kana": "のりめん",
-        "romaji": "norimen",
-        "id": "Lereng hasil pekerjaan tanah",
-        "en": "Cut or fill slope",
-        "ja": "切土や盛土によりできた斜面",
-        "my": "မြေဖြတ်ခြင်း သို့မဟုတ် မြေဖို့ခြင်းကြောင့် ဖြစ်လာသော စောင်းမျက်နှာပြင်",
-        "th": "ลาดดินตัดหรือดินถม"
-      },
-      {
-        "word": "切土",
-        "kana": "きりど",
-        "romaji": "kirido",
-        "id": "Galian untuk merendahkan permukaan tanah",
-        "en": "Cut earthwork",
-        "ja": "地盤を削って低くすること",
-        "my": "မြေပြင်ကို နိမ့်စေရန် တူးဖြတ်ခြင်း",
-        "th": "งานตัดดิน"
-      },
-      {
-        "word": "盛土",
-        "kana": "もりど",
-        "romaji": "morido",
-        "id": "Timbunan untuk meninggikan lahan",
-        "en": "Fill earthwork",
-        "ja": "土を盛って地盤を高くすること",
-        "my": "မြေပြင်မြင့်စေရန် မြေဖို့ခြင်း",
-        "th": "งานถมดิน"
-      },
-      {
-        "word": "転圧",
-        "kana": "てんあつ",
-        "romaji": "ten'atsu",
-        "id": "Pemadatan menggunakan alat gilas",
-        "en": "Roller compaction",
-        "ja": "ローラーなどで土や舗装材を押し固めること",
-        "my": "ရိုလာစက်ဖြင့် မြေ သို့မဟုတ် လမ်းခင်းပစ္စည်း ဖိသိပ်ခြင်း",
-        "th": "การบดอัดด้วยลูกกลิ้ง"
-      },
-      {
-        "word": "擁壁",
-        "kana": "ようへき",
-        "romaji": "yōheki",
-        "id": "Dinding penahan tanah",
-        "en": "Retaining wall",
-        "ja": "土圧を受けて土砂の崩れを防ぐ壁",
-        "my": "မြေဖိအားခံ၍ မြေပြိုမှုကာကွယ်သော နံရံ",
-        "th": "กำแพงกันดิน"
       },
       {
         "word": "排水管",
@@ -939,24 +1154,157 @@
         "th": "แนวรอยต่อ"
       },
       {
-        "word": "アンカーボルト",
-        "kana": "あんかーぼると",
-        "romaji": "ankā boruto",
-        "id": "Baut angkur",
-        "en": "Anchor bolt",
-        "ja": "構造物などをコンクリート等に固定するボルト",
-        "my": "ဖွဲ့စည်းပုံကို ကွန်ကရစ်ပေါ် ခိုင်ခံ့စေရန် ချိတ်ဆက်သော ဘို့လုံး",
-        "th": "สลักเกลียวฝังยึด"
+        "word": "ねじ切り",
+        "kana": "ねじきり",
+        "romaji": "nejikiri",
+        "id": "Pembuatan ulir",
+        "en": "Thread cutting",
+        "ja": "材料にねじ山を加工すること",
+        "my": "ဝက်အူရစ် ဖော်ခြင်း",
+        "th": "การตัดเกลียว"
       },
       {
-        "word": "スペーサー",
-        "kana": "すぺーさー",
-        "romaji": "supēsā",
-        "id": "Pengatur jarak",
-        "en": "Spacer",
-        "ja": "鉄筋などの位置や間隔を保つ部材",
-        "my": "သံချောင်းများ၏ နေရာနှင့် အကွာအဝေးကို ထိန်းပေးသော အပိုပစ္စည်း",
-        "th": "ตัวเว้นระยะ"
+        "word": "仮設電源",
+        "kana": "かせつでんげん",
+        "romaji": "kasetsu dengen",
+        "id": "Sumber listrik sementara",
+        "en": "Temporary power supply",
+        "ja": "工事中に一時的に使用する電源",
+        "my": "ယာယီလျှပ်စစ်ဓာတ်အား",
+        "th": "แหล่งจ่ายไฟชั่วคราว"
+      },
+      {
+        "word": "漏電遮断器",
+        "kana": "ろうでんしゃだんき",
+        "romaji": "rouden shadanki",
+        "id": "Pemutus arus bocor",
+        "en": "Earth leakage circuit breaker",
+        "ja": "漏電を検知して電路を遮断する機器",
+        "my": "လျှပ်စစ်ယိုစိမ့်မှု ဖြတ်တောက်ကိရိယာ",
+        "th": "เครื่องตัดไฟรั่ว"
+      }
+    ],
+    "titles": {
+      "id": "Lifeline/Instalasi Bab 6 · Pelaksanaan instalasi dan fasilitas",
+      "en": "Lifeline/Equipment Ch. 6 · Utility/equipment installation",
+      "ja": "ライフライン・設備 第6章 · ライフライン・設備施工",
+      "my": "အခြေခံအဆောက်အအုံစနစ် အခန်း 6 · ပိုက်လိုင်းနှင့် စက်ပစ္စည်းတပ်ဆင်မှု",
+      "th": "ระบบสาธารณูปโภคและอุปกรณ์ บท 6 · การติดตั้งระบบและอุปกรณ์"
+    },
+    "explicitChapterLabel": true
+  },
+  {
+    "title": "Umum Bab 7 · Keselamatan konstruksi",
+    "cards": [
+      {
+        "word": "保護帽",
+        "kana": "ほごぼう",
+        "romaji": "hogobō",
+        "id": "Helm pelindung",
+        "en": "Safety helmet",
+        "ja": "頭を守るための帽子",
+        "my": "လုံခြုံရေး ဦးထုပ်",
+        "th": "หมวกนิรภัย"
+      },
+      {
+        "word": "墜落制止用器具",
+        "kana": "ついらくせいしようきぐ",
+        "romaji": "tsuiraku seishi yō kigu",
+        "id": "Perangkat pelindung jatuh dari ketinggian",
+        "en": "Fall arrest equipment",
+        "ja": "作業者の墜落を制止するための器具",
+        "my": "အမြင့်မှ ပြုတ်ကျမှုကို တားဆီးသည့် ကိရိယာ",
+        "th": "อุปกรณ์ยับยั้งการตกจากที่สูง"
+      },
+      {
+        "word": "立入禁止",
+        "kana": "たちいりきんし",
+        "romaji": "tachiiri kinshi",
+        "id": "Dilarang masuk",
+        "en": "No entry",
+        "ja": "許可のない立入りを禁止する表示",
+        "my": "ဝင်ရောက်ခွင့်မပြု",
+        "th": "ห้ามเข้า"
+      },
+      {
+        "word": "手すり",
+        "kana": "てすり",
+        "romaji": "tesuri",
+        "id": "Pagar atau pegangan pengaman",
+        "en": "Guardrail or handrail",
+        "ja": "つかんだり転落を防いだりするための設備",
+        "my": "ကိုင်ရန် သို့မဟုတ် ပြုတ်ကျမှုကာကွယ်ရန် လက်ရန်း",
+        "th": "ราวจับหรือราวกันตก"
+      },
+      {
+        "word": "開口部",
+        "kana": "かいこうぶ",
+        "romaji": "kaikōbu",
+        "id": "Bukaan atau lubang pada struktur",
+        "en": "Opening",
+        "ja": "壁や床などに設けられた開いた部分",
+        "my": "နံရံ သို့မဟုတ် ကြမ်းပြင်ရှိ ဖွင့်ထားသော အပေါက်",
+        "th": "ช่องเปิด"
+      },
+      {
+        "word": "飛来",
+        "kana": "ひらい",
+        "romaji": "hirai",
+        "id": "Benda yang terlempar atau melayang datang",
+        "en": "Flying objects",
+        "ja": "物が飛んでくること",
+        "my": "ပစ္စည်းများ လွင့်ပျံလာခြင်း",
+        "th": "วัตถุกระเด็นมา"
+      },
+      {
+        "word": "落下",
+        "kana": "らっか",
+        "romaji": "rakka",
+        "id": "Jatuhnya benda",
+        "en": "Falling",
+        "ja": "物などが上から下へ落ちること",
+        "my": "ပစ္စည်း အပေါ်မှ အောက်သို့ ပြုတ်ကျခြင်း",
+        "th": "การตกหล่น"
+      },
+      {
+        "word": "感電",
+        "kana": "かんでん",
+        "romaji": "kanden",
+        "id": "Sengatan listrik",
+        "en": "Electric shock",
+        "ja": "人体に電流が流れること",
+        "my": "လူ့ခန္ဓာကိုယ်ထဲ လျှပ်စစ်စီးဝင်ခြင်း",
+        "th": "ไฟฟ้าช็อต"
+      },
+      {
+        "word": "作業通路",
+        "kana": "さぎょうつうろ",
+        "romaji": "sagyō tsūro",
+        "id": "Jalur lalu lintas pekerja",
+        "en": "Work passageway",
+        "ja": "作業者が移動するための通路",
+        "my": "လုပ်သားများ သွားလာရာ လမ်းကြောင်း",
+        "th": "ทางเดินปฏิบัติงาน"
+      },
+      {
+        "word": "安全確認",
+        "kana": "あんぜんかくにん",
+        "romaji": "anzen kakunin",
+        "id": "Pemeriksaan keselamatan",
+        "en": "Safety check",
+        "ja": "危険がないかを確かめること",
+        "my": "အန္တရာယ် ရှိမရှိ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบความปลอดภัย"
+      },
+      {
+        "word": "保護具",
+        "kana": "ほごぐ",
+        "romaji": "hogogu",
+        "id": "Perlengkapan pelindung diri",
+        "en": "Protective equipment",
+        "ja": "作業者の体を危険から守る器具や服装",
+        "my": "လုပ်သား၏ ကိုယ်ခန္ဓာကို အန္တရာယ်မှကာကွယ်သော ကိရိယာနှင့် အဝတ်အစား",
+        "th": "อุปกรณ์หรือเครื่องแต่งกายป้องกันอันตรายแก่ผู้ปฏิบัติงาน"
       },
       {
         "word": "足場板",
@@ -1009,278 +1357,6 @@
         "th": "ฝุ่นละออง"
       },
       {
-        "word": "防じんマスク",
-        "kana": "ぼうじんますく",
-        "romaji": "bōjin masuku",
-        "id": "Masker pelindung debu",
-        "en": "Dust respirator",
-        "ja": "粉じんを吸い込まないようにするマスク",
-        "my": "ဖုန်မှုန့် မရှူမိစေရန် ကာကွယ်သည့်မျက်နှာဖုံး",
-        "th": "หน้ากากป้องกันฝุ่น"
-      },
-      {
-        "word": "作業半径",
-        "kana": "さぎょうはんけい",
-        "romaji": "sagyō hankei",
-        "id": "Radius kerja mesin",
-        "en": "Working radius",
-        "ja": "機械などが作業できる範囲の半径",
-        "my": "စက်ကိရိယာ အလုပ်လုပ်နိုင်သည့် နယ်ပယ်၏ အချင်းဝက်",
-        "th": "รัศมีการทำงาน"
-      },
-      {
-        "word": "指差し呼称",
-        "kana": "ゆびさしこしょう",
-        "romaji": "yubisashi koshō",
-        "id": "Konfirmasi dengan menunjuk dan menyebut",
-        "en": "Pointing and calling",
-        "ja": "対象を指差し名前や状態を声に出して確認すること",
-        "my": "အရာဝတ္ထုကို လက်ညှိုးထိုး၍ အမည် သို့မဟုတ် အခြေအနေကို အသံထွက် အတည်ပြုခြင်း",
-        "th": "การชี้นิ้วและขานยืนยัน"
-      }
-    ],
-    "titles": {
-      "id": "Pelaksanaan pekerjaan dan pengamanan lokasi",
-      "en": "Work execution and site safety",
-      "ja": "施工と現場の安全",
-      "my": "ဆောက်လုပ်ရေးလုပ်ငန်းဆောင်ရွက်မှုနှင့် လုပ်ငန်းခွင်ဘေးကင်းရေး",
-      "th": "การปฏิบัติงานก่อสร้างและความปลอดภัยหน้างาน"
-    }
-  },
-  {
-    "title": "Penyambungan, pekerjaan bangunan dan pencegahan bahaya",
-    "cards": [
-      {
-        "word": "溶接",
-        "kana": "ようせつ",
-        "romaji": "yousetsu",
-        "id": "Pengelasan",
-        "en": "Welding",
-        "ja": "金属などを接合する加工",
-        "my": "ဂဟေဆော်ခြင်း",
-        "th": "การเชื่อมโลหะ"
-      },
-      {
-        "word": "ボルト",
-        "kana": "ぼると",
-        "romaji": "boruto",
-        "id": "Baut",
-        "en": "Bolt",
-        "ja": "ナットなどと組み合わせる締結部品",
-        "my": "ဘော့လ်တံ",
-        "th": "สลักเกลียว"
-      },
-      {
-        "word": "ナット",
-        "kana": "なっと",
-        "romaji": "natto",
-        "id": "Mur",
-        "en": "Nut",
-        "ja": "ボルトにねじ込む締結部品",
-        "my": "နတ်ခေါင်း",
-        "th": "แป้นเกลียว"
-      },
-      {
-        "word": "座金",
-        "kana": "ざがね",
-        "romaji": "zagane",
-        "id": "Ring baut",
-        "en": "Washer",
-        "ja": "ボルトやナットの下に入れる部品",
-        "my": "ဘော့လ်အောက်ခံကွင်း",
-        "th": "แหวนรอง"
-      },
-      {
-        "word": "ねじ切り",
-        "kana": "ねじきり",
-        "romaji": "nejikiri",
-        "id": "Pembuatan ulir",
-        "en": "Thread cutting",
-        "ja": "材料にねじ山を加工すること",
-        "my": "ဝက်အူရစ် ဖော်ခြင်း",
-        "th": "การตัดเกลียว"
-      },
-      {
-        "word": "差し金",
-        "kana": "さしがね",
-        "romaji": "sashigane",
-        "id": "Penggaris siku",
-        "en": "Carpenter's square",
-        "ja": "直角や寸法を測るL字形の工具",
-        "my": "ထောင့်မှန်ပေတံ",
-        "th": "ฉากช่างไม้"
-      },
-      {
-        "word": "水糸",
-        "kana": "みずいと",
-        "romaji": "mizuito",
-        "id": "Benang acuan",
-        "en": "Mason's line",
-        "ja": "位置や高さの基準を示す糸",
-        "my": "အဆင့်နှင့် နေရာသတ်မှတ်ကြိုး",
-        "th": "เอ็นขึงแนว"
-      },
-      {
-        "word": "バール",
-        "kana": "ばーる",
-        "romaji": "baaru",
-        "id": "Linggis",
-        "en": "Pry bar",
-        "ja": "物をこじ開けたり外したりする工具",
-        "my": "သံတူးတံ",
-        "th": "ชะแลง"
-      },
-      {
-        "word": "ハンマー",
-        "kana": "はんまー",
-        "romaji": "hanmaa",
-        "id": "Palu",
-        "en": "Hammer",
-        "ja": "物を打つための工具",
-        "my": "တူ",
-        "th": "ค้อน"
-      },
-      {
-        "word": "電動ドリル",
-        "kana": "でんどうどりる",
-        "romaji": "dendou doriru",
-        "id": "Bor listrik",
-        "en": "Power drill",
-        "ja": "電力で穴を開ける工具",
-        "my": "လျှပ်စစ်ဖောက်စက်",
-        "th": "สว่านไฟฟ้า"
-      },
-      {
-        "word": "切断機",
-        "kana": "せつだんき",
-        "romaji": "setsudanki",
-        "id": "Mesin potong",
-        "en": "Cutting machine",
-        "ja": "材料を切るための機械",
-        "my": "ဖြတ်စက်",
-        "th": "เครื่องตัด"
-      },
-      {
-        "word": "集じん機",
-        "kana": "しゅうじんき",
-        "romaji": "shuujinki",
-        "id": "Alat pengumpul debu",
-        "en": "Dust collector",
-        "ja": "作業で発生する粉じんを集める機械",
-        "my": "ဖုန်စုပ်စုစက်",
-        "th": "เครื่องเก็บฝุ่น"
-      },
-      {
-        "word": "左官",
-        "kana": "さかん",
-        "romaji": "sakan",
-        "id": "Pekerjaan plester",
-        "en": "Plastering trade",
-        "ja": "壁や床に材料を塗って仕上げる仕事",
-        "my": "အင်္ဂတေချောလုပ်ငန်း",
-        "th": "งานฉาบปูน"
-      },
-      {
-        "word": "こて",
-        "kana": "こて",
-        "romaji": "kote",
-        "id": "Roskam",
-        "en": "Trowel",
-        "ja": "モルタルなどを塗り広げる工具",
-        "my": "အင်္ဂတေညှိကိရိယာ",
-        "th": "เกรียง"
-      },
-      {
-        "word": "タイル",
-        "kana": "たいる",
-        "romaji": "tairu",
-        "id": "Ubin",
-        "en": "Tile",
-        "ja": "壁や床などに張る板状の材料",
-        "my": "ကြွေပြား",
-        "th": "กระเบื้อง"
-      },
-      {
-        "word": "接着剤",
-        "kana": "せっちゃくざい",
-        "romaji": "setchakuzai",
-        "id": "Perekat",
-        "en": "Adhesive",
-        "ja": "材料同士を貼り合わせる物質",
-        "my": "ကော်",
-        "th": "กาวยึดติด"
-      },
-      {
-        "word": "シーリング材",
-        "kana": "しーりんぐざい",
-        "romaji": "shiiringuzai",
-        "id": "Bahan sealant",
-        "en": "Sealant",
-        "ja": "隙間を埋めて水や空気の侵入を防ぐ材料",
-        "my": "အပေါက်ပိတ်ပစ္စည်း",
-        "th": "วัสดุยาแนวกันรั่ว"
-      },
-      {
-        "word": "石こうボード",
-        "kana": "せっこうぼーど",
-        "romaji": "sekkou boodo",
-        "id": "Papan gipsum",
-        "en": "Gypsum board",
-        "ja": "石こうを芯材とする建築用板材",
-        "my": "ဂျစ်ပဆမ်ဘုတ်",
-        "th": "แผ่นยิปซัม"
-      },
-      {
-        "word": "胴縁",
-        "kana": "どうぶち",
-        "romaji": "doubuchi",
-        "id": "Rangka reng dinding",
-        "en": "Wall furring strip",
-        "ja": "壁の仕上げ材を取り付ける下地材",
-        "my": "နံရံအပြင်ပြား တပ်ဆင်ရန်ခံတန်း",
-        "th": "คร่าวผนัง"
-      },
-      {
-        "word": "筋かい",
-        "kana": "すじかい",
-        "romaji": "sujikai",
-        "id": "Pengaku diagonal",
-        "en": "Diagonal brace",
-        "ja": "構造の変形を防ぐ斜めの部材",
-        "my": "ထောင့်ဖြတ်ထောက်တန်း",
-        "th": "ไม้ค้ำยันแนวทแยง"
-      },
-      {
-        "word": "養生シート",
-        "kana": "ようじょうしーと",
-        "romaji": "youjou shiito",
-        "id": "Lembaran pelindung kerja",
-        "en": "Protective sheet",
-        "ja": "工事中の汚れや損傷などを防ぐシート",
-        "my": "ဆောက်လုပ်ရာတွင် ကာကွယ်သည့်အခင်း",
-        "th": "แผ่นคลุมป้องกัน"
-      },
-      {
-        "word": "仮設電源",
-        "kana": "かせつでんげん",
-        "romaji": "kasetsu dengen",
-        "id": "Sumber listrik sementara",
-        "en": "Temporary power supply",
-        "ja": "工事中に一時的に使用する電源",
-        "my": "ယာယီလျှပ်စစ်ဓာတ်အား",
-        "th": "แหล่งจ่ายไฟชั่วคราว"
-      },
-      {
-        "word": "漏電遮断器",
-        "kana": "ろうでんしゃだんき",
-        "romaji": "rouden shadanki",
-        "id": "Pemutus arus bocor",
-        "en": "Earth leakage circuit breaker",
-        "ja": "漏電を検知して電路を遮断する機器",
-        "my": "လျှပ်စစ်ယိုစိမ့်မှု ဖြတ်တောက်ကိရိယာ",
-        "th": "เครื่องตัดไฟรั่ว"
-      },
-      {
         "word": "火花",
         "kana": "ひばな",
         "romaji": "hibana",
@@ -1289,24 +1365,15 @@
         "ja": "加工などで飛ぶ小さな火の粒",
         "my": "မီးပွား",
         "th": "สะเก็ดไฟ"
-      },
-      {
-        "word": "立馬",
-        "kana": "たちうま",
-        "romaji": "tachiuma",
-        "id": "Pijakan kerja lipat",
-        "en": "Portable work platform",
-        "ja": "低い場所の作業に用いる可搬式作業台",
-        "my": "ရွှေ့ပြောင်းနိုင်သော အလုပ်စင်",
-        "th": "แท่นทำงานเคลื่อนย้ายได้"
       }
     ],
     "titles": {
-      "id": "Penyambungan, pekerjaan bangunan dan pencegahan bahaya",
-      "en": "Joining, building work and hazard prevention",
-      "ja": "接合・建築作業・危険防止",
-      "my": "ဆက်စပ်တပ်ဆင်ခြင်း၊ ဆောက်လုပ်ရေးနှင့် အန္တရာယ်ကာကွယ်ရေး",
-      "th": "การเชื่อมต่อ งานอาคาร และการป้องกันอันตราย"
-    }
+      "id": "Umum Bab 7 · Keselamatan konstruksi",
+      "en": "Common Ch. 7 · Construction safety",
+      "ja": "共通 第7章 · 建設工事の安全",
+      "my": "အထွေထွေ အခန်း 7 · ဆောက်လုပ်ရေး ဘေးကင်းရေး",
+      "th": "ทั่วไป บท 7 · ความปลอดภัยงานก่อสร้าง"
+    },
+    "explicitChapterLabel": true
   }
 ]
