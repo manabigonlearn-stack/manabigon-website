@@ -1046,5 +1046,267 @@
       "my": "ဆောက်လုပ်ရေးလုပ်ငန်းဆောင်ရွက်မှုနှင့် လုပ်ငန်းခွင်ဘေးကင်းရေး",
       "th": "การปฏิบัติงานก่อสร้างและความปลอดภัยหน้างาน"
     }
+  },
+  {
+    "title": "Penyambungan, pekerjaan bangunan dan pencegahan bahaya",
+    "cards": [
+      {
+        "word": "溶接",
+        "kana": "ようせつ",
+        "romaji": "yousetsu",
+        "id": "Pengelasan",
+        "en": "Welding",
+        "ja": "金属などを接合する加工",
+        "my": "ဂဟေဆော်ခြင်း",
+        "th": "การเชื่อมโลหะ"
+      },
+      {
+        "word": "ボルト",
+        "kana": "ぼると",
+        "romaji": "boruto",
+        "id": "Baut",
+        "en": "Bolt",
+        "ja": "ナットなどと組み合わせる締結部品",
+        "my": "ဘော့လ်တံ",
+        "th": "สลักเกลียว"
+      },
+      {
+        "word": "ナット",
+        "kana": "なっと",
+        "romaji": "natto",
+        "id": "Mur",
+        "en": "Nut",
+        "ja": "ボルトにねじ込む締結部品",
+        "my": "နတ်ခေါင်း",
+        "th": "แป้นเกลียว"
+      },
+      {
+        "word": "座金",
+        "kana": "ざがね",
+        "romaji": "zagane",
+        "id": "Ring baut",
+        "en": "Washer",
+        "ja": "ボルトやナットの下に入れる部品",
+        "my": "ဘော့လ်အောက်ခံကွင်း",
+        "th": "แหวนรอง"
+      },
+      {
+        "word": "ねじ切り",
+        "kana": "ねじきり",
+        "romaji": "nejikiri",
+        "id": "Pembuatan ulir",
+        "en": "Thread cutting",
+        "ja": "材料にねじ山を加工すること",
+        "my": "ဝက်အူရစ် ဖော်ခြင်း",
+        "th": "การตัดเกลียว"
+      },
+      {
+        "word": "差し金",
+        "kana": "さしがね",
+        "romaji": "sashigane",
+        "id": "Penggaris siku",
+        "en": "Carpenter's square",
+        "ja": "直角や寸法を測るL字形の工具",
+        "my": "ထောင့်မှန်ပေတံ",
+        "th": "ฉากช่างไม้"
+      },
+      {
+        "word": "水糸",
+        "kana": "みずいと",
+        "romaji": "mizuito",
+        "id": "Benang acuan",
+        "en": "Mason's line",
+        "ja": "位置や高さの基準を示す糸",
+        "my": "အဆင့်နှင့် နေရာသတ်မှတ်ကြိုး",
+        "th": "เอ็นขึงแนว"
+      },
+      {
+        "word": "バール",
+        "kana": "ばーる",
+        "romaji": "baaru",
+        "id": "Linggis",
+        "en": "Pry bar",
+        "ja": "物をこじ開けたり外したりする工具",
+        "my": "သံတူးတံ",
+        "th": "ชะแลง"
+      },
+      {
+        "word": "ハンマー",
+        "kana": "はんまー",
+        "romaji": "hanmaa",
+        "id": "Palu",
+        "en": "Hammer",
+        "ja": "物を打つための工具",
+        "my": "တူ",
+        "th": "ค้อน"
+      },
+      {
+        "word": "電動ドリル",
+        "kana": "でんどうどりる",
+        "romaji": "dendou doriru",
+        "id": "Bor listrik",
+        "en": "Power drill",
+        "ja": "電力で穴を開ける工具",
+        "my": "လျှပ်စစ်ဖောက်စက်",
+        "th": "สว่านไฟฟ้า"
+      },
+      {
+        "word": "切断機",
+        "kana": "せつだんき",
+        "romaji": "setsudanki",
+        "id": "Mesin potong",
+        "en": "Cutting machine",
+        "ja": "材料を切るための機械",
+        "my": "ဖြတ်စက်",
+        "th": "เครื่องตัด"
+      },
+      {
+        "word": "集じん機",
+        "kana": "しゅうじんき",
+        "romaji": "shuujinki",
+        "id": "Alat pengumpul debu",
+        "en": "Dust collector",
+        "ja": "作業で発生する粉じんを集める機械",
+        "my": "ဖုန်စုပ်စုစက်",
+        "th": "เครื่องเก็บฝุ่น"
+      },
+      {
+        "word": "左官",
+        "kana": "さかん",
+        "romaji": "sakan",
+        "id": "Pekerjaan plester",
+        "en": "Plastering trade",
+        "ja": "壁や床に材料を塗って仕上げる仕事",
+        "my": "အင်္ဂတေချောလုပ်ငန်း",
+        "th": "งานฉาบปูน"
+      },
+      {
+        "word": "こて",
+        "kana": "こて",
+        "romaji": "kote",
+        "id": "Roskam",
+        "en": "Trowel",
+        "ja": "モルタルなどを塗り広げる工具",
+        "my": "အင်္ဂတေညှိကိရိယာ",
+        "th": "เกรียง"
+      },
+      {
+        "word": "タイル",
+        "kana": "たいる",
+        "romaji": "tairu",
+        "id": "Ubin",
+        "en": "Tile",
+        "ja": "壁や床などに張る板状の材料",
+        "my": "ကြွေပြား",
+        "th": "กระเบื้อง"
+      },
+      {
+        "word": "接着剤",
+        "kana": "せっちゃくざい",
+        "romaji": "setchakuzai",
+        "id": "Perekat",
+        "en": "Adhesive",
+        "ja": "材料同士を貼り合わせる物質",
+        "my": "ကော်",
+        "th": "กาวยึดติด"
+      },
+      {
+        "word": "シーリング材",
+        "kana": "しーりんぐざい",
+        "romaji": "shiiringuzai",
+        "id": "Bahan sealant",
+        "en": "Sealant",
+        "ja": "隙間を埋めて水や空気の侵入を防ぐ材料",
+        "my": "အပေါက်ပိတ်ပစ္စည်း",
+        "th": "วัสดุยาแนวกันรั่ว"
+      },
+      {
+        "word": "石こうボード",
+        "kana": "せっこうぼーど",
+        "romaji": "sekkou boodo",
+        "id": "Papan gipsum",
+        "en": "Gypsum board",
+        "ja": "石こうを芯材とする建築用板材",
+        "my": "ဂျစ်ပဆမ်ဘုတ်",
+        "th": "แผ่นยิปซัม"
+      },
+      {
+        "word": "胴縁",
+        "kana": "どうぶち",
+        "romaji": "doubuchi",
+        "id": "Rangka reng dinding",
+        "en": "Wall furring strip",
+        "ja": "壁の仕上げ材を取り付ける下地材",
+        "my": "နံရံအပြင်ပြား တပ်ဆင်ရန်ခံတန်း",
+        "th": "คร่าวผนัง"
+      },
+      {
+        "word": "筋かい",
+        "kana": "すじかい",
+        "romaji": "sujikai",
+        "id": "Pengaku diagonal",
+        "en": "Diagonal brace",
+        "ja": "構造の変形を防ぐ斜めの部材",
+        "my": "ထောင့်ဖြတ်ထောက်တန်း",
+        "th": "ไม้ค้ำยันแนวทแยง"
+      },
+      {
+        "word": "養生シート",
+        "kana": "ようじょうしーと",
+        "romaji": "youjou shiito",
+        "id": "Lembaran pelindung kerja",
+        "en": "Protective sheet",
+        "ja": "工事中の汚れや損傷などを防ぐシート",
+        "my": "ဆောက်လုပ်ရာတွင် ကာကွယ်သည့်အခင်း",
+        "th": "แผ่นคลุมป้องกัน"
+      },
+      {
+        "word": "仮設電源",
+        "kana": "かせつでんげん",
+        "romaji": "kasetsu dengen",
+        "id": "Sumber listrik sementara",
+        "en": "Temporary power supply",
+        "ja": "工事中に一時的に使用する電源",
+        "my": "ယာယီလျှပ်စစ်ဓာတ်အား",
+        "th": "แหล่งจ่ายไฟชั่วคราว"
+      },
+      {
+        "word": "漏電遮断器",
+        "kana": "ろうでんしゃだんき",
+        "romaji": "rouden shadanki",
+        "id": "Pemutus arus bocor",
+        "en": "Earth leakage circuit breaker",
+        "ja": "漏電を検知して電路を遮断する機器",
+        "my": "လျှပ်စစ်ယိုစိမ့်မှု ဖြတ်တောက်ကိရိယာ",
+        "th": "เครื่องตัดไฟรั่ว"
+      },
+      {
+        "word": "火花",
+        "kana": "ひばな",
+        "romaji": "hibana",
+        "id": "Percikan api",
+        "en": "Sparks",
+        "ja": "加工などで飛ぶ小さな火の粒",
+        "my": "မီးပွား",
+        "th": "สะเก็ดไฟ"
+      },
+      {
+        "word": "立馬",
+        "kana": "たちうま",
+        "romaji": "tachiuma",
+        "id": "Pijakan kerja lipat",
+        "en": "Portable work platform",
+        "ja": "低い場所の作業に用いる可搬式作業台",
+        "my": "ရွှေ့ပြောင်းနိုင်သော အလုပ်စင်",
+        "th": "แท่นทำงานเคลื่อนย้ายได้"
+      }
+    ],
+    "titles": {
+      "id": "Penyambungan, pekerjaan bangunan dan pencegahan bahaya",
+      "en": "Joining, building work and hazard prevention",
+      "ja": "接合・建築作業・危険防止",
+      "my": "ဆက်စပ်တပ်ဆင်ခြင်း၊ ဆောက်လုပ်ရေးနှင့် အန္တရာယ်ကာကွယ်ရေး",
+      "th": "การเชื่อมต่อ งานอาคาร และการป้องกันอันตราย"
+    }
   }
 ]

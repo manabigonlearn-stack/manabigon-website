@@ -1046,5 +1046,267 @@
       "my": "အထူးသန့်ရှင်းရေး၊ စက်ကိရိယာနှင့် ဘေးကင်းရေး",
       "th": "การทำความสะอาดเฉพาะทาง อุปกรณ์ และความปลอดภัย"
     }
+  },
+  {
+    "title": "Material permukaan, metode dan penanganan limbah",
+    "cards": [
+      {
+        "word": "陶器",
+        "kana": "とうき",
+        "romaji": "touki",
+        "id": "keramik tembikar",
+        "en": "ceramic ware",
+        "ja": "粘土などを焼いて作った器物",
+        "my": "မြေစေးစသည်ကို မီးဖုတ်ပြုလုပ်ထားသောပစ္စည်း",
+        "th": "เครื่องปั้นดินเผา"
+      },
+      {
+        "word": "長尺シート",
+        "kana": "ちょうじゃくシート",
+        "romaji": "choujaku shiito",
+        "id": "lembaran lantai gulungan panjang",
+        "en": "sheet flooring",
+        "ja": "長い一枚のシート状の床材",
+        "my": "ရှည်လျားသော အခင်းပြားပုံစံ ကြမ်းခင်းပစ္စည်း",
+        "th": "วัสดุปูพื้นแบบแผ่นยาว"
+      },
+      {
+        "word": "フローリング",
+        "kana": "フローリング",
+        "romaji": "furooringu",
+        "id": "lantai papan kayu atau berbahan menyerupai kayu",
+        "en": "wood or wood-style flooring",
+        "ja": "木質系などの板状の床材",
+        "my": "သစ်သားပုံစံ အခင်းပြားဖြင့် ပြုလုပ်ထားသောကြမ်းခင်း",
+        "th": "พื้นไม้หรือวัสดุปูพื้นลายไม้"
+      },
+      {
+        "word": "ステンレス",
+        "kana": "ステンレス",
+        "romaji": "sutenresu",
+        "id": "baja tahan karat",
+        "en": "stainless steel",
+        "ja": "さびにくい鋼材",
+        "my": "သံချေးတက်ခဲသော သံမဏိ",
+        "th": "สเตนเลส"
+      },
+      {
+        "word": "樹脂",
+        "kana": "じゅし",
+        "romaji": "jushi",
+        "id": "resin",
+        "en": "resin",
+        "ja": "プラスチックなどの材料",
+        "my": "ပလတ်စတစ်စသည့် အစေးပစ္စည်း",
+        "th": "เรซิน"
+      },
+      {
+        "word": "目地",
+        "kana": "めじ",
+        "romaji": "meji",
+        "id": "nat atau sambungan ubin",
+        "en": "tile joint",
+        "ja": "タイルなどの間にある継ぎ目",
+        "my": "ကြွေပြားများအကြား ဆက်ကြောင်း",
+        "th": "ร่องยาแนว"
+      },
+      {
+        "word": "凹凸",
+        "kana": "おうとつ",
+        "romaji": "outotsu",
+        "id": "ketidakrataan permukaan",
+        "en": "surface irregularities",
+        "ja": "表面のへこみや出っ張り",
+        "my": "မျက်နှာပြင်၏ ချိုင့်ခြင်းနှင့် ဖုထခြင်း",
+        "th": "ความขรุขระของพื้นผิว"
+      },
+      {
+        "word": "砂ぼこり",
+        "kana": "すなぼこり",
+        "romaji": "sunabokori",
+        "id": "debu pasir",
+        "en": "sand dust",
+        "ja": "細かい砂のほこり",
+        "my": "သဲမှုန့်ဖုန်",
+        "th": "ฝุ่นทราย"
+      },
+      {
+        "word": "泥汚れ",
+        "kana": "どろよごれ",
+        "romaji": "doroyogore",
+        "id": "kotoran lumpur",
+        "en": "mud stain",
+        "ja": "泥が付いた汚れ",
+        "my": "ရွှံ့ကပ်ညစ်ပတ်မှု",
+        "th": "คราบโคลน"
+      },
+      {
+        "word": "指紋",
+        "kana": "しもん",
+        "romaji": "shimon",
+        "id": "bekas sidik jari",
+        "en": "fingerprint marks",
+        "ja": "指が触れて残る跡",
+        "my": "လက်ဗွေရာ",
+        "th": "รอยนิ้วมือ"
+      },
+      {
+        "word": "腐食",
+        "kana": "ふしょく",
+        "romaji": "fushoku",
+        "id": "korosi",
+        "en": "corrosion",
+        "ja": "材料が化学反応で傷んでいくこと",
+        "my": "ဓာတုတုံ့ပြန်မှုကြောင့် ပစ္စည်းတိုက်စားပျက်စီးခြင်း",
+        "th": "การกัดกร่อน"
+      },
+      {
+        "word": "養生テープ",
+        "kana": "ようじょうテープ",
+        "romaji": "youjou teepu",
+        "id": "selotip pelindung sementara",
+        "en": "protective masking tape",
+        "ja": "汚れや傷を防ぐ養生に使うテープ",
+        "my": "ညစ်ပတ်မှုနှင့် ပွန်းရာကာကွယ်ရန်သုံးသောတိပ်",
+        "th": "เทปสำหรับป้องกันพื้นผิว"
+      },
+      {
+        "word": "ハンドパッド",
+        "kana": "ハンドパッド",
+        "romaji": "handopaddo",
+        "id": "pad pembersih genggam",
+        "en": "hand cleaning pad",
+        "ja": "手で持って汚れを落とすパッド",
+        "my": "လက်ဖြင့်ကိုင်၍ သန့်ရှင်းရာတွင်သုံးသောပတ်",
+        "th": "แผ่นขัดมือ"
+      },
+      {
+        "word": "柄",
+        "kana": "え",
+        "romaji": "e",
+        "id": "gagang alat",
+        "en": "tool handle",
+        "ja": "モップやブラシなどを持つ部分",
+        "my": "ကြမ်းတိုက်တံ၊ ဘရပ်ရှ်စသည်၏ လက်ကိုင်",
+        "th": "ด้ามจับอุปกรณ์"
+      },
+      {
+        "word": "ゴム刃",
+        "kana": "ゴムば",
+        "romaji": "gomuba",
+        "id": "bilah karet",
+        "en": "rubber blade",
+        "ja": "水切りなどに使うゴム製の刃",
+        "my": "ရေဖယ်ရှားရာတွင် သုံးသောရာဘာပြား",
+        "th": "ใบยางรีดน้ำ"
+      },
+      {
+        "word": "スプレーボトル",
+        "kana": "スプレーボトル",
+        "romaji": "supuree botoru",
+        "id": "botol semprot",
+        "en": "spray bottle",
+        "ja": "液体を霧状に噴射する容器",
+        "my": "အရည်ကို အမှုန်အဖြစ် ဖြန်းသည့်ဘူး",
+        "th": "ขวดสเปรย์"
+      },
+      {
+        "word": "洗浄槽",
+        "kana": "せんじょうそう",
+        "romaji": "senjousou",
+        "id": "bak pencucian",
+        "en": "washing tank",
+        "ja": "清掃用具などを洗うための槽",
+        "my": "သန့်ရှင်းရေးကိရိယာများ ဆေးကြောသည့်ကန်",
+        "th": "ถังล้างอุปกรณ์"
+      },
+      {
+        "word": "給水タンク",
+        "kana": "きゅうすいタンク",
+        "romaji": "kyuusui tanku",
+        "id": "tangki air bersih",
+        "en": "fresh water tank",
+        "ja": "機械へ水を供給するタンク",
+        "my": "စက်သို့ ရေပေးသောကန်",
+        "th": "ถังจ่ายน้ำ"
+      },
+      {
+        "word": "吸込口",
+        "kana": "すいこみぐち",
+        "romaji": "suikomiguchi",
+        "id": "lubang pengisap",
+        "en": "suction inlet",
+        "ja": "掃除機などが空気や汚れを吸い込む口",
+        "my": "ဖုန်စုပ်စက်၏ လေ၊ အညစ်အကြေးစုပ်ယူရာပေါက်",
+        "th": "ช่องดูด"
+      },
+      {
+        "word": "洗剤容器",
+        "kana": "せんざいようき",
+        "romaji": "senzai youki",
+        "id": "wadah deterjen",
+        "en": "detergent container",
+        "ja": "洗剤を入れて保管する容器",
+        "my": "သန့်စင်ဆေးထည့်ထားသောဘူး",
+        "th": "ภาชนะบรรจุน้ำยาทำความสะอาด"
+      },
+      {
+        "word": "使用説明書",
+        "kana": "しようせつめいしょ",
+        "romaji": "shiyou setsumeisho",
+        "id": "petunjuk penggunaan",
+        "en": "instructions for use",
+        "ja": "製品の使い方を説明した文書",
+        "my": "ပစ္စည်းအသုံးပြုနည်း လမ်းညွှန်စာ",
+        "th": "คู่มือการใช้งาน"
+      },
+      {
+        "word": "分別回収",
+        "kana": "ぶんべつかいしゅう",
+        "romaji": "bunbetsu kaishuu",
+        "id": "pengumpulan sampah menurut jenis",
+        "en": "separate waste collection",
+        "ja": "ごみを種類別に分けて集めること",
+        "my": "အမှိုက်ကို အမျိုးအစားခွဲ၍ စုဆောင်းခြင်း",
+        "th": "การเก็บขยะแยกประเภท"
+      },
+      {
+        "word": "可燃ごみ",
+        "kana": "かねんごみ",
+        "romaji": "kanen gomi",
+        "id": "sampah yang dapat dibakar",
+        "en": "combustible waste",
+        "ja": "燃やすごみとして分ける廃棄物",
+        "my": "မီးရှို့နိုင်သော အမှိုက်",
+        "th": "ขยะเผาได้"
+      },
+      {
+        "word": "不燃ごみ",
+        "kana": "ふねんごみ",
+        "romaji": "funen gomi",
+        "id": "sampah yang tidak dapat dibakar",
+        "en": "non-combustible waste",
+        "ja": "燃やさないごみとして分ける廃棄物",
+        "my": "မီးမရှို့နိုင်သော အမှိုက်",
+        "th": "ขยะเผาไม่ได้"
+      },
+      {
+        "word": "資源ごみ",
+        "kana": "しげんごみ",
+        "romaji": "shigen gomi",
+        "id": "sampah yang dapat didaur ulang",
+        "en": "recyclable waste",
+        "ja": "資源として再利用するため分けるごみ",
+        "my": "ပြန်လည်အသုံးချရန် ခွဲထားသောအမှိုက်",
+        "th": "ขยะรีไซเคิล"
+      }
+    ],
+    "titles": {
+      "id": "Material permukaan, metode dan penanganan limbah",
+      "en": "Surface materials, methods and waste handling",
+      "ja": "表面素材・清掃方法・廃棄物処理",
+      "my": "မျက်နှာပြင်ပစ္စည်းများ၊ သန့်ရှင်းရေးနည်းလမ်းနှင့် အမှိုက်ကိုင်တွယ်ခြင်း",
+      "th": "วัสดุพื้นผิว วิธีทำความสะอาดและการจัดการขยะ"
+    }
   }
 ]

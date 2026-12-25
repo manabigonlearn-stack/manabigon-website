@@ -1046,5 +1046,267 @@
       "my": "ဧည့်သည်ဝန်ဆောင်မှု၊ ကြိုတင်စာရင်းနှင့် လုပ်ငန်းစီမံမှု",
       "th": "บริการแขก การจอง และการจัดการดำเนินงาน"
     }
+  },
+  {
+    "title": "Pengendalian pendapatan, operasional tamu dan mutu layanan",
+    "cards": [
+      {
+        "word": "販売実績",
+        "kana": "はんばいじっせき",
+        "romaji": "hanbai jisseki",
+        "id": "Realisasi penjualan",
+        "en": "Sales performance",
+        "ja": "客室などを実際に販売した数量や金額",
+        "my": "အမှန်တကယ်ရောင်းချခဲ့သော အခန်းနှင့် အခြားဝန်ဆောင်မှု အရေအတွက်၊ တန်ဖိုး",
+        "th": "ยอดจำนวนและมูลค่าที่ขายได้จริง"
+      },
+      {
+        "word": "売上予測",
+        "kana": "うりあげよそく",
+        "romaji": "uriage yosoku",
+        "id": "Prakiraan pendapatan penjualan",
+        "en": "Sales forecast",
+        "ja": "今後の売上額などを見積もること",
+        "my": "အနာဂတ်ရောင်းရငွေ ခန့်မှန်းခြင်း",
+        "th": "การคาดการณ์ยอดขาย"
+      },
+      {
+        "word": "予約進捗",
+        "kana": "よやくしんちょく",
+        "romaji": "yoyaku shinchoku",
+        "id": "Perkembangan reservasi",
+        "en": "Booking progress",
+        "ja": "予約件数などが目標や予定に対してどこまで進んだか",
+        "my": "ကြိုတင်မှာယူမှုအရေအတွက်သည် ပစ်မှတ်နှင့် နှိုင်းယှဉ်၍ တိုးတက်သည့်အခြေအနေ",
+        "th": "ความคืบหน้าของยอดจองเทียบเป้าหมาย"
+      },
+      {
+        "word": "販売手数料",
+        "kana": "はんばいてすうりょう",
+        "romaji": "hanbai tesuuryou",
+        "id": "Komisi penjualan",
+        "en": "Sales commission",
+        "ja": "販売を仲介する事業者などへ支払う手数料",
+        "my": "ရောင်းချမှုကြားခံ လုပ်ငန်းရှင်သို့ ပေးရသော ကော်မရှင်",
+        "th": "ค่าธรรมเนียมที่จ่ายให้ตัวกลางการขาย"
+      },
+      {
+        "word": "直接予約",
+        "kana": "ちょくせつよやく",
+        "romaji": "chokusetsu yoyaku",
+        "id": "Reservasi langsung",
+        "en": "Direct booking",
+        "ja": "宿泊施設へ直接行う予約",
+        "my": "တည်းခိုခန်းထံ တိုက်ရိုက်ကြိုတင်မှာယူခြင်း",
+        "th": "การจองกับที่พักโดยตรง"
+      },
+      {
+        "word": "最低宿泊日数",
+        "kana": "さいていしゅくはくにっすう",
+        "romaji": "saitei shukuhaku nissuu",
+        "id": "Jumlah malam minimum",
+        "en": "Minimum length of stay",
+        "ja": "予約時に必要となる最少の宿泊日数",
+        "my": "ကြိုတင်မှာယူရာတွင် လိုအပ်သော အနည်းဆုံးညအရေအတွက်",
+        "th": "จำนวนคืนเข้าพักขั้นต่ำ"
+      },
+      {
+        "word": "予約キャンセル率",
+        "kana": "よやくきゃんせるりつ",
+        "romaji": "yoyaku kyanseruritsu",
+        "id": "Tingkat pembatalan reservasi",
+        "en": "Booking cancellation rate",
+        "ja": "予約のうち取り消されたものの割合",
+        "my": "မှာယူထားမှုထဲမှ ဖျက်သိမ်းခဲ့သည့်အချိုး",
+        "th": "อัตราการยกเลิกการจอง"
+      },
+      {
+        "word": "予約締切",
+        "kana": "よやくしめきり",
+        "romaji": "yoyaku shimekiri",
+        "id": "Batas waktu pemesanan",
+        "en": "Booking cut-off",
+        "ja": "予約受付を終了する日時",
+        "my": "ကြိုတင်မှာယူမှု လက်ခံခြင်း ပြီးဆုံးမည့်အချိန်",
+        "th": "กำหนดปิดรับจอง"
+      },
+      {
+        "word": "宿泊者名簿",
+        "kana": "しゅくはくしゃめいぼ",
+        "romaji": "shukuhakusha meibo",
+        "id": "Daftar nama tamu menginap",
+        "en": "Guest register",
+        "ja": "宿泊者に関する必要事項を記録する名簿",
+        "my": "တည်းခိုသူဆိုင်ရာ လိုအပ်ချက် မှတ်တမ်းစာရင်း",
+        "th": "ทะเบียนรายชื่อผู้เข้าพัก"
+      },
+      {
+        "word": "本人確認書類",
+        "kana": "ほんにんかくにんしょるい",
+        "romaji": "honnin kakunin shorui",
+        "id": "Dokumen verifikasi identitas",
+        "en": "Identity verification documents",
+        "ja": "本人であることを確認するための書類",
+        "my": "ကိုယ်တိုင်ဖြစ်ကြောင်း အတည်ပြုရန် စာရွက်စာတမ်း",
+        "th": "เอกสารยืนยันตัวตน"
+      },
+      {
+        "word": "滞在中",
+        "kana": "たいざいちゅう",
+        "romaji": "taizaichuu",
+        "id": "Sedang menginap",
+        "en": "During a guest's stay",
+        "ja": "利用者が施設などに滞在している期間",
+        "my": "ဧည့်သည် တည်းခိုနေသည့်ကာလ",
+        "th": "ระหว่างการเข้าพัก"
+      },
+      {
+        "word": "客室在庫",
+        "kana": "きゃくしつざいこ",
+        "romaji": "kyakushitsu zaiko",
+        "id": "Inventori kamar tersedia untuk dijual",
+        "en": "Room inventory",
+        "ja": "販売管理の対象となる客室の数や状況",
+        "my": "ရောင်းချစီမံရန် အခန်းအရေအတွက်နှင့် အခြေအနေ",
+        "th": "จำนวนและสถานะห้องพักที่ใช้จัดการการขาย"
+      },
+      {
+        "word": "販売除外客室",
+        "kana": "はんばいじょがいきゃくしつ",
+        "romaji": "hanbai jogai kyakushitsu",
+        "id": "Kamar dikecualikan dari penjualan",
+        "en": "Out-of-inventory room",
+        "ja": "修繕などの理由で販売対象から外した客室",
+        "my": "ပြုပြင်မှုစသည့်အကြောင်းကြောင့် ရောင်းချစာရင်းမှ ဖယ်ထားသောအခန်း",
+        "th": "ห้องพักที่นำออกจากรายการขาย เช่น เพราะซ่อมแซม"
+      },
+      {
+        "word": "清掃不備",
+        "kana": "せいそうふび",
+        "romaji": "seisou fubi",
+        "id": "Kekurangan hasil pembersihan",
+        "en": "Cleaning deficiency",
+        "ja": "清掃が求められる状態に達していないこと",
+        "my": "သန့်ရှင်းမှု လိုအပ်သောအဆင့် မရောက်ခြင်း",
+        "th": "งานทำความสะอาดไม่ครบตามมาตรฐาน"
+      },
+      {
+        "word": "設備修繕",
+        "kana": "せつびしゅうぜん",
+        "romaji": "setsubi shuuzen",
+        "id": "Perbaikan fasilitas",
+        "en": "Facility repair",
+        "ja": "故障した設備などを直すこと",
+        "my": "ပျက်စီးနေသော စက်ပစ္စည်း ပြုပြင်ခြင်း",
+        "th": "การซ่อมแซมอุปกรณ์และสิ่งอำนวยความสะดวก"
+      },
+      {
+        "word": "備品補充",
+        "kana": "びひんほじゅう",
+        "romaji": "bihin hojuu",
+        "id": "Pengisian ulang perlengkapan",
+        "en": "Amenity replenishment",
+        "ja": "不足した客室などの備品を追加すること",
+        "my": "လိုအပ်နေသော အခန်းသုံးပစ္စည်းများ ထပ်ဖြည့်ခြင်း",
+        "th": "การเติมของใช้ในห้องพัก"
+      },
+      {
+        "word": "サービス復旧",
+        "kana": "さーびすふっきゅう",
+        "romaji": "saabisu fukkyuu",
+        "id": "Pemulihan layanan",
+        "en": "Service restoration",
+        "ja": "停止したサービスを再び利用できるようにすること",
+        "my": "ရပ်နားခဲ့သော ဝန်ဆောင်မှုကို ပြန်သုံးနိုင်စေခြင်း",
+        "th": "การกู้คืนบริการที่หยุดให้ใช้งาน"
+      },
+      {
+        "word": "顧客要望記録",
+        "kana": "こきゃくようぼうきろく",
+        "romaji": "kokyaku youbou kiroku",
+        "id": "Catatan permintaan tamu",
+        "en": "Guest request log",
+        "ja": "顧客の要望と対応状況などを記録したもの",
+        "my": "ဧည့်သည်တောင်းဆိုချက်နှင့် ဆောင်ရွက်မှုမှတ်တမ်း",
+        "th": "บันทึกความต้องการและการตอบสนองลูกค้า"
+      },
+      {
+        "word": "会場定員",
+        "kana": "かいじょうていいん",
+        "romaji": "kaijou teiin",
+        "id": "Kapasitas maksimum ruang acara",
+        "en": "Venue occupancy capacity",
+        "ja": "会場を利用できる人数の上限",
+        "my": "ပွဲကျင်းပရာနေရာ အသုံးပြုနိုင်သည့် လူဦးရေအကန့်အသတ်",
+        "th": "จำนวนคนสูงสุดของสถานที่จัดงาน"
+      },
+      {
+        "word": "宴会進行表",
+        "kana": "えんかいしんこうひょう",
+        "romaji": "enkai shinkouhyou",
+        "id": "Rundown acara jamuan",
+        "en": "Banquet timeline",
+        "ja": "宴会の予定時刻と進行内容を示す表",
+        "my": "ဧည့်ခံပွဲ အချိန်နှင့် အစီအစဉ်ပြဇယား",
+        "th": "ตารางลำดับงานเลี้ยง"
+      },
+      {
+        "word": "食材廃棄量",
+        "kana": "しょくざいはいきりょう",
+        "romaji": "shokuzai haikiryou",
+        "id": "Jumlah bahan makanan terbuang",
+        "en": "Food material waste quantity",
+        "ja": "廃棄した食材の量",
+        "my": "စွန့်ပစ်ခဲ့သော အစားအသောက်ကုန်ကြမ်းပမာဏ",
+        "th": "ปริมาณวัตถุดิบอาหารที่ทิ้ง"
+      },
+      {
+        "word": "仕入原価",
+        "kana": "しいれげんか",
+        "romaji": "shiire genka",
+        "id": "Biaya perolehan bahan",
+        "en": "Purchase cost",
+        "ja": "仕入れに要した費用",
+        "my": "ကုန်ပစ္စည်းဝယ်ယူရာတွင် ကုန်ကျသည့်စရိတ်",
+        "th": "ต้นทุนการจัดซื้อ"
+      },
+      {
+        "word": "損益分岐点",
+        "kana": "そんえきぶんきてん",
+        "romaji": "soneki bunkiten",
+        "id": "Titik impas",
+        "en": "Break-even point",
+        "ja": "売上と費用が等しくなる点",
+        "my": "ရောင်းရငွေနှင့် ကုန်ကျစရိတ် တူညီသည့်အမှတ်",
+        "th": "จุดคุ้มทุน"
+      },
+      {
+        "word": "勤怠管理",
+        "kana": "きんたいかんり",
+        "romaji": "kintai kanri",
+        "id": "Pengelolaan kehadiran karyawan",
+        "en": "Attendance management",
+        "ja": "従業員の出勤や退勤、欠勤などの管理",
+        "my": "ဝန်ထမ်း အလုပ်ဝင်၊ အလုပ်ဆင်းနှင့် ပျက်ကွက်မှု စီမံခြင်း",
+        "th": "การจัดการเวลาเข้าออกงานและการขาดงาน"
+      },
+      {
+        "word": "交代勤務",
+        "kana": "こうたいきんむ",
+        "romaji": "koutai kinmu",
+        "id": "Kerja bergiliran",
+        "en": "Shift work",
+        "ja": "担当する時間帯を交代して勤務すること",
+        "my": "တာဝန်ယူရမည့်အချိန်ကို အလှည့်ကျလုပ်ခြင်း",
+        "th": "การทำงานสลับกะ"
+      }
+    ],
+    "titles": {
+      "id": "Pengendalian pendapatan, operasional tamu dan mutu layanan",
+      "en": "Revenue control, guest operations and service quality",
+      "ja": "収益管理・宿泊業務・サービス品質",
+      "my": "ဝင်ငွေထိန်းချုပ်မှု၊ ဧည့်သည်လုပ်ငန်းနှင့် ဝန်ဆောင်မှုအရည်အသွေး",
+      "th": "การควบคุมรายได้ การปฏิบัติงานผู้เข้าพัก และคุณภาพบริการ"
+    }
   }
 ]

@@ -1046,5 +1046,267 @@
       "my": "ဂဟေဆော်မှု စစ်ဆေးရေး၊ ဆေးသုတ်ခြင်းနှင့် သင်္ဘောကျင်း စီမံမှု",
       "th": "การตรวจงานเชื่อม งานสี และจัดการอู่ต่อเรือ"
     }
+  },
+  {
+    "title": "Pengendalian sambungan, pengujian dan koordinasi pembangunan kapal",
+    "cards": [
+      {
+        "word": "船体重量",
+        "kana": "せんたいじゅうりょう",
+        "romaji": "sentai juuryou",
+        "id": "Berat lambung kapal",
+        "en": "Hull weight",
+        "ja": "船体構造などの重量",
+        "my": "သင်္ဘောကိုယ်ထည်ဖွဲ့စည်းပုံ စသည်၏ အလေးချိန်",
+        "th": "น้ำหนักโครงสร้างตัวเรือ"
+      },
+      {
+        "word": "二重底",
+        "kana": "にじゅうぞこ",
+        "romaji": "nijuuzoko",
+        "id": "Struktur dasar kapal ganda",
+        "en": "Double bottom",
+        "ja": "船底を二重に構成した構造",
+        "my": "အလွှာနှစ်ထပ် သင်္ဘောအောက်ခြေဖွဲ့စည်းပုံ",
+        "th": "โครงสร้างท้องเรือสองชั้น"
+      },
+      {
+        "word": "隔壁",
+        "kana": "かくへき",
+        "romaji": "kakuheki",
+        "id": "Sekat struktur kapal",
+        "en": "Bulkhead",
+        "ja": "船内の区画を分ける壁状の部材",
+        "my": "သင်္ဘောအတွင်းခန်းများ ခွဲထားသည့်နံရံအစိတ်အပိုင်း",
+        "th": "ผนังกั้นห้องภายในเรือ"
+      },
+      {
+        "word": "船底外板",
+        "kana": "せんていがいはん",
+        "romaji": "sentei gaihan",
+        "id": "Pelat luar dasar kapal",
+        "en": "Bottom shell plating",
+        "ja": "船底の外側を構成する鋼板など",
+        "my": "သင်္ဘောအောက်ခြေ အပြင်ဘက်ဖွဲ့စည်းသည့် သံမဏိပြား",
+        "th": "แผ่นเปลือกภายนอกท้องเรือ"
+      },
+      {
+        "word": "曲げ半径",
+        "kana": "まげはんけい",
+        "romaji": "mage hankei",
+        "id": "Radius tekuk",
+        "en": "Bend radius",
+        "ja": "曲げ加工した部分の曲率を表す半径",
+        "my": "ကွေးထားသောနေရာ၏ ကွေးဝိုင်းအချင်းဝက်",
+        "th": "รัศมีการดัด"
+      },
+      {
+        "word": "仮付け",
+        "kana": "かりづけ",
+        "romaji": "karizuke",
+        "id": "Penyambungan sementara",
+        "en": "Temporary tacking",
+        "ja": "本接合の前に部材を一時的に固定すること",
+        "my": "အပြီးမဆက်မီ အစိတ်အပိုင်းကို ယာယီတပ်ထားခြင်း",
+        "th": "การยึดชิ้นส่วนชั่วคราวก่อนเชื่อมจริง"
+      },
+      {
+        "word": "裏当て材",
+        "kana": "うらあてざい",
+        "romaji": "uraate zai",
+        "id": "Bahan penyangga belakang las",
+        "en": "Weld backing material",
+        "ja": "溶接部の裏側を支える材料",
+        "my": "ဂဟေအဆစ်နောက်ဘက် ထောက်ပေးသည့်ပစ္စည်း",
+        "th": "วัสดุรองหลังรอยเชื่อม"
+      },
+      {
+        "word": "溶接材料",
+        "kana": "ようせつざいりょう",
+        "romaji": "yousetsu zairyou",
+        "id": "Material pengelasan",
+        "en": "Welding consumable material",
+        "ja": "溶接に用いる溶接棒やワイヤなどの材料",
+        "my": "ဂဟေဆော်ရာတွင် သုံးသော ဂဟေတံနှင့် ဝါယာကြိုးစသည့်ပစ္စည်း",
+        "th": "วัสดุที่ใช้เชื่อม เช่น ลวดเชื่อม"
+      },
+      {
+        "word": "溶接順序",
+        "kana": "ようせつじゅんじょ",
+        "romaji": "yousetsu junjo",
+        "id": "Urutan pengelasan",
+        "en": "Welding sequence",
+        "ja": "複数の溶接箇所を施工する順番",
+        "my": "ဂဟေဆက်နေရာများ လုပ်ဆောင်မည့် အစဉ်",
+        "th": "ลำดับการเชื่อม"
+      },
+      {
+        "word": "融合不良",
+        "kana": "ゆうごうふりょう",
+        "romaji": "yuugou furyou",
+        "id": "Cacat kurang peleburan las",
+        "en": "Lack of fusion",
+        "ja": "母材などと溶接金属が十分に融合していない欠陥",
+        "my": "မူလသတ္တုနှင့် ဂဟေသတ္တု လုံလောက်စွာ မပေါင်းစပ်သည့်ချို့ယွင်းမှု",
+        "th": "ข้อบกพร่องจากการหลอมประสานไม่สมบูรณ์"
+      },
+      {
+        "word": "クレーター",
+        "kana": "くれーたー",
+        "romaji": "kureetaa",
+        "id": "Cekungan ujung jalur las",
+        "en": "Weld crater",
+        "ja": "溶接ビード終端部などに生じるくぼみ",
+        "my": "ဂဟေကြောင်းအဆုံးတွင် ဖြစ်ပေါ်သော ချိုင့်",
+        "th": "แอ่งที่ปลายแนวเชื่อม"
+      },
+      {
+        "word": "溶接技能者",
+        "kana": "ようせつぎのうしゃ",
+        "romaji": "yousetsu ginousha",
+        "id": "Juru las terampil",
+        "en": "Skilled welder",
+        "ja": "溶接作業に必要な技能を持つ作業者",
+        "my": "ဂဟေဆော်လုပ်ငန်းအတွက် လိုအပ်သောကျွမ်းကျင်မှုရှိလုပ်သား",
+        "th": "ผู้ปฏิบัติงานเชื่อมที่มีทักษะ"
+      },
+      {
+        "word": "放射線透過試験",
+        "kana": "ほうしゃせんとうかしけん",
+        "romaji": "houshasen touka shiken",
+        "id": "Uji radiografi",
+        "en": "Radiographic testing",
+        "ja": "放射線の透過像などから内部欠陥を調べる試験",
+        "my": "ရောင်ခြည်ဖြတ်သန်းပုံရိပ်ဖြင့် အတွင်းပိုင်းချို့ယွင်းမှုစစ်ဆေးခြင်း",
+        "th": "การทดสอบตรวจข้อบกพร่องภายในด้วยภาพรังสี"
+      },
+      {
+        "word": "再検査",
+        "kana": "さいけんさ",
+        "romaji": "saikensa",
+        "id": "Inspeksi ulang",
+        "en": "Reinspection",
+        "ja": "補修後などに改めて検査すること",
+        "my": "ပြုပြင်ပြီးနောက် စသည်ဖြင့် ထပ်မံစစ်ဆေးခြင်း",
+        "th": "การตรวจสอบซ้ำ"
+      },
+      {
+        "word": "検査要領",
+        "kana": "けんさようりょう",
+        "romaji": "kensa youryou",
+        "id": "Pedoman pemeriksaan",
+        "en": "Inspection procedure guidance",
+        "ja": "検査の方法や判定の進め方を定めたもの",
+        "my": "စစ်ဆေးနည်းနှင့် အကဲဖြတ်အစီအစဉ် သတ်မှတ်ချက်",
+        "th": "แนวทางวิธีตรวจและการตัดสินผล"
+      },
+      {
+        "word": "塗装仕様",
+        "kana": "とそうしよう",
+        "romaji": "tosou shiyou",
+        "id": "Spesifikasi pengecatan",
+        "en": "Coating specification",
+        "ja": "塗料の種類や仕上がり条件などを定めた仕様",
+        "my": "ဆေးအမျိုးအစားနှင့် အပြီးသတ်အခြေအနေ သတ်မှတ်ချက်",
+        "th": "ข้อกำหนดประเภทสีและผลการเคลือบ"
+      },
+      {
+        "word": "塗膜硬化",
+        "kana": "とまくこうか",
+        "romaji": "tomaku kouka",
+        "id": "Pengerasan lapisan cat",
+        "en": "Coating cure",
+        "ja": "塗膜が所定の硬化状態になること",
+        "my": "ဆေးလွှာ သတ်မှတ်မာကျောမှုအခြေအနေ ရောက်ခြင်း",
+        "th": "การแข็งตัวของชั้นเคลือบ"
+      },
+      {
+        "word": "研掃材",
+        "kana": "けんそうざい",
+        "romaji": "kensouzai",
+        "id": "Bahan abrasif blasting",
+        "en": "Blasting abrasive",
+        "ja": "ブラスト処理などで表面を清掃・調整する粒状材料",
+        "my": "မျက်နှာပြင်ကို ပွတ်တိုက်ပြင်ဆင်ရန် သုံးသော အမှုန်ပစ္စည်း",
+        "th": "วัสดุเม็ดขัดสำหรับการพ่นทำความสะอาดผิว"
+      },
+      {
+        "word": "塗膜割れ",
+        "kana": "とまくわれ",
+        "romaji": "tomaku ware",
+        "id": "Lapisan cat retak",
+        "en": "Coating cracking",
+        "ja": "塗膜にひび割れが生じる欠陥",
+        "my": "ဆေးအလွှာ အက်ကွဲသည့်ချို့ယွင်းမှု",
+        "th": "รอยแตกร้าวของชั้นเคลือบ"
+      },
+      {
+        "word": "配管支持",
+        "kana": "はいかんしじ",
+        "romaji": "haikan shiji",
+        "id": "Penyanggaan pipa",
+        "en": "Pipe support",
+        "ja": "管にかかる荷重などを支えること",
+        "my": "ပိုက်ပေါ်သက်ရောက်သောဝန်များကို ထောက်ထားခြင်း",
+        "th": "การรองรับท่อ"
+      },
+      {
+        "word": "圧力試験",
+        "kana": "あつりょくしけん",
+        "romaji": "atsuryoku shiken",
+        "id": "Pengujian tekanan",
+        "en": "Pressure test",
+        "ja": "圧力を加えて配管や設備などの状態を確認する試験",
+        "my": "ဖိအားသုံး၍ ပိုက်နှင့် ပစ္စည်းအခြေအနေစစ်ဆေးခြင်း",
+        "th": "การทดสอบแรงดันของท่อหรืออุปกรณ์"
+      },
+      {
+        "word": "通電確認",
+        "kana": "つうでんかくにん",
+        "romaji": "tsuuden kakunin",
+        "id": "Pemeriksaan aliran listrik",
+        "en": "Power supply verification",
+        "ja": "電気が所定の回路などに供給されることを確認する作業",
+        "my": "သတ်မှတ်လျှပ်စစ်ပတ်လမ်းသို့ ဓာတ်အားရောက်မှု စစ်ဆေးခြင်း",
+        "th": "การตรวจยืนยันการจ่ายไฟในวงจรที่กำหนด"
+      },
+      {
+        "word": "試運転",
+        "kana": "しうんてん",
+        "romaji": "shiunten",
+        "id": "Uji operasi",
+        "en": "Trial run",
+        "ja": "設備などの動作を確認するための運転",
+        "my": "စက်ပစ္စည်း အလုပ်လုပ်ပုံ စစ်ဆေးရန် စမ်းသပ်မောင်းနှင်ခြင်း",
+        "th": "การเดินเครื่องทดสอบ"
+      },
+      {
+        "word": "工事進捗",
+        "kana": "こうじしんちょく",
+        "romaji": "kouji shinchoku",
+        "id": "Kemajuan pekerjaan konstruksi",
+        "en": "Construction progress",
+        "ja": "工事が予定に対してどこまで進んだか",
+        "my": "သတ်မှတ်အစီအစဉ်နှင့် နှိုင်းယှဉ်၍ တည်ဆောက်မှုတိုးတက်သည့်အခြေအနေ",
+        "th": "ความคืบหน้าของงานก่อสร้างเทียบแผน"
+      },
+      {
+        "word": "引渡し検査",
+        "kana": "ひきわたしけんさ",
+        "romaji": "hikiwatashi kensa",
+        "id": "Inspeksi serah terima",
+        "en": "Handover inspection",
+        "ja": "引渡し前に製品や設備の状態を確認する検査",
+        "my": "လွှဲအပ်မီ ထုတ်ကုန်နှင့် ပစ္စည်းအခြေအနေ စစ်ဆေးခြင်း",
+        "th": "การตรวจก่อนส่งมอบ"
+      }
+    ],
+    "titles": {
+      "id": "Pengendalian sambungan, pengujian dan koordinasi pembangunan kapal",
+      "en": "Joint control, testing and shipbuilding coordination",
+      "ja": "接合管理・検査試験・造船作業調整",
+      "my": "ဆက်စပ်မှုထိန်းချုပ်ရေး၊ စမ်းသပ်စစ်ဆေးရေးနှင့် သင်္ဘောတည်ဆောက်မှုညှိနှိုင်းရေး",
+      "th": "การควบคุมรอยต่อ การทดสอบ และการประสานงานต่อเรือ"
+    }
   }
 ]

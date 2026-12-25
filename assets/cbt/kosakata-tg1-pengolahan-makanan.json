@@ -1046,5 +1046,267 @@
       "my": "စက်ကိရိယာ၊ အရည်အသွေးထိန်းချုပ်မှုနှင့် ဘေးကင်းရေး",
       "th": "อุปกรณ์ การควบคุมคุณภาพ และความปลอดภัย"
     }
+  },
+  {
+    "title": "Pencegahan kontaminasi dan kendali proses",
+    "cards": [
+      {
+        "word": "手袋交換",
+        "kana": "てぶくろこうかん",
+        "romaji": "tebukuro koukan",
+        "id": "penggantian sarung tangan",
+        "en": "glove replacement",
+        "ja": "手袋を新しいものに替えること",
+        "my": "လက်အိတ်လဲခြင်း",
+        "th": "การเปลี่ยนถุงมือ"
+      },
+      {
+        "word": "マスク着用",
+        "kana": "マスクちゃくよう",
+        "romaji": "masuku chakuyou",
+        "id": "pemakaian masker",
+        "en": "mask wearing",
+        "ja": "マスクを身につけること",
+        "my": "နှာခေါင်းစည်းတပ်ခြင်း",
+        "th": "การสวมหน้ากาก"
+      },
+      {
+        "word": "食品添加物",
+        "kana": "しょくひんてんかぶつ",
+        "romaji": "shokuhin tenkabutsu",
+        "id": "bahan tambahan pangan",
+        "en": "food additive",
+        "ja": "食品の製造や保存などのために加える物質",
+        "my": "အစားအစာထည့်ပစ္စည်း",
+        "th": "วัตถุเจือปนอาหาร"
+      },
+      {
+        "word": "残留農薬",
+        "kana": "ざんりゅうのうやく",
+        "romaji": "zanryuu nouyaku",
+        "id": "residu pestisida",
+        "en": "pesticide residue",
+        "ja": "農産物などに残った農薬",
+        "my": "ကျန်ရှိနေသော ပိုးသတ်ဆေးဓာတ်",
+        "th": "สารกำจัดศัตรูพืชตกค้าง"
+      },
+      {
+        "word": "食物アレルギー",
+        "kana": "しょくもつアレルギー",
+        "romaji": "shokumotsu arerugii",
+        "id": "alergi makanan",
+        "en": "food allergy",
+        "ja": "特定の食品を摂取して起こるアレルギー",
+        "my": "အစားအစာဓာတ်မတည့်မှု",
+        "th": "การแพ้อาหาร"
+      },
+      {
+        "word": "芽胞",
+        "kana": "がほう",
+        "romaji": "gahou",
+        "id": "spora bakteri yang tahan kondisi buruk",
+        "en": "bacterial endospore",
+        "ja": "一部の細菌が厳しい環境に耐えるためにつくる構造",
+        "my": "အချို့ဘက်တီးရီးယားများ မကောင်းသောပတ်ဝန်းကျင်ဒဏ်ခံရန် ဖွဲ့စည်းသည့်စပိုး",
+        "th": "เอนโดสปอร์ที่แบคทีเรียบางชนิดสร้างเพื่อทนต่อสภาพแวดล้อมที่ไม่เหมาะสม"
+      },
+      {
+        "word": "水分活性",
+        "kana": "すいぶんかっせい",
+        "romaji": "suibun kassei",
+        "id": "aktivitas air",
+        "en": "water activity",
+        "ja": "食品中で微生物が利用できる水の程度を示す指標",
+        "my": "အဏုဇီဝပိုးများ အသုံးပြုနိုင်သည့် ရေ၏ညွှန်းကိန်း",
+        "th": "ค่าวอเตอร์แอกทิวิตี"
+      },
+      {
+        "word": "結露",
+        "kana": "けつろ",
+        "romaji": "ketsuro",
+        "id": "kondensasi embun",
+        "en": "condensation",
+        "ja": "空気中の水蒸気が冷えて水滴になること",
+        "my": "လေထုထဲမှ ရေငွေ့အေး၍ ရေစက်ဖြစ်ခြင်း",
+        "th": "การควบแน่นเป็นหยดน้ำ"
+      },
+      {
+        "word": "解凍室",
+        "kana": "かいとうしつ",
+        "romaji": "kaitou shitsu",
+        "id": "ruang pencairan bahan beku",
+        "en": "thawing room",
+        "ja": "冷凍原料を解凍する専用の部屋",
+        "my": "အေးခဲကုန်ကြမ်း အရည်ဖျော်ရာအခန်း",
+        "th": "ห้องละลายวัตถุดิบแช่แข็ง"
+      },
+      {
+        "word": "冷却水",
+        "kana": "れいきゃくすい",
+        "romaji": "reikyaku sui",
+        "id": "air pendingin",
+        "en": "cooling water",
+        "ja": "製品や設備を冷やすための水",
+        "my": "အအေးခံရန်သုံးသောရေ",
+        "th": "น้ำหล่อเย็น"
+      },
+      {
+        "word": "流水",
+        "kana": "りゅうすい",
+        "romaji": "ryuusui",
+        "id": "air mengalir",
+        "en": "running water",
+        "ja": "流れている水",
+        "my": "စီးဆင်းနေသောရေ",
+        "th": "น้ำไหล"
+      },
+      {
+        "word": "希釈液",
+        "kana": "きしゃくえき",
+        "romaji": "kishaku eki",
+        "id": "larutan hasil pengenceran",
+        "en": "diluted solution",
+        "ja": "原液を水などで薄めた液体",
+        "my": "ရေစသည်ဖြင့် ရောကျဲထားသောအရည်",
+        "th": "สารละลายที่เจือจางแล้ว"
+      },
+      {
+        "word": "濃度",
+        "kana": "のうど",
+        "romaji": "noudo",
+        "id": "konsentrasi",
+        "en": "concentration",
+        "ja": "溶液などに含まれる物質の割合",
+        "my": "ပျော်ရည်ထဲရှိ ပစ္စည်းပါဝင်နှုန်း",
+        "th": "ความเข้มข้น"
+      },
+      {
+        "word": "計量器",
+        "kana": "けいりょうき",
+        "romaji": "keiryouki",
+        "id": "alat ukur berat atau volume",
+        "en": "measuring instrument",
+        "ja": "重さや量を測るための器具",
+        "my": "အလေးချိန် သို့မဟုတ် ပမာဏတိုင်းကိရိယာ",
+        "th": "เครื่องมือวัดน้ำหนักหรือปริมาณ"
+      },
+      {
+        "word": "校正",
+        "kana": "こうせい",
+        "romaji": "kousei",
+        "id": "kalibrasi alat ukur",
+        "en": "calibration",
+        "ja": "測定器の表示と基準値の関係を確認すること",
+        "my": "တိုင်းကိရိယာတန်ဖိုးကို စံတန်ဖိုးနှင့် စစ်ဆေးခြင်း",
+        "th": "การสอบเทียบเครื่องมือวัด"
+      },
+      {
+        "word": "製造日",
+        "kana": "せいぞうび",
+        "romaji": "seizoubi",
+        "id": "tanggal produksi",
+        "en": "manufacturing date",
+        "ja": "製品を製造した日",
+        "my": "ထုတ်လုပ်သည့်ရက်",
+        "th": "วันที่ผลิต"
+      },
+      {
+        "word": "在庫",
+        "kana": "ざいこ",
+        "romaji": "zaiko",
+        "id": "stok persediaan",
+        "en": "inventory",
+        "ja": "保管してある原材料や製品",
+        "my": "သိုလှောင်ထားသော ကုန်ပစ္စည်း",
+        "th": "สินค้าคงคลัง"
+      },
+      {
+        "word": "加熱時間",
+        "kana": "かねつじかん",
+        "romaji": "kanetsu jikan",
+        "id": "lama pemanasan",
+        "en": "heating time",
+        "ja": "加熱処理を行う時間",
+        "my": "အပူပေးချိန်",
+        "th": "ระยะเวลาให้ความร้อน"
+      },
+      {
+        "word": "乾燥機",
+        "kana": "かんそうき",
+        "romaji": "kansouki",
+        "id": "mesin pengering",
+        "en": "dryer",
+        "ja": "食品などの水分を減らす装置",
+        "my": "အစိုဓာတ်လျှော့ချသည့် စက်",
+        "th": "เครื่องอบแห้ง"
+      },
+      {
+        "word": "異物混入防止",
+        "kana": "いぶつこんにゅうぼうし",
+        "romaji": "ibutsu konnyuu boushi",
+        "id": "pencegahan masuknya benda asing",
+        "en": "foreign-material contamination prevention",
+        "ja": "食品に異物が入らないようにすること",
+        "my": "အစားအစာထဲ ပြင်ပပစ္စည်းမဝင်အောင် ကာကွယ်ခြင်း",
+        "th": "การป้องกันสิ่งแปลกปลอมปนในอาหาร"
+      },
+      {
+        "word": "害虫",
+        "kana": "がいちゅう",
+        "romaji": "gaichuu",
+        "id": "serangga hama",
+        "en": "insect pest",
+        "ja": "食品や施設に害を与える虫",
+        "my": "အစားအစာနှင့် စက်ရုံကို ထိခိုက်စေသောပိုးမွှား",
+        "th": "แมลงรบกวน"
+      },
+      {
+        "word": "防虫対策",
+        "kana": "ぼうちゅうたいさく",
+        "romaji": "bouchuu taisaku",
+        "id": "tindakan pencegahan serangga",
+        "en": "insect control measures",
+        "ja": "虫の侵入や発生を防ぐ対策",
+        "my": "ပိုးမွှားဝင်ရောက်မှု ကာကွယ်ရေး",
+        "th": "มาตรการป้องกันแมลง"
+      },
+      {
+        "word": "捕虫器",
+        "kana": "ほちゅうき",
+        "romaji": "hochuu ki",
+        "id": "alat penangkap serangga",
+        "en": "insect trap",
+        "ja": "虫を捕まえるための装置",
+        "my": "ပိုးမွှားဖမ်းကိရိယာ",
+        "th": "เครื่องดักแมลง"
+      },
+      {
+        "word": "排水溝",
+        "kana": "はいすいこう",
+        "romaji": "haisui kou",
+        "id": "saluran pembuangan air",
+        "en": "drainage channel",
+        "ja": "汚水などを流す溝",
+        "my": "ရေဆိုးစီးဆင်းရာမြောင်း",
+        "th": "รางระบายน้ำ"
+      },
+      {
+        "word": "清掃用具置場",
+        "kana": "せいそうようぐおきば",
+        "romaji": "seisou yougu okiba",
+        "id": "tempat penyimpanan alat pembersih",
+        "en": "cleaning tool storage area",
+        "ja": "清掃用の器具を保管する場所",
+        "my": "သန့်ရှင်းရေးကိရိယာထားရာနေရာ",
+        "th": "ที่เก็บอุปกรณ์ทำความสะอาด"
+      }
+    ],
+    "titles": {
+      "id": "Pencegahan kontaminasi dan kendali proses",
+      "en": "Contamination prevention and process control",
+      "ja": "汚染防止と工程管理",
+      "my": "ညစ်ညမ်းမှုကာကွယ်ခြင်းနှင့် လုပ်ငန်းစဉ်ထိန်းချုပ်ခြင်း",
+      "th": "การป้องกันการปนเปื้อนและการควบคุมกระบวนการ"
+    }
   }
 ]

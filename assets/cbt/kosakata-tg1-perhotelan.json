@@ -1046,5 +1046,267 @@
       "my": "အခန်းကြိုတင်မှာယူမှု၊ ဧည့်သည်ဝန်ဆောင်မှု၊ ပစ္စည်းကိရိယာနှင့် သန့်ရှင်းမှု",
       "th": "การจอง การบริการแขก สิ่งอำนวยความสะดวก และสุขอนามัยโรงแรม"
     }
+  },
+  {
+    "title": "Penerimaan tamu, fasilitas dan layanan restoran hotel",
+    "cards": [
+      {
+        "word": "予約者",
+        "kana": "よやくしゃ",
+        "romaji": "yoyakusha",
+        "id": "Orang yang membuat reservasi",
+        "en": "Booker",
+        "ja": "予約の手続きを行った人",
+        "my": "ကြိုတင်မှာယူသူ",
+        "th": "ผู้ทำการจอง"
+      },
+      {
+        "word": "宿泊代表者",
+        "kana": "しゅくはくだいひょうしゃ",
+        "romaji": "shukuhaku daihyousha",
+        "id": "Perwakilan rombongan tamu",
+        "en": "Lead guest",
+        "ja": "宿泊グループの代表となる人",
+        "my": "တည်းခိုအဖွဲ့ ကိုယ်စားလှယ်",
+        "th": "ผู้เข้าพักตัวแทนกลุ่ม"
+      },
+      {
+        "word": "予約経路",
+        "kana": "よやくけいろ",
+        "romaji": "yoyaku keiro",
+        "id": "Saluran pemesanan",
+        "en": "Booking channel",
+        "ja": "予約を受け付けた方法や窓口",
+        "my": "ကြိုတင်မှာယူသည့် လမ်းကြောင်း",
+        "th": "ช่องทางการจอง"
+      },
+      {
+        "word": "禁煙希望",
+        "kana": "きんえんきぼう",
+        "romaji": "kinen kibou",
+        "id": "Permintaan kamar bebas rokok",
+        "en": "Non-smoking preference",
+        "ja": "禁煙の部屋を希望すること",
+        "my": "ဆေးလိပ်ကင်းစင်ခန်း လိုချင်ခြင်း",
+        "th": "ความต้องการห้องปลอดบุหรี่"
+      },
+      {
+        "word": "部屋番号",
+        "kana": "へやばんごう",
+        "romaji": "heya bangou",
+        "id": "Nomor kamar",
+        "en": "Room number",
+        "ja": "客室を識別する番号",
+        "my": "အခန်းနံပါတ်",
+        "th": "หมายเลขห้อง"
+      },
+      {
+        "word": "客室変更",
+        "kana": "きゃくしつへんこう",
+        "romaji": "kyakushitsu henkou",
+        "id": "Pemindahan kamar",
+        "en": "Room change",
+        "ja": "使用する客室を別の部屋に変えること",
+        "my": "တည်းခိုခန်း ပြောင်းလဲခြင်း",
+        "th": "การเปลี่ยนห้องพัก"
+      },
+      {
+        "word": "アーリーチェックイン",
+        "kana": "あーりーちぇっくいん",
+        "romaji": "aarii chekkuin",
+        "id": "Check-in lebih awal",
+        "en": "Early check-in",
+        "ja": "通常より早い時刻にチェックインすること",
+        "my": "ပုံမှန်ထက် စော၍ အခန်းဝင်မှတ်ပုံတင်ခြင်း",
+        "th": "การเช็กอินก่อนเวลาปกติ"
+      },
+      {
+        "word": "レイトチェックアウト",
+        "kana": "れいとちぇっくあうと",
+        "romaji": "reito chekkuauto",
+        "id": "Check-out lebih lambat",
+        "en": "Late check-out",
+        "ja": "通常より遅い時刻にチェックアウトすること",
+        "my": "ပုံမှန်ထက် နောက်ကျ၍ အခန်းမှ ထွက်ခြင်း",
+        "th": "การเช็กเอาต์หลังเวลาปกติ"
+      },
+      {
+        "word": "門限",
+        "kana": "もんげん",
+        "romaji": "mongen",
+        "id": "Batas waktu masuk malam",
+        "en": "Curfew",
+        "ja": "施設などへ戻ることができる時間の制限",
+        "my": "ညပိုင်း အဆောက်အအုံသို့ ပြန်ဝင်ရမည့် အချိန်ကန့်သတ်ချက်",
+        "th": "เวลาจำกัดในการกลับเข้าที่พัก"
+      },
+      {
+        "word": "鍵の返却",
+        "kana": "かぎのへんきゃく",
+        "romaji": "kagi no henkyaku",
+        "id": "Pengembalian kunci",
+        "en": "Key return",
+        "ja": "借りた鍵を元の管理者へ返すこと",
+        "my": "ငှားထားသော သော့ပြန်အပ်ခြင်း",
+        "th": "การคืนกุญแจ"
+      },
+      {
+        "word": "客室案内冊子",
+        "kana": "きゃくしつあんないさっし",
+        "romaji": "kyakushitsu annai sasshi",
+        "id": "Buku panduan kamar",
+        "en": "Guest information booklet",
+        "ja": "客室の使い方などをまとめた冊子",
+        "my": "အခန်းအသုံးပြုပုံများ စုစည်းထားသည့်စာအုပ်ငယ်",
+        "th": "คู่มือข้อมูลในห้องพัก"
+      },
+      {
+        "word": "洗面所",
+        "kana": "せんめんじょ",
+        "romaji": "senmenjo",
+        "id": "Tempat cuci muka",
+        "en": "Washroom",
+        "ja": "顔や手を洗うための場所",
+        "my": "မျက်နှာနှင့် လက်ဆေးရာနေရာ",
+        "th": "บริเวณล้างหน้า"
+      },
+      {
+        "word": "脱衣所",
+        "kana": "だついじょ",
+        "romaji": "datsuijo",
+        "id": "Ruang ganti sebelum mandi",
+        "en": "Changing room",
+        "ja": "入浴などの前後に衣服を着替える場所",
+        "my": "ရေချိုးမီနှင့် ပြီးနောက် အဝတ်လဲရာနေရာ",
+        "th": "ห้องเปลี่ยนเสื้อผ้า"
+      },
+      {
+        "word": "浴槽",
+        "kana": "よくそう",
+        "romaji": "yokusou",
+        "id": "Bak mandi",
+        "en": "Bathtub",
+        "ja": "湯をためて入浴するための設備",
+        "my": "ရေချိုးကန်",
+        "th": "อ่างอาบน้ำ"
+      },
+      {
+        "word": "洗濯サービス",
+        "kana": "せんたくさーびす",
+        "romaji": "sentaku saabisu",
+        "id": "Layanan laundry",
+        "en": "Laundry service",
+        "ja": "衣類などを洗濯するサービス",
+        "my": "အဝတ်လျှော်ဝန်ဆောင်မှု",
+        "th": "บริการซักรีด"
+      },
+      {
+        "word": "荷物発送",
+        "kana": "にもつはっそう",
+        "romaji": "nimotsu hassou",
+        "id": "Pengiriman bagasi",
+        "en": "Luggage shipping",
+        "ja": "お客様の荷物を指定先へ送ること",
+        "my": "ဧည့်သည်အထုပ်ကို သတ်မှတ်နေရာသို့ ပို့ခြင်း",
+        "th": "การจัดส่งสัมภาระ"
+      },
+      {
+        "word": "観光地",
+        "kana": "かんこうち",
+        "romaji": "kankouchi",
+        "id": "Destinasi wisata",
+        "en": "Tourist attraction",
+        "ja": "観光の目的となる場所",
+        "my": "အပန်းဖြေခရီးသွားနေရာ",
+        "th": "สถานที่ท่องเที่ยว"
+      },
+      {
+        "word": "最寄り駅",
+        "kana": "もよりえき",
+        "romaji": "moyori eki",
+        "id": "Stasiun terdekat",
+        "en": "Nearest station",
+        "ja": "施設から最も近い駅",
+        "my": "အနီးဆုံးဘူတာ",
+        "th": "สถานีที่ใกล้ที่สุด"
+      },
+      {
+        "word": "館内マップ",
+        "kana": "かんないまっぷ",
+        "romaji": "kannai mappu",
+        "id": "Peta fasilitas hotel",
+        "en": "Hotel floor map",
+        "ja": "館内の場所や設備を示す地図",
+        "my": "ဟိုတယ်အတွင်း နေရာနှင့် ပစ္စည်းပြမြေပုံ",
+        "th": "แผนผังภายในโรงแรม"
+      },
+      {
+        "word": "御膳",
+        "kana": "ごぜん",
+        "romaji": "gozen",
+        "id": "Set hidangan Jepang",
+        "en": "Japanese set meal",
+        "ja": "個人用に整えて出す料理の組み合わせ",
+        "my": "တစ်ဦးစာ ဂျပန်အစားအစာအစုံ",
+        "th": "ชุดอาหารญี่ปุ่น"
+      },
+      {
+        "word": "朝食会場",
+        "kana": "ちょうしょくかいじょう",
+        "romaji": "choushoku kaijou",
+        "id": "Tempat penyajian sarapan",
+        "en": "Breakfast venue",
+        "ja": "朝食を提供する場所",
+        "my": "နံနက်စာကျွေးမည့်နေရာ",
+        "th": "สถานที่บริการอาหารเช้า"
+      },
+      {
+        "word": "ビュッフェ",
+        "kana": "びゅっふぇ",
+        "romaji": "byuffe",
+        "id": "Prasmanan",
+        "en": "Buffet",
+        "ja": "並べられた料理から客が選んで取る方式",
+        "my": "ဧည့်သည် ကိုယ်တိုင်ရွေးယူစားသည့်စနစ်",
+        "th": "บุฟเฟต์"
+      },
+      {
+        "word": "料理補充",
+        "kana": "りょうりほじゅう",
+        "romaji": "ryouri hojuu",
+        "id": "Pengisian ulang hidangan",
+        "en": "Food replenishment",
+        "ja": "提供中の料理を追加すること",
+        "my": "ကျွေးမွေးနေသော ဟင်းလျာများ ထပ်ဖြည့်ခြင်း",
+        "th": "การเติมอาหารที่บริการ"
+      },
+      {
+        "word": "食事時間",
+        "kana": "しょくじじかん",
+        "romaji": "shokuji jikan",
+        "id": "Jam makan",
+        "en": "Meal service hours",
+        "ja": "食事を提供する時間帯",
+        "my": "အစားအစာကျွေးမွေးသည့်အချိန် ကာလ",
+        "th": "ช่วงเวลาให้บริการอาหาร"
+      },
+      {
+        "word": "避難集合場所",
+        "kana": "ひなんしゅうごうばしょ",
+        "romaji": "hinan shuugou basho",
+        "id": "Titik kumpul evakuasi",
+        "en": "Evacuation assembly point",
+        "ja": "避難した人が集まるよう定められた場所",
+        "my": "ဘေးလွတ်ရာ ရွှေ့ပြောင်းသူများ စုဝေးရမည့်နေရာ",
+        "th": "จุดรวมพลอพยพ"
+      }
+    ],
+    "titles": {
+      "id": "Penerimaan tamu, fasilitas dan layanan restoran hotel",
+      "en": "Guest reception, facilities and hotel dining service",
+      "ja": "宿泊受付・施設・料飲サービス",
+      "my": "ဧည့်သည်လက်ခံမှု၊ အဆောက်အအုံနှင့် စားသောက်ဝန်ဆောင်မှု",
+      "th": "การรับรองแขก สิ่งอำนวยความสะดวก และบริการอาหาร"
+    }
   }
 ]

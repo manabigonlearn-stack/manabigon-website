@@ -1046,5 +1046,267 @@
       "my": "ဆောက်လုပ်ရေး စီမံမှု၊ အရည်အသွေးနှင့် လုပ်ငန်းခွင် ညှိနှိုင်းမှု",
       "th": "การจัดการก่อสร้าง คุณภาพ และประสานงานหน้างาน"
     }
+  },
+  {
+    "title": "Manajemen metode kerja, mutu konstruksi dan keselamatan",
+    "cards": [
+      {
+        "word": "工程余裕",
+        "kana": "こうていよゆう",
+        "romaji": "koutei yoyuu",
+        "id": "Kelonggaran waktu jadwal",
+        "en": "Schedule float",
+        "ja": "工期に影響せず作業をずらせる時間の余裕",
+        "my": "စီမံကိန်းပြီးစီးချိန် မထိခိုက်ဘဲ ရွှေ့ဆိုင်းနိုင်သော အချိန်ပို",
+        "th": "เวลาเผื่อที่เลื่อนงานได้โดยไม่กระทบกำหนดเสร็จ"
+      },
+      {
+        "word": "週間工程表",
+        "kana": "しゅうかんこうていひょう",
+        "romaji": "shuukan kouteihyou",
+        "id": "Jadwal kerja mingguan",
+        "en": "Weekly work schedule",
+        "ja": "一週間の施工予定を示す表",
+        "my": "တစ်ပတ်အတွင်း ဆောက်လုပ်ရေးအစီအစဉ်ပြဇယား",
+        "th": "แผนงานก่อสร้างประจำสัปดาห์"
+      },
+      {
+        "word": "クリティカルパス",
+        "kana": "くりてぃかるぱす",
+        "romaji": "kuritikaru pasu",
+        "id": "Lintasan kritis jadwal",
+        "en": "Critical path",
+        "ja": "工期を決める作業のつながりで余裕がない経路",
+        "my": "ပြီးစီးမည့်ကာလကို သတ်မှတ်သော အချိန်ပိုမရှိသည့်အလုပ်အစဉ်",
+        "th": "เส้นทางงานวิกฤตที่กำหนดระยะเวลาของโครงการ"
+      },
+      {
+        "word": "作業間隔",
+        "kana": "さぎょうかんかく",
+        "romaji": "sagyou kankaku",
+        "id": "Jarak waktu antarpekerjaan",
+        "en": "Interval between tasks",
+        "ja": "作業と次の作業との時間的な間隔",
+        "my": "အလုပ်တစ်ခုနှင့် နောက်တစ်ခုကြား အချိန်ကွာဟမှု",
+        "th": "ช่วงเวลาระหว่างงาน"
+      },
+      {
+        "word": "工区",
+        "kana": "こうく",
+        "romaji": "kouku",
+        "id": "Seksi pekerjaan konstruksi",
+        "en": "Construction work section",
+        "ja": "工事を行うために分けた区域",
+        "my": "ဆောက်လုပ်ရေးအတွက် ပိုင်းခြားသတ်မှတ်ထားသောနယ်မြေ",
+        "th": "เขตงานที่แบ่งในการก่อสร้าง"
+      },
+      {
+        "word": "資材在庫",
+        "kana": "しざいざいこ",
+        "romaji": "shizai zaiko",
+        "id": "Stok bahan konstruksi",
+        "en": "Material inventory",
+        "ja": "現場などで保管している工事用資材",
+        "my": "လုပ်ငန်းခွင်တွင် သိုထားသော ဆောက်လုပ်ရေးပစ္စည်းများ",
+        "th": "สินค้าคงคลังวัสดุก่อสร้าง"
+      },
+      {
+        "word": "納入遅れ",
+        "kana": "のうにゅうおくれ",
+        "romaji": "nounyuu okure",
+        "id": "Keterlambatan pasokan material",
+        "en": "Delivery delay",
+        "ja": "資材などの納入が予定より遅れること",
+        "my": "ပစ္စည်းပို့သွင်းမှု သတ်မှတ်ချိန်ထက် နောက်ကျခြင်း",
+        "th": "วัสดุส่งมอบล่าช้า"
+      },
+      {
+        "word": "過不足",
+        "kana": "かふそく",
+        "romaji": "kafusoku",
+        "id": "Kelebihan atau kekurangan",
+        "en": "Surplus or shortage",
+        "ja": "必要量より多いまたは少ないこと",
+        "my": "လိုအပ်ပမာဏထက် ပိုလျှံခြင်း သို့မဟုတ် လျော့နည်းခြင်း",
+        "th": "มากเกินหรือขาดจากจำนวนที่ต้องการ"
+      },
+      {
+        "word": "工事原価",
+        "kana": "こうじげんか",
+        "romaji": "kouji genka",
+        "id": "Biaya pokok konstruksi",
+        "en": "Construction cost",
+        "ja": "工事の施工に直接・間接に要する費用",
+        "my": "ဆောက်လုပ်ရေးလုပ်ငန်းအတွက် တိုက်ရိုက်နှင့် သွယ်ဝိုက်ကုန်ကျငွေ",
+        "th": "ต้นทุนที่เกิดจากงานก่อสร้างทั้งทางตรงและทางอ้อม"
+      },
+      {
+        "word": "実行予算",
+        "kana": "じっこうよさん",
+        "romaji": "jikkou yosan",
+        "id": "Anggaran pelaksanaan",
+        "en": "Execution budget",
+        "ja": "施工に必要な費用を計画した予算",
+        "my": "ဆောက်လုပ်ရန် လိုအပ်မည့်ကုန်ကျငွေ စီမံသတ်မှတ်ထားသော ဘတ်ဂျက်",
+        "th": "งบประมาณสำหรับดำเนินการก่อสร้าง"
+      },
+      {
+        "word": "追加工事",
+        "kana": "ついかこうじ",
+        "romaji": "tsuika kouji",
+        "id": "Pekerjaan konstruksi tambahan",
+        "en": "Additional construction work",
+        "ja": "当初の工事内容に追加される作業",
+        "my": "မူလသတ်မှတ်ထားသော အလုပ်တွင် ထပ်မံပါဝင်လာသည့် လုပ်ငန်း",
+        "th": "งานก่อสร้างที่เพิ่มเติมจากขอบเขตเดิม"
+      },
+      {
+        "word": "施工精度",
+        "kana": "せこうせいど",
+        "romaji": "sekou seido",
+        "id": "Ketelitian hasil konstruksi",
+        "en": "Construction accuracy",
+        "ja": "施工結果が指定された寸法や位置に合う程度",
+        "my": "ဆောက်လုပ်ပြီးရလဒ် သတ်မှတ်အနေအထားနှင့် အတိုင်းအတာကိုက်ညီမှု",
+        "th": "ความแม่นยำของงานก่อสร้าง"
+      },
+      {
+        "word": "通り芯",
+        "kana": "とおりしん",
+        "romaji": "toorishin",
+        "id": "Garis sumbu acuan bangunan",
+        "en": "Grid centreline",
+        "ja": "柱や壁などの位置を示す基準の線",
+        "my": "တိုင်နှင့် နံရံနေရာ သတ်မှတ်ရန် အခြေခံမျဉ်း",
+        "th": "เส้นแกนอ้างอิงตำแหน่งเสาและผนัง"
+      },
+      {
+        "word": "レベル測量",
+        "kana": "れべるそくりょう",
+        "romaji": "reberu sokuryou",
+        "id": "Pengukuran beda tinggi",
+        "en": "Levelling survey",
+        "ja": "地点間の高さの差などを測る測量",
+        "my": "နေရာများကြား အမြင့်ကွာခြားမှု တိုင်းတာခြင်း",
+        "th": "การสำรวจรังวัดระดับความสูง"
+      },
+      {
+        "word": "かぶり厚さ",
+        "kana": "かぶりあつさ",
+        "romaji": "kaburi atsusa",
+        "id": "Tebal selimut beton",
+        "en": "Concrete cover thickness",
+        "ja": "鉄筋表面からコンクリート表面までの距離",
+        "my": "သံချောင်းမျက်နှာပြင်မှ ကွန်ကရစ်မျက်နှာပြင်အထိ အကွာအဝေး",
+        "th": "ความหนาคอนกรีตหุ้มเหล็กเสริม"
+      },
+      {
+        "word": "スランプ",
+        "kana": "すらんぷ",
+        "romaji": "suranpu",
+        "id": "Nilai slump beton",
+        "en": "Concrete slump",
+        "ja": "フレッシュコンクリートの流動性を表す指標の一つ",
+        "my": "ကွန်ကရစ်စိမ်း၏ စီးဆင်းနိုင်မှုညွှန်းကိန်းတစ်ခု",
+        "th": "ค่าหนึ่งที่แสดงความสามารถในการไหลของคอนกรีตสด"
+      },
+      {
+        "word": "供試体",
+        "kana": "きょうしたい",
+        "romaji": "kyoushitai",
+        "id": "Benda uji",
+        "en": "Test specimen",
+        "ja": "材料の性能などを試験するための試料",
+        "my": "ပစ္စည်းစွမ်းဆောင်ရည် စစ်ဆေးရန် နမူနာ",
+        "th": "ชิ้นตัวอย่างสำหรับทดสอบ"
+      },
+      {
+        "word": "圧縮強度",
+        "kana": "あっしゅくきょうど",
+        "romaji": "asshuku kyoudo",
+        "id": "Kuat tekan",
+        "en": "Compressive strength",
+        "ja": "材料が圧縮力に耐えられる強さ",
+        "my": "ပစ္စည်းက ဖိအားကို ခံနိုင်သည့်စွမ်းအား",
+        "th": "กำลังรับแรงอัด"
+      },
+      {
+        "word": "打継ぎ",
+        "kana": "うちつぎ",
+        "romaji": "uchitsugi",
+        "id": "Sambungan pengecoran beton",
+        "en": "Construction joint in concrete",
+        "ja": "先に打設したコンクリートに後から打設してつなぐこと",
+        "my": "အရင်သွန်းထားသည့် ကွန်ကရစ်ကို နောက်ထပ်သွန်း၍ ဆက်ခြင်း",
+        "th": "การเทคอนกรีตต่อเชื่อมกับส่วนที่เทไว้ก่อน"
+      },
+      {
+        "word": "止水材",
+        "kana": "しすいざい",
+        "romaji": "shisuizai",
+        "id": "Material pencegah rembesan",
+        "en": "Waterstop material",
+        "ja": "接合部などから水が通るのを防ぐ材料",
+        "my": "ဆက်စပ်နေရာမှ ရေဖြတ်ဝင်မှုကို တားဆီးသည့်ပစ္စည်း",
+        "th": "วัสดุป้องกันน้ำซึมผ่านรอยต่อ"
+      },
+      {
+        "word": "点検責任者",
+        "kana": "てんけんせきにんしゃ",
+        "romaji": "tenken sekininsha",
+        "id": "Penanggung jawab inspeksi",
+        "en": "Person responsible for inspections",
+        "ja": "点検業務を管理し責任を持つ者",
+        "my": "စစ်ဆေးမှုလုပ်ငန်း စီမံတာဝန်ယူသူ",
+        "th": "ผู้รับผิดชอบงานตรวจสอบ"
+      },
+      {
+        "word": "墜落制止用器具取付設備",
+        "kana": "ついらくせいしようきぐとりつけせつび",
+        "romaji": "tsuiraku seishi you kigu toritsuke setsubi",
+        "id": "Fasilitas pemasangan alat pencegah jatuh",
+        "en": "Fall-arrest anchorage facility",
+        "ja": "墜落制止用器具を取り付けるための設備",
+        "my": "အမြင့်မှကျခြင်း တားကာကွယ်ကိရိယာ ချိတ်ဆက်ရန် တပ်ဆင်မှု",
+        "th": "จุดติดตั้งอุปกรณ์กันตกจากที่สูง"
+      },
+      {
+        "word": "立入監視",
+        "kana": "たちいりかんし",
+        "romaji": "tachiiri kanshi",
+        "id": "Pengawasan akses area kerja",
+        "en": "Access monitoring",
+        "ja": "作業区域への立入りを監視すること",
+        "my": "လုပ်ငန်းဧရိယာဝင်ရောက်မှု စောင့်ကြည့်ခြင်း",
+        "th": "การเฝ้าระวังการเข้าเขตงาน"
+      },
+      {
+        "word": "作業許可",
+        "kana": "さぎょうきょか",
+        "romaji": "sagyou kyoka",
+        "id": "Izin pelaksanaan pekerjaan",
+        "en": "Work authorization",
+        "ja": "定めた作業を行うことへの許可",
+        "my": "သတ်မှတ်အလုပ် ဆောင်ရွက်ခွင့်",
+        "th": "การอนุญาตให้ปฏิบัติงาน"
+      },
+      {
+        "word": "災害防止協議会",
+        "kana": "さいがいぼうしきょうぎかい",
+        "romaji": "saigai boushi kyougikai",
+        "id": "Forum koordinasi pencegahan kecelakaan",
+        "en": "Accident prevention coordination council",
+        "ja": "関係者が災害防止のために協議する組織",
+        "my": "သက်ဆိုင်သူများ ဘေးအန္တရာယ်ကာကွယ်ရေး ဆွေးနွေးညှိနှိုင်းသည့်အဖွဲ့",
+        "th": "คณะประสานงานเพื่อป้องกันอุบัติเหตุ"
+      }
+    ],
+    "titles": {
+      "id": "Manajemen metode kerja, mutu konstruksi dan keselamatan",
+      "en": "Work method management, construction quality and safety",
+      "ja": "工法管理・施工品質・安全管理",
+      "my": "လုပ်ငန်းနည်းလမ်း၊ ဆောက်လုပ်ရေးအရည်အသွေးနှင့် ဘေးကင်းရေးစီမံမှု",
+      "th": "การจัดการวิธีทำงาน คุณภาพการก่อสร้าง และความปลอดภัย"
+    }
   }
 ]

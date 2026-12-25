@@ -1046,5 +1046,267 @@
       "my": "စမ်းသပ်မှု၊ စနစ်ချို့ယွင်းချက် ရှာဖွေမှုနှင့် ပြုပြင်ရုံ စီမံမှု",
       "th": "การทดสอบ วินิจฉัยระบบ และจัดการอู่ซ่อม"
     }
+  },
+  {
+    "title": "Diagnostik kontrol elektronik, pemeriksaan sistem dan manajemen bengkel",
+    "cards": [
+      {
+        "word": "車載式故障診断装置",
+        "kana": "しゃさいしきこしょうしんだんそうち",
+        "romaji": "shasaishiki koshou shindan souchi",
+        "id": "Sistem diagnostik kendaraan OBD",
+        "en": "On-board diagnostics system",
+        "ja": "車両に搭載され故障情報を診断する装置",
+        "my": "ယာဉ်တွင်တပ်ဆင်ထား၍ ချို့ယွင်းအချက်အလက် စစ်ဆေးသည့်စနစ်",
+        "th": "ระบบวินิจฉัยความขัดข้องบนรถ"
+      },
+      {
+        "word": "フリーズフレームデータ",
+        "kana": "ふりーずふれーむでーた",
+        "romaji": "furiizu fureemu deeta",
+        "id": "Data kondisi saat kode gangguan tercatat",
+        "en": "Freeze-frame data",
+        "ja": "故障検出時などの車両状態を記録したデータ",
+        "my": "ချို့ယွင်းမှုတွေ့ရှိချိန် ယာဉ်အခြေအနေ မှတ်တမ်းဒေတာ",
+        "th": "ข้อมูลสภาพรถขณะตรวจพบความผิดปกติ"
+      },
+      {
+        "word": "ライブデータ",
+        "kana": "らいぶでーた",
+        "romaji": "raibu deeta",
+        "id": "Data parameter langsung",
+        "en": "Live data",
+        "ja": "制御装置などが示す現在の測定値や状態",
+        "my": "ထိန်းချုပ်စက်မှ ဖော်ပြသည့် လက်ရှိတိုင်းတာတန်ဖိုးနှင့်အခြေအနေ",
+        "th": "ข้อมูลค่าการวัดและสถานะปัจจุบัน"
+      },
+      {
+        "word": "電源回路",
+        "kana": "でんげんかいろ",
+        "romaji": "dengen kairo",
+        "id": "Rangkaian catu daya",
+        "en": "Power supply circuit",
+        "ja": "電気装置に電力を供給する回路",
+        "my": "လျှပ်စစ်ကိရိယာသို့ ဓာတ်အားပေးသည့် ပတ်လမ်း",
+        "th": "วงจรจ่ายไฟ"
+      },
+      {
+        "word": "接地回路",
+        "kana": "せっちかいろ",
+        "romaji": "setchi kairo",
+        "id": "Rangkaian massa",
+        "en": "Ground circuit",
+        "ja": "電気回路と基準電位を接続する経路",
+        "my": "လျှပ်စစ်ပတ်လမ်းနှင့် အခြေခံဗို့အား ဆက်သွယ်သည့်လမ်းကြောင်း",
+        "th": "วงจรกราวด์"
+      },
+      {
+        "word": "待機電流",
+        "kana": "たいきでんりゅう",
+        "romaji": "taiki denryuu",
+        "id": "Arus siaga",
+        "en": "Standby current",
+        "ja": "車両などの装置が待機中に消費する電流",
+        "my": "ယာဉ်စက်ပစ္စည်း အသင့်စောင့်နေစဉ် သုံးသောလျှပ်စစ်စီးကြောင်း",
+        "th": "กระแสไฟฟ้าขณะสแตนด์บาย"
+      },
+      {
+        "word": "電気抵抗",
+        "kana": "でんきていこう",
+        "romaji": "denki teikou",
+        "id": "Resistansi listrik",
+        "en": "Electrical resistance",
+        "ja": "電流の流れに対する抵抗",
+        "my": "လျှပ်စစ်စီးကြောင်း စီးဆင်းမှုကို ခုခံသည့်အား",
+        "th": "ความต้านทานไฟฟ้า"
+      },
+      {
+        "word": "センサー信号",
+        "kana": "せんさーしんごう",
+        "romaji": "sensaa shingou",
+        "id": "Sinyal sensor",
+        "en": "Sensor signal",
+        "ja": "センサーが検出した情報を伝える信号",
+        "my": "အာရုံခံကိရိယာမှ တွေ့ရှိချက်ကို ပေးပို့သည့်အချက်ပြ",
+        "th": "สัญญาณที่ส่งข้อมูลจากเซนเซอร์"
+      },
+      {
+        "word": "断続故障",
+        "kana": "だんぞくこしょう",
+        "romaji": "danzoku koshou",
+        "id": "Gangguan intermiten",
+        "en": "Intermittent fault",
+        "ja": "常に発生せず時々現れる故障",
+        "my": "အမြဲမဖြစ်ဘဲ တစ်ခါတစ်ရံ ဖြစ်ပေါ်သည့်ချို့ယွင်းမှု",
+        "th": "ความขัดข้องที่เกิดขึ้นเป็นครั้งคราว"
+      },
+      {
+        "word": "アクチュエーター",
+        "kana": "あくちゅえーたー",
+        "romaji": "akuchueetaa",
+        "id": "Aktuator",
+        "en": "Actuator",
+        "ja": "制御信号などに応じて機械的な動作を行う装置",
+        "my": "ထိန်းချုပ်အချက်ပြအတိုင်း စက်ပိုင်းဆိုင်ရာလှုပ်ရှားမှု ဆောင်ရွက်သည့်ကိရိယာ",
+        "th": "อุปกรณ์เปลี่ยนสัญญาณควบคุมเป็นการเคลื่อนไหว"
+      },
+      {
+        "word": "燃料補正",
+        "kana": "ねんりょうほせい",
+        "romaji": "nenryou hosei",
+        "id": "Koreksi jumlah injeksi bahan bakar",
+        "en": "Fuel trim or correction",
+        "ja": "運転状態などに応じて燃料噴射量を補正すること",
+        "my": "မောင်းနှင်မှုအခြေအနေအလိုက် လောင်စာဖျန်းပမာဏ ပြင်ဆင်ခြင်း",
+        "th": "การปรับแก้ปริมาณฉีดเชื้อเพลิง"
+      },
+      {
+        "word": "排気温度",
+        "kana": "はいきおんど",
+        "romaji": "haiki ondo",
+        "id": "Suhu gas buang",
+        "en": "Exhaust gas temperature",
+        "ja": "排出されるガスの温度",
+        "my": "စွန့်ထုတ်သောဓာတ်ငွေ့၏ အပူချိန်",
+        "th": "อุณหภูมิไอเสีย"
+      },
+      {
+        "word": "吸気圧力",
+        "kana": "きゅうきあつりょく",
+        "romaji": "kyuuki atsuryoku",
+        "id": "Tekanan udara masuk",
+        "en": "Intake pressure",
+        "ja": "吸気系統内の空気圧力",
+        "my": "လေဝင်စနစ်အတွင်း လေဖိအား",
+        "th": "ความดันในระบบไอดี"
+      },
+      {
+        "word": "冷却水温度",
+        "kana": "れいきゃくすいおんど",
+        "romaji": "reikyakusui ondo",
+        "id": "Suhu cairan pendingin",
+        "en": "Coolant temperature",
+        "ja": "冷却系統を流れる冷却水の温度",
+        "my": "အအေးပေးစနစ်အတွင်း လည်ပတ်သောအအေးခံရည်၏ အပူချိန်",
+        "th": "อุณหภูมิน้ำหล่อเย็น"
+      },
+      {
+        "word": "油圧低下",
+        "kana": "ゆあつていか",
+        "romaji": "yuatsu teika",
+        "id": "Penurunan tekanan oli atau hidraulik",
+        "en": "Hydraulic or oil pressure drop",
+        "ja": "油の圧力が正常な状態より低下すること",
+        "my": "ဆီဖိအား ပုံမှန်ထက် လျော့ကျခြင်း",
+        "th": "แรงดันน้ำมันลดลง"
+      },
+      {
+        "word": "ブレーキ液量",
+        "kana": "ぶれーきえきりょう",
+        "romaji": "bureeki ekiryou",
+        "id": "Jumlah minyak rem",
+        "en": "Brake fluid level",
+        "ja": "制動系統のリザーバーなどにあるブレーキ液の量",
+        "my": "ဘရိတ်ဆီသိုကန်စသည်တွင် ရှိသောဆီပမာဏ",
+        "th": "ระดับน้ำมันเบรก"
+      },
+      {
+        "word": "キャスター角",
+        "kana": "きゃすたーかく",
+        "romaji": "kyasutaa kaku",
+        "id": "Sudut caster",
+        "en": "Caster angle",
+        "ja": "操舵軸の前後方向の傾きを示す角度",
+        "my": "စတီယာရင်ဝင်ရိုး ရှေ့နောက်ဘက် စောင်းသည့်ထောင့်",
+        "th": "มุมเอียงแนวหน้า-หลังของแกนบังคับเลี้ยว"
+      },
+      {
+        "word": "タイヤバランス",
+        "kana": "たいやばらんす",
+        "romaji": "taiya baransu",
+        "id": "Keseimbangan roda dan ban",
+        "en": "Wheel and tyre balance",
+        "ja": "タイヤを含む回転体の重量のバランス",
+        "my": "တာယာပါဝင်သော လည်ပတ်အစိတ်အပိုင်း အလေးချိန်မျှတမှု",
+        "th": "ความสมดุลของชุดล้อและยาง"
+      },
+      {
+        "word": "ヒューズボックス",
+        "kana": "ひゅーずぼっくす",
+        "romaji": "hyuuzu bokkusu",
+        "id": "Kotak sekring",
+        "en": "Fuse box",
+        "ja": "ヒューズなどを収めて電気回路を保護する設備",
+        "my": "ဖျူးများပါဝင်ပြီး ပတ်လမ်းကို ကာကွယ်သည့်ဘူး",
+        "th": "กล่องฟิวส์ป้องกันวงจรไฟฟ้า"
+      },
+      {
+        "word": "高電圧系統",
+        "kana": "こうでんあつけいとう",
+        "romaji": "koudenatsu keitou",
+        "id": "Sistem tegangan tinggi",
+        "en": "High-voltage system",
+        "ja": "電動車などで高い電圧を扱う電気系統",
+        "my": "လျှပ်စစ်ယာဉ်စသည်၏ ဗို့အားမြင့် လျှပ်စစ်စနစ်",
+        "th": "ระบบไฟฟ้าแรงดันสูงในยานยนต์ไฟฟ้า"
+      },
+      {
+        "word": "絶縁保護具",
+        "kana": "ぜつえんほごぐ",
+        "romaji": "zetsuen hogogu",
+        "id": "Alat pelindung berisolasi",
+        "en": "Insulating protective equipment",
+        "ja": "電気による危険から作業者を守る絶縁性の保護具",
+        "my": "လျှပ်စစ်အန္တရာယ်မှ အလုပ်သမားကို ကာကွယ်သော လျှပ်ကာပစ္စည်း",
+        "th": "อุปกรณ์ป้องกันอันตรายจากไฟฟ้าที่เป็นฉนวน"
+      },
+      {
+        "word": "問診",
+        "kana": "もんしん",
+        "romaji": "monshin",
+        "id": "Wawancara gejala kerusakan kendaraan",
+        "en": "Customer symptom interview",
+        "ja": "使用者から故障の症状や発生条件などを聞き取ること",
+        "my": "အသုံးပြုသူထံမှ ချို့ယွင်းမှုလက္ခဏာနှင့် ဖြစ်ပေါ်အခြေအနေ မေးမြန်းခြင်း",
+        "th": "การสอบถามอาการเสียและเงื่อนไขที่เกิดจากผู้ใช้รถ"
+      },
+      {
+        "word": "原因切り分け",
+        "kana": "げんいんきりわけ",
+        "romaji": "genin kiriwake",
+        "id": "Pemisahan kemungkinan penyebab",
+        "en": "Fault cause isolation",
+        "ja": "不具合の原因候補を区別して絞り込むこと",
+        "my": "ချို့ယွင်းမှု ဖြစ်စေနိုင်သော အကြောင်းရင်းများ ခွဲခြား၍ ကျဉ်းမြောင်းစေခြင်း",
+        "th": "การแยกและจำกัดสาเหตุที่เป็นไปได้ของปัญหา"
+      },
+      {
+        "word": "納車予定",
+        "kana": "のうしゃよてい",
+        "romaji": "nousha yotei",
+        "id": "Jadwal penyerahan kendaraan",
+        "en": "Scheduled vehicle delivery",
+        "ja": "整備後などに車両を使用者へ渡す予定",
+        "my": "ပြုပြင်ပြီးနောက် အသုံးပြုသူထံ ယာဉ်လွှဲပေးမည့်အစီအစဉ်",
+        "th": "กำหนดส่งมอบรถแก่ผู้ใช้หลังซ่อม"
+      },
+      {
+        "word": "再点検",
+        "kana": "さいてんけん",
+        "romaji": "saitenken",
+        "id": "Pemeriksaan ulang",
+        "en": "Follow-up inspection",
+        "ja": "整備後などに改めて点検すること",
+        "my": "ပြုပြင်ပြီးနောက် ထပ်မံစစ်ဆေးခြင်း",
+        "th": "การตรวจรถซ้ำหลังซ่อม"
+      }
+    ],
+    "titles": {
+      "id": "Diagnostik kontrol elektronik, pemeriksaan sistem dan manajemen bengkel",
+      "en": "Electronic control diagnostics, system checks and workshop management",
+      "ja": "電子制御診断・系統検査・整備工場管理",
+      "my": "အီလက်ထရွန်နစ်ထိန်းချုပ်မှု ချို့ယွင်းရှာဖွေခြင်း၊ စနစ်စစ်ဆေးမှုနှင့် အလုပ်ရုံစီမံမှု",
+      "th": "การวินิจฉัยระบบควบคุมอิเล็กทรอนิกส์ การตรวจระบบ และการจัดการอู่"
+    }
   }
 ]

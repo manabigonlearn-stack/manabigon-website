@@ -1046,5 +1046,267 @@
       "my": "ပစ္စည်း ကိုင်တွယ်မှုနှင့် ဘေးကင်းရေး (အထွေထွေလုပ်ငန်းဝေါဟာရ)",
       "th": "การจัดการวัสดุและความปลอดภัย (คำศัพท์งานทั่วไป)"
     }
+  },
+  {
+    "title": "Kosakata kerja umum: material dan pengendalian proses daur ulang",
+    "cards": [
+      {
+        "word": "回収拠点",
+        "kana": "かいしゅうきょてん",
+        "romaji": "kaishuu kyoten",
+        "id": "Titik pengumpulan material",
+        "en": "Collection point",
+        "ja": "資源物などを集めるための場所",
+        "my": "ပြန်အသုံးချနိုင်သော ပစ္စည်းစုဆောင်းရာနေရာ",
+        "th": "จุดรวบรวมวัสดุ"
+      },
+      {
+        "word": "資源ごみ",
+        "kana": "しげんごみ",
+        "romaji": "shigen gomi",
+        "id": "Sampah yang dapat dijadikan sumber daya",
+        "en": "Recyclable waste",
+        "ja": "再利用や再資源化が可能なごみ",
+        "my": "ပြန်လည်အသုံးချနိုင်သော အမှိုက်",
+        "th": "ขยะที่นำกลับมาใช้เป็นทรัพยากรได้"
+      },
+      {
+        "word": "回収率",
+        "kana": "かいしゅうりつ",
+        "romaji": "kaishuuritsu",
+        "id": "Tingkat pengumpulan",
+        "en": "Collection rate",
+        "ja": "対象物のうち回収された割合",
+        "my": "သတ်မှတ်ပစ္စည်းထဲမှ စုဆောင်းရရှိသည့် အချိုး",
+        "th": "อัตราการเก็บรวบรวม"
+      },
+      {
+        "word": "異物混入率",
+        "kana": "いぶつこんにゅうりつ",
+        "romaji": "ibutsu konnyuuritsu",
+        "id": "Tingkat campuran benda asing",
+        "en": "Contamination rate",
+        "ja": "対象資源に異物が混ざっている割合",
+        "my": "သတ်မှတ်ပစ္စည်းထဲ မသက်ဆိုင်သောပစ္စည်း ရောနှောပါဝင်မှုနှုန်း",
+        "th": "อัตราสิ่งปนเปื้อน"
+      },
+      {
+        "word": "再生ペレット",
+        "kana": "さいせいぺれっと",
+        "romaji": "saisei peretto",
+        "id": "Pelet plastik daur ulang",
+        "en": "Recycled plastic pellets",
+        "ja": "回収した樹脂などを再生して作る粒状原料",
+        "my": "ပြန်လည်အသုံးချသည့် ပလတ်စတစ်အမှုန်ကုန်ကြမ်း",
+        "th": "เม็ดพลาสติกรีไซเคิล"
+      },
+      {
+        "word": "フレーク",
+        "kana": "ふれーく",
+        "romaji": "fureeku",
+        "id": "Serpihan material",
+        "en": "Material flakes",
+        "ja": "薄い小片状の材料",
+        "my": "ပါးလွှာသေးငယ်သော ပစ္စည်းအပိုင်းအစများ",
+        "th": "วัสดุชิ้นบางขนาดเล็ก"
+      },
+      {
+        "word": "キャップ",
+        "kana": "きゃっぷ",
+        "romaji": "kyappu",
+        "id": "Tutup botol",
+        "en": "Bottle cap",
+        "ja": "容器の口を閉じる部品",
+        "my": "ဘူးအဝပိတ်အဖုံး",
+        "th": "ฝาขวด"
+      },
+      {
+        "word": "ラベル",
+        "kana": "らべる",
+        "romaji": "raberu",
+        "id": "Label kemasan",
+        "en": "Packaging label",
+        "ja": "容器などに付ける表示物",
+        "my": "ဘူးနှင့် ထုပ်ပိုးပစ္စည်းပေါ်က အညွှန်း",
+        "th": "ฉลากบรรจุภัณฑ์"
+      },
+      {
+        "word": "紙パック",
+        "kana": "かみぱっく",
+        "romaji": "kami pakku",
+        "id": "Karton minuman",
+        "en": "Beverage carton",
+        "ja": "飲料などを入れる紙を主とした容器",
+        "my": "စက္ကူအဓိကပါဝင်သော အဖျော်ယမကာဘူး",
+        "th": "กล่องเครื่องดื่มชนิดกระดาษ"
+      },
+      {
+        "word": "白色トレー",
+        "kana": "はくしょくとれー",
+        "romaji": "hakushoku toree",
+        "id": "Baki plastik putih",
+        "en": "White plastic tray",
+        "ja": "食品包装などに使う白いトレー",
+        "my": "အစားအစာထုပ်ပိုးရာတွင် သုံးသော အဖြူရောင်ဗန်း",
+        "th": "ถาดพลาสติกสีขาว"
+      },
+      {
+        "word": "びん",
+        "kana": "びん",
+        "romaji": "bin",
+        "id": "Botol kaca",
+        "en": "Glass bottle",
+        "ja": "ガラス製の容器",
+        "my": "ဖန်ပုလင်း",
+        "th": "ขวดแก้ว"
+      },
+      {
+        "word": "スクラップ",
+        "kana": "すくらっぷ",
+        "romaji": "sukurappu",
+        "id": "Logam bekas",
+        "en": "Metal scrap",
+        "ja": "再利用などのために集められる金属片など",
+        "my": "ပြန်လည်အသုံးချရန် စုဆောင်းထားသည့် သတ္တုအပိုင်းအစများ",
+        "th": "เศษโลหะ"
+      },
+      {
+        "word": "被覆線",
+        "kana": "ひふくせん",
+        "romaji": "hifukusen",
+        "id": "Kabel berlapis isolasi",
+        "en": "Insulated wire",
+        "ja": "導体が被覆材で覆われた電線",
+        "my": "လျှပ်ကူးကြိုးကို အကာဖြင့်ဖုံးထားသော ဝါယာကြိုး",
+        "th": "สายไฟหุ้มฉนวน"
+      },
+      {
+        "word": "基板",
+        "kana": "きばん",
+        "romaji": "kiban",
+        "id": "Papan sirkuit",
+        "en": "Circuit board",
+        "ja": "電子部品などを取り付ける板",
+        "my": "အီလက်ထရွန်နစ် အစိတ်အပိုင်းများ တပ်ဆင်သည့်ပြား",
+        "th": "แผงวงจร"
+      },
+      {
+        "word": "蓄電池",
+        "kana": "ちくでんち",
+        "romaji": "chikudenchi",
+        "id": "Baterai isi ulang",
+        "en": "Rechargeable battery",
+        "ja": "充電して繰り返し使用できる電池",
+        "my": "အားပြန်သွင်း၍ ထပ်မံသုံးနိုင်သောဘက်ထရီ",
+        "th": "แบตเตอรี่ชาร์จซ้ำได้"
+      },
+      {
+        "word": "容器包装",
+        "kana": "ようきほうそう",
+        "romaji": "youki housou",
+        "id": "Wadah dan kemasan",
+        "en": "Containers and packaging",
+        "ja": "商品を入れたり包んだりするもの",
+        "my": "ကုန်ပစ္စည်းထည့်ရန်နှင့် ထုပ်ပိုးရန် ပစ္စည်း",
+        "th": "ภาชนะและบรรจุภัณฑ์"
+      },
+      {
+        "word": "荷下ろし場",
+        "kana": "におろしば",
+        "romaji": "nioroshiba",
+        "id": "Area pembongkaran muatan",
+        "en": "Unloading area",
+        "ja": "車両から荷を下ろす場所",
+        "my": "ယာဉ်မှ ကုန်ချရာနေရာ",
+        "th": "จุดขนถ่ายสินค้าลง"
+      },
+      {
+        "word": "投入量",
+        "kana": "とうにゅうりょう",
+        "romaji": "tounyuu ryou",
+        "id": "Jumlah material yang dimasukkan",
+        "en": "Feed quantity",
+        "ja": "機械などに入れる材料の量",
+        "my": "စက်ထဲထည့်သည့် ပစ္စည်းပမာဏ",
+        "th": "ปริมาณวัสดุที่ป้อนเข้า"
+      },
+      {
+        "word": "処理能力",
+        "kana": "しょりのうりょく",
+        "romaji": "shori nouryoku",
+        "id": "Kapasitas pemrosesan",
+        "en": "Processing capacity",
+        "ja": "設備などが処理できる量や速度",
+        "my": "စက်ပစ္စည်း ကိုင်တွယ်နိုင်သည့် ပမာဏနှင့် နှုန်း",
+        "th": "กำลังการแปรรูป"
+      },
+      {
+        "word": "停止中表示",
+        "kana": "ていしちゅうひょうじ",
+        "romaji": "teishichuu hyouji",
+        "id": "Tanda peralatan sedang berhenti",
+        "en": "Out-of-operation sign",
+        "ja": "設備が停止中であることを示す表示",
+        "my": "စက်ပစ္စည်းရပ်ထားကြောင်း အမှတ်အသား",
+        "th": "ป้ายแสดงว่าเครื่องหยุดทำงาน"
+      },
+      {
+        "word": "故障報告",
+        "kana": "こしょうほうこく",
+        "romaji": "koshou houkoku",
+        "id": "Laporan kerusakan mesin",
+        "en": "Equipment fault report",
+        "ja": "設備の故障を担当者へ報告すること",
+        "my": "စက်ချို့ယွင်းမှုကို တာဝန်ရှိသူထံ တင်ပြခြင်း",
+        "th": "การรายงานเครื่องจักรขัดข้อง"
+      },
+      {
+        "word": "防火区画",
+        "kana": "ぼうかくかく",
+        "romaji": "bouka kukaku",
+        "id": "Sekat pencegah penyebaran api",
+        "en": "Fire compartment",
+        "ja": "火災の延焼を抑えるために区切った部分",
+        "my": "မီးကူးစက်မှုကို တားဆီးရန် ခွဲကန့်ထားသောနေရာ",
+        "th": "เขตแบ่งป้องกันไฟลาม"
+      },
+      {
+        "word": "消火器",
+        "kana": "しょうかき",
+        "romaji": "shoukaki",
+        "id": "Alat pemadam api",
+        "en": "Fire extinguisher",
+        "ja": "初期火災の消火に用いる器具",
+        "my": "မီးစလောင်စဉ် ငြှိမ်းသတ်ရန်ကိရိယာ",
+        "th": "ถังดับเพลิง"
+      },
+      {
+        "word": "漏水点検",
+        "kana": "ろうすいてんけん",
+        "romaji": "rousui tenken",
+        "id": "Pemeriksaan kebocoran air",
+        "en": "Water leak inspection",
+        "ja": "水が漏れていないか確認する点検",
+        "my": "ရေယိုစိမ့်မှုရှိမရှိ စစ်ဆေးခြင်း",
+        "th": "การตรวจสอบน้ำรั่ว"
+      },
+      {
+        "word": "作業床",
+        "kana": "さぎょうゆか",
+        "romaji": "sagyou yuka",
+        "id": "Lantai area kerja",
+        "en": "Work floor",
+        "ja": "作業を行う場所の床面",
+        "my": "အလုပ်လုပ်သည့်နေရာ၏ ကြမ်းပြင်",
+        "th": "พื้นบริเวณปฏิบัติงาน"
+      }
+    ],
+    "titles": {
+      "id": "Kosakata kerja umum: material dan pengendalian proses daur ulang",
+      "en": "General workplace vocabulary: materials and recycling process control",
+      "ja": "一般職場用語：資材・再資源化工程の管理",
+      "my": "အထွေထွေလုပ်ငန်းဝေါဟာရ — ပစ္စည်းနှင့် ပြန်လည်အသုံးချမှုလုပ်ငန်းစဉ်ထိန်းချုပ်ခြင်း",
+      "th": "คำศัพท์งานทั่วไป: วัสดุและการควบคุมกระบวนการรีไซเคิล"
+    }
   }
 ]

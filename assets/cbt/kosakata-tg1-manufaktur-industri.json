@@ -1046,5 +1046,267 @@
       "my": "လုပ်ငန်းစဉ်ထိန်းချုပ်မှုနှင့် ထုတ်လုပ်ရေးနည်းပညာ",
       "th": "การควบคุมกระบวนการและเทคนิคการผลิต"
     }
+  },
+  {
+    "title": "Pengolahan logam, pengukuran dan perakitan",
+    "cards": [
+      {
+        "word": "ステンレス鋼",
+        "kana": "ステンレスこう",
+        "romaji": "sutenresu kou",
+        "id": "baja tahan karat",
+        "en": "stainless steel",
+        "ja": "さびにくい性質を持つ鋼",
+        "my": "သံချေးတက်ခဲသော သံမဏိ",
+        "th": "เหล็กกล้าไร้สนิม"
+      },
+      {
+        "word": "銅",
+        "kana": "どう",
+        "romaji": "dou",
+        "id": "tembaga",
+        "en": "copper",
+        "ja": "電気や熱を通しやすい金属",
+        "my": "လျှပ်စစ်နှင့် အပူကူးလွယ်သော ကြေးနီ",
+        "th": "ทองแดง"
+      },
+      {
+        "word": "黄銅",
+        "kana": "おうどう",
+        "romaji": "oudou",
+        "id": "kuningan",
+        "en": "brass",
+        "ja": "銅と亜鉛の合金",
+        "my": "ကြေးနီနှင့် ဇင့်သတ္တုစပ်",
+        "th": "ทองเหลือง"
+      },
+      {
+        "word": "合金",
+        "kana": "ごうきん",
+        "romaji": "goukin",
+        "id": "paduan logam",
+        "en": "alloy",
+        "ja": "金属を主体に複数の元素を混ぜた材料",
+        "my": "ဒြပ်စင်အမျိုးမျိုး ရောစပ်ထားသော သတ္တုပစ္စည်း",
+        "th": "โลหะผสม"
+      },
+      {
+        "word": "板厚",
+        "kana": "いたあつ",
+        "romaji": "itaatsu",
+        "id": "ketebalan pelat",
+        "en": "plate thickness",
+        "ja": "板材の厚さ",
+        "my": "ပြားပစ္စည်း၏ အထူ",
+        "th": "ความหนาของแผ่น"
+      },
+      {
+        "word": "直径",
+        "kana": "ちょっけい",
+        "romaji": "chokkei",
+        "id": "diameter",
+        "en": "diameter",
+        "ja": "円の中心を通る直線の長さ",
+        "my": "စက်ဝိုင်းဗဟိုကို ဖြတ်သည့် မျဉ်းအလျား",
+        "th": "เส้นผ่านศูนย์กลาง"
+      },
+      {
+        "word": "内径",
+        "kana": "ないけい",
+        "romaji": "naikei",
+        "id": "diameter bagian dalam",
+        "en": "inner diameter",
+        "ja": "穴や管の内側の直径",
+        "my": "အပေါက် သို့မဟုတ် ပိုက်၏ အတွင်းအချင်း",
+        "th": "เส้นผ่านศูนย์กลางภายใน"
+      },
+      {
+        "word": "外径",
+        "kana": "がいけい",
+        "romaji": "gaikei",
+        "id": "diameter bagian luar",
+        "en": "outer diameter",
+        "ja": "部品や管の外側の直径",
+        "my": "အစိတ်အပိုင်း သို့မဟုတ် ပိုက်၏ အပြင်အချင်း",
+        "th": "เส้นผ่านศูนย์กลางภายนอก"
+      },
+      {
+        "word": "真円度",
+        "kana": "しんえんど",
+        "romaji": "shin'endo",
+        "id": "tingkat kebulatan",
+        "en": "roundness",
+        "ja": "円形の断面が理想の円にどれくらい近いか",
+        "my": "ဖြတ်ပိုင်းပုံစံသည် စံပြစက်ဝိုင်းနှင့် နီးစပ်မှု",
+        "th": "ความกลม"
+      },
+      {
+        "word": "定盤",
+        "kana": "じょうばん",
+        "romaji": "jouban",
+        "id": "meja ukur referensi datar",
+        "en": "surface plate",
+        "ja": "測定やけがきの基準となる平らな台",
+        "my": "တိုင်းတာခြင်းအတွက် အခြေခံမျက်နှာပြင်ပြား",
+        "th": "โต๊ะระดับอ้างอิง"
+      },
+      {
+        "word": "ダイヤルゲージ",
+        "kana": "ダイヤルゲージ",
+        "romaji": "daiyaru geeji",
+        "id": "indikator dial",
+        "en": "dial indicator",
+        "ja": "わずかな変位を指針で示す測定器",
+        "my": "ရွေ့လျားမှုပမာဏနည်းနည်းကို ညွှန်တံဖြင့်ပြသောကိရိယာ",
+        "th": "ไดอัลเกจ"
+      },
+      {
+        "word": "けがき",
+        "kana": "けがき",
+        "romaji": "kegaki",
+        "id": "penandaan garis pada benda kerja",
+        "en": "marking out",
+        "ja": "加工位置などの線を材料に付けること",
+        "my": "ပြုပြင်မည့်နေရာကို ပစ္စည်းပေါ်တွင် မျဉ်းမှတ်ခြင်း",
+        "th": "การขีดเส้นกำหนดตำแหน่งงาน"
+      },
+      {
+        "word": "センターポンチ",
+        "kana": "センターポンチ",
+        "romaji": "sentaa ponchi",
+        "id": "penitik pusat",
+        "en": "center punch",
+        "ja": "穴あけ位置などに小さなくぼみを付ける工具",
+        "my": "အပေါက်ဖောက်မည့်နေရာကို ချိုင့်မှတ်ပေးသောကိရိယာ",
+        "th": "เหล็กนำศูนย์"
+      },
+      {
+        "word": "リーマ",
+        "kana": "リーマ",
+        "romaji": "riima",
+        "id": "reamer (alat penyelesaian lubang)",
+        "en": "reamer",
+        "ja": "穴の内面や寸法を精密に仕上げる工具",
+        "my": "အပေါက်အတွင်းမျက်နှာပြင်နှင့် အရွယ်အစားကို တိကျစွာချောမွေ့စေသောကိရိယာ",
+        "th": "ดอกรีมเมอร์"
+      },
+      {
+        "word": "バイト",
+        "kana": "バイト",
+        "romaji": "baito",
+        "id": "pahat bubut",
+        "en": "lathe cutting tool",
+        "ja": "旋盤などで材料を削る工具",
+        "my": "တွင်ခုံစက်ဖြင့် ပစ္စည်းဖြတ်ရန်သုံးသောကိရိယာ",
+        "th": "มีดกลึง"
+      },
+      {
+        "word": "切込み量",
+        "kana": "きりこみりょう",
+        "romaji": "kirikomi ryou",
+        "id": "kedalaman potong",
+        "en": "depth of cut",
+        "ja": "一回の切削で工具を食い込ませる量",
+        "my": "တစ်ကြိမ်ဖြတ်ရာတွင် ကိရိယာဝင်သည့်အနက်",
+        "th": "ความลึกของการตัด"
+      },
+      {
+        "word": "切削抵抗",
+        "kana": "せっさくていこう",
+        "romaji": "sessaku teikou",
+        "id": "gaya tahan pemotongan",
+        "en": "cutting resistance",
+        "ja": "切削時に工具へ作用する抵抗力",
+        "my": "ဖြတ်တောက်စဉ် ကိရိယာအပေါ် သက်ရောက်သော ခုခံအား",
+        "th": "แรงต้านการตัด"
+      },
+      {
+        "word": "切削速度",
+        "kana": "せっさくそくど",
+        "romaji": "sessaku sokudo",
+        "id": "kecepatan potong",
+        "en": "cutting speed",
+        "ja": "切削する部分を通過する相対速度",
+        "my": "ဖြတ်တောက်ရာနေရာမှ ဖြတ်သန်းသည့် နှိုင်းရအမြန်နှုန်း",
+        "th": "ความเร็วตัด"
+      },
+      {
+        "word": "送りねじ",
+        "kana": "おくりねじ",
+        "romaji": "okurineji",
+        "id": "ulir penggerak pemakanan",
+        "en": "feed screw",
+        "ja": "回転を直線方向の送りに変えるねじ",
+        "my": "လည်ပတ်မှုကို မျဉ်းဖြောင့်ရွေ့လျားမှုသို့ ပြောင်းသောဝက်အူ",
+        "th": "สกรูป้อน"
+      },
+      {
+        "word": "トルクレンチ",
+        "kana": "トルクレンチ",
+        "romaji": "toruku renchi",
+        "id": "kunci torsi",
+        "en": "torque wrench",
+        "ja": "決められたトルクで締める工具",
+        "my": "သတ်မှတ်လှည့်အားဖြင့် တင်းကျပ်ရန်သုံးသောကိရိယာ",
+        "th": "ประแจปอนด์"
+      },
+      {
+        "word": "コネクター",
+        "kana": "コネクター",
+        "romaji": "konekutaa",
+        "id": "konektor",
+        "en": "connector",
+        "ja": "電線や部品を接続する部品",
+        "my": "ဝါယာကြိုး သို့မဟုတ် အစိတ်အပိုင်းချိတ်ဆက်ပစ္စည်း",
+        "th": "ขั้วต่อ"
+      },
+      {
+        "word": "端子台",
+        "kana": "たんしだい",
+        "romaji": "tanshidai",
+        "id": "blok terminal",
+        "en": "terminal block",
+        "ja": "複数の電線などを接続する端子をまとめた台",
+        "my": "ဝါယာကြိုးများချိတ်ရန် တာမီနယ်များ စုစည်းထားသောပစ္စည်း",
+        "th": "แผงขั้วต่อสายไฟ"
+      },
+      {
+        "word": "ヒューズ",
+        "kana": "ヒューズ",
+        "romaji": "hyuuzu",
+        "id": "sekring",
+        "en": "fuse",
+        "ja": "過大な電流が流れると回路を遮断する部品",
+        "my": "လျှပ်စစ်အားလွန်ကဲလျှင် ဆားကစ်ဖြတ်သည့် ဖျူး",
+        "th": "ฟิวส์"
+      },
+      {
+        "word": "短絡",
+        "kana": "たんらく",
+        "romaji": "tanraku",
+        "id": "hubungan pendek",
+        "en": "short circuit",
+        "ja": "回路で本来つながらない箇所が低い抵抗でつながること",
+        "my": "လျှပ်စစ်ပတ်လမ်းတွင် မဆက်သင့်သည့်နေရာများ ဆက်မိခြင်း",
+        "th": "การลัดวงจร"
+      },
+      {
+        "word": "静電気対策",
+        "kana": "せいでんきたいさく",
+        "romaji": "seidenki taisaku",
+        "id": "tindakan pengendalian listrik statis",
+        "en": "electrostatic protection measures",
+        "ja": "静電気による故障などを防ぐための対策",
+        "my": "တည်ငြိမ်လျှပ်စစ်ကြောင့် ပျက်စီးမှုကာကွယ်ရေး",
+        "th": "มาตรการป้องกันไฟฟ้าสถิต"
+      }
+    ],
+    "titles": {
+      "id": "Pengolahan logam, pengukuran dan perakitan",
+      "en": "Metalworking, measurement and assembly",
+      "ja": "金属加工・測定・組立て",
+      "my": "သတ္တုပြုပြင်ခြင်း၊ တိုင်းတာမှုနှင့် တပ်ဆင်ခြင်း",
+      "th": "งานโลหะ การวัดและการประกอบ"
+    }
   }
 ]

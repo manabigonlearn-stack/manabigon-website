@@ -1046,5 +1046,267 @@
       "my": "ကိုယ်ခန္ဓာအခြေအနေ၊ ဆက်သွယ်မှုနှင့် နေ့စဉ်ဘဝအကူအညီ",
       "th": "สภาพร่างกาย การสื่อสาร และการช่วยเหลือชีวิตประจำวัน"
     }
+  },
+  {
+    "title": "Alat bantu perawatan, fungsi tubuh dan dukungan",
+    "cards": [
+      {
+        "word": "歩行ベルト",
+        "kana": "ほこうベルト",
+        "romaji": "hokou beruto",
+        "id": "sabuk bantu berjalan",
+        "en": "gait belt",
+        "ja": "歩行介助時に身体を支えるためのベルト",
+        "my": "လမ်းလျှောက်ကူညီရာတွင် ကိုယ်ခန္ဓာကိုထောက်ပံ့သော ခါးပတ်",
+        "th": "เข็มขัดช่วยพยุงเดิน"
+      },
+      {
+        "word": "スライディングボード",
+        "kana": "スライディングボード",
+        "romaji": "suraidingu boodo",
+        "id": "papan bantu transfer dengan cara menggeser",
+        "en": "transfer board",
+        "ja": "身体を滑らせて移乗するための板",
+        "my": "ကိုယ်ခန္ဓာကို လျှော၍ ပြောင်းရွှေ့ရန် အသုံးပြုသောပြား",
+        "th": "แผ่นช่วยเคลื่อนย้ายด้วยการเลื่อนตัว"
+      },
+      {
+        "word": "フットレスト",
+        "kana": "フットレスト",
+        "romaji": "futtoresuto",
+        "id": "sandaran kaki kursi roda",
+        "en": "wheelchair footrest",
+        "ja": "車いすで足を載せる部分",
+        "my": "ဘီးတပ်ကုလားထိုင် ခြေထောက်တင်ရာ",
+        "th": "ที่วางเท้ารถเข็น"
+      },
+      {
+        "word": "背もたれ",
+        "kana": "せもたれ",
+        "romaji": "semotare",
+        "id": "sandaran punggung",
+        "en": "backrest",
+        "ja": "座ったときに背中を支える部分",
+        "my": "ထိုင်ရာတွင် ကျောကိုထောက်ပံ့သောအစိတ်အပိုင်း",
+        "th": "พนักพิงหลัง"
+      },
+      {
+        "word": "ブレーキ",
+        "kana": "ブレーキ",
+        "romaji": "bureeki",
+        "id": "rem",
+        "en": "brake",
+        "ja": "車いすなどの動きを止める装置",
+        "my": "ဘီးတပ်ကုလားထိုင်စသည်ကို ရပ်စေသောဘရိတ်",
+        "th": "เบรก"
+      },
+      {
+        "word": "クッション",
+        "kana": "クッション",
+        "romaji": "kusshon",
+        "id": "bantal penopang",
+        "en": "support cushion",
+        "ja": "身体を支えたり圧を分散したりする物",
+        "my": "ခန္ဓာကိုယ်ကိုထောက်ပံ့၍ ဖိအားဖြန့်ပေးသောအုံး",
+        "th": "เบาะรองรับ"
+      },
+      {
+        "word": "腹臥位",
+        "kana": "ふくがい",
+        "romaji": "fukugai",
+        "id": "posisi tengkurap",
+        "en": "prone position",
+        "ja": "腹を下にして横になる姿勢",
+        "my": "ဝမ်းဗိုက်အောက်ဘက်ထား၍ လှဲသောအနေအထား",
+        "th": "ท่านอนคว่ำ"
+      },
+      {
+        "word": "半座位",
+        "kana": "はんざい",
+        "romaji": "hanzai",
+        "id": "posisi setengah duduk",
+        "en": "semi-sitting position",
+        "ja": "上半身を起こした寝姿勢",
+        "my": "အပေါ်ပိုင်းကို အနည်းငယ်မြှင့်ထားသော လှဲအနေအထား",
+        "th": "ท่ากึ่งนั่ง"
+      },
+      {
+        "word": "筋力",
+        "kana": "きんりょく",
+        "romaji": "kinryoku",
+        "id": "kekuatan otot",
+        "en": "muscle strength",
+        "ja": "筋肉が力を出す能力",
+        "my": "ကြွက်သားအား",
+        "th": "กำลังกล้ามเนื้อ"
+      },
+      {
+        "word": "関節",
+        "kana": "かんせつ",
+        "romaji": "kansetsu",
+        "id": "sendi",
+        "en": "joint",
+        "ja": "骨と骨がつながる部分",
+        "my": "အရိုးဆက်အဆစ်",
+        "th": "ข้อต่อ"
+      },
+      {
+        "word": "健側",
+        "kana": "けんそく",
+        "romaji": "kensoku",
+        "id": "sisi tubuh yang tidak mengalami gangguan",
+        "en": "unaffected side",
+        "ja": "麻痺などの障害がない側",
+        "my": "ချို့ယွင်းမှုမရှိသော ခန္ဓာကိုယ်ဘက်",
+        "th": "ด้านร่างกายที่ไม่บกพร่อง"
+      },
+      {
+        "word": "患側",
+        "kana": "かんそく",
+        "romaji": "kansoku",
+        "id": "sisi tubuh yang mengalami gangguan",
+        "en": "affected side",
+        "ja": "麻痺などの障害がある側",
+        "my": "ချို့ယွင်းမှုရှိသော ခန္ဓာကိုယ်ဘက်",
+        "th": "ด้านร่างกายที่บกพร่อง"
+      },
+      {
+        "word": "残存機能",
+        "kana": "ざんぞんきのう",
+        "romaji": "zanzon kinou",
+        "id": "fungsi tubuh yang masih tersisa",
+        "en": "remaining functional ability",
+        "ja": "障害があっても残っている身体などの機能",
+        "my": "ချို့ယွင်းမှုရှိသော်လည်း ကျန်ရစ်သည့် လုပ်ဆောင်နိုင်စွမ်း",
+        "th": "ความสามารถที่ยังคงเหลืออยู่"
+      },
+      {
+        "word": "起居動作",
+        "kana": "ききょどうさ",
+        "romaji": "kikyo dousa",
+        "id": "gerakan dasar bangun dan berbaring",
+        "en": "basic bed mobility",
+        "ja": "起き上がりや寝返りなどの基本的な動作",
+        "my": "ထထိုင်ခြင်းနှင့် လှည့်အိပ်ခြင်းစသော အခြေခံလှုပ်ရှားမှု",
+        "th": "การเคลื่อนไหวพื้นฐานบนเตียง"
+      },
+      {
+        "word": "寝返り",
+        "kana": "ねがえり",
+        "romaji": "negaeri",
+        "id": "membalik badan saat berbaring",
+        "en": "rolling over in bed",
+        "ja": "横になった状態で身体の向きを変えること",
+        "my": "လှဲနေစဉ် ကိုယ်ခန္ဓာတစ်ဖက်သို့ လှည့်ခြင်း",
+        "th": "การพลิกตัวบนเตียง"
+      },
+      {
+        "word": "義歯洗浄剤",
+        "kana": "ぎしせんじょうざい",
+        "romaji": "gishi senjouzai",
+        "id": "pembersih gigi palsu",
+        "en": "denture cleanser",
+        "ja": "義歯の汚れを落とす薬剤",
+        "my": "သွားတု သန့်ရှင်းရေးဆေး",
+        "th": "น้ำยาทำความสะอาดฟันปลอม"
+      },
+      {
+        "word": "口腔乾燥",
+        "kana": "こうくうかんそう",
+        "romaji": "koukuu kansou",
+        "id": "kondisi mulut kering",
+        "en": "oral dryness",
+        "ja": "口の中の水分や唾液が少なく乾く状態",
+        "my": "ခံတွင်းခြောက်သွေ့ခြင်း",
+        "th": "ภาวะปากแห้ง"
+      },
+      {
+        "word": "唾液",
+        "kana": "だえき",
+        "romaji": "daeki",
+        "id": "air liur",
+        "en": "saliva",
+        "ja": "口の中に分泌される液体",
+        "my": "တံတွေး",
+        "th": "น้ำลาย"
+      },
+      {
+        "word": "便の性状",
+        "kana": "べんのせいじょう",
+        "romaji": "ben no seijou",
+        "id": "karakteristik feses",
+        "en": "stool characteristics",
+        "ja": "便の硬さや色などの状態",
+        "my": "ဝမ်း၏အရောင်နှင့် မာပျော့မှု အခြေအနေ",
+        "th": "ลักษณะอุจจาระ"
+      },
+      {
+        "word": "尿量",
+        "kana": "にょうりょう",
+        "romaji": "nyouryou",
+        "id": "jumlah urine",
+        "en": "urine volume",
+        "ja": "排出された尿の量",
+        "my": "ထွက်ရှိသော ဆီးပမာဏ",
+        "th": "ปริมาณปัสสาวะ"
+      },
+      {
+        "word": "皮膚の乾燥",
+        "kana": "ひふのかんそう",
+        "romaji": "hifu no kansou",
+        "id": "kulit kering",
+        "en": "skin dryness",
+        "ja": "皮膚の水分が少ない状態",
+        "my": "အရေပြားခြောက်သွေ့ခြင်း",
+        "th": "ภาวะผิวแห้ง"
+      },
+      {
+        "word": "清潔保持",
+        "kana": "せいけつほじ",
+        "romaji": "seiketsu hoji",
+        "id": "menjaga kebersihan",
+        "en": "maintaining cleanliness",
+        "ja": "身体などを清潔な状態に保つこと",
+        "my": "ခန္ဓာကိုယ်စသည်ကို သန့်ရှင်းစွာ ထိန်းသိမ်းခြင်း",
+        "th": "การรักษาความสะอาด"
+      },
+      {
+        "word": "意思疎通",
+        "kana": "いしそつう",
+        "romaji": "ishi sotsuu",
+        "id": "komunikasi dua arah",
+        "en": "mutual communication",
+        "ja": "互いの考えや気持ちを伝え合うこと",
+        "my": "အတွေးနှင့်ခံစားချက်များ အပြန်အလှန် ဆက်သွယ်ခြင်း",
+        "th": "การสื่อสารให้เข้าใจกัน"
+      },
+      {
+        "word": "家族支援",
+        "kana": "かぞくしえん",
+        "romaji": "kazoku shien",
+        "id": "dukungan kepada keluarga",
+        "en": "family support",
+        "ja": "利用者の家族を支えること",
+        "my": "သုံးစွဲသူ၏မိသားစုကို ကူညီထောက်ပံ့ခြင်း",
+        "th": "การสนับสนุนครอบครัว"
+      },
+      {
+        "word": "緊急連絡先",
+        "kana": "きんきゅうれんらくさき",
+        "romaji": "kinkyuu renrakusaki",
+        "id": "kontak darurat",
+        "en": "emergency contact",
+        "ja": "緊急時に連絡する相手や番号",
+        "my": "အရေးပေါ် ဆက်သွယ်ရန်လူ သို့မဟုတ် နံပါတ်",
+        "th": "ผู้ติดต่อหรือหมายเลขฉุกเฉิน"
+      }
+    ],
+    "titles": {
+      "id": "Alat bantu perawatan, fungsi tubuh dan dukungan",
+      "en": "Care aids, bodily functions and support",
+      "ja": "介護用具・身体機能・支援",
+      "my": "ပြုစုစောင့်ရှောက်ရေးကိရိယာ၊ ကိုယ်ခန္ဓာလုပ်ဆောင်ချက်နှင့် အထောက်အပံ့",
+      "th": "อุปกรณ์ดูแล การทำงานของร่างกายและการช่วยเหลือ"
+    }
   }
 ]

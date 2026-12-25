@@ -1046,5 +1046,267 @@
       "my": "အခြေခံ ချို့ယွင်းချက် စစ်ဆေးမှုနှင့် ယာဉ်စနစ်များ",
       "th": "การวินิจฉัยพื้นฐานและระบบรถยนต์"
     }
+  },
+  {
+    "title": "Sistem kelistrikan, komponen mesin dan pemeriksaan bengkel",
+    "cards": [
+      {
+        "word": "バルブクリアランス",
+        "kana": "ばるぶくりあらんす",
+        "romaji": "barubu kuriaransu",
+        "id": "Celah katup",
+        "en": "Valve clearance",
+        "ja": "動弁機構に設ける所定のすきま",
+        "my": "အင်ဂျင်ဗားလ်စနစ် သတ်မှတ်ကြားလပ်",
+        "th": "ระยะห่างวาล์ว"
+      },
+      {
+        "word": "シリンダーヘッド",
+        "kana": "しりんだーへっど",
+        "romaji": "shirindaa heddo",
+        "id": "Kepala silinder",
+        "en": "Cylinder head",
+        "ja": "シリンダーの上部を構成する部品",
+        "my": "ဆလင်ဒါအပေါ်ပိုင်း အစိတ်အပိုင်း",
+        "th": "ฝาสูบ"
+      },
+      {
+        "word": "ピストンリング",
+        "kana": "ぴすとんりんぐ",
+        "romaji": "pisuton ringu",
+        "id": "Ring piston",
+        "en": "Piston ring",
+        "ja": "ピストン外周の溝にはめるリング",
+        "my": "ပစ္စတင်ပတ်လည် အချိုင့်တွင်တပ်သည့်ကွင်း",
+        "th": "แหวนลูกสูบ"
+      },
+      {
+        "word": "コンロッド",
+        "kana": "こんろっど",
+        "romaji": "konroddo",
+        "id": "Batang penghubung piston",
+        "en": "Connecting rod",
+        "ja": "ピストンとクランクシャフトをつなぐ部品",
+        "my": "ပစ္စတင်နှင့် ကရန့်ရှပ်ကို ဆက်ပေးသည့်တံ",
+        "th": "ก้านสูบ"
+      },
+      {
+        "word": "吸気弁",
+        "kana": "きゅうきべん",
+        "romaji": "kyuukiben",
+        "id": "Katup masuk",
+        "en": "Intake valve",
+        "ja": "シリンダーへの吸気を開閉する弁",
+        "my": "ဆလင်ဒါထဲ လေဝင်မှု ဖွင့်ပိတ်ပေးသည့်ဗားလ်",
+        "th": "วาล์วไอดี"
+      },
+      {
+        "word": "排気弁",
+        "kana": "はいきべん",
+        "romaji": "haikiben",
+        "id": "Katup buang",
+        "en": "Exhaust valve",
+        "ja": "燃焼後のガスの排出を開閉する弁",
+        "my": "လောင်ကျွမ်းပြီးဓာတ်ငွေ့ ထွက်မှု ဖွင့်ပိတ်ပေးသည့်ဗားလ်",
+        "th": "วาล์วไอเสีย"
+      },
+      {
+        "word": "オイルポンプ",
+        "kana": "おいるぽんぷ",
+        "romaji": "oiru ponpu",
+        "id": "Pompa oli",
+        "en": "Oil pump",
+        "ja": "潤滑油を各部へ送るポンプ",
+        "my": "ချောဆီကို အစိတ်အပိုင်းများသို့ ပို့သည့်ပန့်",
+        "th": "ปั๊มน้ำมันเครื่อง"
+      },
+      {
+        "word": "冷却ファン",
+        "kana": "れいきゃくふぁん",
+        "romaji": "reikyaku fan",
+        "id": "Kipas pendingin",
+        "en": "Cooling fan",
+        "ja": "ラジエーターなどに風を送って冷却を助けるファン",
+        "my": "ရေတိုင်ကီ စသည်တို့ အအေးခံရန် လေပို့ပန်ကာ",
+        "th": "พัดลมระบายความร้อน"
+      },
+      {
+        "word": "ラジエーターキャップ",
+        "kana": "らじえーたーきゃっぷ",
+        "romaji": "rajieetaa kyappu",
+        "id": "Tutup radiator",
+        "en": "Radiator cap",
+        "ja": "冷却系の圧力を調整する機能を持つキャップ",
+        "my": "အအေးပေးစနစ် ဖိအားထိန်းနိုင်သော အဖုံး",
+        "th": "ฝาหม้อน้ำ"
+      },
+      {
+        "word": "燃料ポンプ",
+        "kana": "ねんりょうぽんぷ",
+        "romaji": "nenryou ponpu",
+        "id": "Pompa bahan bakar",
+        "en": "Fuel pump",
+        "ja": "燃料をタンクから供給するポンプ",
+        "my": "တိုင်ကီမှ လောင်စာပို့သည့်ပန့်",
+        "th": "ปั๊มเชื้อเพลิง"
+      },
+      {
+        "word": "吸気マニホールド",
+        "kana": "きゅうきまにほーるど",
+        "romaji": "kyuuki manihoorudo",
+        "id": "Manifold masuk",
+        "en": "Intake manifold",
+        "ja": "吸気を各シリンダーへ分配する部品",
+        "my": "ဝင်လာသောလေကို ဆလင်ဒါအသီးသီးသို့ ဖြန့်ပေးသည့်အစိတ်အပိုင်း",
+        "th": "ท่อร่วมไอดี"
+      },
+      {
+        "word": "マフラー",
+        "kana": "まふらー",
+        "romaji": "mafuraa",
+        "id": "Peredam suara knalpot",
+        "en": "Muffler",
+        "ja": "排気音を小さくする装置",
+        "my": "အိတ်ဇောအသံ လျော့စေသည့်ကိရိယာ",
+        "th": "หม้อพักไอเสีย"
+      },
+      {
+        "word": "スタビライザー",
+        "kana": "すたびらいざー",
+        "romaji": "sutabiraizaa",
+        "id": "Batang stabilisator",
+        "en": "Anti-roll bar",
+        "ja": "車体の傾きを抑える懸架系部品",
+        "my": "ကားကိုယ်ထည် တိမ်းစောင်းမှု လျှော့သည့်အစိတ်အပိုင်း",
+        "th": "เหล็กกันโคลง"
+      },
+      {
+        "word": "ブッシュ",
+        "kana": "ぶっしゅ",
+        "romaji": "busshu",
+        "id": "Bushing suspensi",
+        "en": "Suspension bushing",
+        "ja": "部品の接続部で振動などを吸収する部品",
+        "my": "ဆက်စပ်နေရာတွင် တုန်ခါမှုစုပ်ယူသည့် ခံကွင်း",
+        "th": "บูชรองรับแรงสั่นสะเทือน"
+      },
+      {
+        "word": "駐車ブレーキ",
+        "kana": "ちゅうしゃぶれーき",
+        "romaji": "chuusha bureeki",
+        "id": "Rem parkir",
+        "en": "Parking brake",
+        "ja": "駐車中に車両が動かないようにする制動装置",
+        "my": "ယာဉ်ရပ်နေစဉ် မရွေ့စေရန် ဘရိတ်",
+        "th": "เบรกจอดรถ"
+      },
+      {
+        "word": "ブレーキペダル",
+        "kana": "ぶれーきぺだる",
+        "romaji": "bureeki pedaru",
+        "id": "Pedal rem",
+        "en": "Brake pedal",
+        "ja": "足で制動装置を操作するペダル",
+        "my": "ခြေဖြင့် ဘရိတ်နင်းသည့်ခလုတ်တံ",
+        "th": "แป้นเบรก"
+      },
+      {
+        "word": "サイドウォール",
+        "kana": "さいどうぉーる",
+        "romaji": "saido wooru",
+        "id": "Dinding samping ban",
+        "en": "Tyre sidewall",
+        "ja": "タイヤの側面部分",
+        "my": "တာယာ၏ ဘေးမျက်နှာပြင်",
+        "th": "แก้มยาง"
+      },
+      {
+        "word": "タイヤビード",
+        "kana": "たいやびーど",
+        "romaji": "taiya biido",
+        "id": "Bead ban",
+        "en": "Tyre bead",
+        "ja": "タイヤをリムに固定する部分",
+        "my": "တာယာကို ဘီးခွေအနားနှင့် တပ်ဆင်ပေးသည့်အပိုင်း",
+        "th": "ขอบยางที่ยึดกับกระทะล้อ"
+      },
+      {
+        "word": "バックランプ",
+        "kana": "ばっくらんぷ",
+        "romaji": "bakku ranpu",
+        "id": "Lampu mundur",
+        "en": "Reversing light",
+        "ja": "車が後退することを周囲に示す灯火",
+        "my": "ကားနောက်ဆုတ်သည်ကို ပြသည့်မီး",
+        "th": "ไฟถอยหลัง"
+      },
+      {
+        "word": "アース不良",
+        "kana": "あーすふりょう",
+        "romaji": "aasu furyou",
+        "id": "Gangguan sambungan massa",
+        "en": "Poor electrical ground",
+        "ja": "回路の接地接続が不良な状態",
+        "my": "မြေချိတ်ဆက်မှု မကောင်းသောအခြေအနေ",
+        "th": "การต่อกราวด์ผิดปกติ"
+      },
+      {
+        "word": "電圧降下",
+        "kana": "でんあつこうか",
+        "romaji": "denatsu kouka",
+        "id": "Penurunan tegangan",
+        "en": "Voltage drop",
+        "ja": "電流が流れる際に回路の一部で電圧が低下すること",
+        "my": "ပတ်လမ်းတစ်နေရာတွင် ဗို့အားကျဆင်းခြင်း",
+        "th": "แรงดันไฟฟ้าตก"
+      },
+      {
+        "word": "漏電",
+        "kana": "ろうでん",
+        "romaji": "rouden",
+        "id": "Kebocoran arus listrik",
+        "en": "Electrical leakage",
+        "ja": "電流が本来の回路以外へ流れること",
+        "my": "လျှပ်စစ်စီးကြောင်း ယိုစိမ့်ခြင်း",
+        "th": "ไฟฟ้ารั่ว"
+      },
+      {
+        "word": "整備要領書",
+        "kana": "せいびようりょうしょ",
+        "romaji": "seibi youryousho",
+        "id": "Buku prosedur servis",
+        "en": "Service manual",
+        "ja": "車両の整備方法などを記載した文書",
+        "my": "ယာဉ်ပြုပြင်ထိန်းသိမ်းနည်း လက်စွဲစာအုပ်",
+        "th": "คู่มือวิธีการซ่อมบำรุง"
+      },
+      {
+        "word": "締付け順序",
+        "kana": "しめつけじゅんじょ",
+        "romaji": "shimetsuke junjo",
+        "id": "Urutan pengencangan",
+        "en": "Tightening sequence",
+        "ja": "複数の締結部を締め付ける順番",
+        "my": "ဆက်ထားသည့်အပိုင်းများ ကျပ်အောင်လုပ်ရမည့်အစဉ်",
+        "th": "ลำดับการขันยึด"
+      },
+      {
+        "word": "完成検査",
+        "kana": "かんせいけんさ",
+        "romaji": "kansei kensa",
+        "id": "Pemeriksaan akhir servis",
+        "en": "Final inspection",
+        "ja": "整備後に基準への適合などを確認する検査",
+        "my": "ပြုပြင်ပြီး စံနှုန်းကိုက်ညီမှု စစ်ဆေးခြင်း",
+        "th": "การตรวจขั้นสุดท้ายหลังซ่อม"
+      }
+    ],
+    "titles": {
+      "id": "Sistem kelistrikan, komponen mesin dan pemeriksaan bengkel",
+      "en": "Electrical systems, engine parts and workshop checks",
+      "ja": "電装・エンジン部品・整備工場での点検",
+      "my": "လျှပ်စစ်စနစ်၊ အင်ဂျင်အစိတ်အပိုင်းနှင့် အလုပ်ရုံစစ်ဆေးမှု",
+      "th": "ระบบไฟฟ้า ชิ้นส่วนเครื่องยนต์ และการตรวจในอู่"
+    }
   }
 ]

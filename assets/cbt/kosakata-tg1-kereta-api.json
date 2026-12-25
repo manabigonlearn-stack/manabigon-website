@@ -1046,5 +1046,267 @@
       "my": "ဘူတာဝန်ဆောင်မှု၊ ရထားလမ်းနှင့် လျှပ်စစ်ပစ္စည်း ထိန်းသိမ်းမှု",
       "th": "บริการสถานีและบำรุงรักษารางและไฟฟ้า"
     }
+  },
+  {
+    "title": "Layanan stasiun, operasi kereta dan pemeliharaan jalur",
+    "cards": [
+      {
+        "word": "乗車区間",
+        "kana": "じょうしゃくかん",
+        "romaji": "jousha kukan",
+        "id": "Segmen perjalanan penumpang",
+        "en": "Travel section",
+        "ja": "乗車地点から降車地点までの区間",
+        "my": "ရထားတက်ရာမှ ဆင်းရာထိ ခရီးအပိုင်း",
+        "th": "ช่วงการเดินทางของผู้โดยสาร"
+      },
+      {
+        "word": "入場券",
+        "kana": "にゅうじょうけん",
+        "romaji": "nyuujouken",
+        "id": "Tiket masuk peron",
+        "en": "Platform admission ticket",
+        "ja": "乗車せず駅の改札内へ入るための券",
+        "my": "ရထားမစီးဘဲ ဘူတာလက်မှတ်စစ်ဂိတ်အတွင်း ဝင်ရန်လက်မှတ်",
+        "th": "บัตรเข้าสถานีโดยไม่โดยสาร"
+      },
+      {
+        "word": "乗越し",
+        "kana": "のりこし",
+        "romaji": "norikoshi",
+        "id": "Melewati stasiun tujuan pada tiket",
+        "en": "Travelling beyond ticketed section",
+        "ja": "乗車券の有効区間を越えて乗車すること",
+        "my": "လက်မှတ်သက်တမ်းရှိ ခရီးအပိုင်းကို ကျော်လွန်စီးနင်းခြင်း",
+        "th": "การโดยสารเกินช่วงที่ตั๋วครอบคลุม"
+      },
+      {
+        "word": "乗車位置",
+        "kana": "じょうしゃいち",
+        "romaji": "jousha ichi",
+        "id": "Posisi menunggu untuk naik",
+        "en": "Boarding position",
+        "ja": "ホームで列車に乗る位置",
+        "my": "စင်္ကြံပေါ် ရထားတက်ရမည့်နေရာ",
+        "th": "ตำแหน่งขึ้นรถไฟ"
+      },
+      {
+        "word": "番線",
+        "kana": "ばんせん",
+        "romaji": "bansen",
+        "id": "Nomor jalur peron",
+        "en": "Track number",
+        "ja": "駅などで線路を識別する番号",
+        "my": "ဘူတာရထားလမ်း ခွဲခြားအမှတ်",
+        "th": "หมายเลขทางรถไฟ"
+      },
+      {
+        "word": "乗車列",
+        "kana": "じょうしゃれつ",
+        "romaji": "jousha retsu",
+        "id": "Antrean untuk naik kereta",
+        "en": "Boarding queue",
+        "ja": "列車に乗るために並ぶ列",
+        "my": "ရထားတက်ရန် တန်းစီနေသည့်အတန်း",
+        "th": "แถวรอขึ้นรถไฟ"
+      },
+      {
+        "word": "コンコース",
+        "kana": "こんこーす",
+        "romaji": "konkoosu",
+        "id": "Aula penghubung stasiun",
+        "en": "Station concourse",
+        "ja": "駅構内の人が行き交う広い通路や広場",
+        "my": "ဘူတာအတွင်း လူများသွားလာသည့် ကျယ်ပြန့်နေရာ",
+        "th": "โถงทางเดินรวมในสถานี"
+      },
+      {
+        "word": "改札外",
+        "kana": "かいさつがい",
+        "romaji": "kaisatsu gai",
+        "id": "Di luar gerbang tiket",
+        "en": "Outside ticket gates",
+        "ja": "改札口より外側の区域",
+        "my": "လက်မှတ်စစ်ဂိတ် အပြင်ဘက်",
+        "th": "พื้นที่นอกประตูตรวจตั๋ว"
+      },
+      {
+        "word": "駅員呼出し",
+        "kana": "えきいんよびだし",
+        "romaji": "ekiin yobidashi",
+        "id": "Memanggil petugas stasiun",
+        "en": "Calling station staff",
+        "ja": "必要に応じて駅員を呼ぶこと",
+        "my": "လိုအပ်လျှင် ဘူတာဝန်ထမ်း ခေါ်ခြင်း",
+        "th": "การเรียกพนักงานสถานี"
+      },
+      {
+        "word": "列車種別",
+        "kana": "れっしゃしゅべつ",
+        "romaji": "ressha shubetsu",
+        "id": "Kategori layanan kereta",
+        "en": "Train service type",
+        "ja": "普通や急行など列車サービスの区分",
+        "my": "ရိုးရိုးရထား၊ အမြန်ရထား စသည့်အမျိုးအစား",
+        "th": "ประเภทขบวนรถไฟ"
+      },
+      {
+        "word": "停車駅",
+        "kana": "ていしゃえき",
+        "romaji": "teisha eki",
+        "id": "Stasiun pemberhentian",
+        "en": "Scheduled stopping station",
+        "ja": "列車が停車する駅",
+        "my": "ရထားရပ်မည့် ဘူတာ",
+        "th": "สถานีที่ขบวนรถจอด"
+      },
+      {
+        "word": "通過駅",
+        "kana": "つうかえき",
+        "romaji": "tsuuka eki",
+        "id": "Stasiun yang dilewati",
+        "en": "Non-stopping station",
+        "ja": "列車が停車せずに通る駅",
+        "my": "ရထားမရပ်ဘဲ ဖြတ်သန်းသည့်ဘူတာ",
+        "th": "สถานีที่รถไฟวิ่งผ่านโดยไม่จอด"
+      },
+      {
+        "word": "運転見合わせ",
+        "kana": "うんてんみあわせ",
+        "romaji": "unten miawase",
+        "id": "Penghentian sementara operasi",
+        "en": "Temporary service suspension",
+        "ja": "安全確認などのため一時的に運転を止めること",
+        "my": "ဘေးကင်းမှု စစ်ဆေးရန် စသည်ဖြင့် ရထားခေတ္တရပ်ခြင်း",
+        "th": "การระงับเดินรถชั่วคราว"
+      },
+      {
+        "word": "運輸指令",
+        "kana": "うんゆしれい",
+        "romaji": "unyu shirei",
+        "id": "Pengendali operasi kereta",
+        "en": "Rail operations control",
+        "ja": "列車運行などを管理し指示する担当",
+        "my": "ရထားပြေးဆွဲမှု စီမံညွှန်ကြားသည့်တာဝန်",
+        "th": "ศูนย์ควบคุมสั่งการเดินรถ"
+      },
+      {
+        "word": "徐行",
+        "kana": "じょこう",
+        "romaji": "jokou",
+        "id": "Melaju pada kecepatan rendah",
+        "en": "Restricted-speed operation",
+        "ja": "定められた低い速度で走行すること",
+        "my": "သတ်မှတ်ထားသည့် အနိမ့်အမြန်နှုန်းဖြင့် မောင်းနှင်ခြင်း",
+        "th": "การเดินรถด้วยความเร็วต่ำตามกำหนด"
+      },
+      {
+        "word": "構内入換",
+        "kana": "こうないいれかえ",
+        "romaji": "kounai irekae",
+        "id": "Pemindahan rangkaian di emplasemen",
+        "en": "Yard shunting",
+        "ja": "駅や車両基地などの構内で車両を移動すること",
+        "my": "ဘူတာနှင့် ရထားရုံအတွင်း ရထားတွဲများ ရွှေ့ပြောင်းခြင်း",
+        "th": "การสับเปลี่ยนรถภายในย่านสถานี"
+      },
+      {
+        "word": "輪軸",
+        "kana": "りんじく",
+        "romaji": "rinjiku",
+        "id": "Set roda dan poros",
+        "en": "Wheelset",
+        "ja": "車軸と両側の車輪を組み合わせたもの",
+        "my": "ဝင်ရိုးနှင့် ဘီးနှစ်ဖက် ပေါင်းစပ်အစိတ်အပိုင်း",
+        "th": "ชุดเพลาล้อ"
+      },
+      {
+        "word": "車輪踏面",
+        "kana": "しゃりんとうめん",
+        "romaji": "sharin toumen",
+        "id": "Permukaan tapak roda rel",
+        "en": "Wheel tread",
+        "ja": "レール上を転がる車輪の表面",
+        "my": "သံလမ်းပေါ် လည်ပတ်နေသောဘီးမျက်နှာပြင်",
+        "th": "ผิวสัมผัสล้อกับราง"
+      },
+      {
+        "word": "フランジ",
+        "kana": "ふらんじ",
+        "romaji": "furanji",
+        "id": "Bibir roda kereta",
+        "en": "Wheel flange",
+        "ja": "車輪の内側にあり脱線を防ぐ働きをする突起",
+        "my": "ဘီးအတွင်းဘက် သံလမ်းချော်မှုကာကွယ်သည့် နှုတ်ခမ်း",
+        "th": "บังใบล้อรถไฟ"
+      },
+      {
+        "word": "主制御器",
+        "kana": "しゅせいぎょき",
+        "romaji": "shuseigyoki",
+        "id": "Pengendali utama traksi",
+        "en": "Main traction controller",
+        "ja": "車両の主電動機などを制御する装置",
+        "my": "ရထား၏ အဓိကမော်တာ ထိန်းချုပ်သည့်စက်",
+        "th": "เครื่องควบคุมระบบขับเคลื่อนหลัก"
+      },
+      {
+        "word": "空気圧縮機",
+        "kana": "くうきあっしゅくき",
+        "romaji": "kuuki asshukuki",
+        "id": "Kompresor udara",
+        "en": "Air compressor",
+        "ja": "空気を圧縮して供給する装置",
+        "my": "လေဖိသိပ်၍ ပေးပို့သည့်စက်",
+        "th": "เครื่องอัดอากาศ"
+      },
+      {
+        "word": "転てつ機",
+        "kana": "てんてつき",
+        "romaji": "tentetsuki",
+        "id": "Mesin penggerak wesel",
+        "en": "Point machine",
+        "ja": "分岐器の転換を行う装置",
+        "my": "သံလမ်းခွဲပြောင်းမှု ဆောင်ရွက်ပေးသည့်စက်",
+        "th": "เครื่องสับราง"
+      },
+      {
+        "word": "バラスト",
+        "kana": "ばらすと",
+        "romaji": "barasuto",
+        "id": "Batu pemberat rel",
+        "en": "Track ballast",
+        "ja": "まくらぎを支える砕石などの材料",
+        "my": "ဇလီဖားတုံးကို ထောက်သည့် ကျောက်ခဲအလွှာ",
+        "th": "หินโรยทางรองรับหมอนรถไฟ"
+      },
+      {
+        "word": "レール摩耗",
+        "kana": "れーるまもう",
+        "romaji": "reeru mamou",
+        "id": "Keausan rel",
+        "en": "Rail wear",
+        "ja": "走行などによりレール表面がすり減ること",
+        "my": "ရထားလမ်းသံပွန်းစားခြင်း",
+        "th": "การสึกหรอของราง"
+      },
+      {
+        "word": "軌道修繕",
+        "kana": "きどうしゅうぜん",
+        "romaji": "kidou shuuzen",
+        "id": "Perbaikan jalur rel",
+        "en": "Track repair",
+        "ja": "軌道の損傷などを修復する作業",
+        "my": "ရထားလမ်း ပျက်စီးမှု ပြုပြင်ခြင်း",
+        "th": "การซ่อมแซมทางรถไฟ"
+      }
+    ],
+    "titles": {
+      "id": "Layanan stasiun, operasi kereta dan pemeliharaan jalur",
+      "en": "Station service, train operation and track maintenance",
+      "ja": "駅サービス・列車運行・軌道保守",
+      "my": "ဘူတာဝန်ဆောင်မှု၊ ရထားပြေးဆွဲမှုနှင့် ရထားလမ်းထိန်းသိမ်းမှု",
+      "th": "บริการสถานี การเดินรถไฟ และบำรุงรักษาทาง"
+    }
   }
 ]

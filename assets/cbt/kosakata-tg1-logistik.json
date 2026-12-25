@@ -1046,5 +1046,267 @@
       "my": "ကုန်ပို့ခြင်းနှင့် သိုလှောင်ရုံစီမံမှု (အထွေထွေလုပ်ငန်းဝေါဟာရ)",
       "th": "การจัดส่งและจัดการคลัง (คำศัพท์งานทั่วไป)"
     }
+  },
+  {
+    "title": "Kosakata kerja umum: pemeriksaan barang, penempatan dan keselamatan gudang",
+    "cards": [
+      {
+        "word": "入荷予約",
+        "kana": "にゅうかよやく",
+        "romaji": "nyuuka yoyaku",
+        "id": "Pemesanan jadwal barang masuk",
+        "en": "Inbound booking",
+        "ja": "荷物の受入れ日時を事前に決めること",
+        "my": "ကုန်ပစ္စည်းလက်ခံမည့်ရက်နှင့်အချိန် ကြိုတင်သတ်မှတ်ခြင်း",
+        "th": "การจองวันเวลาเข้ารับสินค้า"
+      },
+      {
+        "word": "積載順序",
+        "kana": "せきさいじゅんじょ",
+        "romaji": "sekisai junjo",
+        "id": "Urutan pemuatan",
+        "en": "Loading sequence",
+        "ja": "荷物を車両などに積む順番",
+        "my": "ယာဉ်ပေါ် ကုန်ပစ္စည်းတင်ရမည့် အစဉ်",
+        "th": "ลำดับการบรรทุกสินค้า"
+      },
+      {
+        "word": "品目",
+        "kana": "ひんもく",
+        "romaji": "hinmoku",
+        "id": "Jenis barang",
+        "en": "Item type",
+        "ja": "取り扱う品物の種類",
+        "my": "ကိုင်တွယ်သည့် ပစ္စည်းအမျိုးအစား",
+        "th": "ประเภทสินค้า"
+      },
+      {
+        "word": "荷姿",
+        "kana": "にすがた",
+        "romaji": "nisugata",
+        "id": "Bentuk kemasan muatan",
+        "en": "Package configuration",
+        "ja": "荷物を包装した状態や外形",
+        "my": "ကုန်ပစ္စည်းထုပ်ပိုးထားသည့် ပုံသဏ္ဌာန်",
+        "th": "ลักษณะรูปแบบการบรรจุสินค้า"
+      },
+      {
+        "word": "外寸",
+        "kana": "がいすん",
+        "romaji": "gaisun",
+        "id": "Dimensi luar",
+        "en": "External dimensions",
+        "ja": "箱などの外側の寸法",
+        "my": "သေတ္တာစသည်၏ ပြင်ပအတိုင်းအတာ",
+        "th": "ขนาดภายนอก"
+      },
+      {
+        "word": "内寸",
+        "kana": "ないすん",
+        "romaji": "naisun",
+        "id": "Dimensi dalam",
+        "en": "Internal dimensions",
+        "ja": "箱などの内側の寸法",
+        "my": "သေတ္တာစသည်၏ အတွင်းအတိုင်းအတာ",
+        "th": "ขนาดภายใน"
+      },
+      {
+        "word": "総重量",
+        "kana": "そうじゅうりょう",
+        "romaji": "soujuuryou",
+        "id": "Berat kotor",
+        "en": "Gross weight",
+        "ja": "荷物と包装などを合わせた重量",
+        "my": "ကုန်နှင့် ထုပ်ပိုးပစ္စည်းပါ စုစုပေါင်းအလေးချိန်",
+        "th": "น้ำหนักรวมบรรจุภัณฑ์"
+      },
+      {
+        "word": "正味重量",
+        "kana": "しょうみじゅうりょう",
+        "romaji": "shoumi juuryou",
+        "id": "Berat bersih",
+        "en": "Net weight",
+        "ja": "包装などを除いた商品の重量",
+        "my": "ထုပ်ပိုးပစ္စည်းမပါ ကုန်၏အလေးချိန်",
+        "th": "น้ำหนักสุทธิ"
+      },
+      {
+        "word": "フリーロケーション",
+        "kana": "ふりーろけーしょん",
+        "romaji": "furii rokeeshon",
+        "id": "Penyimpanan lokasi dinamis",
+        "en": "Dynamic storage location",
+        "ja": "空いている保管場所に品物を割り当てる方式",
+        "my": "လွတ်နေသော သိုလှောင်နေရာသို့ ပစ္စည်းသတ်မှတ်ချထားသည့်စနစ်",
+        "th": "ระบบจัดเก็บตามตำแหน่งว่าง"
+      },
+      {
+        "word": "棚段",
+        "kana": "たなだん",
+        "romaji": "tanadan",
+        "id": "Tingkat rak",
+        "en": "Rack level",
+        "ja": "棚の高さ方向に分けた一段",
+        "my": "စင်အမြင့်အလိုက် ခွဲထားသည့်အထပ်",
+        "th": "ระดับชั้นวางสินค้า"
+      },
+      {
+        "word": "積み残し",
+        "kana": "つみのこし",
+        "romaji": "tsuminokoshi",
+        "id": "Barang yang belum terangkut",
+        "en": "Cargo left behind",
+        "ja": "積む予定だったが残っている荷物",
+        "my": "တင်ဆောင်ရန်ကျန်သော ကုန်ပစ္စည်း",
+        "th": "สินค้าตกค้างที่ยังไม่ได้บรรทุก"
+      },
+      {
+        "word": "荷卸し",
+        "kana": "におろし",
+        "romaji": "nioroshi",
+        "id": "Pembongkaran muatan",
+        "en": "Unloading",
+        "ja": "車両から荷物を下ろすこと",
+        "my": "ယာဉ်မှ ကုန်ပစ္စည်းချခြင်း",
+        "th": "การขนสินค้าลงจากรถ"
+      },
+      {
+        "word": "仮置き",
+        "kana": "かりおき",
+        "romaji": "karioki",
+        "id": "Penempatan sementara",
+        "en": "Temporary staging",
+        "ja": "品物を一時的な場所に置くこと",
+        "my": "ပစ္စည်းကို ယာယီနေရာတွင် ထားခြင်း",
+        "th": "การวางสินค้าไว้ชั่วคราว"
+      },
+      {
+        "word": "横持ち",
+        "kana": "よこもち",
+        "romaji": "yokomochi",
+        "id": "Pemindahan barang jarak pendek",
+        "en": "Short-distance cargo transfer",
+        "ja": "近接する倉庫などの間で荷物を移動すること",
+        "my": "အနီးရှိဂိုဒေါင်များကြား ကုန်ပစ္စည်းရွှေ့ခြင်း",
+        "th": "การขนย้ายสินค้าระหว่างจุดใกล้กัน"
+      },
+      {
+        "word": "搬送経路",
+        "kana": "はんそうけいろ",
+        "romaji": "hansou keiro",
+        "id": "Jalur pemindahan barang",
+        "en": "Internal transport route",
+        "ja": "倉庫などで荷物を運ぶ経路",
+        "my": "ဂိုဒေါင်တွင် ကုန်ပစ္စည်းသယ်ရာလမ်းကြောင်း",
+        "th": "เส้นทางลำเลียงสินค้า"
+      },
+      {
+        "word": "保管温度",
+        "kana": "ほかんおんど",
+        "romaji": "hokan ondo",
+        "id": "Suhu penyimpanan",
+        "en": "Storage temperature",
+        "ja": "品物を保管する際に管理する温度",
+        "my": "ကုန်ပစ္စည်းသိုလှောင်ရာတွင် ထိန်းသိမ်းသည့် အပူချိန်",
+        "th": "อุณหภูมิการจัดเก็บ"
+      },
+      {
+        "word": "結露",
+        "kana": "けつろ",
+        "romaji": "ketsuro",
+        "id": "Kondensasi",
+        "en": "Condensation",
+        "ja": "空気中の水蒸気が冷えた表面で水滴になること",
+        "my": "လေထဲရှိ ရေငွေ့ အေးသောမျက်နှာပြင်ပေါ် ရေစက်ဖြစ်ခြင်း",
+        "th": "การควบแน่นเป็นหยดน้ำ"
+      },
+      {
+        "word": "防湿",
+        "kana": "ぼうしつ",
+        "romaji": "boushitsu",
+        "id": "Perlindungan dari kelembapan",
+        "en": "Moisture protection",
+        "ja": "湿気が品物などに及ぼす影響を防ぐこと",
+        "my": "စိုထိုင်းမှုကြောင့် ပစ္စည်းထိခိုက်မှု ကာကွယ်ခြင်း",
+        "th": "การป้องกันความชื้น"
+      },
+      {
+        "word": "梱包破れ",
+        "kana": "こんぽうやぶれ",
+        "romaji": "konpou yabure",
+        "id": "Robekan kemasan",
+        "en": "Torn packaging",
+        "ja": "荷物の包装に破れがある状態",
+        "my": "ကုန်ထုပ်ပိုးပစ္စည်း စုတ်ပြဲနေခြင်း",
+        "th": "บรรจุภัณฑ์ฉีกขาด"
+      },
+      {
+        "word": "荷物の転倒",
+        "kana": "にもつのてんとう",
+        "romaji": "nimotsu no tentou",
+        "id": "Barang terguling",
+        "en": "Load tip-over",
+        "ja": "置いた荷物が倒れること",
+        "my": "ထားရှိသောကုန်ပစ္စည်း လဲကျခြင်း",
+        "th": "สินค้าล้มคว่ำ"
+      },
+      {
+        "word": "段積み",
+        "kana": "だんづみ",
+        "romaji": "danzumi",
+        "id": "Penumpukan berlapis",
+        "en": "Layer stacking",
+        "ja": "品物を上下に重ねて積むこと",
+        "my": "ကုန်ပစ္စည်းများ အထပ်လိုက် စီပုံခြင်း",
+        "th": "การวางซ้อนเป็นชั้น"
+      },
+      {
+        "word": "許容荷重",
+        "kana": "きょようかじゅう",
+        "romaji": "kyoyou kajuu",
+        "id": "Beban maksimum yang diizinkan",
+        "en": "Allowable load",
+        "ja": "設備などにかけてもよい荷重の範囲",
+        "my": "စက်ပစ္စည်းပေါ် ခွင့်ပြုထားသော ဝန်ပမာဏ",
+        "th": "น้ำหนักบรรทุกที่อนุญาต"
+      },
+      {
+        "word": "作業区域表示",
+        "kana": "さぎょうくいきひょうじ",
+        "romaji": "sagyou kuiki hyouji",
+        "id": "Penanda area kerja",
+        "en": "Work zone marking",
+        "ja": "作業する範囲を示す表示",
+        "my": "အလုပ်လုပ်ရမည့် ဧရိယာ အမှတ်အသား",
+        "th": "เครื่องหมายแสดงเขตทำงาน"
+      },
+      {
+        "word": "歩車分離",
+        "kana": "ほしゃぶんり",
+        "romaji": "hosha bunri",
+        "id": "Pemisahan pejalan kaki dan kendaraan",
+        "en": "Pedestrian-vehicle separation",
+        "ja": "人の通路と車両の通路を分けること",
+        "my": "လူသွားလမ်းနှင့် ယာဉ်သွားလမ်း ခွဲခြားခြင်း",
+        "th": "การแยกทางคนเดินกับทางรถ"
+      },
+      {
+        "word": "ヒヤリハット",
+        "kana": "ひやりはっと",
+        "romaji": "hiyari hatto",
+        "id": "Insiden nyaris celaka",
+        "en": "Near miss",
+        "ja": "事故には至らなかったが危険を感じた出来事",
+        "my": "မတော်တဆမှုမဖြစ်သော်လည်း ဖြစ်လုနီးပါး အန္တရာယ်ရှိဖြစ်ရပ်",
+        "th": "เหตุการณ์เกือบเกิดอุบัติเหตุ"
+      }
+    ],
+    "titles": {
+      "id": "Kosakata kerja umum: pemeriksaan barang, penempatan dan keselamatan gudang",
+      "en": "General workplace vocabulary: quantity control, storage and warehouse safety",
+      "ja": "一般職場用語：荷物確認・保管・倉庫安全",
+      "my": "အထွေထွေလုပ်ငန်းဝေါဟာရ — ကုန်ပစ္စည်းစစ်ဆေးခြင်း၊ သိုလှောင်ခြင်းနှင့် ဂိုဒေါင်ဘေးကင်းရေး",
+      "th": "คำศัพท์งานทั่วไป: ตรวจสินค้า การจัดเก็บ และความปลอดภัยคลังสินค้า"
+    }
   }
 ]
